@@ -7,7 +7,8 @@ gives the other files. It reads the fetch log of the raw store and writes:
      files that the server sent as text/html but that have no HTML): the
      latest capture of each address from the official dates goes to
      static/<path>. When the official dates have no capture, the latest
-     capture goes there.
+     capture goes there. A file that the archive has only with a query
+     string ("nav.swf?clue=2") goes to static/<path> too.
   2. Pages with a query string ("list.asp?page=2"): the latest real capture
      goes to static/<path>__<query>.html (sitepaths.query_file). The build
      (localize) changes the links to these files.
@@ -76,7 +77,7 @@ def load_records(site, sdir, sp):
     """Every stored 200 capture of the site, by kind: (assets, query pages).
     Each value: {site path: [record, ...]} with record["_ts"], ["_original"]."""
     req_keys = {_key(u) for u in cdx.requisite_originals(site)}
-    assets, queries = {}, {}
+    assets, queries, query_assets = {}, {}, {}
     for rec in store.read_log(sdir):
         if rec.get("kind") != "capture" or rec.get("status") != 200 or not rec.get("stored"):
             continue
@@ -100,8 +101,14 @@ def load_records(site, sdir, sp):
         if html:
             if query:
                 queries.setdefault((path, query), []).append(r)
-        elif not query and not path.endswith("/"):
-            assets.setdefault(path, []).append(r)
+        elif not path.endswith("/"):
+            (query_assets if query else assets).setdefault(path, []).append(r)
+    # A file that the archive has only with a query string ("nav.swf?clue=2")
+    # goes to its path without the query. The browser sends the query to the
+    # static file and gets the same file. When the archive also has the path
+    # without a query, only those captures are used.
+    for path, recs in query_assets.items():
+        assets.setdefault(path, recs)
     return assets, queries
 
 

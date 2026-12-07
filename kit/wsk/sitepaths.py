@@ -18,6 +18,10 @@ Rules:
     the root. Its [download] scope path tells which pages are from that
     host: with scope "microsoft.com/games/zoo2", the page "/games/zoo2/a.asp"
     is from microsoft.com and the other pages are from the first host.
+  - [site] path_alias puts the pages of a copy of a folder on the pages of
+    the main folder: [["dev.example.com/copy/", "/main/"]] gives
+    "/copy/a.html" the path "/main/a.html". Thus the captures of the copy
+    are versions of the main page. The "from" part ignores case.
   - When [site] case_insensitive is true, the path is in lowercase. Use this
     for sites from servers that did not look at the case of a path (IIS).
     The old pages link to "/Games/x/" and "/games/X/" for the same file.
@@ -52,6 +56,10 @@ class SitePaths:
         self.host_origin = {h: "http://www." + h for h in self.host_prefix}
         self.host_origin.update({norm_host(k): v.rstrip("/")
                                  for k, v in s.get("host_origin", {}).items()})
+        self.alias = []
+        for frm, to in s.get("path_alias", []):
+            h, _, p = frm.partition("/")
+            self.alias.append((norm_host(h), "/" + p.strip("/"), "/" + to.strip("/")))
         self.ci = bool(s.get("case_insensitive", False))
         self.ignore = {x.lower() for x in s.get("ignore_query", [])}
         d = site["download"]
@@ -100,6 +108,11 @@ class SitePaths:
         if not path.startswith("/"):
             path = "/" + path
         host = norm_host(host)
+        for ah, frm, to in self.alias:
+            low = path.lower()
+            if host == ah and (low == frm.lower() or low.startswith(frm.lower() + "/")):
+                path = to + path[len(frm):]
+                break
         if host in self.host_prefix:
             path = self.host_prefix[host] + path
         if self.ci:

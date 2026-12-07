@@ -83,6 +83,7 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
 
 [placeholders]
 enabled = false                       # true: a box with the alt text for each image that was not archived

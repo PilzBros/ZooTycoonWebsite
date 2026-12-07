@@ -42,6 +42,19 @@ def join_names(names):
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
+def label_of(site):
+    """The label of the notice: [banner] label, or the default with the first company."""
+    r, b = site["rights"], site["banner"]
+    companies = r["companies"] or ([r["holder"]] if r["holder"] else [])
+    if b["label"]:
+        return b["label"]
+    if not companies:
+        return "UNOFFICIAL ARCHIVE"
+    name = companies[0]
+    article = "AN" if name[:1].upper() in "AEIOU" else "A"
+    return "UNOFFICIAL ARCHIVE &mdash; NOT %s %s WEBSITE" % (article, html.escape(name, quote=False).upper())
+
+
 def section_of(site, rel):
     """The [[banner.sections]] entry for a page, or None. The longest prefix wins."""
     path = "/" + rel.lstrip("/")
@@ -66,9 +79,7 @@ def banner_html(site, section=None):
         wayback = section.get("wayback") or ""
         b["era"] = section.get("era", b["era"])
     wayback = wayback or "https://web.archive.org/web/*/%s" % host
-    label = b["label"] or (
-        "UNOFFICIAL ARCHIVE &mdash; NOT AN %s WEBSITE" % esc(companies[0]).upper()
-        if companies else "UNOFFICIAL ARCHIVE")
+    label = label_of(site)
     link = '<a href="%s" style="color:%s;">Internet Archive Wayback Machine</a>' % (
         html.escape(wayback, quote=True), t["link"])
     if b["text"]:

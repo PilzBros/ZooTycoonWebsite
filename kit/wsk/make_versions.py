@@ -31,7 +31,10 @@ Pages:
     "always", they are the same page as "dir/" also when "dir/" has no capture;
   - [versions] aliases maps other paths to a page ({"/index.php" = "/"});
   - [versions] exclude lists path prefixes that get no history (forums);
-  - addresses with a query string get no history.
+  - addresses with a query string get no history. When all the parameters of
+    the query are in [versions] query_pages (for example ["languageCode"]),
+    the address is a page with history. Its path is the query file of the
+    place tool ("about.php__languageCode-2.html").
 
 Usage:
     bash kit/wsk make_versions <site> [--store DIR] [--prune]
@@ -143,11 +146,22 @@ def main():
     sp = sitepaths.SitePaths(site)
     index_always = cfg.get("index_to_dir", "if-page") == "always"
 
+    qpages = {q.lower() for q in cfg.get("query_pages", [])}
+
     def page_path(original):
         res = sp.site_path(original)
-        if res is None or res[1]:
-            return None          # not this site, or a query string (no history)
-        path = res[0]
+        if res is None:
+            return None          # not this site
+        path, query = res
+        if query:
+            # A query string gets no history, except when all its parameters
+            # are in [versions] query_pages (for example a language code).
+            # Then the page is the query file that the place tool writes.
+            names = {urllib.parse.unquote_plus(kv.split("=", 1)[0]).lower()
+                     for kv in query.split("&") if kv}
+            if not qpages or not names or not names <= qpages:
+                return None
+            path = sitepaths.query_file(path, query)
         if any(path.startswith(x) for x in exclude):
             return None
         if path.lower().endswith(FILE_EXT):

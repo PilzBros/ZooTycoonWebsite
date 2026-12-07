@@ -172,6 +172,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
 | 8 | `banner` | Adds the archive notice to each page. |
+| 8b | `frames` | Adds a thin archive notice row to each frame set. A page in a frame of our frame set hides its notice and its PAGE HISTORY bar. See [Frame sets](#frame-sets). |
 | 9 | `flash` | Adds the Ruffle Flash player to the pages that have Flash, and to the pages with a Flash detection script (for example `MM_FlashDispatch`). |
 | 10 | `linkcheck` | Fails when an internal link or an anchor is broken. |
 | 11 | `seo_check` | Fails when an indexable page has no title, description or canonical address, or when the sitemap is not correct. |
@@ -219,14 +220,23 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - A version is a capture with different bytes from the version before it. When only ads or session codes changed, the version shows "same text".
 - The PAGE HISTORY bar is below the archive notice. It has **Older**, **Versions (N)** and **Newer** controls. The menu groups the versions by year. It works without JavaScript.
 - An older version has a red bar and a link back to the latest version.
+- A page with a query string has no history. But when all the parameters of the query are in `[versions] query_pages`, the address is a page with history. For example, with `query_pages = ["languageCode"]`, each language of `about.php?languageCode=2` has its own PAGE HISTORY bar. The page file is the query file of the `place` tool.
 - Old versions are at `/history/<page>/<timestamp>.html`. They are `noindex` and have a canonical link to the latest page. They are not in the sitemap.
 - When a page has more than 50 versions, the bar shows each version where the text changed. It also shows one "same text" version for each month, at most. The first and the latest versions are always shown.
+
+### Frame sets
+
+Many old sites use frame sets with small frames of a fixed size and no scroll bars. A full archive notice and a PAGE HISTORY bar in each frame cover the old content. Thus the `frames` step does these things:
+
+- Each frame set gets one more row at the top, 26 pixels high (`[frames] height`). This row has the label of the archive notice, a link to the full notice, and PAGE HISTORY links for the frame set and for each frame that has older versions. The links open in the full window.
+- A page in a frame of our frame set hides its notice and its bar. When the page opens alone, or with no JavaScript, it shows the full notice and bar.
+- The archived files do not change. Set `[frames] enabled = false` to keep the frame sets as they are.
 
 ## Files, query pages and old servers
 
 The `place` tool writes these files into `static/`. Do not edit them; run the tool again.
 
-- **Files:** each image, style sheet, script, Flash file, sound and download goes to its original path. A data file that the server sent as `text/html` but that has no HTML (for example the text that a Flash movie reads from `news.php`) is a file too. The build steps do not change it. The tool uses the latest capture from the official dates. When there is none, it uses the latest capture.
+- **Files:** each image, style sheet, script, Flash file, sound and download goes to its original path. A data file that the server sent as `text/html` but that has no HTML (for example the text that a Flash movie reads from `news.php`) is a file too. The build steps do not change it. The tool uses the latest capture from the official dates. When there is none, it uses the latest capture. When the archive has a file only with a query string (for example `nav.swf?clue=2`), the file goes to its path without the query.
 - **Query pages:** a page with a query string, for example `list.asp?page=2`, goes to `list.asp__page-2.html` in the same folder. The build changes the links to this file. A visitor who comes with the old address gets the file by a small script.
 - **Files of old versions:** when an old version used an image that was different at that time, the old image goes to `/history/_files/<timestamp>/<path>`. Only that old version uses it.
 - **`manifest.json`:** the original address, the capture time and the SHA-256 of each file that the tool wrote.
@@ -261,6 +271,7 @@ wayback = "https://web.archive.org/web/2003/http://korea.example.co.kr/"
 - The SEO original address and the links to the Wayback Machine use the original host of the page.
 - `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice.
 - In `linkmap.toml`, `to_prefix` sends the links of another site to the folder, for example `to_prefix = "/korea"`.
+- `path_alias` puts a copy of a folder on the main folder, for example `path_alias = [["dev.example.com/copy/", "/main/"]]`. The page `/copy/a.html` is then the page `/main/a.html`, and the captures of the copy are versions of that page. The version list keeps the original address of each capture.
 
 A second host can also stay at the root, when its pages were in a folder that the first site does not use. Do not put the host in `host_prefix`. Put its folder in `[download] scope`. The kit then knows that the pages in that folder are from the second host:
 
@@ -376,6 +387,7 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[versions]` | Version limit, session-code patterns, markers of captures that are not real. |
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. |
 | `[flash]` | Address of the Ruffle script. |
+| `[frames]` | `enabled` and `height` of the notice row of frame sets. |
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
 | `[download]` | Hosts and paths to download, and patterns to skip. |
