@@ -114,6 +114,15 @@ You can run downloads for many sites at the same time. All downloads use the sam
 
 You can stop a download and start it again. The tool does not download a capture again when the fetch log has it.
 
+A large site can need many days of downloads. To build the site early, first get the latest capture of each page. Then get the older versions:
+
+```bash
+bash kit/wsk.sh download <site> --to 2011 --newest 1
+bash kit/wsk.sh download <site> --to 2011
+```
+
+`--newest N` downloads only the newest N distinct captures of each address.
+
 The tool compares each body with the CDX digest. For many captures from 1996 to 2001, the Wayback Machine sends the correct capture, but the old digest does not agree with the body. When the response has the same address and time as the request, the tool keeps it and does not try again. The fetch log marks it with `"same_capture": true`.
 
 ## Raw store

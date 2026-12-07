@@ -39,6 +39,7 @@ Usage:
     bash kit/wsk download <site> --mime any             # all files
     bash kit/wsk download <site> --status 200,301,302   # also redirect captures
     bash kit/wsk download <site> --prefix /help/ --from 2002 --to 2003 --limit 50
+    bash kit/wsk download <site> --to 2011 --newest 1        # first the latest capture of each page
     bash kit/wsk download <site> --substitute          # all captures of the [substitute] hosts
 
 The rows of cdx/requisites.cdx (see the requisites tool) are downloaded too,
@@ -96,7 +97,7 @@ def plan(site, args, done):
     requisites = cdx.requisite_originals(site)   # outside scope, used by the pages
     if args.external:
         requisites = cdx.requisite_originals(site, "external")
-    seen, jobs = set(), []
+    seen, jobs, cands = set(), [], []
     rows = sorted(cdx.load_rows(site, args.external), key=lambda r: (r["urlkey"], r["timestamp"]))
     for r in rows:
         if r["statuscode"] not in statuses:
@@ -121,6 +122,18 @@ def plan(site, args, done):
         if key in seen:
             continue
         seen.add(key)
+        cands.append((key, r))
+    newest = getattr(args, "newest", 0) or 0
+    if newest:
+        # Only the newest N distinct captures of each address. The rows are in
+        # time order, so these are the last N candidates of each urlkey.
+        count, keep = {}, []
+        for key, r in reversed(cands):
+            count[r["urlkey"]] = count.get(r["urlkey"], 0) + 1
+            if count[r["urlkey"]] <= newest:
+                keep.append((key, r))
+        cands = keep[::-1]
+    for key, r in cands:
         if key in done:
             continue
         jobs.append({"url": WB % (r["timestamp"], r["original"]),
@@ -184,6 +197,8 @@ def main():
     ap.add_argument("--from", dest="date_from", default=None, help="first capture time (YYYY[MMDD...])")
     ap.add_argument("--to", dest="date_to", default=None, help="last capture time (YYYY[MMDD...])")
     ap.add_argument("--limit", type=int, default=0, help="download at most this many")
+    ap.add_argument("--newest", type=int, default=0,
+                    help="only the newest N distinct captures of each address (0: all)")
     ap.add_argument("--dry-run", action="store_true", help="show the plan, download nothing")
     ap.add_argument("--skip-test", action="store_true", help="do not test the lanes first")
     ap.add_argument("--external", action="store_true",
