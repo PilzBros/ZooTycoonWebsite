@@ -30,6 +30,7 @@ DEFAULTS = {
         "case_insensitive": False,
         "ignore_query": [],
         "host_prefix": {},
+        "host_origin": {},
         "origin": "",
     },
     "official": {"start": "19900101", "end": "20991231"},
@@ -62,6 +63,7 @@ DEFAULTS = {
         "label": "",
         "era": "",
         "text": "",
+        "sections": [],
     },
     "seo": {
         "site_name": "",
@@ -85,11 +87,14 @@ DEFAULTS = {
         "history_index": True,
         "index_to_dir": "if-page",
     },
+    "placeholders": {"enabled": False, "fill": "", "border": "", "text": ""},
     "flash": {
         "ruffle_url": "https://unpkg.com/@ruffle-rs/ruffle",
     },
     "localize": {"wayback_hosts": []},
     "crosslinks": {"enabled": True},
+    "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
+                 "sections": [], "labels": {}},
     "checks": {
         "max_files": 19000,
         "max_file_bytes": 25 * 1024 * 1024,
@@ -98,6 +103,7 @@ DEFAULTS = {
     "gaps": {
         "dynamic": ["/cgi-bin/", "/servlet/", "/servlets/"],
     },
+    "substitute": {"hosts": [], "note": ""},
     "download": {
         "scope": [],
         "match_type": "domain",

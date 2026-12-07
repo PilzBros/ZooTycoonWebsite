@@ -9,18 +9,30 @@ seconds, then 60, up to 600, and puts the job back in the queue.
 Settings (environment):
     WSK_LANES                    lanes to use (default: direct,atlanta,los-angeles,phoenix)
     WSK_LANE_DELAY               seconds between requests in one lane (default 3)
+    WSK_LANE_GATE                folder for the gate files (default: _lanes in
+                                 WSK_RAW_STORE). Set it to "off" for no gate.
     WSK_TMPDIR                   folder for the temporary response files (default:
                                  TMPDIR). The tool makes it again when it is removed
                                  during a long run.
     NORD_VPN_SERVICE_USERNAME    NordVPN service user name (for the SOCKS lanes)
     NORD_VPN_SERVICE_SECRET      NordVPN service password
 
+The gate: many downloads can run at the same time, in different processes.
+All of them use the same lanes, so each lane has one gate file. A process
+locks the file, waits until the lane is free, writes the time of the next
+permitted request, and then sends its request. Thus the requests in one lane
+are at least WSK_LANE_DELAY apart for all processes together. After a 429, a
+5xx or a network error, the process writes its backoff time into the gate
+file, and all processes wait.
+
 The proxy user name and password go to curl on its standard input, not on its
 command line, so other processes cannot see them.
 """
+import fcntl
 import os
 import queue
 import random
+import re
 import subprocess
 import tempfile
 import threading
@@ -64,9 +76,73 @@ def tmp_dir():
     return d
 
 
+GATE_MAX_WAIT = 900      # ignore a gate time that is further away than this
+_gate_warned = []
+
+
+def gate_dir():
+    """The folder with the gate files, or None when there is no gate."""
+    d = os.environ.get("WSK_LANE_GATE")
+    if d is None and os.environ.get("WSK_RAW_STORE"):
+        d = os.path.join(os.environ["WSK_RAW_STORE"], "_lanes")
+    if not d or d.lower() == "off":
+        return None
+    return d
+
+
+def _gate(lane, change):
+    """Lock the gate file of the lane and call change(next_time, now). It
+    returns the new next_time. A gate error must not stop a download."""
+    d = gate_dir()
+    if not d:
+        return
+    try:
+        os.makedirs(d, exist_ok=True)
+        path = os.path.join(d, re.sub(r"[^A-Za-z0-9._-]", "_", lane) + ".gate")
+        with open(path, "a+") as fh:
+            fcntl.flock(fh, fcntl.LOCK_EX)
+            try:
+                fh.seek(0)
+                try:
+                    nxt = float(fh.read().strip() or 0)
+                except ValueError:
+                    nxt = 0.0
+                now = time.time()
+                if nxt - now > GATE_MAX_WAIT:      # a damaged file or a wrong clock
+                    nxt = 0.0
+                new = change(nxt, now)
+                fh.seek(0)
+                fh.truncate()
+                fh.write("%.3f\n" % new)
+                fh.flush()
+            finally:
+                fcntl.flock(fh, fcntl.LOCK_UN)
+    except OSError as exc:
+        if not _gate_warned:
+            _gate_warned.append(1)
+            print("lanes: the gate does not work (%s); this process uses its own delay only" % exc)
+
+
+def wait_turn(lane, delay=None):
+    """Wait until the lane is free for all processes, then take the turn."""
+    delay = float(os.environ.get("WSK_LANE_DELAY", "3")) if delay is None else delay
+
+    def change(nxt, now):
+        if nxt > now:
+            time.sleep(nxt - now)     # the lock is held, so the others queue
+        return time.time() + delay
+    _gate(lane, change)
+
+
+def hold(lane, seconds):
+    """Tell all processes to keep the lane free for some seconds."""
+    _gate(lane, lambda nxt, now: max(nxt, now + seconds))
+
+
 def fetch(lane, url, follow=True, timeout=300):
     """One request. The body goes to a temporary file; the caller moves or
     deletes it."""
+    wait_turn(lane)
     d = tmp_dir()
     fd, body = tempfile.mkstemp(prefix="wsk-", suffix=".body", dir=d)
     os.close(fd)
@@ -142,6 +218,7 @@ def run(jobs, handle, names=None, delay=None, max_tries=8, log=print):
             except Exception as exc:   # a local error must not stop the lane
                 say("[%s] LOCAL ERROR, wait %ds: %s: %s" % (lane, backoff, job["url"], exc))
                 q.put(job)
+                hold(lane, backoff)
                 time.sleep(backoff)
                 backoff = min(backoff * 2, 600)
                 continue
@@ -170,6 +247,7 @@ def run(jobs, handle, names=None, delay=None, max_tries=8, log=print):
                     with lock:
                         stats["fail"] += 1
                     say("[%s] GAVE UP after %d tries: %s" % (lane, job["tries"], job["url"]))
+                hold(lane, backoff)
                 time.sleep(backoff)
                 backoff = min(backoff * 2, 600)
                 continue

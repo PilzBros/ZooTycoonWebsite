@@ -8,6 +8,9 @@
 #   from         original host, without "www." (the step also matches www. and :80)
 #   path_prefix  optional: only links under this path (for a shared host)
 #   to           our host
+#   to_prefix    optional: the folder on our host for this original site, when
+#                one of our sites has more than one original site (see
+#                [site] host_prefix). "/korea" sends "/a.htm" to "/korea/a.htm".
 #   live         true only after the site is deployed and answers correctly.
 #                Links to a host that is not live do not change.
 #   mode         "same-path" (default): the same path on our host. When we do
@@ -101,6 +104,26 @@ live = false
 [[link]]
 from = "jakanddaxterlegend.com"
 to = "jakanddaxter.pilzbros.com"
+live = false
+
+[[link]]
+from = "naughtydog.com"
+path_prefix = "/jak_n_dax/"
+to = "jakanddaxter.pilzbros.com"
+to_prefix = "/naughtydog"
+live = false
+
+[[link]]
+from = "naughtydog.com"
+path_prefix = "/jak1/"
+to = "jakanddaxter.pilzbros.com"
+to_prefix = "/naughtydog"
+live = false
+
+[[link]]
+from = "jnd.scek.co.kr"
+to = "jakanddaxter.pilzbros.com"
+to_prefix = "/korea"
 live = false
 
 [[link]]

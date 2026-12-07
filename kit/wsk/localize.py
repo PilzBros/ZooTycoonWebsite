@@ -25,7 +25,9 @@ change. It runs after versions and before sitemap. For each page:
   8. When the output has .php, .phtml, .asp, .aspx, .shtml, .jsp or .cfm
      files, the step adds rules to _headers, so that Cloudflare Pages sends
      them as text/html.
-  9. A link to a file on a host in [localize] wayback_hosts (for example the
+  9. A page in a [site] host_prefix folder resolves its links on its own
+     original host, so that "/img/a.gif" goes to "/<folder>/img/a.gif".
+ 10. A link to a file on a host in [localize] wayback_hosts (for example the
      downloads on download.microsoft.com) goes to the latest capture of that
      file in cdx/external.cdx (the "id_" address, which gives the file).
      When the file has no capture, the link does not change.
@@ -160,7 +162,7 @@ class Localizer:
             else:
                 return None        # the link works as it is
         elif is_link and not self.sp.in_scope(p.hostname or "", p.path or "/", absu):
-            orig = self.origin + (p.path or "/") + ("?" + p.query if p.query else "")
+            orig = self.sp.origin_for_host(p.hostname or "") + (p.path or "/") + ("?" + p.query if p.query else "")
             if self.live_target(p.hostname or "", p.path or "/"):
                 # Another of our sites has this page: crosslinks changes the link.
                 return None if raw.startswith(("http:", "https:", "//")) else orig + frag
@@ -203,7 +205,10 @@ class Localizer:
             # A query page resolves its links as the original page did
             # ("?sort=title" is the same page with another query).
             page_path = self.query_base[rel]
-        base_url = self.origin + page_path
+        # A page of a second host (in a [site] host_prefix folder) resolves its
+        # links on that host: "/img/a.gif" is that host's file.
+        origin, orig_path = self.sp.original_of(page_path)
+        base_url = origin + orig_path
 
         def swap(mm, is_link):
             val = mm.group("dq") if mm.group("dq") is not None else (

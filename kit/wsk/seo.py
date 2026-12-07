@@ -21,7 +21,7 @@ import json
 import os
 import re
 
-from wsk import config, versions
+from wsk import config, sitepaths, versions
 from wsk.html_util import (HEAD_CLOSE_RE, NOINDEX_RE, block_re, count,
                            is_archived_redirect, is_redirect_shim, page_url, pages, read, report,
                            write)
@@ -139,6 +139,13 @@ def original_url(site, rel, version=None):
     if rel.startswith("history/"):
         return "https://web.archive.org/web/*/%s" % hosts[0]
     path = page_url("", rel) or "/"
+    sp = sitepaths.SitePaths(site)
+    if sp.host_prefix or sp.path_hosts:
+        # A page in a [site] host_prefix folder, or in the scope path of a
+        # second host at the root, is from that other host.
+        host, orig = sp.original_host_of(path), sp.original_of(path)[1]
+        if host != sitepaths.norm_host(hosts[0]):
+            return "https://web.archive.org/web/*/%s%s" % (host, orig)
     return "https://web.archive.org/web/*/%s%s" % (hosts[0], path)
 
 

@@ -14,6 +14,18 @@ styles are inline, because many old captures load no style sheet.
 Each page gets one block between <!-- archive-banner:start --> and
 <!-- archive-banner:end -->, directly after <body>. A second run replaces it.
 Redirect pages are not changed.
+
+A site with more than one original site (see [site] host_prefix) can give
+each folder its own original host, era and Wayback link:
+
+    [[banner.sections]]
+    prefix = "/korea/"
+    host = "korea.example.com"
+    era = "2002 to 2004"
+    wayback = "https://web.archive.org/web/2003/http://korea.example.com/"
+
+The pages in that folder get these values in the notice. The other values
+come from [banner] and [rights].
 """
 import html
 
@@ -30,12 +42,30 @@ def join_names(names):
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
-def banner_html(site):
-    t, s, r, b = site["theme"], site["site"], site["rights"], site["banner"]
+def section_of(site, rel):
+    """The [[banner.sections]] entry for a page, or None. The longest prefix wins."""
+    path = "/" + rel.lstrip("/")
+    if path.startswith("/history/"):
+        path = path[len("/history"):]     # an old version of a page in the folder
+    best = None
+    for sec in site["banner"].get("sections", []):
+        pre = "/" + sec["prefix"].strip("/") + "/"
+        if path.startswith(pre) and (best is None or len(pre) > len(best[0])):
+            best = (pre, sec)
+    return best[1] if best else None
+
+
+def banner_html(site, section=None):
+    t, s, r, b = site["theme"], site["site"], site["rights"], dict(site["banner"])
     esc = lambda x: html.escape(x, quote=False)
     companies = r["companies"] or ([r["holder"]] if r["holder"] else [])
     host = (s["original_hosts"] or [s["host"]])[0]
-    wayback = r["wayback"] or "https://web.archive.org/web/*/%s" % host
+    wayback = r["wayback"]
+    if section:
+        host = section.get("host") or host
+        wayback = section.get("wayback") or ""
+        b["era"] = section.get("era", b["era"])
+    wayback = wayback or "https://web.archive.org/web/*/%s" % host
     label = b["label"] or (
         "UNOFFICIAL ARCHIVE &mdash; NOT AN %s WEBSITE" % esc(companies[0]).upper()
         if companies else "UNOFFICIAL ARCHIVE")
@@ -55,6 +85,22 @@ def banner_html(site):
         if r["holder"]:
             text += " <i>%s</i> and the original site content are &copy; %s." % (
                 esc(s["game"]), esc(r["holder"].rstrip(".")))
+    c = site["contents"]
+    nav = ""
+    if c["enabled"] and c["banner_link"]:
+        path = c["path"] if c["path"].endswith(("/", ".html")) else c["path"] + "/"
+        text += (' <a href="%s" style="color:%s;">Open the list of all recovered pages</a>.'
+                 % (html.escape(path, quote=True), t["link"]))
+        # Buttons in the top bar, so that a visitor can find the pages also
+        # when the menu of the old site (for example a Flash menu) is lost.
+        btn = ("display:inline-block;margin-left:4px;padding:1px 8px;border:1px solid %s;"
+               "border-radius:8px;background:%s;color:%s;text-decoration:none;font-weight:bold;"
+               % (t["header_fg"], t["body_bg"], t["link"]))
+        nav = ('<td align="right" bgcolor="%s" style="background:%s;padding:2px 6px;'
+               'white-space:nowrap;font-family:%s;font-size:%s;">'
+               '<a href="/" style="%s">HOME</a><a href="%s" style="%s">ALL PAGES &#9656;</a></td>'
+               % (t["header_bg"], t["header_bg"], t["font"], t["font_size"], btn,
+                  html.escape(path, quote=True), btn))
     width = t["width"]
     width_attr = width[:-2] if width.endswith("px") else width
     style = "font-family:%s;font-size:%s;" % (t["font"], t["font_size"])
@@ -64,11 +110,11 @@ def banner_html(site):
         'aria-label="Archive notice" style="border:1px solid %s;margin:0 0 6px 0;">'
         % (width_attr, t["border"]),
         '<tr><td bgcolor="%s" style="background:%s;padding:2px 6px;%sfont-weight:bold;'
-        'color:%s;letter-spacing:1px;">%s</td></tr>'
-        % (t["header_bg"], t["header_bg"], style, t["header_fg"], label),
-        '<tr><td bgcolor="%s" style="background:%s;padding:4px 6px;%sline-height:1.35;'
+        'color:%s;letter-spacing:1px;">%s</td>%s</tr>'
+        % (t["header_bg"], t["header_bg"], style, t["header_fg"], label, nav),
+        '<tr><td%s bgcolor="%s" style="background:%s;padding:4px 6px;%sline-height:1.35;'
         'color:%s;">%s</td></tr>'
-        % (t["body_bg"], t["body_bg"], style, t["body_fg"], text),
+        % (' colspan="2"' if nav else "", t["body_bg"], t["body_bg"], style, t["body_fg"], text),
         "</table>",
         "<!-- archive-banner:end -->",
         ""])
@@ -94,10 +140,14 @@ def main():
     args = config.parser("Add the archive notice to every page.").parse_args()
     site = config.load(args)
     config.need_public(site)
-    block = banner_html(site)
+    blocks = {}
     counts = {}
-    for path, _rel in pages(site.public):
-        count(counts, process(path, block, args.check))
+    for path, rel in pages(site.public):
+        sec = section_of(site, rel)
+        key = sec["prefix"] if sec else ""
+        if key not in blocks:
+            blocks[key] = banner_html(site, sec)
+        count(counts, process(path, blocks[key], args.check))
     report("banner", "checked" if args.check else "processed", counts)
 
 

@@ -14,7 +14,8 @@ larger than 50 MB). A merge never removes a row that the file had before.
 The rows have the seven default CDX fields:
     urlkey timestamp original mimetype statuscode digest length
 
-The queries come from [download] scope in site.toml. An entry with only a host
+The queries come from [download] scope in site.toml, plus the hosts in
+[substitute] hosts (sister sites whose files can fill gaps; see place.py). An entry with only a host
 uses [download] match_type (default "domain"); an entry with a path uses
 "prefix". Requests go through the lanes (see lanes.py).
 
@@ -186,7 +187,8 @@ def main():
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
     sdir = store.site_root(store.root(args.store), site.id)
-    scopes = args.scope or site["download"]["scope"] or site["site"]["original_hosts"]
+    scopes = args.scope or ((site["download"]["scope"] or site["site"]["original_hosts"])
+                            + site["substitute"]["hosts"])
     if not scopes:
         sys.exit("cdx: no scope. Set [download] scope in site.toml.")
     names = lanes.lane_names() if args.skip_test else lanes.test_lanes()

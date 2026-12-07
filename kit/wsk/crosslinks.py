@@ -38,6 +38,7 @@ def load_map(path=None):
     for e in entries:
         e["from"] = e["from"].lower().removeprefix("www.")
         e.setdefault("path_prefix", "/")
+        e["to_prefix"] = "/" + e.get("to_prefix", "").strip("/") if e.get("to_prefix", "").strip("/") else ""
         e.setdefault("mode", "same-path")
         e.setdefault("live", False)
     return entries
@@ -82,7 +83,9 @@ class Mapper:
         host = host.lower().removeprefix("www.")
         best = None
         for e in self.entries:
-            if e["from"] == host and path.startswith(e["path_prefix"]):
+            # Compare in lowercase, as localize does: old pages link to
+            # "/Jak_N_Dax/" and "/jak_n_dax/" for the same folder.
+            if e["from"] == host and path.lower().startswith(e["path_prefix"].lower()):
                 if best is None or len(e["path_prefix"]) > len(best["path_prefix"]):
                     best = e
         return best
@@ -92,15 +95,17 @@ class Mapper:
         e = self.find(host, path)
         if not e:
             return None
+        home = e.get("to_prefix", "") + "/"
         if e["mode"] == "home":
-            return "/" if e["to"] == self.own else "https://%s/" % e["to"]
+            return home if e["to"] == self.own else "https://%s%s" % (e["to"], home)
+        path = e.get("to_prefix", "") + path
         if e["to"] == self.own:
-            return path if has_path(self.own_paths, path) else "/"
+            return path if has_path(self.own_paths, path) else home
         if e["to"] not in self.paths:
             self.paths[e["to"]] = load_paths(e["to"])
         known = self.paths[e["to"]]
         if known is not None and not has_path(known, path):
-            path = "/"
+            path = home
         return "https://%s%s" % (e["to"], path)
 
 

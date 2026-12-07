@@ -10,9 +10,11 @@
 #   2. charset              makes all pages UTF-8
 #   3. versions             latest capture on each page, PAGE HISTORY bar, /history/
 #   4. localize             links to the original host go to our files
+#   4b. contents            list of all recovered pages (when [contents] enabled)
 #   5. sitemap              sitemap.xml and robots.txt
 #   6. seo                  description, canonical, Open Graph, JSON-LD, hreflang
 #   7. crosslinks           links to original hosts go to our live sites
+#   7b. placeholders        a box for each image that was not archived (when enabled)
 #   8. banner               the archive notice on every page
 #   9. flash                Ruffle on the pages that have Flash
 #  10. link check           no broken internal link or anchor
@@ -61,9 +63,11 @@ fi
 step "charset";    "$PY" -m wsk.normalize_charset "$SITE"
 step "versions";   "$PY" -m wsk.versions "$SITE"
 step "localize";   "$PY" -m wsk.localize "$SITE"
+step "contents";   "$PY" -m wsk.contents "$SITE"
 step "sitemap";    "$PY" -m wsk.sitemap "$SITE"
 step "seo";        "$PY" -m wsk.seo "$SITE"
 step "crosslinks"; "$PY" -m wsk.crosslinks "$SITE"
+step "placeholders"; "$PY" -m wsk.placeholders "$SITE"
 step "banner";     "$PY" -m wsk.banner "$SITE"
 step "flash";      "$PY" -m wsk.flash "$SITE"
 step "link check"; "$PY" -m wsk.linkcheck "$SITE"

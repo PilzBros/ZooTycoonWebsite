@@ -94,6 +94,12 @@ def slug(path):
     return s or "home"
 
 
+# Addresses of files, not pages. A text/html capture at such an address is an
+# error page or a redirect page of the server, not a page of the site.
+FILE_EXT = (".gif", ".jpg", ".jpeg", ".png", ".bmp", ".ico", ".swf", ".dcr", ".js", ".css",
+            ".zip", ".exe", ".mid", ".midi", ".wav", ".au", ".mp3", ".mov", ".avi", ".mpg")
+
+
 def is_real(site, data, ts, vol, allow_short=False):
     cfg = site["versions"]
     off = site["official"]
@@ -144,6 +150,8 @@ def main():
         path = res[0]
         if any(path.startswith(x) for x in exclude):
             return None
+        if path.lower().endswith(FILE_EXT):
+            return None          # an error page at the address of an image is not a page
         return path
 
     # Every 200 HTML capture that the store has, by page path.
