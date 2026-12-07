@@ -185,7 +185,7 @@ To look at the build before it goes to Cloudflare Pages, do this command:
 bash kit/wsk.sh preview <site> --port 8820
 ```
 
-The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines with a fixed path, the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `*` rules of `_redirects`.
+The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines (also a `*` at the end of the source, with `:splat` in the target), the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `:name` placeholders of `_redirects`.
 
 ### Cloudflare Pages
 
@@ -345,6 +345,8 @@ Old download pages often link to files on a different host, for example `downloa
 `linkmap.toml` maps each original host to our host. The `crosslinks` step changes only the build output. The archived files do not change.
 
 - Only entries with `live = true` are used. Set `live = true` only after the site is deployed and answers correctly.
+- A site can link to one of our hosts before it is live. Put the host in `[crosslinks] live` in `site.toml`, for example `live = ["zootycoon2.pilzbros.com"]`. Use this only for a sister site that is on its way.
+- When a live entry is a folder of this site's own original host (for example `microsoft.com/games/zootycoon/zoo2/` in the Zoo Tycoon site), the build also writes `_redirects` rules for that folder. Then a link that the build cannot change, for example a link in a Flash movie, also goes to the other site.
 - A link goes to the same path on our host. When we do not have that page, the link goes to the home page of our host.
 - `to_prefix` puts the path in a folder of our host, for an original site that is in a folder (see [More than one original site on one host](#more-than-one-original-site-on-one-host)).
 - To tell the kit which pages another site has, put its path list in `linkmap.d/<host>.paths`. Make the list with `bash kit/wsk.sh crosslinks <site> --export-paths`.

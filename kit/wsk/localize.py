@@ -109,7 +109,7 @@ class Localizer:
             if k[0] in self.wb_hosts and (k not in self.wb_files or self.wb_files[k][0] < f[1]):
                 self.wb_files[k] = (f[1], f[2])
         own = site["site"]["host"].lower()
-        self.live = [e for e in crosslinks.load_map() if e["live"] and e["to"] != own]
+        self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
         self.stats = {"local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
                       "wayback file": 0, "lowercase": 0}
 

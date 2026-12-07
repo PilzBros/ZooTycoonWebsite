@@ -91,6 +91,9 @@ wayback_hosts = ["download.microsoft.com"]   # animal packs, patches and trial v
 
 [crosslinks]
 enabled = true
+# The Zoo Tycoon 2 pages (/games/zootycoon/zoo2/) are on their own site. Link to it
+# before it is live, so that the links work when it is deployed.
+live = ["zootycoon2.pilzbros.com"]
 
 [checks]
 max_files = 19000

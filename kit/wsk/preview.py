@@ -3,11 +3,12 @@
 The preview obeys the parts of Cloudflare Pages that the sites use:
   - _headers rules "/*.<ext>" with a Content-Type (old .asp and .php pages
     show as HTML, not as a download);
-  - _redirects lines with a fixed source path ("/ /games/x/ 301");
+  - _redirects lines with a fixed source path ("/ /games/x/ 301") and with
+    a "*" at the end of the source (":splat" in the target);
   - "/x" gives "/x.html" when there is no file "/x" (Cloudflare does this);
   - an address with no file gives 404.html with the status 404.
 
-It does not do the splat (*) and placeholder rules of _redirects.
+It does not do the placeholder (":name") rules of _redirects.
 
 Usage:
     bash kit/wsk preview <site> [--port 8820] [--bind 0.0.0.0]
@@ -41,6 +42,8 @@ def read_headers(public):
 
 
 def read_redirects(public):
+    """{source: (target, code)}. A source that ends in "*" is a prefix; its
+    target can use ":splat" for the rest of the path."""
     out = {}
     path = os.path.join(public, "_redirects")
     if not os.path.isfile(path):
@@ -48,9 +51,21 @@ def read_redirects(public):
     with open(path, encoding="utf-8") as fh:
         for line in fh:
             parts = line.split("#", 1)[0].split()
-            if len(parts) >= 2 and "*" not in parts[0] and ":" not in parts[0]:
-                out[parts[0]] = (parts[1], int(parts[2]) if len(parts) > 2 else 302)
+            src = parts[0] if parts else ""
+            if len(parts) >= 2 and ":" not in src and "*" not in src[:-1]:
+                out[src] = (parts[1], int(parts[2]) if len(parts) > 2 else 302)
     return out
+
+
+def match_redirect(redirects, path):
+    """The first rule for path, as Cloudflare Pages takes it: (target, code)."""
+    for src, (to, code) in redirects.items():
+        if src.endswith("*"):
+            if path.startswith(src[:-1]):
+                return to.replace(":splat", path[len(src) - 1:]), code
+        elif src == path:
+            return to, code
+    return None
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -58,8 +73,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def send_head(self):
         path = urllib.parse.urlsplit(self.path).path
-        if path in self.redirects:
-            to, code = self.redirects[path]
+        hit = match_redirect(self.redirects, path)
+        if hit:
+            to, code = hit
             self.send_response(code)
             self.send_header("Location", to)
             self.end_headers()

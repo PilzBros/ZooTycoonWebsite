@@ -92,7 +92,7 @@ DEFAULTS = {
         "ruffle_url": "https://unpkg.com/@ruffle-rs/ruffle",
     },
     "localize": {"wayback_hosts": []},
-    "crosslinks": {"enabled": True},
+    "crosslinks": {"enabled": True, "live": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
                  "sections": [], "labels": {}},
     "checks": {

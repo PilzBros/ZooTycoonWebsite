@@ -98,6 +98,7 @@ wayback_hosts = []                    # links to files on these hosts go to thei
 
 [crosslinks]
 enabled = true
+live = []                             # our hosts to link to before they are live in linkmap.toml, for example ["simcity4.pilzbros.com"]
 
 [contents]
 enabled = false                       # true: make a page with a link to each recovered page
