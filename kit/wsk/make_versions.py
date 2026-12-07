@@ -1,0 +1,260 @@
+"""Make versions.json and captures/ for a site from the raw store.
+
+For each text page of the site, the tool finds every distinct real capture in
+the raw store, copies it unchanged into sites/<site>/captures/, and writes the
+version list to sites/<site>/versions.json. The build (versions.py) reads that
+file: the last version is the page, and the older ones go in the PAGE HISTORY
+bar.
+
+A capture is real when all of these are true:
+  - the Wayback status is 200 and the body is HTML;
+  - the capture time is in the official dates of the site ([official] start/end);
+  - the title does not have a text from [versions] not_real_titles, and the page
+    text does not have a text from [versions] not_real_text (maintenance,
+    login, error, parked and spam pages);
+  - the page has at least [versions] min_text_chars characters of visible text,
+    or it is a frame set or a redirect page (<meta http-equiv="refresh">).
+    With [versions] redirects_are_pages = false, a page that only sends the
+    browser on at once (refresh of 0 seconds, almost no text) is not real.
+    When all captures of a page in the official dates are short (a menu in a
+    frame, a small window), the short captures are real.
+
+Two captures are distinct when their bytes are different. A version is marked
+"same text" when its visible text (without the [versions] volatile patterns,
+for example session codes) is the same as the version before it.
+
+Pages:
+  - the address path is the page (see sitepaths.py: only addresses in
+    [download] scope, lowercase when [site] case_insensitive is true);
+  - "dir/index.php", "dir/index.html", "dir/default.asp" and the like are the
+    same page as "dir/" when "dir/" is a page. With [versions] index_to_dir =
+    "always", they are the same page as "dir/" also when "dir/" has no capture;
+  - [versions] aliases maps other paths to a page ({"/index.php" = "/"});
+  - [versions] exclude lists path prefixes that get no history (forums);
+  - addresses with a query string get no history.
+
+Usage:
+    bash kit/wsk make_versions <site> [--store DIR]
+"""
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import urllib.parse
+
+from wsk import cdx, config, sitepaths, store
+
+DEFAULT_NOT_REAL_TITLES = [
+    "404 not found", "page not found", "file not found", "403 forbidden",
+    "domain is for sale", "this domain may be for sale", "domain for sale",
+    "parked domain", "account suspended", "site maintenance", "down for maintenance",
+]
+DEFAULT_NOT_REAL_TEXT = [
+    "this domain may be for sale", "buy this domain", "this domain is for sale",
+    "domain parking",
+]
+INDEX_RE = sitepaths.INDEX_RE
+# A frame set or a redirect page (<meta http-equiv="refresh">) has little text,
+# but it is a real page of the site.
+FRAME_RE = re.compile(rb"<frameset\b", re.IGNORECASE)
+REFRESH_RE = re.compile(rb"<meta[^>]+http-equiv\s*=\s*[\"']?refresh", re.IGNORECASE)
+# A refresh of 0 seconds: the page only sends the browser on at once.
+REFRESH_NOW_RE = re.compile(
+    rb"""<meta[^>]+http-equiv\s*=\s*["']?refresh["']?[^>]+content\s*=\s*["']?\s*0(?:\.0*)?\s*[;,]""",
+    re.IGNORECASE)
+
+
+def is_redirect(data, text):
+    """A page that only sends the browser to a different page at once."""
+    return bool(REFRESH_NOW_RE.search(data[:20000])) and len(text) < 100
+
+
+def visible_text(data, volatile):
+    t = data.decode("latin-1")
+    t = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", t)
+    t = re.sub(r"(?s)<!--.*?-->", " ", t)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = html.unescape(t)
+    for v in volatile:
+        t = v.sub("", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def title_of(data):
+    m = re.search(rb"(?is)<title[^>]*>(.*?)</title>", data[:20000])
+    return m.group(1).decode("latin-1").strip().lower() if m else ""
+
+
+def slug(path):
+    # Dots become "_" so that /index.html cannot be the same as /history/index.html.
+    s = path.strip("/").replace("/", "-").replace(".", "_")
+    return s or "home"
+
+
+def is_real(site, data, ts, vol, allow_short=False):
+    cfg = site["versions"]
+    off = site["official"]
+    if not (off["start"] <= ts <= off["end"]):
+        return False, "outside official dates"
+    head = data[:4000].lower()
+    frame_or_redirect = bool(FRAME_RE.search(data[:20000]) or REFRESH_RE.search(head))
+    if b"<html" not in head and b"<body" not in data[:20000].lower() and b"<head" not in head \
+            and not frame_or_redirect:
+        return False, "not HTML"
+    title = title_of(data)
+    for t in DEFAULT_NOT_REAL_TITLES + [x.lower() for x in cfg["not_real_titles"]]:
+        if t in title:
+            return False, "title: " + t
+    text = visible_text(data, vol)
+    low = text.lower()
+    for t in DEFAULT_NOT_REAL_TEXT + [x.lower() for x in cfg["not_real_text"]]:
+        if t in low:
+            return False, "text: " + t
+    if not cfg.get("redirects_are_pages", True) and is_redirect(data, text):
+        return False, "redirect (meta refresh)"
+    if len(text) < cfg["min_text_chars"] and not frame_or_redirect and not allow_short:
+        return False, "too little text"
+    return True, text
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Make versions.json and captures/ from the raw store.")
+    ap.add_argument("site")
+    ap.add_argument("--store", default=None, help="raw store folder (default: WSK_RAW_STORE)")
+    args = ap.parse_args()
+    site = config.Site(config.site_dir(args.site))
+    sdir = os.path.join(store.root(args.store), site.id)
+    cfg = site["versions"]
+    vol = [re.compile(v) for v in cfg["volatile"]]
+    aliases = cfg.get("aliases", {})
+    exclude = cfg.get("exclude", [])
+    sp = sitepaths.SitePaths(site)
+    index_always = cfg.get("index_to_dir", "if-page") == "always"
+
+    def page_path(original):
+        res = sp.site_path(original)
+        if res is None or res[1]:
+            return None          # not this site, or a query string (no history)
+        path = res[0]
+        if any(path.startswith(x) for x in exclude):
+            return None
+        return path
+
+    # Every 200 HTML capture that the store has, by page path.
+    caps, rejected = {}, {}
+    for rec in store.read_log(sdir):
+        if rec.get("kind") != "capture" or rec.get("status") != 200 or not rec.get("stored"):
+            continue
+        if not str(rec.get("mimetype", "")).startswith("text/html"):
+            continue
+        if rec.get("digest_match") is False:
+            # The Wayback Machine sent a different capture: use its real address.
+            m = re.match(r"https?://web\.archive\.org/web/\d{14}[a-z_]*/(.*)$", rec.get("final_url", ""))
+            if m:
+                rec = dict(rec, original=m.group(1))
+        path = page_path(rec["original"])
+        if path is None:
+            continue
+        caps.setdefault(path, {})[rec["stored"]] = rec
+
+    pages = set(caps)
+    def group(path):
+        if path in aliases:
+            return aliases[path]
+        m = INDEX_RE.match(path)
+        if m and (index_always or m.group(1) in pages):
+            return m.group(1)
+        return path
+
+    # Count all captures in the index (also the identical ones) for each page.
+    all_counts = {}
+    for r in cdx.load_rows(site):
+        if r["statuscode"] == "200" and r["mimetype"].startswith("text/html"):
+            p = page_path(r["original"])
+            if p is not None:
+                all_counts[group(p)] = all_counts.get(group(p), 0) + 1
+
+    groups = {}
+    for path, recs in caps.items():
+        for rec in recs.values():
+            groups.setdefault(group(path), []).append((rec["timestamp"], path, rec))
+
+    cap_root = site.path("captures")
+    index, n_copied = [], 0
+    n_short = 0
+    for key in sorted(groups):
+        versions, seen = [], set()
+        why = {}
+        for ts, path, rec in sorted(groups[key], key=lambda x: (x[0], x[1])):
+            src = os.path.join(sdir, rec["stored"])
+            with open(src, "rb") as fh:
+                data = fh.read()
+            ok, text = is_real(site, data, ts, vol)
+            if not ok:
+                why[(ts, path)] = text
+        # A page that has only short captures (a menu in a frame, a small
+        # window) uses its short captures. Other reasons still apply.
+        inside = [w for w in why.values() if w != "outside official dates"]
+        short_ok = len(why) == len(groups[key]) and bool(inside) and \
+            all(w == "too little text" for w in inside)
+        if short_ok:
+            n_short += 1
+        for ts, path, rec in sorted(groups[key], key=lambda x: (x[0], x[1])):
+            src = os.path.join(sdir, rec["stored"])
+            with open(src, "rb") as fh:
+                data = fh.read()
+            ok, text = is_real(site, data, ts, vol, allow_short=short_ok)
+            if not ok:
+                rejected[text] = rejected.get(text, 0) + 1
+                continue
+            digest = hashlib.sha256(data).hexdigest()
+            if digest in seen or (versions and versions[-1]["ts"] == ts):
+                continue
+            seen.add(digest)
+            th = hashlib.sha1(text.encode("utf-8", "surrogateescape")).hexdigest()
+            versions.append({"ts": ts, "url": path, "original": rec["original"],
+                             "wayback": store_wayback(ts, rec["original"]),
+                             "capture": rec["stored"][len("captures/"):], "sha256": digest,
+                             "text": th, "src": src})
+        if not versions:
+            continue
+        s = slug(key)
+        entries = []
+        for n, v in enumerate(versions):
+            dest = os.path.join(cap_root, v["capture"])
+            if not os.path.isfile(dest):
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                shutil.copyfile(v["src"], dest)
+                n_copied += 1
+            entries.append({"ts": v["ts"], "rel": "history/%s/%s.html" % (s, v["ts"]),
+                            "url": v["url"], "original": v["original"], "wayback": v["wayback"],
+                            "capture": v["capture"], "sha256": v["sha256"],
+                            "text_changed": n == 0 or versions[n - 1]["text"] != v["text"]})
+        members = sorted({p for p in pages if group(p) == key} | {key})
+        index.append({"page": key, "slug": s, "urls": members,
+                      "captures": all_counts.get(key, len(entries)), "versions": entries})
+
+    out = site.path("versions")
+    with open(out, "w", encoding="utf-8") as fh:
+        json.dump({"generator": "WaybackSiteKit make_versions",
+                   "note": "For each page: every distinct real capture, oldest first. The "
+                           "last one is the page. The build makes the PAGE HISTORY bar "
+                           "from this file.",
+                   "pages": index}, fh, indent=1)
+        fh.write("\n")
+    n = sum(len(p["versions"]) for p in index)
+    print("make_versions: %d pages (%d with only short captures), %d versions, %d captures "
+          "copied to %s" % (len(index), n_short, n, n_copied, os.path.relpath(cap_root, site.dir)))
+    for why in sorted(rejected, key=lambda k: -rejected[k]):
+        print("  not real: %5d  %s" % (rejected[why], why))
+
+
+def store_wayback(ts, original):
+    return "https://web.archive.org/web/%sid_/%s" % (ts, original)
+
+
+if __name__ == "__main__":
+    main()

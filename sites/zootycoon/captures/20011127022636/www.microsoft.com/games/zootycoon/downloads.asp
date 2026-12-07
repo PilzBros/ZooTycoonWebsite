@@ -1,0 +1,335 @@
+
+
+
+<html>
+<head>
+<title>Zoo Tycoon</title>
+<meta http-equiv="Content-Type" content="text/html;">
+</head>
+<body background="img/zootyback.jpg" marginheight=0 marginwidth=0 leftmargin=0 topmargin=0 alink="white" vlink="#ffff66" link="#ffcf9f">
+<!-- Start: ToolBar V2.0-->
+<!--Version 1.5 Build 1027 Mar 17, 1999-->
+<script language="JavaScript" src='/library/toolbar/toolbar.js'></script>
+<script language="JavaScript" src='/library/toolbar/en-us/global.js'></script>
+<script language="JavaScript" src='/games/toolbar/local.js'></script>
+<!-- Start: ToolBar for down-level browsers-->
+<DIV ID="TBDownLevelDiv">
+<TABLE WIDTH='100%' CELLPADDING=0 CELLSPACING=0 BORDER=0 BGCOLOR='#FFFFFF'>
+<TR>
+	<TD VALIGN='TOP' HEIGHT=60 ROWSPAN=2><A HREF='/isapi/gomscom.asp?target=/games/'><IMG SRC='http://www.microsoft.com/games/toolbar/tbLogo.gif' WIDTH=250 HEIGHT=60 ALT='Microsoft Games Home' BORDER=0></A></TD>
+	<TD VALIGN='TOP' HEIGHT=20 ALIGN='RIGHT'><IMG SRC='/library/toolbar/images/curve.gif' WIDTH=18 HEIGHT=20 ALT='' BORDER=0></TD>
+	<TD BGCOLOR='#000000' HEIGHT=20 VALIGN='MIDDLE' ALIGN='RIGHT' NOWRAP COLSPAN=2>
+		<FONT COLOR='#FFFFFF' FACE='Verdana, Arial' SIZE=1>
+		<B>
+			&nbsp;&nbsp;<A STYLE='color:#FFFFFF;text-decoration:none;' HREF='/isapi/gomscom.asp?target=/products/' TARGET='_top'><FONT COLOR='#FFFFFF'>All Products</FONT></A>&nbsp;&nbsp;<FONT COLOR='#FFFFFF'>|</FONT>
+			&nbsp;&nbsp;<A STYLE='color:#FFFFFF;text-decoration:none;' HREF='/isapi/gomscom.asp?target=/support/' TARGET='_top'><FONT COLOR='#FFFFFF'>Support</FONT></A>&nbsp;&nbsp;<FONT COLOR='#FFFFFF'>|</FONT>
+			&nbsp;&nbsp;<A STYLE='color:#FFFFFF;text-decoration:none;' HREF='/isapi/gosearch.asp?target=/us/' TARGET='_top'><FONT COLOR='#FFFFFF'>Search</FONT></A>&nbsp;&nbsp;<FONT COLOR='#FFFFFF'>|</FONT>
+			&nbsp;&nbsp;<A STYLE='color:#FFFFFF;text-decoration:none;' HREF='/isapi/gomscom.asp?target=/' TARGET='_top'><FONT COLOR='#FFFFFF'>microsoft.com Home</FONT></A>&nbsp;&nbsp;
+		</B>
+		</FONT></TD>
+</TR>
+<TR>
+	<TD VALIGN='TOP' HEIGHT=40 WIDTH=19><IMG SRC='/library/images/gifs/homepage/1ptrans.gif' WIDTH=19 HEIGHT=40 ALT='' BORDER=0></TD>
+	<TD VALIGN='TOP' HEIGHT=40 ALIGN='RIGHT' NOWRAP COLSPAN=2><A HREF='/isapi/gomscom.asp?target=/games/' TARGET='_top'><IMG SRC='/library/toolbar/images/mslogo.gif' WIDTH=112 HEIGHT=40 ALT='Microsoft Games' BORDER=0></A></TD>
+</TR>
+<TR>
+	<!-- Start: Local menus -->
+	<TD BGCOLOR='#000000' HEIGHT=20 VALIGN='MIDDLE' NOWRAP COLSPAN=4>
+		<FONT COLOR='#FFFFFF' FACE='Verdana, Arial' SIZE=1>
+		<B>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/' target='_top'><font color='#ffffff'>Home</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/Xbox/gameslist_date.asp' target='_top'><font color='#ffffff'>Xbox Games</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/PC/gameslist_date.asp' target='_top'><font color='#ffffff'>PC Games</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://search.microsoft.com/us/products/games/searchMS25.asp' target='_top'><font color='#ffffff'>Search</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+		</B>
+		</FONT>
+        </TD>
+	<!-- End: Local menus -->
+</TR>
+</TABLE>
+</DIV>
+<!-- End: ToolBar For down-level browsers-->
+
+<script language="JavaScript">
+<!--// Hide from old browsers
+
+var ToolBar_Supported = ToolBar_Supported;
+if (ToolBar_Supported != null && ToolBar_Supported == true)
+{
+	TBDownLevelDiv.style.display ='none';
+	drawToolbar();
+}
+//-->
+</script>
+<!-- End: ToolBar V2.0-->
+<table border="0" cellpadding="0" cellspacing="0" width="800">
+  <tr>
+   <td><img src="img/spacer.gif" width="273" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="39" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="89" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="227" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="87" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="59" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="26" height="1" border="0"></td>
+   <td><img src="img/spacer.gif" width="1" height="1" border="0"></td>
+  </tr>
+
+  <tr>
+   <td colspan="2"><img name="zt_body__r1_c1" src="img/zt_body__r1_c1.jpg" width="312" height="186" border="0"></td>
+   <td><OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+ codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0"
+ WIDTH=89 HEIGHT=186>
+ <PARAM NAME=movie VALUE="waterfall.swf"> <PARAM NAME=quality VALUE=high> <PARAM NAME=bgcolor VALUE=#FFFFFF> <EMBED src="waterfall.swf" quality=high bgcolor=#FFFFFF  WIDTH=89 HEIGHT=186 TYPE="application/x-shockwave-flash" PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash"></EMBED>
+</OBJECT></td>
+   <td><img name="zt_body__r1_c4" src="img/zt_body__r1_c4.jpg" width="227" height="186" border="0"></td>
+   <td><img src="img/zebra-anim.gif" width="87" height="186" alt="" border="0"></td>
+   <td colspan="2"><img name="zt_body__r1_c6" src="img/zt_body__r1_c6.jpg" width="85" height="186" border="0"></td>
+   <td><img src="img/spacer.gif" width="1" height="186" border="0"></td>
+  </tr>
+  <tr>
+   <td valign=top><OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+ codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0"
+ WIDTH=273 HEIGHT=412><PARAM NAME=movie VALUE="nav.swf?currentpage="><PARAM NAME=quality VALUE=high> <PARAM NAME=bgcolor VALUE=#FFFF99> <EMBED src="nav.swf" quality=high bgcolor=#FFFF99  WIDTH=273 HEIGHT=412 TYPE="application/x-shockwave-flash" PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash"></EMBED>
+</OBJECT></td>
+<td colspan="5" valign=top><img name="zt_body__r2_c2" src="img/zt_body__r2_c2.jpg" width="501" height="1" border="0">
+   <font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=2><font color="gold"><img src="img/sections_downloads.gif" width="350" height="40" alt="" border="0"><br>
+<p>
+<img src="/games/home/images/esrb/e_b.gif" width=58 height=81 alt="Animated Blood,Mild Violence" align="right">
+<b><font size="+1">FREE TRIAL VERSION!</font></b><br>
+Lions, Tigers, and Giraffes - oh my! Download the Zoo Tycoon trial version today and try your hand at making and managing your very own zoo. Included in the trial are four popular animals (Thomson's Gazelle, Giraffe, African Lion, and Bengal Tiger), all fifteen terrain types, seven different buildings, five scenery objects and much more. Download the trial and get wild with your own zoo today. 
+<p>
+<b><a href="http://download.microsoft.com/download/zootycoon/Trial/1.0/W9X2KMeXP/EN-US/ZooTycoon.exe" target="new">DOWNLOAD IT NOW</a></b><br>
+(27 MB)<br>
+
+<p><hr><p>
+<table width="100%" cellpadding=0 cellspacing=0 border=0>
+<tr><td>
+<a name="bonus"></a>
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=2 color="gold">
+<b><font size="+1">DOWNLOADING BONUS CONTENT</font></b>
+<br> 
+<br>The items listed below are available directly through the Zoo Tycoon Game menu!  Over time we'll be bringing you loads of fun new additions to Zoo Tycoon.  Adding these items to your game is simple!
+<ul>
+<li>Go to the Main Menu in Zoo Tycoon and click on <font color="yellow"><b>Get New Zoo Tycoon Items</b></font>.  
+<li>Click on <font color="yellow"><b>Check Internet</b></font>.
+<li>Click the check-mark boxes to add the items you wish to download.
+<li>Click on the <font color="yellow"><b>Add Items</b></font> button.  
+</ul>
+When the download is finished, Zoo Tycoon will restart and you will be able to choose your new scenario or bonus items!
+
+<p>
+<b><font size="+1">BONUS ITEMS</font></b>
+<ul>
+<li> American Flag
+</ul>
+
+<b><font size="+1">BONUS ANIMALS</font></b><img src="img/new.gif" width="50" height="42" alt="NEW" border="0">
+<ul>
+<li> Asian Elephant
+<li> Asian Black Bear
+<li> Blackbuck
+<li> Yeti
+<li> Bongo
+<li> Mountain Lion
+</ul>
+
+<p>
+<b><font size="+1">SCENARIOS</font></b>
+<p>
+<b>THE BEACH RESORT SCENARIO</b>
+<br>
+A wealthy hotel tycoon has started a new beach resort in the Bahamas.  He has decided to build a zoo near his hotel as an attraction to guests.  He has put you in charge of selecting the animals for the zoo and in making the zoo a success.  He has set aside a large plot of land with many varied terrain types that he insists would be adequate for a wide variety of animals.  He only asks that you choose a diverse selection of animals from across the globe.
+<p>
+<b>Please note:</b> We've updated the Beach Resort Scenario!  Previously there was a problem which prevented you from winning the scenario in most situations.  When you download the new scenario the previous version will be overwritten.  All you have to do is hit the beach -- and build a glorious Beach Resort for your animals!
+</font>
+</td></tr></table>
+
+
+<p><hr><p>
+<a name="update"></a>
+<strong><font size="+1">Zoo Tycoon Update</font></strong>
+<br>
+Available now for in-game auto download.  This new update enhances performance in the area of zoo scalability and maintenance worker AI.  It also improves some less significant performance issues. 
+<p>
+We recommend that you download this update directly through the game, as you would <a href="#bonus">bonus content</a>.  However, you may also download it manually.  If you would like to download it manually, follow these steps:
+
+
+<ol>
+<li> Download and save the file to your hard drive.  To do this right-click on the file name below and choose "Save Target As".
+<br>
+<a href="http://download.microsoft.com/download/zootycoon/Patch/1.0/WIN98MeXP/EN-US/zoo.exe">zoo.exe</a> (1.51 MB)
+<li> Launch Zoo Tycoon.
+<li> From the main Zoo Tycoon menu click on 'Get New Zoo Tycoon Items'.  This will take you to the update screen.
+<li> From the update screen click on 'Check Locally'.  This will bring up a window from which you can then navigate to the location on your computer where you have saved the zoo.exe file to.
+<li> Once you have navigated to this location, select the following file: <strong>zoo.exe</strong>
+<li> When you have this file selected click on 'Open'.  You will then be presented with a Zoo Tycoon dialog box asking if you would like to restart Zoo Tycoon in order for the changes to take effect.  Click on 'Yes'.
+<li> Zoo Tycoon will shut down and then attempt to restart its self.  If Zoo Tycoon fails to restart please launch Zoo Tycoon as you normally would.
+<li> Once you are back in the Zoo Tycoon main menu you can then continue to use Zoo Tycoon as you normally would.  
+</ol>
+<strong><font size="1"><a href="downloads_update.asp">DETAILS ON THE ZOO TYCOON UPDATE</a></font></strong>
+
+
+
+
+<p><hr><p>
+
+<table width="100%" cellpadding=0 cellspacing=0 border=0>
+<tr><td>
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=2 color="gold">
+<img src="img/videodownload.gif" width="226" height="202" alt="" border="0" align=left>
+<p>&nbsp;<p>
+<b><font size="+1">NEW VIDEO</font></b>
+<br>
+Check out these new videos of Zoo Tycoon! 
+<p>
+Click on a link to launch streaming video. (Choose the size that best matches your internet connection speed.)
+<p>&nbsp;<p>
+<b>Scenarios:</b> So many zoos, so little time!<br>
+<a href="zooty1_300k.wvx">broadband / DSL</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty1_110k.wvx">fast modem</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty1_56k.wvx">modem</a>
+<p>
+<b>Research and Conservation:</b> Everyone can learn something!<br>
+<a href="zooty2_300k.wvx">broadband / DSL</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty2_110k.wvx">fast modem</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty2_56k.wvx">modem</a>
+<p>
+<b>Monkey Business:</b> Be the best Zoo Tycoon in this bear market!<br>
+<a href="zooty3_300k.wvx">broadband / DSL</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty3_110k.wvx">fast modem</a>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;
+<a href="zooty3_56k.wvx">modem</a>
+
+<p>
+Download a video tour of Zoo Tycoon.  See how many animals you can spot!
+<br>
+<a href="downloads/Zoo_Tycoon_demo_2001.avi">DOWNLOAD VIDEO NOW</a> (15.1 MB)
+<p>
+
+
+
+</font></td></tr></table>
+
+<p><hr><p>
+
+<table width="100%" cellpadding=0 cellspacing=0 border=0>
+<tr><td>
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=2 color="gold">
+<font size="+1"><b>AUDIO DOWNLOADS</b></font></font>
+<br>
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=2 color="gold">
+Every animal has a different voice, and here are some of the animals you will hear in Zoo Tycoon!
+<p>
+<table width="100%" cellpadding=0 cellspacing=0 border=0>
+<tr>
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_baboon.wav">
+<img src="img/audio_baboon.gif" width="72" height="56" border=0><br>
+BABOON</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_elephant.wav">
+<img src="img/audio_elephant.gif" width="72" height="56" border=0><br>
+ELEPHANT</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_gorilla.wav">
+<img src="img/audio_gorilla.gif" width="72" height="56" border=0><br>
+GORILLA</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_hyena.wav">
+<img src="img/audio_hyena.gif" width="72" height="56" border=0><br>
+HYENA</a>
+</font>
+</div>
+</td>
+</tr>
+<tr>
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_camel.wav">
+<img src="img/audio_camel.gif" width="72" height="56" border=0><br>
+CAMEL</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_rhino.wav">
+<img src="img/audio_rhino.gif" width="72" height="56" border=0><br>
+RHINO</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_ibex.wav">
+<img src="img/audio_ibex.gif" width="72" height="56" border=0><br>
+IBEX</a>
+</font>
+</div>
+</td>
+
+<td>
+<div align="center">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1>
+<a href="downloads/zootycoon_tiger.wav">
+<img src="img/audio_tiger.gif" width="72" height="56" border=0><br>
+TIGER</a>
+</font>
+</div>
+</td>
+
+
+</tr>
+</table>
+
+
+
+
+
+
+
+
+</font></td></tr>
+</table>
+<p>&nbsp;<p>
+<b><font size="+1"><div align="center">Check back soon to download complete zoos, <br>new animals, tips and hints, and more!</div></font></b>
+
+<p>&nbsp;<p><p>&nbsp;<p>
+<font size="1"><div align="center"><A href="/info/cpyright.htm">© 2001 Microsoft Corporation. All rights reserved. Terms of Use.</A></div></font>
+<p>
+<div align="center"><a href="http://www.bluefang.com/" target="new"><img src="img/bluefang_logo.gif" width="75" height="118" alt="" border="0"></a></div>
+</font></td>
+   <td valign=top><img name="zt_body__r2_c7" src="img/zt_body__r2_c7.jpg" width="26" height="412" border="0"></td>
+   <td><img src="img/spacer.gif" width="1" height="412" border="0"></td>
+  </tr>
+  <tr>
+   <td colspan="7" valign=bottom><img name="zt_body__r3_c1" src="img/zt_body__r3_c1.jpg" width="800" height="102" border="0"></td>
+   <td><img src="img/spacer.gif" width="1" height="102" border="0"></td>
+  </tr>
+</table>
+</body>
+</html>

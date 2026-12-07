@@ -1,0 +1,125 @@
+# Link map: original host -> our host.
+#
+# The crosslinks build step reads this file. In the built pages only, it
+# changes links to an original host into links to our recreation of it.
+# The archived data in a site repo does not change.
+#
+# Fields:
+#   from         original host, without "www." (the step also matches www. and :80)
+#   path_prefix  optional: only links under this path (for a shared host)
+#   to           our host
+#   live         true only after the site is deployed and answers correctly.
+#                Links to a host that is not live do not change.
+#   mode         "same-path" (default): the same path on our host. When we do
+#                not have that page, the link goes to the home page of our host.
+#                "home": always the home page of our host.
+#
+# When two entries match, the entry with the longer path_prefix is used.
+# To know which pages another site has, put its list of paths in
+# linkmap.d/<to>.paths (one path on each line). Make that list with:
+#   bash kit/wsk crosslinks <site> --export-paths > kit/linkmap.d/<host>.paths
+
+[[link]]
+from = "simgolf.ea.com"
+to = "golf.pilzbros.com"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/games/simcity2000/"
+to = "simcity.pilzbros.com"
+live = false
+
+[[link]]
+from = "simcity.com"
+to = "simcity.pilzbros.com"
+mode = "home"
+live = false
+
+[[link]]
+from = "simcity3000unlimited.com"
+to = "simcity3000unlimited.pilzbros.com"
+live = false
+
+[[link]]
+from = "simcity3000unlimited.ea.com"
+to = "simcity3000unlimited.pilzbros.com"
+live = false
+
+[[link]]
+from = "simcity.ea.com"
+to = "simcity4.pilzbros.com"
+live = false
+
+[[link]]
+from = "simcitysocieties.ea.com"
+to = "simcitysocieties.pilzbros.com"
+live = false
+
+[[link]]
+from = "thesims.com"
+to = "thesims.pilzbros.com"
+live = false
+
+[[link]]
+from = "thesims.ea.com"
+to = "thesims.pilzbros.com"
+live = false
+
+[[link]]
+from = "thesims2.ea.com"
+to = "thesims2.pilzbros.com"
+live = false
+
+[[link]]
+from = "microsoft.com"
+path_prefix = "/games/zootycoon/"
+to = "zootycoon.pilzbros.com"
+live = false
+
+[[link]]
+from = "microsoft.com"
+path_prefix = "/games/zootycoon/zoo2/"
+to = "zootycoon2.pilzbros.com"
+live = false
+
+[[link]]
+from = "zootycoon.com"
+to = "zootycoon2.pilzbros.com"
+live = false
+
+[[link]]
+from = "simthemepark.com"
+to = "simthemepark.pilzbros.com"
+live = false
+
+[[link]]
+from = "simcoaster.ea.com"
+to = "simcoaster.pilzbros.com"
+live = false
+
+[[link]]
+from = "jakanddaxterlegend.com"
+to = "jakanddaxter.pilzbros.com"
+live = false
+
+[[link]]
+from = "crashbandicoot.com"
+to = "crashbandicoot.pilzbros.com"
+live = false
+
+[[link]]
+from = "hauntedmansiongame.com"
+to = "hauntedmansion.pilzbros.com"
+live = false
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/games/simsafari/"
+to = "simsafari.pilzbros.com"
+live = false
+
+[[link]]
+from = "tivola.com"
+to = "maxhauntedcastle.pilzbros.com"
+live = false

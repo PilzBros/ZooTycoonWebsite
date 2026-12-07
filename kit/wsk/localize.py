@@ -1,0 +1,336 @@
+"""Make the links of the built pages point to the files of this site.
+
+This build step changes only the build output; captures/ and static/ do not
+change. It runs after versions and before sitemap. For each page:
+
+  1. A link to the original host of the site (absolute, root-relative or
+     relative) goes to our file for that address, when we have it. With
+     [site] case_insensitive, the path is made lowercase first.
+  2. A link with a query string ("list.asp?page=2") goes to the file of that
+     query page, when place made one (manifest.json "queries").
+  3. A link to a page of the original host that is not part of this site
+     (outside [download] scope, and not a file that we have) goes to the
+     Wayback Machine copy from the time of the page. Images and other files
+     that we do not have stay as they are, so the link check finds them.
+  4. On an old version, a file that had different bytes at that time goes to
+     its copy in /history/_files/ (manifest.json "history_files").
+  5. With [site] case_insensitive, a quoted path in a script ("img/Btn.gif")
+     changes to the lowercase file, when only that file is there.
+  6. A page that has query pages gets a small script. When a visitor comes
+     with the query string ("list.asp?page=2"), the script opens the file of
+     that query page. When the page itself has no capture, the step makes a
+     small page with links to the query pages.
+  7. The address in <meta http-equiv="refresh" content="0; url=..."> changes
+     as a link does (rules 1 to 3).
+  8. When the output has .php, .phtml, .asp, .aspx, .shtml, .jsp or .cfm
+     files, the step adds rules to _headers, so that Cloudflare Pages sends
+     them as text/html.
+  9. A link to a file on a host in [localize] wayback_hosts (for example the
+     downloads on download.microsoft.com) goes to the latest capture of that
+     file in cdx/external.cdx (the "id_" address, which gives the file).
+     When the file has no capture, the link does not change.
+
+Usage:
+    bash kit/wsk localize <site> [--check]
+"""
+import html
+import json
+import os
+import re
+import urllib.parse
+
+from wsk import cdx, config, crosslinks, sitepaths
+from wsk.html_util import (HEAD_RE, OLD_PAGE_EXT, block_re, is_redirect_shim, pages,
+                           read, write)
+
+ATTR_RE = re.compile(
+    r"""(?P<lead>(?P<pre><(?P<tag>[a-zA-Z]+)\b[^<>]*?\s)(?P<attr>href|src|background|action|data|lowsrc)\s*=\s*)"""
+    r"""(?:"(?P<dq>[^"]*)"|'(?P<sq>[^']*)'|(?P<uq>[^\s>"']+))""",
+    re.IGNORECASE)
+PARAM_RE = re.compile(
+    r"""(?P<lead><param\b[^<>]*?\bname\s*=\s*["']?(?:movie|src|filename|url)["']?[^<>]*?\bvalue\s*=\s*)"""
+    r"""(?:"(?P<dq>[^"]*)"|'(?P<sq>[^']*)'|(?P<uq>[^\s>"']+))""",
+    re.IGNORECASE)
+STR_RE = re.compile(
+    r"""(?P<q>["'])(?P<url>[^"'\s<>()+]+\.(?:gif|jpe?g|png|bmp|swf|css|js|wav|mid|midi|mp3|"""
+    r"""asx|wvx|wax|wmv|wma|asf|avi|mpe?g|mov|pdf|exe|zip|htm|html|asp|aspx))(?P=q)""",
+    re.IGNORECASE)
+META_TAG_RE = re.compile(r"<meta\b[^<>]*>", re.IGNORECASE)
+REFRESH_URL_RE = re.compile(r"""(?P<lead>\burl\s*=\s*)(?P<url>[^"'\s>;]+)""", re.IGNORECASE)
+BASE_RE = re.compile(r"""<base\s+href\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
+HIST_RE = re.compile(r"^history/.+/(\d{14})\.html$")
+LINK_TAGS = {"a", "area", "form", "frame", "iframe"}
+INERT = ("#", "mailto:", "javascript:", "data:", "about:", "tel:", "news:", "ftp:")
+QR_BLOCK = block_re("query-redirect")
+HEADER_START = "# localize:start"
+HEADER_END = "# localize:end"
+
+
+class Localizer:
+    def __init__(self, site):
+        self.site = site
+        self.sp = sitepaths.SitePaths(site)
+        s = site["site"]
+        hosts = s["original_hosts"]
+        self.host = sitepaths.norm_host(hosts[0]) if hosts else ""
+        self.origin = s.get("origin") or ("http://www." + self.host if self.host else "")
+        self.public = site.public
+        self.files = set()
+        for root, _d, names in os.walk(self.public):
+            for n in names:
+                self.files.add(os.path.relpath(os.path.join(root, n), self.public).replace(os.sep, "/"))
+        mpath = os.path.join(site.dir, "manifest.json")
+        man = json.load(open(mpath, encoding="utf-8")) if os.path.isfile(mpath) else {}
+        self.queries = man.get("queries", {})
+        self.hist = man.get("history_files", {})
+        self.page_ts = {}
+        self.main_rel = {}        # site path of each address of a page -> file of the page
+        vpath = site.path("versions")
+        if os.path.isfile(vpath):
+            for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
+                ts = p["versions"][-1]["ts"]
+                for u in p.get("urls", []) + [p["page"]]:
+                    self.page_ts[sitepaths.url_to_rel(u)] = ts
+                    self.main_rel[u] = sitepaths.url_to_rel(p["page"])
+        self.query_base = {}
+        for path, qs in self.queries.items():
+            for q in qs.values():
+                self.page_ts[q["file"].lstrip("/")] = q["ts"]
+                self.query_base[q["file"].lstrip("/")] = path
+        self.wb_hosts = {sitepaths.norm_host(h) for h in site.cfg.get("localize", {}).get("wayback_hosts", [])}
+        self.wb_files = {}
+        for line in cdx.named_rows(site, "external"):
+            f = line.split(" ")
+            if len(f) < 5 or f[4] != "200":
+                continue
+            k = self.ext_key(f[2])
+            if k[0] in self.wb_hosts and (k not in self.wb_files or self.wb_files[k][0] < f[1]):
+                self.wb_files[k] = (f[1], f[2])
+        own = site["site"]["host"].lower()
+        self.live = [e for e in crosslinks.load_map() if e["live"] and e["to"] != own]
+        self.stats = {"local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
+                      "wayback file": 0, "lowercase": 0}
+
+    # ---- helpers ---------------------------------------------------------
+    def exists(self, path):
+        """True when the site path has a file in the output."""
+        rel = sitepaths.url_to_rel(path)
+        if rel in self.files:
+            return True
+        return not path.endswith("/") and (path.lstrip("/") + "/index.html") in self.files
+
+    def page_ts_of(self, rel):
+        m = HIST_RE.match(rel)
+        if m:
+            return m.group(1)
+        return self.page_ts.get(rel) or self.site["official"]["end"]
+
+    def target(self, ref, base_url, rel, is_link):
+        """The new link for ref, or None to keep it."""
+        raw = ref.strip()
+        if not raw or raw.lower().startswith(INERT):
+            return None
+        frag = ""
+        if "#" in raw:
+            raw, frag = raw.split("#", 1)
+            frag = "#" + frag
+        absu = urllib.parse.urljoin(base_url, html.unescape(raw))
+        p = urllib.parse.urlsplit(absu)
+        if p.scheme in ("http", "https") and sitepaths.norm_host(p.hostname) in self.wb_hosts:
+            hit = self.wb_files.get(self.ext_key(absu))
+            if not hit:
+                return None
+            self.stats["wayback file"] += 1
+            return "https://web.archive.org/web/%sid_/%s" % hit
+        if p.scheme not in ("http", "https") or not self.sp.own_host(p.hostname or ""):
+            return None
+        path = self.sp.norm_path(p.hostname or "", p.path or "/")
+        query = self.sp.norm_query(p.query)
+        new = None
+        if query and path in self.queries and query in self.queries[path]:
+            new = self.queries[path][query]["file"]
+            self.stats["query"] += 1
+        elif rel in self.hist and path in self.hist[rel]:
+            new = self.hist[rel][path]
+            self.stats["history file"] += 1
+        elif self.exists(path):
+            new = path
+            if raw.startswith(("http:", "https:", "//")) or path != self._as_given(base_url, raw):
+                self.stats["local"] += 1
+            else:
+                return None        # the link works as it is
+        elif is_link and not self.sp.in_scope(p.hostname or "", p.path or "/", absu):
+            orig = self.origin + (p.path or "/") + ("?" + p.query if p.query else "")
+            if self.live_target(p.hostname or "", p.path or "/"):
+                # Another of our sites has this page: crosslinks changes the link.
+                return None if raw.startswith(("http:", "https:", "//")) else orig + frag
+            ts = self.page_ts_of(rel)
+            self.stats["wayback"] += 1
+            return "https://web.archive.org/web/%s/%s%s" % (ts, orig, frag)
+        elif self.sp.ci and path != self._as_given(base_url, raw):
+            # We do not have the file, but the link must have the same form
+            # as the other links, so that the gap lists have one address.
+            self.stats["lowercase"] += 1
+            q = "?" + p.query if p.query else ""
+            return urllib.parse.quote(path, safe="/%~._-") + q + frag
+        else:
+            return None
+        return urllib.parse.quote(new, safe="/%~._-") + frag
+
+    @staticmethod
+    def ext_key(url):
+        p = urllib.parse.urlsplit(url)
+        return (sitepaths.norm_host(p.hostname), (p.path or "/").lower(), p.query.lower())
+
+    def live_target(self, host, path):
+        host = sitepaths.norm_host(host)
+        lp = path.lower()
+        return any(e["from"] == host and lp.startswith(e["path_prefix"].lower()) for e in self.live)
+
+    def _as_given(self, base_url, raw):
+        """The path that the browser asks for when the link is not changed."""
+        p = urllib.parse.urlsplit(urllib.parse.urljoin(base_url, html.unescape(raw)))
+        return urllib.parse.unquote(p.path or "/")
+
+    # ---- one page --------------------------------------------------------
+    def process(self, path, rel, check):
+        text = read(path)
+        if is_redirect_shim(text):
+            return "unchanged"
+        m = BASE_RE.search(text[:6000])
+        page_path = m.group(1) if m and m.group(1).startswith("/") else "/" + rel
+        if rel in self.query_base:
+            # A query page resolves its links as the original page did
+            # ("?sort=title" is the same page with another query).
+            page_path = self.query_base[rel]
+        base_url = self.origin + page_path
+
+        def swap(mm, is_link):
+            val = mm.group("dq") if mm.group("dq") is not None else (
+                mm.group("sq") if mm.group("sq") is not None else mm.group("uq"))
+            new = self.target(val, base_url, rel, is_link)
+            if new is None:
+                return mm.group(0)
+            return '%s"%s"' % (mm.group("lead"), html.escape(new, quote=True))
+
+        new = ATTR_RE.sub(lambda mm: swap(mm, mm.group("tag").lower() in LINK_TAGS), text)
+        new = PARAM_RE.sub(lambda mm: swap(mm, False), new)
+        new = META_TAG_RE.sub(lambda mm: self._fix_refresh(mm, base_url, rel), new)
+        if self.sp.ci:
+            new = STR_RE.sub(lambda mm: self._fix_string(mm, base_url), new)
+        qblock = self.query_block(rel)
+        if qblock:
+            new = QR_BLOCK.sub("", new)
+            hm = HEAD_RE.search(new)
+            if hm:
+                new = new[:hm.end()] + "\n" + qblock + new[hm.end():]
+        if new == text:
+            return "unchanged"
+        if not check:
+            write(path, new)
+        return "updated"
+
+    def _fix_refresh(self, mm, base_url, rel):
+        """<meta http-equiv="refresh" content="0; url=..."> is a link too."""
+        tag = mm.group(0)
+        if "refresh" not in tag.lower():
+            return tag
+
+        def one(um):
+            new = self.target(html.unescape(um.group("url")), base_url, rel, True)
+            if new is None:
+                return um.group(0)
+            return um.group("lead") + html.escape(new, quote=True)
+        return REFRESH_URL_RE.sub(one, tag, count=1)
+
+    def _fix_string(self, mm, base_url):
+        url = mm.group("url")
+        if url.lower().startswith(("http:", "https:", "//")):
+            return mm.group(0)
+        p = urllib.parse.urlsplit(urllib.parse.urljoin(base_url, url))
+        given = urllib.parse.unquote(p.path or "/")
+        if self.exists(given):
+            return mm.group(0)
+        low = self.sp.norm_path(p.hostname or "", p.path or "/")
+        if low != given and self.exists(low):
+            self.stats["script path"] += 1
+            return mm.group("q") + urllib.parse.quote(low, safe="/%~._-") + mm.group("q")
+        return mm.group(0)
+
+    def query_block(self, rel):
+        """The script for a page file: the query pages of the page and of its
+        other addresses (their redirect pages keep the query string)."""
+        m = {}
+        for path, qs in self.queries.items():
+            if sitepaths.url_to_rel(path) == rel or self.main_rel.get(path) == rel:
+                for q, v in qs.items():
+                    m.setdefault(q, v["file"])
+        if not m:
+            return ""
+        low = ".toLowerCase()" if self.sp.ci else ""
+        return ("<!-- query-redirect:start --><script>(function(){var m=%s;"
+                "var q=location.search.replace(/^\\?/,'')%s;"
+                "if(m[q])location['replace'](m[q]+location.hash);})();</script>"
+                "<!-- query-redirect:end -->\n" % (json.dumps(m, sort_keys=True), low))
+
+    def query_index_pages(self, check):
+        """A page with links to the query pages, when the page itself has no file."""
+        n = 0
+        for path, qs in sorted(self.queries.items()):
+            rel = sitepaths.url_to_rel(path)
+            if rel in self.files or path in self.main_rel:
+                continue
+            items = "\n".join('<li><a href="%s">%s?%s</a></li>'
+                              % (html.escape(urllib.parse.quote(v["file"], safe="/%~._-")),
+                                 html.escape(path), html.escape(q))
+                              for q, v in sorted(qs.items()))
+            page = ('<!DOCTYPE html>\n<html lang="%s"><head><meta charset="utf-8">\n'
+                    '<meta name="robots" content="noindex">\n<title>%s</title>\n%s</head>\n'
+                    '<body>\n<p>The Internet Archive has no capture of this page without a '
+                    'query string. It has these captures:</p>\n<ul>\n%s\n</ul>\n</body></html>\n'
+                    % (self.site["site"]["language"], html.escape(path), self.query_block(rel), items))
+            if not check:
+                dest = os.path.join(self.public, rel)
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                write(dest, page)
+                self.files.add(rel)
+            n += 1
+        return n
+
+    def headers(self, check):
+        exts = sorted({os.path.splitext(f)[1].lower() for f in self.files}
+                      & set(OLD_PAGE_EXT))
+        if not exts:
+            return []
+        hpath = os.path.join(self.public, "_headers")
+        old = read(hpath) if os.path.isfile(hpath) else ""
+        old = re.sub(r"(?s)%s.*?%s\n?" % (re.escape(HEADER_START), re.escape(HEADER_END)), "", old)
+        block = [HEADER_START,
+                 "# Cloudflare Pages does not know these old page types. Send them as HTML."]
+        for e in exts:
+            block += ["/*%s" % e, "  Content-Type: text/html; charset=utf-8"]
+        block.append(HEADER_END)
+        if not check:
+            write(hpath, (old.rstrip("\n") + "\n" if old.strip() else "") + "\n".join(block) + "\n")
+        return exts
+
+
+def main():
+    args = config.parser("Make the links of the built pages point to our files.").parse_args()
+    site = config.load(args)
+    config.need_public(site)
+    loc = Localizer(site)
+    n_index = loc.query_index_pages(args.check)
+    counts = {}
+    for path, rel in pages(site.public):
+        r = loc.process(path, rel, args.check)
+        counts[r] = counts.get(r, 0) + 1
+    exts = loc.headers(args.check)
+    print("localize: %s pages: %s" % ("checked" if args.check else "processed",
+                                      ", ".join("%s %d" % kv for kv in sorted(counts.items()))))
+    print("  links changed: " + ", ".join("%s %d" % kv for kv in loc.stats.items()))
+    print("  query list pages: %d; _headers rules: %s" % (n_index, ", ".join(exts) or "none"))
+
+
+if __name__ == "__main__":
+    main()

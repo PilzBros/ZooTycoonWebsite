@@ -1,0 +1,106 @@
+# Settings of the site "@SITE@" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+
+[site]
+id = "@SITE@"
+name = "@GAME@ Archive"               # site name for search engines
+game = "@GAME@"                       # game name in the banner and the JSON-LD
+host = "@HOST@"                       # our host
+original_hosts = []                   # for example ["simcity.com"]; first one is the main one
+language = "en"
+hugo = true                           # false: copy static/ only, no Hugo
+case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
+ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
+
+[official]
+# The time when the site was official. Captures outside these dates are not
+# used as page versions (for example parked or spam pages after the domain lapsed).
+start = "1990-01-01"
+end = "2099-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = ""                           # for example "Electronic Arts Inc."
+companies = []                        # companies that do not host or endorse the site
+wayback = ""                          # Wayback link in the banner (default: the main original host)
+
+[theme]
+# Colours, font and width of the banner and the PAGE HISTORY bar.
+# Take them from the old site.
+header_bg = "#333333"
+header_fg = "#FFFFFF"
+body_bg = "#FFFFF0"
+body_fg = "#000000"
+link = "#003399"
+accent = "#AA0000"                    # older-version state and year titles
+old_bg = "#FFF1C9"                    # background of the bar on an older version
+font = "Arial,Helvetica,sans-serif"
+font_size = "8pt"
+width = "764px"
+
+[banner]
+label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
+era = ""                              # for example "1999 to 2003"
+text = ""                             # full text in HTML; empty = the kit text
+
+[seo]
+site_name = ""                        # default: [site] name
+title_suffix = " | @GAME@ Archive"
+image = ""                            # share image, for example "/images/share.png"
+home_description = ""
+default_description = ""
+noindex = ["404.html"]
+
+[seo.game]
+name = "@GAME@"
+platform = "PC"
+date_published = ""
+developer = ""
+publisher = ""
+
+# [[seo.descriptions]]                # first match gives the description
+# prefix = "news/"
+# text = "News page from the @GAME@ website, from the Internet Archive."
+
+# [[seo.languages]]                   # hreflang between language folders
+# prefix = ""
+# lang = "en"
+# default = true
+
+[versions]
+max_versions = 50
+volatile = []                         # regex of text that changes on each visit (session codes)
+not_real_titles = []                  # title text of captures that are not real pages
+not_real_text = []                    # page text of captures that are not real pages
+min_text_chars = 200
+redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
+exclude = []                          # path prefixes with no history (forums)
+index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+
+[localize]
+wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+
+[crosslinks]
+enabled = true
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[gaps]
+dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
+
+[download]
+scope = []                            # host or host/path, for example ["simcity.com"]
+match_type = "domain"
+exclude = []                          # regex of original URLs to skip

@@ -1,0 +1,317 @@
+<html>
+<head>
+<script type="text/javascript" src="path.js"></script>
+<script type="text/javascript" src="circlePath.js"></script>
+<script type="text/javascript" src="straightPath.js"></script>
+<script type="text/javascript" src="animator.js"></script>
+
+<title>Zoo Tycoon, Dinosaur Digs, and Marine Mania :: from Blue Fang and Microsoft</title>
+
+<META http-equiv="PICS-Label" content='(PICS-1.1 "http://www.rsac.org/ratingsv01.html" l gen true comment "RSACi North America Server" by "inet@microsoft.com" on "1997.06.30T14:48-0500" r (n 0 s 0 v 0 l 0))'> 
+<META name="keywords" content="Zoo Tycoon, Dinosaur Digs, Marine Mania, Blue Fang, Microsoft Game Studios, pc games, family, animals, zoo"> 
+<META name="description" content="This place is a real zoo and you're in charge!  Go wild building the most fun and beautiful zoo you can imagine.">
+<META name="product" content="Zoo Tycoon, Zoo Tycoon: Dinosaur Digs, Zoo Tycoon: Marine Mania"> 
+<META name="MS.locale" content="EN-US"> 
+<META name="category" content="news; overview/introduction; features; downloads; multimedia; screenshots, videos, concept art"> 
+<META name="robots" content="all"> 
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso8859-1">
+
+<link rel="stylesheet" href="/games/zootycoon/zoo1/style.css" type="text/css" />
+</head>
+<body bgcolor="#4B6119" background="img/ztn_back.jpg" topmargin=0 leftmargin=0 marginheight=0 marginwidth=0 alink="white" vlink="#ffff66" link="#ffcf9f" onload="play_ani()">
+
+
+<html>   <head>     <link href="/library/toolbar/3.0/css.aspx?c=/games/configuration.xml" rel="stylesheet" type="text/css" /></head><body>   <!--TOOLBAR_EXEMPT-->   <script language="JavaScript" src="/library/toolbar/3.0/?c=/games/configuration.xml"></script>   <noscript>   <a href="http://www.microsoft.com/windows"><img src="/library/toolbar/3.0/noscript.aspx?type=banner&brand=games&dir=ltr" border="0" alt="Game Studios" title="" align="absmiddle" /></a>   <a href="http://www.microsoft.com/">Microsoft.com Home</a> |   <a href="/library/toolbar/3.0/sitemap.aspx?locale=en-us">Site Map</a> |   <a href="http://search.microsoft.com/search/search.aspx?View=en-us">Search</a>   </noscript>
+<TABLE WIDTH=100% BGCOLOR=#000000>
+<TR>
+	<!-- Start: Local menus -->
+	<TD BGCOLOR='#000000' HEIGHT=20 VALIGN='MIDDLE' NOWRAP COLSPAN=4>
+		<FONT COLOR='#FFFFFF' FACE='Verdana, Arial' SIZE="1">
+		<B>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/' target='_top'><font color='#ffffff'>Home</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/Xbox/gameslist_date.asp' target='_top'><font color='#ffffff'>Xbox Games</font></a>&nbsp;&nbsp;<font color='#ffffff'>|</font>
+			&nbsp;&nbsp;<a style='color:#ffffff;text-decoration:none;' href='http://www.microsoft.com/games/PC/gameslist_date.asp' target='_top'><font color='#ffffff'>PC Games</font></a>&nbsp;&nbsp;<font color='#ffffff'>
+		</B>
+		</FONT>
+        </TD>
+	<!-- End: Local menus -->
+</TR>
+</TABLE>
+
+
+</body></html>
+<SCRIPT LANGUAGE="JavaScript" SRC="/games/toolbar/c_log.js"></SCRIPT>
+		<script language="JavaScript" src="/games/home/scripts/bookmark.js"></script>
+		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+		<tr bgcolor="#4A5D18"> 
+		<td>
+			<table bgcolor="#4A5D18">
+			<tr>
+				<td valign="middle">
+					<font color="#FFFFBD" size="1" face="Verdana, Arial, Helvetica, sans-serif">
+						&nbsp;Zoo Tycoon™
+					</font>
+				</td>
+					<td>
+						&nbsp;
+					</td>
+				<td>
+					<font face="Verdana, Arial, Helvetica, sans-serif" size="2">
+						<a style="color:#FFFFBD;" href="/games/pc/zootycoon.aspx#rating"><img width="14" height="20" border="0" align="top" src="/games/home/images/esrb/e_s.gif" alt="Rated &quot;E&quot; for Everyone"/></a> 
+					</font>
+				</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="/games/pc/zootycoon.aspx#rating">
+							Everyone</a> 
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="/games/pc/zootycoon.aspx#sysreqs">System Requirements</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="/games/pc/zootycoon.aspx#downloads">Trial Version</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="/games/pc/zootycoon.aspx#buyit">Buy It</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="http://www.microsoft.com/games/product_registration/zootycoon/">Register</a>
+						</font>
+					</td>
+
+					<td>					
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="/games/pc/zootycoon.aspx#support">Support</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="javascript:bookmark_Page()">Bookmark Page</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="mailto:?subject=Zoo%20Tycoon%20from%20Microsoft%20Game%20Studios&body=Get%20all%20the%20details%20about%20Zoo%20Tycoon%20at%20the%20official%20Microsoft%20Game%20Studios%20site.%0D%0Ahttp://www.microsoft.com/games/zootycoon/">Send to a Friend</a>
+						</font>
+					</td>
+					<td>
+						&nbsp;
+					</td>
+					<td>
+						<font face="Verdana,Arial,Helvetica,sans-serif" size="1" color="#FFFFBD">
+							<a style="color:#FFFFBD;text-decoration:underline;" href="javascript:window.print()">Print</a>
+						</font>
+					</td>
+					<!--<td>
+						&nbsp;
+					</td>-->
+			</tr>
+			</table>
+		</td>
+		</tr>
+		</table>
+
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="800">
+
+  <tr>
+   <td><img src="img/spacer.gif" width="217" height="1" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="14" height="1" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="542" height="1" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="27" height="1" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="1" height="1" border="0" alt=""></td>
+  </tr>
+
+  <tr>
+   <td colspan="4">
+ 
+<img src="/Games/zootycoon/zoo1/img/zooty_header_2.jpg" width="800" height="195" border="0">
+</td>
+   <td><img src="img/spacer.gif" width="1" height="195" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td valign=top>
+   
+   
+<OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" WIDTH="210" HEIGHT="345" id="nav2" ALIGN="right"> <PARAM NAME=movie VALUE="nav2.swf"> <PARAM NAME=quality VALUE=high> <PARAM NAME=bgcolor VALUE=#FFFF99> <EMBED src="nav2.swf" quality=high bgcolor=#FFFF99  WIDTH="210" HEIGHT="315" NAME="nav2" ALIGN="right" TYPE="application/x-shockwave-flash" PLUGINSPAGE="http://www.macromedia.com/go/getflashplayer"></EMBED></OBJECT>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<p>&nbsp;<p>
+<div align="center">
+<br>
+<!---editors choice---->
+<table>
+<tr><td>
+<div align="center">
+<a href="http://www.esrb.com/" target="new"><img src="/games/home/images/esrb/e_b.gif" width=58 height=81 alt="Mild Violence" border=0></a>
+<p>
+<table width="117" border="1" cellspacing="0" cellpadding="0" bordercolor="#000000" bgcolor="#6B6718" hspace=8>
+<tr><td>
+<div align="center">
+<img src="img/cg_editorschoice.gif" width="114" height="145" alt="" border="0">
+<font face="trebuchet ms, verdana, arial, helvetica, sans-serif" size=1 color="#FFE69B">"Absolutely brilliant."
+<br>
+-Computer Games</font></div></td></tr></table>
+
+</td></tr></table>
+<!----------end editors choice--->
+
+
+
+</div></td>
+   <td valign=top><img src="img/ztn_r2_c2.jpg" width="14" height="355" border="0" alt=""></td>
+   <td valign=top>
+   <div class="mainbodytext"><img src="img/sections_features.gif" width="350" height="40" alt="" border="0">
+<p>
+<div class="article_header">WHAT YOU'LL FIND IN ZOO TYCOON</div>
+
+<p>
+
+
+<!----screenshot table--->
+<table width="132" border="0" cellspacing="0" cellpadding="0" align="right" bgcolor="#4B6119">
+<tr><td valign=top><a href="screen4.asp"><img src="img/screens/screen4_th.gif" width="132" height="101" alt="More than 40 animals to adopt!" border="0" align=right></a></td></tr>
+<tr><td valign=top>
+<div align="center"><div class="screenshot_caption">More than 40 animals to adopt!</div></div><p></td></tr>
+
+<tr><td valign=top><a href="screen6.asp"><img src="img/screens/screen6_th.gif" width="132" height="101" alt="Pick the right shelter to keep your animals comfortable" border="0" align=right></a></td></tr>
+<tr><td valign=top>
+<div align="center"><div class="screenshot_caption">Pick the right shelter to keep your animals comfortable</div></div><p></td></tr>
+
+<tr><td valign=top><a href="screen17.asp"><img src="img/screens/screen17_th.gif" width="132" height="101" alt="Manage your zoo well and you'll be a Zoo Tycoon!" border="0" align=right></a></td></tr>
+<tr><td valign=top>
+<div align="center"><div class="screenshot_caption">Manage your zoo well and you'll be a Zoo Tycoon!</div></div><p></td></tr>
+
+<tr><td valign=top><a href="screen12.asp"><img src="img/screens/screen12_th.gif" width="132" height="101" alt="Happy animals entertain guests" border="0" align=right></a></td></tr>
+<tr><td valign=top><div align="center"><div class="screenshot_caption">Happy animals entertain guests</div></div><p></td></tr>
+
+<tr><td valign=top><a href="screen15.asp"><img src="img/screens/screen15_th.gif" width="132" height="101" alt="Giraffes, Zebras and..." border="0" align=right></a></td></tr>
+<tr><td valign=top><div align="center"><div class="screenshot_caption">Giraffes, Zebras and...</div></div><p></td></tr>
+
+<tr><td valign=top><a href="screen19.asp"><img src="img/screens/screen19_th.gif" width="132" height="101" alt="Who's prey and who's predator?" border="0" align=right></a></td></tr>
+<tr><td valign=top><div align="center"><div class="screenshot_caption">Who's prey and who's predator?</div></div><p></td></tr>
+
+</table>
+<!---- end screenshot table--->
+<div class="article_subheader">Design, Build & Manage your Zoo</div><br>
+Zoo Tycoon provides an unmatched tycoon experience. Design, build and manage your ultimate zoo. But, build and manage carefully - you are responsible for your animals and guests happiness. You'll experience all new challenges as animals have unique ways of reacting to their surroundings and expressing their content…and their discontent. 
+<p>
+<div class="article_subheader">Lions, and Tigers, and Bears, and more...</div><br>
+Choose from over 40 unique animals including Elephants, Cheetahs, Penguins and Camels.  Complete research and conservation activities and you'll be rewarded with new animals. 
+<p>
+<div class="article_subheader">Uncage Your Imagination</div><br>
+With over 175 different types of exhibit and building materials, Zoo Tycoon delivers all the content and fun needed to build, manage and maintain your ultimate zoo. Habitats can be exported and shared with other Zoo Tycoon players too.
+<p>
+<div class="article_subheader">Read, Set, Go!</div><br>
+Zoo Tycoon's intuitive design and interactive tutorials put you in the fun in no time.   
+<p>
+<div class="article_subheader">Two Ways to Play</div><br>
+Zoo Tycoon provides something for everyone - jump right in and start building your zoo or for a more serious challenge, try one of the thirteen different scenarios that start out easy and becoming increasingly more difficult. 
+<p>
+<div class="article_subheader">More Fun Than a Barrel of Money</div><br>
+Create the ultimate Zoo and reap big profits if you manage it well.  Remember: if customers aren't happy, they won't come back!
+<p>
+<div class="article_subheader">All the Creature Comforts of Home</div><br>
+Anticipate your animals' every need such as food, water and shelter!  Plan wisely!  If animals don't like their food, environment or handling, they interact poorly with visitors and fewer guests mean fewer dollars!  
+<p>
+<div class="article_subheader">Realistic Zoo Action</div><br>
+Animals roam, rest and play while visitors explore the grounds, snap pictures, buy snacks and browse the gift shop.  Select the right materials, build the correct fences and keep your animals happy…you never know what unhappy animals might do…
+<p>
+<div class="article_subheader">Life-like Animal Behavior</div><br>
+Who's prey and who's predator? Learn about animal behaviors before you build your exhibits.  Putting predator and prey together is a costly endeavor and won't make your animals happy...
+
+
+
+<p>&nbsp;<p>
+</div>
+<div align="center">
+
+<a href="http://www.bluefang.com/" target="new"><img src="img/bluefang_logo.gif" width="75" height="118" alt="" border="0"></a>
+<p>
+<font size="1" face="Verdana">© 2005 Microsoft Corporation. All rights reserved.<br><a href="/info/cpyright.mspx">Terms of Use</a> | <a href="/library/toolbar/3.0/trademarks/en-us.mspx">Trademarks</a> | <a href="http://www.microsoft.com/info/privacy.mspx">Privacy Statement</a></font>
+
+<br>
+<a href="http://www.microsoft.com/privacy/onestop/default.htm" target="new">Privacy Statement</a>
+<br>
+<a href="https://www.truste.org/validate.php?invnum=1135&fromcgi=1" target="new"><img src="img/etrust_logo.gif" width="91" height="73" alt="" border="0"></a>
+<font>
+</div></td>
+   <td><img name="ztn_r2_c4" src="img/spacer.gif" width="27" height="355" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="1" height="355" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td colspan="4"><img src="img/ztn_r3_c1.jpg" width="800" height="26" border="0" alt=""></td>
+   <td><img src="img/spacer.gif" width="1" height="26" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td colspan="4" valign=bottom><img src="img/ztn_r4_c1.jpg" alt="" name="ztn_r4_c1" id="ztn_r4_c1" width="800" height="24" border="0" align="bottom"></td>
+   <td><img src="img/spacer.gif" width="1" height="24" border="0" alt=""></td></tr>
+</table>
+
+<div id="giraffe" style="position: absolute; top: 50; left: 350; width: 100; height: 100; z-index:100;">
+<img src="giraffewalk_ani_2.gif" width=140 height=157 border=0 alt=""></div>
+
+</body>
+
+
+
+<script  type="text/javascript">
+<!--
+p1 = new StraightPath(800,150,-200,150,500);
+//p2 = new CirclePath(250,150,100,100,90,-90,30);
+//p3 = new StraightPath(250,250,150,250,12);
+//p4 = new CirclePath(150,150,100,100,270,90,30);
+
+p = p1; //.concat(p2).concat(p3).concat(p4);
+
+//p = p.rotate(150,50,45).add(new StraightPath(100,100,100,100,1));
+
+a = new Animator("giraffe", p, 20);
+
+function play_ani()
+{
+	a.play();
+}
+
+
+//-->
+</script>
+
+
+</html>

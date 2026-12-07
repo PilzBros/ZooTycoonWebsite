@@ -1,0 +1,105 @@
+# Settings of the site "zootycoon" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+
+[site]
+id = "zootycoon"
+name = "Zoo Tycoon Archive"               # site name for search engines
+game = "Zoo Tycoon"                       # game name in the banner and the JSON-LD
+host = "zootycoon.pilzbros.com"                       # our host
+original_hosts = ["microsoft.com"]    # shared host: only the paths in [download] scope belong to this site
+language = "en"
+hugo = true                           # false: copy static/ only, no Hugo
+case_insensitive = true               # IIS: the old pages link to /Games/zootycoon/ and /games/ZooTycoon/
+ignore_query = ["gssnb", "sd", "ln"]  # Microsoft tracking codes; they do not change the page
+origin = "http://www.microsoft.com"
+
+[official]
+# The time when the site was official. Captures outside these dates are not
+# used as page versions (for example parked or spam pages after the domain lapsed).
+start = "2001-09-01"
+end = "2007-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = "Microsoft Corporation"
+companies = ["Microsoft", "Blue Fang Games"]
+wayback = "https://web.archive.org/web/2003/http://www.microsoft.com/games/zootycoon/"
+
+[theme]
+# Colours, font and width of the banner and the PAGE HISTORY bar.
+# Take them from the old site.
+header_bg = "#6B6718"
+header_fg = "#FFE69B"
+body_bg = "#FFFBEA"
+body_fg = "#000000"
+link = "#4A4710"
+accent = "#A33A00"                    # older-version state and year titles
+old_bg = "#FFF1C9"                    # background of the bar on an older version
+font = "trebuchet ms,verdana,arial,helvetica,sans-serif"
+font_size = "8pt"
+width = "800px"
+
+[banner]
+label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
+era = "2001 to 2007"
+text = ""                             # full text in HTML; empty = the kit text
+
+[seo]
+site_name = ""                        # default: [site] name
+title_suffix = " | Zoo Tycoon Archive"
+image = ""                            # share image, for example "/images/share.png"
+home_description = ""
+default_description = ""
+noindex = ["404.html"]
+
+[seo.game]
+name = "Zoo Tycoon"
+platform = "PC"
+date_published = "2001-10-17"
+developer = "Blue Fang Games"
+publisher = "Microsoft Game Studios"
+
+# [[seo.descriptions]]                # first match gives the description
+# prefix = "news/"
+# text = "News page from the Zoo Tycoon website, from the Internet Archive."
+
+# [[seo.languages]]                   # hreflang between language folders
+# prefix = ""
+# lang = "en"
+# default = true
+
+[versions]
+max_versions = 50
+volatile = []                         # regex of text that changes on each visit (session codes)
+not_real_titles = []                  # title text of captures that are not real pages
+not_real_text = []                    # page text of captures that are not real pages
+min_text_chars = 200
+exclude = []                          # path prefixes with no history (forums)
+index_to_dir = "always"               # IIS served default.asp for the folder
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+
+[localize]
+wayback_hosts = ["download.microsoft.com"]   # animal packs, patches and trial versions
+
+[crosslinks]
+enabled = true
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[download]
+scope = ["microsoft.com/games/zoo", "microsoft.com/games/marinemania", "microsoft.com/games/dinodig"]
+match_type = "domain"
+exclude = ['(?i)/games/zootycoon/zoo2(/|$)']   # Zoo Tycoon 2 pages are a different site
+
+[gaps]
+dynamic = ["/cgi-bin/", "/isapi/", "/servlet/", "/scripts/", ".dll"]   # server programs of microsoft.com (search, polls, forms)

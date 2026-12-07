@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+#
+# commit-msg hook: refuse a commit that does not obey the repo rules.
+#
+# The hook refuses the commit when:
+#   - the author or the committer is not the identity in .commit-identity
+#     (one line at the repo root: "Name <email>");
+#   - the message has a "Co-Authored-By" line;
+#   - the message or the branch name has a task tracker issue name;
+#   - the message names an AI tool.
+#
+# Install it once in each clone:  bash kit/install_hooks.sh
+set -euo pipefail
+MSG_FILE="$1"
+TOP="$(git rev-parse --show-toplevel)"
+ID_FILE="$TOP/.commit-identity"
+fail() { echo "commit refused: $*" >&2; exit 1; }
+
+[ -f "$ID_FILE" ] || fail "$ID_FILE not found. Put the allowed 'Name <email>' in it."
+WANT="$(grep -v '^#' "$ID_FILE" | grep -m1 . | sed 's/[[:space:]]*$//')"
+AUTHOR="$(git var GIT_AUTHOR_IDENT | sed -E 's/ [0-9]+ [+-][0-9]{4}$//')"
+COMMITTER="$(git var GIT_COMMITTER_IDENT | sed -E 's/ [0-9]+ [+-][0-9]{4}$//')"
+[ "$AUTHOR" = "$WANT" ] || fail "author is '$AUTHOR', it must be '$WANT'."
+[ "$COMMITTER" = "$WANT" ] || fail "committer is '$COMMITTER', it must be '$WANT'."
+
+# Remove comment lines, as git does, before the checks.
+BODY="$(grep -v '^#' "$MSG_FILE" || true)"
+if printf '%s\n' "$BODY" | grep -qiE '^[[:space:]]*co-authored-by:'; then
+  fail "the message has a Co-Authored-By line."
+fi
+# The patterns use character classes so that this file does not match itself.
+ISSUE='\b[P][I][L]-[0-9]+'
+if printf '%s\n' "$BODY" | grep -qiP "$ISSUE"; then
+  fail "the message has a task tracker issue name."
+fi
+BRANCH="$(git symbolic-ref --quiet --short HEAD 2>/dev/null || true)"
+if [ -n "$BRANCH" ] && printf '%s\n' "$BRANCH" | grep -qiP "$ISSUE"; then
+  fail "the branch name '$BRANCH' has a task tracker issue name."
+fi
+TOOLS='[c]laude|[a]nthropic|[p]aperclip|generated with \[?[a-z ]*code|[c]hatgpt|[o]penai|[c]opilot'
+if printf '%s\n' "$BODY" | grep -qiE "$TOOLS"; then
+  fail "the message names an AI tool."
+fi
+exit 0

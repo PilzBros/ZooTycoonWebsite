@@ -1,0 +1,435 @@
+"""Show the latest capture of each page and add the PAGE HISTORY bar.
+
+The version list of a site is in versions.json (the make_versions tool writes
+it). Each page record lists every distinct real capture of that page, oldest
+first. The last capture is the page itself.
+
+This build step does these things for each page in versions.json:
+  1. It makes the files of the older versions at /history/<page>/<timestamp>.html.
+     A version with a "capture" field is read, unchanged, from captures/. A
+     <base href> is added, so relative links work from the /history/ folder.
+     A version with only a "rel" field is a file that Hugo already copied.
+  2. It writes the latest capture over each built file of the page (for
+     example /dloads/ and /dloads/index.php).
+  3. It puts the PAGE HISTORY bar on the page and on each older version. The bar
+     tells which capture shows, and has Older, Versions and Newer controls. On
+     an older version the bar is red and has a link back to the latest version.
+  4. When a page has more than [versions] max_versions (50) versions, the bar
+     shows each version where the text changed, and one "same text" version for
+     each month at most. The other versions stay in captures/ but are not built.
+  5. It writes the /history/ index page.
+
+The bar is plain HTML (<details> and links), so it works without JavaScript.
+The small script only closes the menu on an outside click or Escape. Styles are
+inline, because many old captures load no style sheet. The colours come from
+[theme] in site.toml.
+
+Run after hugo and normalize_charset, before seo and banner. A second run on the
+same output changes nothing.
+"""
+import html
+import json
+import os
+import re
+import sys
+
+from wsk import config, normalize_charset
+from wsk.html_util import (BODY_RE, HEAD_RE, SHIM_RE, block_re, iso_date,
+                           nice_date, read, redirect_page, write)
+
+START = "<!-- version-picker:start -->"
+END = "<!-- version-picker:end -->"
+BANNER_END = "<!-- archive-banner:end -->"
+BLOCK_RE = block_re("version-picker")
+# Pages with no <body> that are correct: frame sets and redirect pages. They
+# do not get the bar (the pages in their frames get it).
+NO_BODY_OK_RE = re.compile(r"<frameset\b|<meta[^>]+http-equiv\s*=\s*[\"']?refresh", re.IGNORECASE)
+
+CSS = """<style>
+.vp{width:%(width)s;border:1px solid %(border)s;border-top:0;margin:-6px 0 8px 0;font-family:%(font)s;font-size:%(font_size)s;border-collapse:collapse}
+.vp td{padding:0;vertical-align:middle;font-family:%(font)s;font-size:%(font_size)s}
+.vp .vp-lab{background:%(header_bg)s;color:%(header_fg)s;font-weight:bold;letter-spacing:1px;padding:5px 8px;white-space:nowrap;width:1%%}
+.vp.vp-old .vp-lab{background:%(accent)s}
+.vp .vp-msg{background:%(body_bg)s;padding:4px 8px;color:%(body_fg)s;line-height:1.35}
+.vp.vp-old .vp-msg{background:%(old_bg)s}
+.vp .vp-msg b{color:%(header_bg)s}.vp.vp-old .vp-msg b{color:%(accent)s}
+.vp a{color:%(link)s}
+.vp .vp-ctl{background:%(body_bg)s;padding:3px 6px;white-space:nowrap;width:1%%;text-align:right}
+.vp.vp-old .vp-ctl{background:%(old_bg)s}
+.vp-btn{display:inline-block;background:%(header_bg)s;color:%(header_fg)s!important;text-decoration:none;font-weight:bold;padding:3px 7px;border:1px solid %(button_border)s;border-radius:9px;margin-left:3px}
+.vp-btn:hover{background:%(link)s}
+.vp-btn.vp-off{background:%(off_bg)s;border-color:%(off_border)s;color:%(header_fg)s!important;pointer-events:none}
+.vp details{display:inline-block;position:relative;margin-left:3px;text-align:left}
+.vp summary{list-style:none;cursor:pointer;background:#fff;border:2px solid %(header_bg)s;border-radius:9px;padding:2px 8px;font-weight:bold;color:%(header_bg)s}
+.vp summary::-webkit-details-marker{display:none}
+.vp summary:after{content:" \\25BE"}
+.vp details[open] summary{background:%(header_bg)s;color:%(header_fg)s}
+.vp-panel{white-space:normal;position:absolute;right:0;top:22px;z-index:1000;width:290px;border:1px solid %(header_bg)s;background:%(body_bg)s;box-shadow:3px 3px 0 %(shadow)s}
+.vp-panel .vp-ph{background:%(header_bg)s;color:%(header_fg)s;font-weight:bold;letter-spacing:1px;padding:3px 7px}
+.vp-panel .vp-list{max-height:330px;overflow-y:auto;padding:2px 0 4px}
+.vp-panel .vp-yr{color:%(accent)s;font-weight:bold;padding:5px 8px 1px;border-bottom:1px dotted %(rule)s;margin:0 4px}
+.vp-panel a.vp-it{display:block;padding:2px 8px 2px 20px;color:%(link)s;text-decoration:none}
+.vp-panel a.vp-it:hover{background:%(hover_bg)s;text-decoration:underline}
+.vp-panel a.vp-it.vp-cur{background:%(header_bg)s;color:%(header_fg)s;font-weight:bold}
+.vp-panel .vp-tag{color:#777;font-style:italic}
+.vp-panel a.vp-cur .vp-tag{color:%(cur_tag)s}
+.vp-panel .vp-new{color:%(accent)s;font-weight:bold;font-style:normal}
+.vp-panel a.vp-cur .vp-new{color:%(highlight)s}
+.vp-panel .vp-pf{border-top:1px solid %(rule)s;padding:4px 8px;color:#555;line-height:1.3}
+</style>"""
+
+JS = """<script>
+document.addEventListener('click',function(e){var d=document.querySelector('.vp details[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var d=document.querySelector('.vp details[open]');if(d)d.removeAttribute('open');}});
+</script>"""
+
+THEME_DEFAULTS = {
+    "button_border": None,   # default: header_bg
+    "off_border": "#B3B39C",
+    "hover_bg": "#E6EFCF",
+    "rule": "#9FB89F",
+    "cur_tag": "#D8E8C8",
+    "highlight": "#FFD24A",
+}
+
+
+def theme(site):
+    t = dict(THEME_DEFAULTS)
+    t.update(site["theme"])
+    t["button_border"] = t["button_border"] or t["header_bg"]
+    h = t["header_bg"].lstrip("#")
+    if len(h) == 3:
+        h = "".join(c * 2 for c in h)
+    try:
+        t["shadow"] = "rgba(%d,%d,%d,.25)" % tuple(int(h[k:k + 2], 16) for k in (0, 2, 4))
+    except ValueError:
+        t["shadow"] = "rgba(0,0,0,.25)"
+    return t
+
+
+def load_pages(site):
+    path = site.path("versions")
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)["pages"]
+
+
+def displayed(versions, limit):
+    """The versions that the bar shows. Up to `limit` versions: all of them.
+    Above `limit`: the first, the latest, each version where the text changed,
+    and at most one "same text" version for each month."""
+    if len(versions) <= limit:
+        return list(versions)
+    keep, months = [], set()
+    last = len(versions) - 1
+    # The first and the latest versions are always shown. When they are
+    # "same text" versions, they use the place of their month.
+    for i in (0, last):
+        if not versions[i].get("text_changed"):
+            months.add(versions[i]["ts"][:6])
+    for i, v in enumerate(versions):
+        if i in (0, last) or v.get("text_changed"):
+            keep.append(v)
+            continue
+        month = v["ts"][:6]
+        if month not in months:
+            months.add(month)
+            keep.append(v)
+    return keep
+
+
+def history_map(site, full=False):
+    """For each built /history/ file: the address of the latest page (or, with
+    full=True, the pair (page address, version record)). The seo step uses this
+    for the canonical link of old versions."""
+    out = {}
+    limit = site["versions"]["max_versions"]
+    for page in load_pages(site):
+        for v in displayed(page["versions"], limit)[:-1]:
+            out[v["rel"]] = (page["page"], v) if full else page["page"]
+    return out
+
+
+def wayback_view(url):
+    return url.replace("id_/", "/", 1)   # the normal Wayback viewer, not raw bytes
+
+
+def picker(site, page, versions, cur):
+    n, i = len(versions), versions.index(cur)
+    latest = versions[-1]
+
+    def href(v):
+        return page["page"] if v is latest else "/" + v["rel"]
+
+    if cur is latest:
+        cls, lab = "vp", "PAGE HISTORY"
+        older = "1 older version goes" if n == 2 else "%d older versions go" % (n - 1)
+        msg = ("Showing the <b>latest</b> capture of this page, from <b>%s</b>. "
+               "%s back to %s." % (nice_date(cur["ts"]), older, nice_date(versions[0]["ts"])))
+    else:
+        cls, lab = "vp vp-old", "OLDER VERSION"
+        msg = ('You are viewing version <b>%d of %d</b>, captured <b>%s</b>. '
+               '<a href="%s">Return to the latest version (%s)</a>.'
+               % (i + 1, n, nice_date(cur["ts"]), html.escape(href(latest)),
+                  nice_date(latest["ts"])))
+
+    def btn(v, text, title):
+        if v is None:
+            return '<span class="vp-btn vp-off">%s</span>' % text
+        return '<a class="vp-btn" href="%s" title="%s">%s</a>' % (html.escape(href(v)), title, text)
+
+    items, year = [], None
+    for k in range(n - 1, -1, -1):
+        v = versions[k]
+        if v["ts"][:4] != year:
+            year = v["ts"][:4]
+            items.append('<div class="vp-yr">%s</div>' % year)
+        tags = []
+        if v is latest:
+            tags.append('<span class="vp-new">latest</span>')
+        if k == 0:
+            tags.append("earliest")
+        elif not v["text_changed"]:
+            tags.append("same text")
+        tag = (' <span class="vp-tag">&middot; %s</span>' % " &middot; ".join(tags)) if tags else ""
+        items.append('<a class="vp-it%s" href="%s"%s>%s%s</a>' % (
+            " vp-cur" if v is cur else "", html.escape(href(v)),
+            ' aria-current="page"' if v is cur else "", nice_date(v["ts"]), tag))
+
+    older = versions[i - 1] if i > 0 else None
+    newer = versions[i + 1] if i + 1 < n else None
+    return "\n".join([
+        START + CSS % theme(site),
+        '<table class="%s" role="navigation" aria-label="Page versions"><tr>' % cls,
+        '<td class="vp-lab">%s</td>' % lab,
+        '<td class="vp-msg">%s</td>' % msg,
+        '<td class="vp-ctl">%s<details><summary>Versions (%d)</summary>'
+        % (btn(older, "&#9664; Older", "Older version"), n),
+        '<div class="vp-panel"><div class="vp-ph">VERSIONS OF THIS PAGE (%d)</div>' % n,
+        '<div class="vp-list">%s</div>' % "\n".join(items),
+        '<div class="vp-pf">Each entry is a distinct capture from the Internet Archive. '
+        '&ldquo;Same text&rdquo; means only the layout, ads or session codes changed. '
+        '<a href="%s">Open this capture in the Wayback Machine</a>.</div></div>'
+        % html.escape(wayback_view(cur["wayback"])),
+        '</details>%s</td>' % btn(newer, "Newer &#9654;", "Newer version"),
+        "</tr></table>" + JS,
+        END, ""])
+
+
+def inject(text, block):
+    text = BLOCK_RE.sub("", text)
+    pos = text.find(BANNER_END)
+    if pos >= 0:
+        at = pos + len(BANNER_END)
+    else:
+        m = BODY_RE.search(text)
+        if not m:
+            return None
+        at = m.end()
+    return text[:at] + "\n" + block + text[at:].lstrip("\n")
+
+
+def url_to_rel(url):
+    rel = url.lstrip("/")
+    if rel == "" or rel.endswith("/"):
+        rel += "index.html"
+    return rel
+
+
+def main_files(public, page):
+    """Built files that are this page (redirect pages are not)."""
+    out = []
+    for url in page["urls"]:
+        rel = url_to_rel(url)
+        path = os.path.join(public, rel)
+        if rel in out or not os.path.isfile(path):
+            continue
+        if SHIM_RE.search(read(path)):
+            continue
+        out.append(rel)
+    return out
+
+
+def base_dir(url_path):
+    return url_path if url_path.endswith("/") else url_path.rsplit("/", 1)[0] + "/"
+
+
+def add_base(text, href):
+    """Add <base href> so that a capture saved in /history/ still finds its
+    images, style sheets and links."""
+    if re.search(r"(?i)<base\s", text[:4000]):
+        return text
+    tag = '<base href="%s">' % html.escape(href)
+    m = HEAD_RE.search(text)
+    if m:
+        return text[:m.end()] + tag + text[m.end():]
+    return tag + text
+
+
+def materialize(site, v, strip):
+    """Write one version from captures/ to public/<rel>. Return False when the
+    capture file is not there."""
+    src = os.path.join(site.path("captures"), v["capture"])
+    if not os.path.isfile(src):
+        return False
+    with open(src, "rb") as fh:
+        data = fh.read()
+    for pat in strip:
+        data = pat.sub(b"", data)
+    text, _ = normalize_charset.decode(data)
+    text = add_base(text, base_dir(v["url"]))
+    dest = os.path.join(site.public, v["rel"])
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    write(dest, text)
+    normalize_charset.process(dest, False)
+    return True
+
+
+def history_index(site, pages, limit):
+    """The /history/ page: a list of all versions of all pages."""
+    t = theme(site)
+    hosts = ", ".join(site["site"]["original_hosts"]) or site["site"]["name"]
+    rows = []
+    for p in pages:
+        shown = displayed(p["versions"], limit)
+        if len(shown) < 2:
+            continue
+        live = p["page"]
+        rows.append('<h2><a href="%s">%s</a></h2>\n<p class="meta">%d captures in the Wayback '
+                    'Machine, %d distinct versions (%d with different text).</p>\n<ol reversed>'
+                    % (html.escape(live), html.escape(live), p.get("captures", len(p["versions"])),
+                       len(shown), sum(1 for v in shown if v["text_changed"])))
+        last = shown[-1]
+        for v in reversed(shown):
+            href = live if v is last else "/" + v["rel"]
+            note = "latest, shown on the page" if v is last else (
+                "text changed" if v["text_changed"] else "same text, layout or ads differ")
+            rows.append('<li><a href="%s">%s</a> <span class="meta">(%s) &middot; '
+                        '<a href="%s">Wayback</a></span></li>'
+                        % (html.escape(href), iso_date(v["ts"]), note,
+                           html.escape(wayback_view(v["wayback"]))))
+        rows.append("</ol>")
+    page = """<!DOCTYPE html>
+<html lang="%(lang)s">
+<head>
+<meta charset="utf-8">
+<title>Page history</title>
+<style>
+body { font-family: %(font)s; font-size: 13px; max-width: 820px; margin: 24px auto;
+       padding: 0 16px; color: #222; background: #fff; }
+h1 { font-size: 20px; color: %(header_bg)s; } h2 { font-size: 15px; margin: 22px 0 4px; }
+.meta { color: #666; font-size: 12px; } li { margin: 2px 0; }
+a { color: %(link)s; }
+</style>
+</head>
+<body>
+<h1>%(hosts)s: page history</h1>
+<p>Each page of this site shows its <em>latest</em> real capture. The Internet
+Archive also has older versions of many pages. This list gives each distinct
+version. You can also use the <b>PAGE HISTORY</b> bar at the top of each page.
+&ldquo;Same text&rdquo; means that only the layout, ads or session codes changed.</p>
+%(rows)s
+</body>
+</html>
+""" % dict(t, lang=site["site"]["language"], hosts=html.escape(hosts), rows="\n".join(rows))
+    dest = os.path.join(site.public, "history", "index.html")
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    write(dest, page)
+
+
+def run(site, check=False):
+    pages = load_pages(site)
+    limit = site["versions"]["max_versions"]
+    strip = [re.compile(p.encode(), re.I | re.S) for p in site["versions"].get("strip", [])]
+    errors, n_main, n_old, n_hidden, n_made, n_alias = [], 0, 0, 0, 0, 0
+
+    def put(rel, text):
+        if not check:
+            dest = os.path.join(site.public, rel)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            write(dest, text)
+
+    for page in pages:
+        versions = displayed(page["versions"], limit)
+        shown = {v["rel"] for v in versions}
+        for v in page["versions"]:
+            path = os.path.join(site.public, v["rel"])
+            if v["rel"] not in shown:
+                n_hidden += 1
+                if os.path.isfile(path) and not check:
+                    os.remove(path)
+            elif "capture" in v and not os.path.isfile(path) and not check:
+                if materialize(site, v, strip):
+                    n_made += 1
+        latest = versions[-1]
+        latest_path = os.path.join(site.public, latest["rel"])
+        targets = main_files(site.public, page)
+        if os.path.isfile(latest_path):
+            latest_text = read(latest_path)
+        elif targets and START in read(os.path.join(site.public, targets[0])):
+            latest_text = read(os.path.join(site.public, targets[0]))   # second run
+        else:
+            errors.append("%s: latest version %s not built" % (page["page"], latest["rel"]))
+            continue
+        if not targets:
+            targets = [url_to_rel(page["page"])]
+        # Other addresses of the same page ("dir/default.asp" for "dir/") that
+        # have no file get a redirect page, so that old links to them work.
+        for url in page.get("urls", []):
+            rel = url_to_rel(url)
+            if rel not in targets and not os.path.isfile(os.path.join(site.public, rel)):
+                put(rel, redirect_page(page["page"]))
+                n_alias += 1
+        if len(versions) > 1:
+            main_text = inject(latest_text, picker(site, page, versions, latest))
+        else:
+            main_text = BLOCK_RE.sub("", latest_text)
+        if main_text is None and NO_BODY_OK_RE.search(latest_text[:20000]):
+            main_text = latest_text      # a frame set or a redirect page: no bar
+        if main_text is None:
+            errors.append("%s: latest capture has no <body>" % page["page"])
+            continue
+        for rel in targets:
+            put(rel, main_text)
+            n_main += 1
+        if not check and os.path.isfile(latest_path) and latest["rel"] not in targets:
+            os.remove(latest_path)   # the page itself is now this version
+        for v in versions[:-1]:
+            path = os.path.join(site.public, v["rel"])
+            if not os.path.isfile(path):
+                if check and "capture" in v:
+                    continue
+                errors.append("%s: version %s not built" % (page["page"], v["rel"]))
+                continue
+            old_text = read(path)
+            text = inject(old_text, picker(site, page, versions, v))
+            if text is None and NO_BODY_OK_RE.search(old_text[:20000]):
+                text = old_text          # a frame set or a redirect page: no bar
+            if text is None:
+                errors.append("%s: %s has no <body>" % (page["page"], v["rel"]))
+                continue
+            put(v["rel"], text)
+            n_old += 1
+    if pages and site["versions"]["history_index"] and not check:
+        history_index(site, pages, limit)
+    print("versions: %d pages, %d page files set to their latest capture, %d older versions "
+          "given the bar, %d made from captures/, %d not shown (over %d versions), "
+          "%d redirect pages for other addresses%s"
+          % (len(pages), n_main, n_old, n_made, n_hidden, limit, n_alias,
+             " (check only)" if check else ""))
+    return errors
+
+
+def main():
+    args = config.parser("Publish latest captures and add the PAGE HISTORY bar.").parse_args()
+    site = config.load(args)
+    config.need_public(site)
+    errors = run(site, args.check)
+    if errors:
+        print("\n".join("  ERROR " + e for e in errors))
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
