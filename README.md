@@ -21,6 +21,7 @@ Microsoft published Zoo Tycoon. Blue Fang Games developed it. Microsoft does not
 
 ```
 .commit-identity         the allowed commit author
+social-preview.png       repo picture and share image (1280 x 640), from the 2005 home page art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
   zootycoon/
