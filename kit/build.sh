@@ -7,7 +7,7 @@
 #
 # Steps (a failed step or check stops the build):
 #   1. Hugo                 makes the site from sites/<site>/
-#   2. charset              makes all pages UTF-8
+#   2. charset              makes all pages, scripts and style sheets UTF-8
 #   3. versions             latest capture on each page, PAGE HISTORY bar, /history/
 #   4. localize             links to the original host go to our files
 #   4b. contents            list of all recovered pages (when [contents] enabled)

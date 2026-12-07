@@ -12,6 +12,7 @@ language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
 ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+moved_hosts = []                      # hosts that had the same site at other times (the site moved), for example ["old.example.com"]
 origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
 
 [official]
@@ -41,6 +42,9 @@ body_fg = "#000000"
 link = "#003399"
 accent = "#AA0000"                    # older-version state and year titles
 old_bg = "#FFF1C9"                    # background of the bar on an older version
+old_fg = ""                           # text of the OLDER VERSION label (default: header_fg); use a dark colour on a light accent
+strong = ""                           # bold text in the PAGE HISTORY bar (default: header_bg); use a light colour on a dark page
+muted = ""                            # grey notes in the versions menu (default: #777 and #555); use a light colour on a dark page
 font = "Arial,Helvetica,sans-serif"
 font_size = "8pt"
 width = "764px"
@@ -87,9 +91,11 @@ query_pages = []                      # query parameters that make a page with h
 
 [placeholders]
 enabled = false                       # true: a box with the alt text for each image that was not archived
+flash = false                         # true: also a box for each Flash movie (.swf) that was not archived
 fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
+spacers = []                          # more file names of spacer images, for example ["P2.gif"]
 
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
@@ -107,6 +113,7 @@ path = "/contents/"
 banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
 sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
 labels = {}                           # names for pages with an unclear old title
+intro = ""                            # text below the heading, in HTML; default: a text about a lost Flash menu
 
 [checks]
 max_files = 19000
@@ -123,3 +130,4 @@ note = ""                             # text of the MISSING.md block; empty = th
 scope = []                            # host or host/path, for example ["simcity.com"]
 match_type = "domain"
 exclude = []                          # regex of original URLs to skip
+store_only = []                       # regex of original URLs to download into the raw store, but not to put on the site

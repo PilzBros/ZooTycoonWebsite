@@ -74,8 +74,12 @@ def frame_attrs(tag):
     return out
 
 
+NOFRAMES_RE = re.compile(r"<noframes\b.*?(?:</noframes\s*>|$)", re.IGNORECASE | re.DOTALL)
+
+
 def is_frameset(text):
-    work = WRAP_RE.sub("", text)
+    """True for a frame set. The <body> in its <noframes> part does not count."""
+    work = NOFRAMES_RE.sub("", WRAP_RE.sub("", text))
     return bool(FRAMESET_OPEN_RE.search(work)) and not BODY_RE.search(work)
 
 

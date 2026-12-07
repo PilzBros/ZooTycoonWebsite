@@ -48,6 +48,9 @@ class Indexer:
         self.history = {rel: page for rel, (page, _v) in full.items()}
         self.history_versions = {rel: v for rel, (_page, v) in full.items()}
         self.patterns = site["seo"]["noindex"]
+        # The latest version of each page (see original_url).
+        self.latest = {p["page"]: p["versions"][-1]
+                       for p in versions.load_pages(site) if p.get("versions")}
 
     def kind(self, rel, text):
         """'shim', 'noindex', 'history' or 'index'."""
@@ -128,11 +131,18 @@ def alternates(site, rel):
     return out if len(out) > 1 else []
 
 
-def original_url(site, rel, version=None):
+def original_url(site, rel, version=None, latest=None):
     """The Wayback address of the original page: for an old version, that
-    capture; for the history index, the host; else the same path."""
+    capture; for the history index, the host; else the same path. When the
+    site moved between hosts ([site] moved_hosts), a page uses its latest
+    capture (latest: page address -> version record), because the same path
+    was on a different host at different times."""
     if version:
         return versions.wayback_view(version["wayback"])
+    if latest and site["site"].get("moved_hosts"):
+        v = latest.get(page_url("", rel) or "/")
+        if v:
+            return versions.wayback_view(v["wayback"])
     hosts = site["site"]["original_hosts"]
     if not hosts:
         return ""
@@ -149,7 +159,8 @@ def original_url(site, rel, version=None):
     return "https://web.archive.org/web/*/%s%s" % (hosts[0], path)
 
 
-def build_block(site, rel, url, title, description, robots, canonical, version=None):
+def build_block(site, rel, url, title, description, robots, canonical, version=None,
+                latest=None):
     seo = site["seo"]
     base = site.base_url
     esc = lambda s: html.escape(s, quote=True)
@@ -166,7 +177,7 @@ def build_block(site, rel, url, title, description, robots, canonical, version=N
         "inLanguage": lang,
         "isPartOf": {"@type": "WebSite", "name": seo["site_name"], "url": base + "/"},
     }
-    based = original_url(site, rel, version)
+    based = original_url(site, rel, version, latest)
     if based:
         ld["isBasedOn"] = based
     game = seo["game"]
@@ -248,7 +259,7 @@ def process(site, indexer, path, rel, check):
     description = describe(site, rel, title if title != name else "", original)
     full_title = title + suffix if title != name else name
     block = build_block(site, rel, url, full_title, description, robots, canonical,
-                        indexer.history_versions.get(rel))
+                        indexer.history_versions.get(rel), indexer.latest)
 
     work = BLOCK_RE.sub("", original_with_head)
     head_end = HEAD_CLOSE_RE.search(work).start()

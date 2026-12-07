@@ -15,6 +15,9 @@ The step is off by default. Turn it on in site.toml:
     sections = [["/gallery/museum/", "Museum"], ["/", "Main pages"]]
     # Optional: a name for a page, when its old <title> does not tell what it is.
     labels = { "/cheats1.html" = "Cheats, page 1" }
+    # Optional: the text below the heading, in HTML (ASD-STE100). Default: a
+    # text about a lost Flash menu.
+    intro = "The menu frames of the old site are not part of this archive."
 
 Pages that no section matches go under their folder name. With a label, the
 old title shows after the address.
@@ -87,6 +90,10 @@ def section_of(sections, path):
     return (len(sections), folder)
 
 
+INTRO = ("On the old site, the visitor opened many of these pages from a Flash menu or in a\n"
+         "small window. When a part of the old site is lost, you can open its pages here.")
+
+
 def build(site):
     t = versions.theme(site)
     c = site["contents"]
@@ -133,14 +140,14 @@ a { color: %(link)s; }
 <body>
 <h1>%(hosts)s: contents</h1>
 <p>This list has all %(total)d pages that we recovered from the Internet Archive.
-On the old site, the visitor opened many of these pages from a Flash menu or in a
-small window. When a part of the old site is lost, you can open its pages here.
+%(intro)s
 The %(history)s gives the older versions of each page.</p>
 <p><a href="/">Go to the home page</a>.</p>
 %(rows)s
 </body>
 </html>
 """ % dict(t, lang=site["site"]["language"], hosts=html.escape(hosts), total=total,
+           intro=c.get("intro") or INTRO,
            history=history, rows="\n".join(rows))
 
 

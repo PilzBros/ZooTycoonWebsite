@@ -58,7 +58,8 @@ def asset_refs(data, rx=ASSET_RE):
 
 def find(site, external=None):
     """{lowercase key: original URL} of the files outside scope that pages use,
-    or (with external hosts) of the files on those hosts that pages link to."""
+    or (with external hosts) of the files on those hosts that pages link to or
+    show (images, Flash files)."""
     external = {sitepaths.norm_host(h) for h in (external or [])}
     sp = sitepaths.SitePaths(site)
     sources = []
@@ -81,7 +82,11 @@ def find(site, external=None):
             continue
         with open(path, "rb") as fh:
             data = fh.read()
-        for ref in asset_refs(data, LINK_RE if external else ASSET_RE):
+        refs = asset_refs(data, ASSET_RE)
+        if external:
+            # Links to downloads, and images such as a logo in the footer.
+            refs = list(asset_refs(data, LINK_RE)) + list(refs)
+        for ref in refs:
             u = urllib.parse.urljoin(original, ref)
             p = urllib.parse.urlsplit(u)
             if p.scheme not in ("http", "https"):
@@ -106,7 +111,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="list the files, ask nothing")
     ap.add_argument("--skip-test", action="store_true", help="do not test the lanes first")
     ap.add_argument("--external", action="append", default=None, metavar="HOST",
-                    help="files on this other host that the pages link to (repeatable)")
+                    help="files on this other host that the pages link to or show (repeatable)")
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
     found = find(site, args.external)

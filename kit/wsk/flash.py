@@ -13,7 +13,7 @@ Ruffle files in static/ruffle/ and set ruffle_url = "/ruffle/ruffle.js".
 import re
 
 from wsk import config
-from wsk.html_util import (BODY_RE, HEAD_CLOSE_RE, block_re, count,
+from wsk.html_util import (BODY_RE, HEAD_CLOSE_RE, body_start, block_re, count,
                            is_redirect_shim, pages, read, report, write)
 
 BLOCK_RE = block_re("ruffle")
@@ -55,10 +55,10 @@ def process(path, tag, check):
         if m:
             new = work[:m.start()] + tag + "\n" + work[m.start():]
         else:
-            b = BODY_RE.search(work)
-            if not b:
+            at = body_start(work)
+            if at is None:
                 return "skipped-no-body"
-            new = work[:b.end()] + "\n" + tag + work[b.end():]
+            new = work[:at] + "\n" + tag + work[at:]
         result = "flash"
     if new != original and not check:
         write(path, new)

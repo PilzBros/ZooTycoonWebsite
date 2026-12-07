@@ -23,6 +23,7 @@ The exit status is not zero when an internal link or an anchor is broken.
 
 import json
 import os
+import re
 import posixpath
 import sys
 import urllib.parse
@@ -48,7 +49,9 @@ ASSET_SUFFIXES = {
     ".gif", ".jpg", ".jpeg", ".png", ".css", ".js", ".ico", ".exe", ".zip",
     ".cse", ".pro", ".pdf", ".xml", ".txt", ".swf", ".mp3", ".wav",
 }
-INERT_PREFIXES = ("mailto:", "tel:", "javascript:", "data:", "#")
+# "FSCommand:" is not a file: Flash pages list the commands that the movie
+# sends to the page ("FSCommand:openWindow") as links.
+INERT_PREFIXES = ("mailto:", "tel:", "javascript:", "data:", "fscommand:", "#")
 
 
 class PageParser(HTMLParser):
@@ -83,8 +86,12 @@ class PageParser(HTMLParser):
             self.redirect_shim = self._noindex and self._replace
 
 
+SCHEME_RE = re.compile(r"^[a-z][a-z0-9+.-]*://", re.IGNORECASE)
+
+
 def is_external(url):
-    return url.lower().startswith(("http://", "https://", "//"))
+    # Any "scheme://" address is outside the site, also "ftp://" and "gopher://".
+    return url.startswith("//") or bool(SCHEME_RE.match(url))
 
 
 def is_inert(url):

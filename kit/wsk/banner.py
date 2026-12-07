@@ -30,7 +30,7 @@ come from [banner] and [rights].
 import html
 
 from wsk import config
-from wsk.html_util import BODY_RE, block_re, count, is_redirect_shim, pages, read, report, write
+from wsk.html_util import BODY_RE, block_re, body_start, count, is_redirect_shim, pages, read, report, write
 
 BLOCK_RE = block_re("archive-banner")
 
@@ -136,10 +136,10 @@ def process(path, block, check):
     if is_redirect_shim(original):
         return "skipped-redirect-page"
     work = BLOCK_RE.sub("", original)
-    m = BODY_RE.search(work)
-    if not m:
+    at = body_start(work)
+    if at is None:
         return "skipped-no-body"
-    new = work[:m.end()] + "\n" + block + work[m.end():].lstrip("\n")
+    new = work[:at] + "\n" + block + work[at:].lstrip("\n")
     if new == original:
         return "unchanged"
     if not check:

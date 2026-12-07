@@ -163,10 +163,10 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | Step | Tool | Function |
 | --- | --- | --- |
 | 1 | Hugo | Makes the site from `sites/<site>/`. |
-| 2 | `normalize_charset` | Changes all pages to UTF-8. |
+| 2 | `normalize_charset` | Changes all pages, scripts and style sheets to UTF-8. |
 | 3 | `versions` | Shows the latest capture on each page. Adds the PAGE HISTORY bar and the `/history/` pages. Makes redirect pages for the other addresses of a page (for example `default.asp`). |
-| 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
-| 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
+| 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site and links to FTP files (`ftp://`) to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
+| 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. `[contents] intro` replaces the text below the heading. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
 | 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. |
 | 6 | `seo` | Adds the description, canonical address, Open Graph, Twitter, hreflang and JSON-LD tags. |
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
@@ -213,6 +213,7 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - Each page shows its latest *real* capture from the official dates of the site.
 - Maintenance, redirect, login, error, parked and spam captures are not real. `[versions]` in `site.toml` tells the kit how to find them.
 - A frame set and an archived redirect page (`<meta http-equiv="refresh">`) are real pages, also with little text. When all captures of a page are short (a menu in a frame), the short captures are real.
+- Some old pages have no `<body>` tag, because a script writes it (for example `writeBody();`). On these pages, the archive notice and the PAGE HISTORY bar go directly after `</head>`. This is where the browser starts the body.
 - A text/html capture at the address of a file (for example `.gif`, `.jpg`, `.swf` or `.js`) is not a page. It is an error page or a redirect page of the server.
 - Set `[versions] redirects_are_pages = false` when a redirect must not be a version. Then a page that only sends the browser on at once (refresh of 0 seconds, almost no text) is not real.
 - An archived redirect page of 0 or 1 seconds is not indexed and is not in the sitemap. The build changes its address to our page, as it does for links.
@@ -248,6 +249,7 @@ Settings for old servers, in `[site]` and `[versions]`:
 - `origin`: the start of the Wayback links, for example `"http://www.microsoft.com"`.
 - `index_to_dir = "always"`: `dir/default.asp`, `dir/index.html` and the like are the page `dir/`, also when `dir/` has no capture. The other addresses get redirect pages.
 - `[download] scope` and `exclude` also set which pages belong to the site. On a shared host, put only the folder of the site in `scope`.
+- `[download] store_only`: patterns of addresses that go into the raw store but not on the site. The download tool gets them, and the other tools skip them. Use it for a second address form of the same pages, for example the template addresses of a content system (`/Templates/Page.aspx?ID=...`) when the site also has the normal addresses.
 
 ### More than one original site on one host
 
@@ -287,11 +289,30 @@ scope = ["game.example.com", "big.example.com/games/game2"]
 - The links, the SEO original address and the Wayback links of the pages in `/games/game2/` use `big.example.com`. The other pages use `game.example.com`.
 - If the first host also has pages in that folder, the two sites collide. Find this before you build.
 
+Some sites moved from host to host, and kept the same paths on each host. For example, the same `/us/guide/` pages were on `simcity.ea.com` in 2001 and on `simcity3000unlimited.ea.com` from 2002. Put the old hosts in `moved_hosts`:
+
+```toml
+[site]
+original_hosts = ["new.example.com", "old.example.com"]
+moved_hosts = ["old.example.com"]
+
+[download]
+scope = ["new.example.com", "old.example.com/us/"]
+```
+
+- The captures of each host at the same path are versions of one page.
+- A moved host does not own its scope folder. The links of all pages resolve on the first host.
+- The SEO original address of a page is its latest capture, on the host of that capture.
+
 ## Missing content
 
 ### Images that were not archived
 
-Old crawls often kept a page but not its images. Then the browser shows a broken-image icon for each image. Set `[placeholders] enabled = true` to show a box of the same size in the site colours, with the alt text of the image. The build changes only the output; `captures/` and `static/` do not change. The links around the images stay. A small script does the same for rollover images that a page script loads.
+Old crawls often kept a page but not its images. Then the browser shows a broken-image icon for each image. Set `[placeholders] enabled = true` to show a box of the same size in the site colours, with the alt text of the image. Also set `[placeholders] flash = true` to show a box of the same size for each Flash movie (`<object>` or `<embed>`) whose `.swf` file was not archived. Without it, the Flash player shows a large error panel. The box removes the link to the missing file, thus the `gaps` tool does not find it. Write these files in `MISSING.md` yourself. To get the list of these files, build with `WSK_PLACEHOLDER_LIST=<file>`. The file gets one line for each missing image or Flash movie and each page that uses it (spacer images are not in the list). The build changes only the output; `captures/` and `static/` do not change. The links around the images stay. A small script does the same for rollover images that a page script loads.
+
+A spacer image (for example `clear.gif`, or an image of 2 pixels or less) gets a transparent placeholder with no box. When a site uses a spacer image with a different name, put the file name in `[placeholders] spacers`, for example `spacers = ["P2.gif"]`.
+
+An image from an FTP server (`src="ftp://..."`) also gets a box. Browsers do not load images from FTP servers, thus such an image cannot show.
 
 ### Missing addresses
 
@@ -342,9 +363,9 @@ Some sites had a sister site from the same agency, with the same paths, for exam
 - In `manifest.json`, each sister file has `"substitute": true`, its real address (`original`) and the address that the page used (`substitute_for`).
 - The tool writes the list of sister files in a block of `MISSING.md`. Thus, nobody thinks that they are captures of our hosts.
 
-### Downloads on another host
+### Files on another host
 
-Old download pages often link to files on a different host, for example `download.microsoft.com`. To keep these files and to link them to their captures:
+Old download pages often link to files on a different host, for example `download.microsoft.com`. Some pages also show an image from a different host, for example a logo in the footer. When that host is not available, the browser waits for the image. To keep these files and to link them to their captures:
 
 1. Find the files and get their CDX rows. The rows go to `sites/<site>/cdx/external.cdx`:
 
@@ -358,7 +379,7 @@ Old download pages often link to files on a different host, for example `downloa
    bash kit/wsk.sh download <site> --external
    ```
 
-3. Put the host in `[localize] wayback_hosts` in `site.toml`. The build then changes each link to a file with a capture into a link to that capture. A link to a file with no capture does not change. Write these files in `MISSING.md`.
+3. Put the host in `[localize] wayback_hosts` in `site.toml`. The build then changes each link to a file, and each image address, with a capture into a link to that capture. It uses the latest capture at or before the time of the page, else the first capture after it. A link to a file with no capture does not change. Write these files in `MISSING.md`.
 
 ## Cross-links
 

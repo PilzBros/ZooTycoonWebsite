@@ -14,6 +14,7 @@ so each file still has one encoding:
 A second run changes nothing.
 """
 import codecs
+import os
 import re
 
 from wsk import config
@@ -60,6 +61,29 @@ def process(path, check):
     return "transcoded" if transcoded else "declared"
 
 
+ASSET_EXT = (".js", ".css")
+
+
+def assets(public):
+    """Each built script and style sheet, as an absolute path."""
+    for root, _dirs, files in os.walk(public):
+        for name in sorted(files):
+            if name.lower().endswith(ASSET_EXT):
+                yield os.path.join(root, name)
+
+
+def process_asset(path, check):
+    with open(path, "rb") as fh:
+        data = fh.read()
+    text, transcoded = decode(data)
+    if not transcoded:
+        return "unchanged"
+    if not check:
+        with open(path, "wb") as fh:
+            fh.write(text.encode("utf-8"))
+    return "transcoded"
+
+
 def main():
     args = config.parser("Make built pages UTF-8.").parse_args()
     site = config.load(args)
@@ -68,6 +92,12 @@ def main():
     for path, _rel in pages(site.public):
         count(counts, process(path, args.check))
     report("normalize_charset", "checked" if args.check else "processed", counts)
+    counts = {}
+    for path in assets(site.public):
+        count(counts, process_asset(path, args.check))
+    if counts.get("transcoded"):
+        print("normalize_charset: %d scripts and style sheets made UTF-8"
+              % counts["transcoded"])
 
 
 if __name__ == "__main__":
