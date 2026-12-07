@@ -94,6 +94,8 @@ All downloads go through the lanes: the direct lane and the NordVPN SOCKS exits.
    bash kit/wsk.sh make_versions simcity3000
    ```
 
+   When you change `[download] exclude` or the official dates, add `--prune`. Then the tool also removes the files from `captures/` that no version uses. It does not change the raw store.
+
 7. Put the images, scripts, Flash files, downloads and query pages into `static/`. The tool also writes `manifest.json`:
 
    ```bash

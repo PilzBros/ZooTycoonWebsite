@@ -99,7 +99,17 @@ issue_ref_patterns = []
 [download]
 scope = ["microsoft.com/games/zoo", "microsoft.com/games/marinemania", "microsoft.com/games/dinodig"]
 match_type = "domain"
-exclude = ['(?i)/games/zootycoon/zoo2(/|$)']   # Zoo Tycoon 2 pages are a different site
+# Zoo Tycoon 2 pages are a different site. The other rules remove addresses that
+# crawlers made from broken links: cut names ("features.as"), quotes and tags
+# from the HTML ('zootycoon"target=_blank', 'dd_logo_sm.gif>'), and typos. The
+# raw store keeps these captures.
+exclude = [
+  '(?i)/games/zootycoon/zoo2(/|$)',
+  '(?i)\.as$', '(?i)\.asp\.$', '(?i)\.(wm|jp)$',
+  '(?i)(%22|")', '(?i)(%3C|%3E|<|>)', '(?i)/\.com/', '(?i)/\.\+', '(?i)/(\+|%20| )$',
+  '(?i)/games/(zoo|zootycon|zootyoon|dinodig)$',
+  '(?i)/games/zootycoon/(downlods|downrod|games|microsoft/games)$',
+]
 
 [gaps]
 dynamic = ["/cgi-bin/", "/isapi/", "/servlet/", "/scripts/", ".dll"]   # server programs of microsoft.com (search, polls, forms)

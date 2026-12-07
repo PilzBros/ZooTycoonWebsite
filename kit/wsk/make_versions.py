@@ -34,7 +34,7 @@ Pages:
   - addresses with a query string get no history.
 
 Usage:
-    bash kit/wsk make_versions <site> [--store DIR]
+    bash kit/wsk make_versions <site> [--store DIR] [--prune]
 """
 import argparse
 import hashlib
@@ -124,6 +124,9 @@ def main():
     ap = argparse.ArgumentParser(description="Make versions.json and captures/ from the raw store.")
     ap.add_argument("site")
     ap.add_argument("--store", default=None, help="raw store folder (default: WSK_RAW_STORE)")
+    ap.add_argument("--prune", action="store_true",
+                    help="remove files from captures/ that versions.json does not use "
+                         "(for example after a change of [download] exclude)")
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
     sdir = os.path.join(store.root(args.store), site.id)
@@ -250,6 +253,20 @@ def main():
           "copied to %s" % (len(index), n_short, n, n_copied, os.path.relpath(cap_root, site.dir)))
     for why in sorted(rejected, key=lambda k: -rejected[k]):
         print("  not real: %5d  %s" % (rejected[why], why))
+    if args.prune:
+        used = {os.path.normpath(os.path.join(cap_root, v["capture"]))
+                for p in index for v in p["versions"]}
+        removed = 0
+        for root, _dirs, files in os.walk(cap_root, topdown=False):
+            for name in files:
+                path = os.path.normpath(os.path.join(root, name))
+                if path not in used and name != ".gitkeep":
+                    os.remove(path)
+                    removed += 1
+            if root != cap_root and not os.listdir(root):
+                os.rmdir(root)
+        # Only the copies in the site repo go. The raw store does not change.
+        print("make_versions: removed %d files from captures/ that no version uses" % removed)
 
 
 def store_wayback(ts, original):
