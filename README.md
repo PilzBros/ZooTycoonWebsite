@@ -51,46 +51,6 @@ You need Python 3.11 or later and Hugo 0.131.0 or later.
 
 > **WARNING:** Do not deploy the output of Hugo alone. That output does not have the archive notice, the PAGE HISTORY bar or the latest captures.
 
-## Cloudflare Pages
-
-| Setting | Value |
-| --- | --- |
-| Project name | `zootycoon` |
-| Build command | `bash kit/build.sh zootycoon` |
-| Build output directory | `sites/zootycoon/public` |
-| Environment variables | `HUGO_VERSION=0.131.0`, `PYTHON_VERSION=3.11` |
-| Build watch paths | `sites/zootycoon/*`, `kit/*` |
-| Custom domain | `zootycoon.pilzbros.com` |
-
-## Get the data again
-
-The kit README tells how to get the captures. These are the steps for this site:
-
-1. Set `WSK_RAW_STORE` and the NordVPN service credentials.
-2. Do these commands:
-
-   ```bash
-   bash kit/wsk.sh cdx zootycoon
-   bash kit/wsk.sh download zootycoon --mime any
-   bash kit/wsk.sh make_versions zootycoon
-   bash kit/wsk.sh place zootycoon
-   bash kit/wsk.sh requisites zootycoon
-   bash kit/wsk.sh download zootycoon --mime any
-   bash kit/wsk.sh requisites zootycoon --external download.microsoft.com
-   bash kit/wsk.sh download zootycoon --external
-   bash kit/wsk.sh place zootycoon
-   ```
-
-## Commit rules
-
-Install the commit hook one time in each clone:
-
-```bash
-bash kit/install_hooks.sh
-```
-
-The hook refuses a commit with the wrong author, a `Co-Authored-By` line, a task tracker issue name or the name of an AI tool.
-
 ## Rights
 
 Zoo Tycoon, Dinosaur Digs and Marine Mania are trademarks of Microsoft Corporation. The recovered pages, images and files belong to their owners. This repo keeps them only to preserve the old website.
