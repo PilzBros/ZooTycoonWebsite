@@ -234,6 +234,8 @@ class Localizer:
         base_url = origin + orig_path
 
         def swap(mm, is_link):
+            if (mm.groupdict().get("tag") or "").lower() == "base":
+                return mm.group(0)      # the base of the page: it is already our path
             val = mm.group("dq") if mm.group("dq") is not None else (
                 mm.group("sq") if mm.group("sq") is not None else mm.group("uq"))
             new = self.target(val, base_url, rel, is_link)

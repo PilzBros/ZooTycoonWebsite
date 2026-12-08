@@ -283,7 +283,7 @@ def materialize(site, v, strip):
         data = fh.read()
     for pat in strip:
         data = pat.sub(b"", data)
-    text, _ = normalize_charset.decode(data)
+    text, _ = normalize_charset.decode(data, normalize_charset.fallback_for(site, v["rel"]))
     text = add_base(text, base_dir(v["url"]))
     dest = os.path.join(site.public, v["rel"])
     os.makedirs(os.path.dirname(dest), exist_ok=True)

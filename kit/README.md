@@ -409,6 +409,7 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. |
 | `[flash]` | Address of the Ruffle script. |
 | `[frames]` | `enabled` and `height` of the notice row of frame sets. |
+| `[charset]` | The charset of pages that declare none: `default` (Windows-1252), and `prefixes` for folders, for example `{ "/korea/" = "cp949" }`. A page that declares a charset is read with it. |
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
 | `[download]` | Hosts and paths to download, and patterns to skip. |

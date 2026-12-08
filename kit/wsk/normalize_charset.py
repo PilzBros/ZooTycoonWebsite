@@ -11,6 +11,16 @@ so each file still has one encoding:
   * all charset declarations are removed and one <meta charset="utf-8"> is put
     directly after <head>.
 
+Bytes that are not valid UTF-8 are read with the charset that the page
+declares (<meta ... charset=...>), when that is not a Western charset. For
+example, Korean pages declare "ks_c_5601-1987" or "euc-kr" (read as cp949).
+A page that declares nothing, or a Western charset, is read with the
+default of its folder in site.toml, else as Windows-1252:
+
+    [charset]
+    default = "cp1252"
+    prefixes = { "/korea/" = "cp949" }    # the pages of a Korean site in /korea/
+
 A second run changes nothing.
 """
 import codecs
@@ -35,17 +45,57 @@ def _latin1_fallback(err):
 codecs.register_error("latin1fallback", _latin1_fallback)
 
 
-def decode(data):
+DECLARED_RE = re.compile(rb"""charset\s*=\s*["']?([A-Za-z0-9_.:-]+)""", re.IGNORECASE)
+# Declared names that Python does not know, or that are a superset in practice.
+ALIASES = {"ks_c_5601-1987": "cp949", "ks_c_5601": "cp949", "euc-kr": "cp949", "x-euc-kr": "cp949",
+           "shift_jis": "cp932", "x-sjis": "cp932", "gb2312": "gbk", "x-mac-roman": "mac_roman"}
+WESTERN = {"latin_1", "iso8859_1", "cp1252", "ascii", "utf_8", "iso8859_15"}
+
+
+def declared_codec(data):
+    """The codec that the page declares: "cp1252" for a Western one, None when
+    the page declares nothing (or a name that Python does not know)."""
+    m = DECLARED_RE.search(data[:8192])
+    if not m:
+        return None
+    name = m.group(1).decode("ascii", "replace").lower()
+    name = ALIASES.get(name, name)
+    try:
+        info = codecs.lookup(name)
+    except LookupError:
+        return None
+    return "cp1252" if info.name.replace("-", "_") in WESTERN else info.name
+
+
+def fallback_for(site, rel):
+    """The charset for a page in rel that declares nothing ([charset] in site.toml)."""
+    cfg = site.cfg.get("charset", {}) if site is not None else {}
+    path = "/" + rel.lstrip("/")
+    if path.startswith("/history/"):
+        path = path[len("/history"):]
+    best, out = -1, cfg.get("default") or "cp1252"
+    for pre, codec in cfg.get("prefixes", {}).items():
+        pre = "/" + pre.strip("/") + "/"
+        if path.startswith(pre) and len(pre) > best:
+            best, out = len(pre), codec
+    return out
+
+
+def decode(data, fallback="cp1252"):
     try:
         return data.decode("utf-8"), False
     except UnicodeDecodeError:
+        pass
+    codec = declared_codec(data) or fallback or "cp1252"
+    if codecs.lookup(codec).name == "cp1252":
         return data.decode("cp1252", errors="latin1fallback"), True
+    return data.decode(codec, errors="replace"), True
 
 
-def process(path, check):
+def process(path, check, fallback="cp1252"):
     with open(path, "rb") as fh:
         data = fh.read()
-    text, transcoded = decode(data)
+    text, transcoded = decode(data, fallback)
     work = META_RE.sub("", text)
     m = HEAD_RE.search(work) or HTML_RE.search(work)
     if m:
@@ -72,10 +122,10 @@ def assets(public):
                 yield os.path.join(root, name)
 
 
-def process_asset(path, check):
+def process_asset(path, check, fallback="cp1252"):
     with open(path, "rb") as fh:
         data = fh.read()
-    text, transcoded = decode(data)
+    text, transcoded = decode(data, fallback)
     if not transcoded:
         return "unchanged"
     if not check:
@@ -89,12 +139,13 @@ def main():
     site = config.load(args)
     config.need_public(site)
     counts = {}
-    for path, _rel in pages(site.public):
-        count(counts, process(path, args.check))
+    for path, rel in pages(site.public):
+        count(counts, process(path, args.check, fallback_for(site, rel)))
     report("normalize_charset", "checked" if args.check else "processed", counts)
     counts = {}
     for path in assets(site.public):
-        count(counts, process_asset(path, args.check))
+        rel = os.path.relpath(path, site.public).replace(os.sep, "/")
+        count(counts, process_asset(path, args.check, fallback_for(site, rel)))
     if counts.get("transcoded"):
         print("normalize_charset: %d scripts and style sheets made UTF-8"
               % counts["transcoded"])

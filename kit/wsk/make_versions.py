@@ -29,6 +29,8 @@ Pages:
   - "dir/index.php", "dir/index.html", "dir/default.asp" and the like are the
     same page as "dir/" when "dir/" is a page. With [versions] index_to_dir =
     "always", they are the same page as "dir/" also when "dir/" has no capture;
+  - "dir" with no slash is the same page as "dir/" (or as "dir/index.html")
+    when the folder "dir/" has pages;
   - [versions] aliases maps other paths to a page ({"/index.php" = "/"});
   - [versions] exclude lists path prefixes that get no history (forums);
   - addresses with a query string get no history. When all the parameters of
@@ -186,12 +188,32 @@ def main():
         caps.setdefault(path, {})[rec["stored"]] = rec
 
     pages = set(caps)
+    # Folders that have pages in them, and the index page of each folder.
+    folders, index_page = set(), {}
+    for p in pages:
+        parts = p.split("/")[1:-1]
+        for i in range(len(parts)):
+            folders.add("/" + "/".join(parts[:i + 1]) + "/")
+        m = INDEX_RE.match(p)
+        if m:
+            index_page.setdefault(m.group(1), p)
+
     def group(path):
         if path in aliases:
             return aliases[path]
         m = INDEX_RE.match(path)
         if m and (index_always or m.group(1) in pages):
             return m.group(1)
+        if not path.endswith("/") and (path + "/" in pages or path + "/" in folders):
+            # "dir" with no slash is the page "dir/" (or its index page). The
+            # server sent the same page, and a file "dir" cannot be next to
+            # the folder "dir/".
+            folder = path + "/"
+            if folder in pages:
+                return folder
+            if folder in index_page:
+                return group(index_page[folder])
+            return folder
         return path
 
     # Count all captures in the index (also the identical ones) for each page.
@@ -258,7 +280,10 @@ def main():
                             "url": v["url"], "original": v["original"], "wayback": v["wayback"],
                             "capture": v["capture"], "sha256": v["sha256"],
                             "text_changed": n == 0 or versions[n - 1]["text"] != v["text"]})
-        members = sorted({p for p in pages if group(p) == key} | {key})
+        # "dir" with no slash gets no file of its own: a file "dir" cannot be
+        # next to the folder "dir/", and Cloudflare Pages sends "dir" to "dir/".
+        members = sorted({p for p in pages if group(p) == key
+                          and not (not p.endswith("/") and p + "/" in folders)} | {key})
         index.append({"page": key, "slug": s, "urls": members,
                       "captures": all_counts.get(key, len(entries)), "versions": entries})
 

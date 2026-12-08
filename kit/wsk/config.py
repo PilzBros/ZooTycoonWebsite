@@ -97,6 +97,7 @@ DEFAULTS = {
     },
     "localize": {"wayback_hosts": []},
     "frames": {"enabled": True, "height": 26},
+    "charset": {"default": "cp1252", "prefixes": {}},
     "crosslinks": {"enabled": True, "live": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
                  "sections": [], "labels": {}, "intro": ""},
