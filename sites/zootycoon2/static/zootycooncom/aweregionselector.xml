@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<setupFile>
+  <setup>
+    <!-- flashRegion = "true" loads the language from the user's system to fill in the region and country. use this for 
+				selectors that have a region - country hierarchy only. to set to FALSE, leave the value BLANK. 
+				(The word "false" or any other string will return a value of True in the program.) -->
+    <property name="flashRegion" value="" datatype="boolean"></property>
+    <property name="mainImage" value="zoobg.jpg" datatype="image"></property>
+    
+    <property name="countryText" color="0xFFFF00" font="Courier" bold="true" underline="" datatype="color"></property>
+    <property name="countryOver" color="0xA4ECFF" font="Courier" bold="true" underline="" datatype="color"></property>
+    <property name="primary1" value="german_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFF4563" width="245" height="35" code="de" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary2" value="english.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="en" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary3" value="spanish_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="12" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="es" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary4" value="french_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="fr" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary5" value="dutch_loc.gif" datatype="image" text=""
+      font="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="nl" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary6" value="portuguese_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="pt" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary7" value="swedish_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="sv" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary8" value="korean_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="ko" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary9" value="chinesehong_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="zh-hk" charType="latin" url="/default.htm" nosub="true"></property>
+    <property name="primary10" value="chinesetaiwan_loc.gif" datatype="image" text=""
+      font-family="Arial,Helvetica,sans-serif" size="14" bold="true"
+	    color="0x000000" bgcolor="0xFFFFFF" width="245" height="35" code="zh-tw" charType="latin" url="/default.htm" nosub="true"></property>
+  </setup>
+  <config>
+    <region id="na">
+      <country code="en-ca" charType="latin" url="en-ca/shell.html"><![CDATA[Canada (English)]]></country>
+      <country code="fr-ca" charType="latin" url="fr-ca/shell.html"><![CDATA[Canada (Français)]]></country>
+      <country code="en-us" charType="latin" url="en-us/shell.html"><![CDATA[United States]]></country>
+    </region>
+    <region id="eu">
+      <country code="fr-be" charType="latin" url="fr-be/shell.html"><![CDATA[Belgique]]></country>
+      <country code="nl-be" charType="latin" url="nl-be/shell.html"><![CDATA[België]]></country>
+      <country code="da-dk" charType="latin" url="da-dk/shell.html"><![CDATA[Danmark]]></country>
+      <country code="de-de" charType="latin" url="de-de/shell.html"><![CDATA[Deutschland]]></country>
+      <country code="es-es" charType="latin" url="es-es/shell.html"><![CDATA[España]]></country>
+      <country code="fr-fr" charType="latin" url="fr-fr/shell.html"><![CDATA[France]]></country>
+      <country code="en-gr" charType="latin" url="en-gr/shell.html"><![CDATA[Hellas]]></country>
+      <country code="en-ie" charType="latin" url="en-ie/shell.html"><![CDATA[Ireland]]></country>
+      <country code="it-it" charType="latin" url="it-it/shell.html"><![CDATA[Italia]]></country>
+      <country code="nl-nl" charType="latin" url="nl-nl/shell.html"><![CDATA[Nederland]]></country>
+      <country code="nb-no" charType="latin" url="nb-no/shell.html"><![CDATA[Norge]]></country>
+      <country code="de-at" charType="latin" url="de-at/shell.html"><![CDATA[Österreich]]></country>
+      <country code="pt-pt" charType="latin" url="pt-pt/shell.html"><![CDATA[Portugal]]></country>
+      <country code="de-ch" charType="latin" url="de-ch/shell.html"><![CDATA[Schweiz]]></country>
+      <country code="fi-fi" charType="latin" url="fi-fi/shell.html"><![CDATA[Suomi]]></country>
+      <country code="sv-se" charType="latin" url="sv-se/shell.html"><![CDATA[Sverige]]></country>
+      <country code="en-gb" charType="latin" url="en-gb/shell.html"><![CDATA[United Kingdom]]></country>
+    </region>
+    <region id="ap">
+      <country code="en-au" charType="latin" url="en-au/shell.html"><![CDATA[Australia]]></country>
+      <country code="en-nz" charType="latin" url="en-nz/shell.html"><![CDATA[New Zealand]]></country>
+    </region>
+  </config>
+</setupFile>

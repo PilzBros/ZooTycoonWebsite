@@ -1,0 +1,352 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head><title>
+	Zoo Tycoon - regionalselector
+</title><meta name="ROBOTS" content="FOLLOW,INDEX">
+<base href="http://zootycoon.com/ZooTycoonCom/Templates/RegionalSelector.aspx?NRMODE=Published&NRNODEGUID=%7b9A60EBC5-DF1E-4DDF-8410-575A4669AAF0%7d&NRORIGINALURL=%2f&NRCACHEHINT=Guest">
+<link href="/ZooTycoonCom/favicon.ico" rel="shortcut icon" type="image/x-icon" /><SCRIPT language="JavaScript1.2" type="text/javascript">
+<!--
+
+
+//================================================================================
+// This script contains common functions to preload and swap out images.
+//================================================================================
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+//-->
+</SCRIPT>
+
+
+    
+    <script language="JavaScript" type="text/javascript">
+    <!-- 
+    // Macromedia flash detection Code
+    // -----------------------------------------------------------------------------
+    // Globals
+    // Major version of Flash required
+    var requiredMajorVersion = 8;
+    // Minor version of Flash required
+    var requiredMinorVersion = 0;
+    // Revision of Flash required
+    var requiredRevision = 0;
+    // the version of javascript supported
+    var jsVersion = 1.0;
+    // -----------------------------------------------------------------------------
+    // -->
+    </script>
+    <script language="VBScript" type="text/vbscript">
+    <!-- // Visual basic helper required to detect Flash Player ActiveX control version information
+    Function VBGetSwfVer(i)
+      on error resume next
+      Dim swControl, swVersion
+      swVersion = 0
+      
+      set swControl = CreateObject("ShockwaveFlash.ShockwaveFlash." + CStr(i))
+      if (IsObject(swControl)) then
+        swVersion = swControl.GetVariable("$version")
+      end if
+      VBGetSwfVer = swVersion
+    End Function
+    // -->
+    </script>
+    <script language="JavaScript1.1" type="text/javascript">
+    <!-- // Detect Client Browser type
+    var isIE  = (navigator.appVersion.indexOf("MSIE") != -1) ? true : false;
+    var isWin = (navigator.appVersion.toLowerCase().indexOf("win") != -1) ? true : false;
+    var isOpera = (navigator.userAgent.indexOf("Opera") != -1) ? true : false;
+    jsVersion = 1.1;
+    // JavaScript helper required to detect Flash Player PlugIn version information
+    function JSGetSwfVer(i){
+	    // NS/Opera version >= 3 check for Flash plugin in plugin array
+	    if (navigator.plugins != null && navigator.plugins.length > 0) {
+		    if (navigator.plugins["Shockwave Flash 2.0"] || navigator.plugins["Shockwave Flash"]) {
+			    var swVer2 = navigator.plugins["Shockwave Flash 2.0"] ? " 2.0" : "";
+      		    var flashDescription = navigator.plugins["Shockwave Flash" + swVer2].description;
+			    descArray = flashDescription.split(" ");
+			    tempArrayMajor = descArray[2].split(".");
+			    versionMajor = tempArrayMajor[0];
+			    versionMinor = tempArrayMajor[1];
+			    if ( descArray[3] != "" ) {
+				    tempArrayMinor = descArray[3].split("r");
+			    } else {
+				    tempArrayMinor = descArray[4].split("r");
+			    }
+      		    versionRevision = tempArrayMinor[1] > 0 ? tempArrayMinor[1] : 0;
+                flashVer = versionMajor + "." + versionMinor + "." + versionRevision;
+      	    } else {
+			    flashVer = -1;
+		    }
+	    }
+	    // MSN/WebTV 2.6 supports Flash 4
+	    else if (navigator.userAgent.toLowerCase().indexOf("webtv/2.6") != -1) flashVer = 4;
+	    // WebTV 2.5 supports Flash 3
+	    else if (navigator.userAgent.toLowerCase().indexOf("webtv/2.5") != -1) flashVer = 3;
+	    // older WebTV supports Flash 2
+	    else if (navigator.userAgent.toLowerCase().indexOf("webtv") != -1) flashVer = 2;
+	    // Can't detect in all other cases
+	    else {
+    		
+		    flashVer = -1;
+	    }
+	    return flashVer;
+    } 
+    // If called with no parameters this function returns a floating point value 
+    // which should be the version of the Flash Player or 0.0 
+    // ex: Flash Player 7r14 returns 7.14 **
+    // If called with reqMajorVer, reqMinorVer, reqRevision returns true if that version or greater is available
+    function DetectFlashVer(reqMajorVer, reqMinorVer, reqRevision) 
+    {
+ 	    reqVer = parseFloat(reqMajorVer + "." + reqRevision);
+   	    // loop backwards through the versions until we find the newest version	
+	    for (i=25;i>0;i--) {	
+		    if (isIE && isWin && !isOpera) {
+			    versionStr = VBGetSwfVer(i);
+		    } else {
+			    versionStr = JSGetSwfVer(i);		
+		    }
+
+		    if (versionStr == -1 ) { 
+			    return false;
+		    } else if (versionStr != 0) {
+			    if(isIE && isWin && !isOpera) {
+				    tempArray         = versionStr.split(" ");
+				    tempString        = tempArray[1];
+				    versionArray      = tempString .split(",");				
+			    } else {
+				    versionArray      = versionStr.split(".");
+			    }
+			    versionMajor      = versionArray[0];
+			    versionMinor      = versionArray[1];
+			    versionRevision   = versionArray[2];
+    			
+			    versionString     = versionMajor + "." + versionRevision;   // 7.0r24 == 7.24
+			    versionNum        = parseFloat(versionString);
+        	    // is the major.revision >= requested major.revision AND the minor version >= requested minor
+			    if ( (versionMajor > reqMajorVer) && (versionNum >= reqVer) ) {
+				    return true;
+			    } else {
+				    return ((versionNum >= reqVer && versionMinor >= reqMinorVer) ? true : false );	
+			    }
+		    }
+	    }	
+	    return (reqVer ? false : 0.0);
+    }
+    // -->
+    </script>
+<link href="../App_Themes/Default/Default.css" type="text/css" rel="stylesheet" /><meta name="keywords" /><meta name="description" /></head>
+<body class="body">
+    <script language='javascript'>
+    <!-- // AWE scripting 
+        var loc = window.location.href.split("?");
+        var params = (loc.length > 1) ? ("?" + loc[1]) : "";
+        var cookieName = 'LanguageInfo';
+        
+        function setCookie(element,code,url){
+	        var oDate = new Date();            oDate.setFullYear(2025,12,31);  //Arbitrary date in the future            
+            document.cookie = cookieName + "=" + code + ";expires=" + oDate.toDateString() + ";domain=zootycoon.com;";
+            
+            window.location.href = url + params;
+        }
+    // -->
+    </script>
+	<div id="flashDiv" name="flashDiv" style="height: 0;">
+	    <form name="form1" method="post" action="RegionalSelector.aspx?NRMODE=Published&amp;NRNODEGUID=%7b9A60EBC5-DF1E-4DDF-8410-575A4669AAF0%7d&amp;NRORIGINALURL=%2f&amp;NRCACHEHINT=Guest" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTc4ODUzNDI2OA9kFgICAQ9kFgQCAw9kFgICAQ8WAh4EVGV4dAUEMjAwN2QCBQ9kFgRmDxYCHgdWaXNpYmxlaGQCAg8WAh8BaGRkJTW9aIQqolE2FACDLbAV0YpfYLs=" />
+
+
+<script language="javascript" type="text/javascript">
+<!--
+   var __CMS_PostbackForm = document.forms['form1'];
+   var __CMS_CurrentUrl = "/ZooTycoonCom/Templates/RegionalSelector.aspx?NRMODE=Published&NRNODEGUID=%7b9A60EBC5-DF1E-4DDF-8410-575A4669AAF0%7d&NRORIGINALURL=%2f&NRCACHEHINT=Guest";
+// -->
+</script>
+
+
+	    <table width="800" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#415318">
+	      <tr>
+		<td>
+		    <embed  id="regionSelector" src="../regionSelector.swf" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width=750 height=500 align="middle" quality="high" wmode="transparent" allowScriptAccess="sameDomain" bgcolor="#415318" ></embed>
+		</td>
+	      </tr>
+	    </table>
+	
+<div align="center" class="footer">&copy;&nbsp;2007&nbsp;Microsoft Corporation.&nbsp;All Rights Reserved <img alt="" src="/ZooTycoonCom/images/spacer.gif" height="1" width="12" />|<img alt="" src="/ZooTycoonCom/images/spacer.gif" height="1" width="12"/><a href="/legal/MGSTermsOfUse.htm" id="Footer1_TOULink" target="_blank">Terms of Use</a> <img alt="" src="/ZooTycoonCom/images/spacer.gif" height="1" width="12" />|<img alt="" src="/ZooTycoonCom/images/spacer.gif" height="1" width="12" /><a href="http://privacy.msn.com/" id="Footer1_PrivacyLink" target="_blank">TRUSTe Approved Privacy Statement</a></div>
+<!-- SiteCatalyst code version: H.8.Copyright 1997-2007 Omniture, Inc. More info available athttp://www.omniture.com --><script language="JavaScript"><!--var s_account="msgamestudioglobal,msgamestudiozoo"//--></script><script language="JavaScript" src="/include/s_code.js"></script><script language="JavaScript"><!--/* You may give each page an identifying name, server, and channel onthe next lines. */s.linkInternalFilters="javascript:,."s.pageName="zootycoon.com/regionalselector"s.server="zootycoon.com"s.channel="ZooTycoon"s.pageType=""s.prop1=""			//Ages.prop2=""			//Impressions Serveds.prop3=""			//Articles.prop4=""			//Content Topics.prop5=""			//Writing Styles.prop6="Web"		//Device Type (Web, Mobile, Newsletter)s.prop7=""			//Newsletter Names.prop8="Windows"		//Game Type (Windows, Xbox)s.prop9="en-us"		//Region Code s.prop10="Main"		//Feature Section (Main, Forums, Blogs, Leaderboards, PhotoMode s.prop11="HTML"		//Request Type (HTML, AJAX, Flash s.prop23="false"		//Passport status (True or False)/* E-commerce Variables */s.campaign=""s.state=""s.zip=""s.events=""s.products=""s.purchaseID=""s.eVar1=""			//Newsletter Names.eVar2=""			//Trailer Names.eVar3="Web"		//Device Types.eVar4="Windows"		//Game Types.eVar5=""/************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/var s_code=s.t();if(s_code)document.write(s_code)//--></script><script language="JavaScript"><!--if(navigator.appVersion.indexOf('MSIE')>=0)document.write(unescape('%3C')+'\!-'+'-')//--></script><noscript><imgsrc="http://microsoftgamestudio.112.2O7.net/b/ss/msgamestudioglobal,msgamestudiozoo/1/H.2--NS/0"height="1" width="1" border="0" alt="" /></noscript><!--/DO NOT REMOVE/--><!-- End SiteCatalyst code version: H.8. --><!--iDSS Tracking code--><script language="javascript">  <!--  //For iDSS  var cImage;  cImage = new Image;  //establish referring file  var RF=escape(parent.document.referrer);  //set up string for Image source  var strSRC;  strSRC = "http://c.zootycoon.com/c.gif?PS=72171&PI=56479&DI=1833&RF=" + RF;  cImage.src = strSRC;//--></script><!--End iDSS Tracking code--> 
+
+	
+
+
+
+	    
+
+<!-- Generated by Microsoft.ContentManagement.WebControls.Console to reset form.action -->
+<SCRIPT type="text/javascript">
+<!--
+
+    var __CMS_PostbackFormBeenReset = false;
+
+    function __cmsRestFormAction()
+    {
+        if ( !__CMS_PostbackFormBeenReset )
+        {
+            // set form postback Url to be current translated CMS Url
+            __CMS_PostbackForm.action = __CMS_CurrentUrl;
+        }
+    }
+
+    var __cmsResetFormCachedPostBack = null;
+    if( typeof window.__doPostBack != "undefined" )
+    {
+        __cmsResetFormCachedPostBack = __doPostBack;
+        __doPostBack = __cmsResetFormOverridePostBack;
+    }
+
+    var __cmsResetFormCachedOnSubmit = null;
+    if( typeof __CMS_PostbackForm.onsubmit != "undefined" )
+    {
+        __cmsResetFormCachedOnSubmit = __CMS_PostbackForm.onsubmit;
+        __CMS_PostbackForm.onsubmit = __cmsResetFormOverrideOnSubmit;
+    }
+    else
+    {
+        __cmsResetFormCachedOnSubmit = null;
+        __CMS_PostbackForm.onsubmit = __cmsResetFormOverrideOnSubmit;
+    }
+
+    function __cmsResetFormOverridePostBack( eventTarget, eventArgument )
+    {
+        __cmsRestFormAction();
+        __cmsResetFormCachedPostBack( eventTarget, eventArgument );
+    }
+
+    function __cmsResetFormOverrideOnSubmit()
+    {
+        __cmsRestFormAction();
+        if (__cmsResetFormCachedOnSubmit != null)
+            return __cmsResetFormCachedOnSubmit();
+        else
+            return true;
+    }
+// -->
+</SCRIPT>
+
+
+</form>
+	</div>
+	<br />
+	<div id="alternateText" name="alternateText" style="visibility: hidden;"><font color="white" alink="yellow" vlink="yellow" face="arial" size=2>
+		<!-- alternate content for browsers with scripting disabled -->
+		<p>A later version of Adobe Flash Player is required to view zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Download and install Flash Player.</a> 
+		</p><p>
+		Une version plus récente d'Adobe Flash Player est requise pour consulter zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=French" target="_new" style="color: Yellow">Téléchargez et installez Flash Player.</a> 
+		(Utilisez ce lien : <a href="http://www.adobe.com/go/getflashplayer?Lang=French" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		Es wird eine neuere Version von Adobe Flash Player benötigt, um zootycoon.com anzuzeigen. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Installieren Sie Flash Player</a>, nachdem Sie ihn von diesem 
+		Link: <a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a> heruntergeladen haben.
+		</p><p>
+		Para ver zootycoon.com, se necesita una versión posterior de Adobe Flash Player. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Spanish" target="_new" style="color: Yellow">Descargue e instale Flash Player.</a> 
+		(Use este vínculo: <a href="http://www.adobe.com/go/getflashplayer?Lang=Spanish" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>).
+		</p><p>
+		Om zootycoon.com te bekijken hebt u een meer recente versie van Adobe Flash Player nodig. 
+		U kunt die <a href="http://www.adobe.com/go/getflashplayer?Lang=Dutch" target="_new" style="color: Yellow">downloaden en installeren</a> via deze link: 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Dutch" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>.
+		</p><p>
+		En nyare version av Adobe Flash Player är nödvändig för att öppna zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Ladda ned och installera Flash Player.</a> 
+		(Använd den här länken: <a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		Uma versão mais recente do Adobe Flash Player é necessária para exibir zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=BrazilianPortuguese" target="_new" style="color: Yellow">Faça o download e instale o Flash Player</a>
+		(use o seguinte link: <a href="http://www.adobe.com/go/getflashplayer?Lang=BrazilianPortuguese" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>).
+		</p><p>
+		您必須使用更新版本的 Adobe Flash Player 以便瀏覽 zootycoon.com。
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=T_Chinese" target="_new" style="color: Yellow">請立即下載並安裝新版的 Adobe Flash Player</a>。
+		(<a href="http://www.adobe.com/go/getflashplayer?Lang=T_Chinese" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		zootycoon.com을 보기 위해서는 최신 버전의 Adobe Flash Player가 필요합니다. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Korean" target="_new" style="color: Yellow">Flash Player를 다운로드하고 설치하려면 다음 링크를 이용하십시오</a>. 
+		(<a href="http://www.adobe.com/go/getflashplayer?Lang=Korean" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p></font>
+	</div>
+	<script language="JavaScript" type="text/javascript">
+	<!-- 
+	var hasRightVersion = DetectFlashVer(requiredMajorVersion, requiredMinorVersion, requiredRevision);
+	if(hasRightVersion) {  // if we've detected an acceptable version
+	    // embed the flash movie
+	    document.all.flashDiv.style.height = "500";
+	  } else {  // flash is too old or we can't detect the plugin
+	    // must replace text, making visible doesn't work -- use getElementById so firefox works
+	    document.getElementById("flashDiv").innerHTML = document.getElementById("alternateText").innerHTML;
+	  }
+	// -->
+	</script>
+	<noscript><font color="white" face="arial" size=2>
+		<!-- alternate content for browsers with scripting disabled -->
+		<p>A later version of Adobe Flash Player is required to view zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Download and install Flash Player.</a> 
+		</p><p>
+		Une version plus récente d'Adobe Flash Player est requise pour consulter zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=French" target="_new" style="color: Yellow">Téléchargez et installez Flash Player.</a> 
+		(Utilisez ce lien : <a href="http://www.adobe.com/go/getflashplayer?Lang=French" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		Es wird eine neuere Version von Adobe Flash Player benötigt, um zootycoon.com anzuzeigen. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Installieren Sie Flash Player</a>, nachdem Sie ihn von diesem 
+		Link: <a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a> heruntergeladen haben.
+		</p><p>
+		Para ver zootycoon.com, se necesita una versión posterior de Adobe Flash Player. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Spanish" target="_new" style="color: Yellow">Descargue e instale Flash Player.</a> 
+		(Use este vínculo: <a href="http://www.adobe.com/go/getflashplayer?Lang=Spanish" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>).
+		</p><p>
+		Om zootycoon.com te bekijken hebt u een meer recente versie van Adobe Flash Player nodig. 
+		U kunt die <a href="http://www.adobe.com/go/getflashplayer?Lang=Dutch" target="_new" style="color: Yellow">downloaden en installeren</a> via deze link: 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Dutch" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>.
+		</p><p>
+		En nyare version av Adobe Flash Player är nödvändig för att öppna zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">Ladda ned och installera Flash Player.</a> 
+		(Använd den här länken: <a href="http://www.adobe.com/go/getflashplayer" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		Uma versão mais recente do Adobe Flash Player é necessária para exibir zootycoon.com. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=BrazilianPortuguese" target="_new" style="color: Yellow">Faça o download e instale o Flash Player</a>
+		(use o seguinte link: <a href="http://www.adobe.com/go/getflashplayer?Lang=BrazilianPortuguese" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>).
+		</p><p>
+		您必須使用更新版本的 Adobe Flash Player 以便瀏覽 zootycoon.com。
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=T_Chinese" target="_new" style="color: Yellow">請立即下載並安裝新版的 Adobe Flash Player</a>。
+		(<a href="http://www.adobe.com/go/getflashplayer?Lang=T_Chinese" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p><p>
+		zootycoon.com을 보기 위해서는 최신 버전의 Adobe Flash Player가 필요합니다. 
+		<a href="http://www.adobe.com/go/getflashplayer?Lang=Korean" target="_new" style="color: Yellow">Flash Player를 다운로드하고 설치하려면 다음 링크를 이용하십시오</a>. 
+		(<a href="http://www.adobe.com/go/getflashplayer?Lang=Korean" target="_new" style="color: Yellow">http://www.adobe.com/go/getflashplayer</a>)
+		</p>
+	</noscript>
+
+</body>
+</html>

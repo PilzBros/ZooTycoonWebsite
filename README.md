@@ -5,17 +5,33 @@ This repo has an unofficial recreation of the Microsoft Zoo Tycoon websites from
 | Site | Host | Original site | Official dates |
 | --- | --- | --- | --- |
 | `zootycoon` | [zootycoon.pilzbros.com](https://zootycoon.pilzbros.com) | `microsoft.com/games/zootycoon/`, with the Dinosaur Digs and Marine Mania pages | October 2001 to 2007 |
+| `zootycoon2` | [zootycoon2.pilzbros.com](https://zootycoon2.pilzbros.com) | `zootycoon.com`, and `microsoft.com/games/zootycoon/zoo2/` with the Endangered Species and African Adventure pages | June 2004 to 2012 |
 
-Microsoft published Zoo Tycoon. Blue Fang Games developed it. Microsoft does not host or endorse this archive.
+Microsoft published Zoo Tycoon and Zoo Tycoon 2. Blue Fang Games developed them. Microsoft does not host or endorse this archive.
 
 ## What the site shows
 
 - Each page shows its latest real capture from the official dates. Maintenance, redirect, error and login captures are not real pages.
 - The PAGE HISTORY bar below the archive notice gives each distinct older capture of a page. The list of all versions is at `/history/`.
-- The pages keep their original addresses, for example `/games/zootycoon/features.asp`. The home page `/` sends the visitor to `/games/zootycoon/`.
+- The pages keep their original addresses, for example `/games/zootycoon/features.asp`. On the `zootycoon` site, the home page `/` sends the visitor to `/games/zootycoon/`.
 - The old server did not look at the case of a path. Thus, all paths on this site are in lowercase, and the build changes the links to match.
 - Flash files play with Ruffle, an open-source Flash player.
 - The links to the animal packs, patches and trial versions on `download.microsoft.com` go to their Wayback Machine captures. [MISSING.md](sites/zootycoon/MISSING.md) lists the files that have no capture.
+
+## The Zoo Tycoon 2 site
+
+The `zootycoon2` site has two original sites on one host:
+
+| Pages | Original site | Dates |
+| --- | --- | --- |
+| `/` and all other paths | `zootycoon.com` | 2006 to 2012 |
+| `/games/zootycoon/zoo2/` | `microsoft.com/games/zootycoon/zoo2/` | June 2004 to February 2008 |
+
+- The two sites do not use the same paths. Thus, each page keeps its original address.
+- The archive notice on each page names the original site of that page.
+- The content system of `zootycoon.com` also sent each page from a template address, for example `/ZooTycoonCom/Templates/Secondary.aspx?NRORIGINALURL=/Products/...`. The site uses the normal address of each page. The raw Internet Archive data keeps the template captures.
+- The forums (`forums.zootycoon.com`) are not part of the site.
+- Images that the Internet Archive did not keep show as a box with the alt text of the image.
 
 ## Repo layout
 
@@ -24,7 +40,7 @@ Microsoft published Zoo Tycoon. Blue Fang Games developed it. Microsoft does not
 social-preview.png       repo picture and share image (1280 x 640), from the 2005 home page art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
-  zootycoon/
+  zootycoon/  zootycoon2/
     site.toml            settings of the site
     layouts/             home page redirect and 404 page
     static/              recovered files and query pages, at their original paths
@@ -44,13 +60,13 @@ You need Python 3.11 or later and Hugo 0.131.0 or later.
 2. Do this command:
 
    ```bash
-   bash kit/build.sh zootycoon
+   bash kit/build.sh zootycoon       # or: bash kit/build.sh zootycoon2
    ```
 
-3. The output is in `sites/zootycoon/public`.
+3. The output is in `sites/<site>/public`, for example `sites/zootycoon2/public`.
 
 > **WARNING:** Do not deploy the output of Hugo alone. That output does not have the archive notice, the PAGE HISTORY bar or the latest captures.
 
 ## Rights
 
-Zoo Tycoon, Dinosaur Digs and Marine Mania are trademarks of Microsoft Corporation. The recovered pages, images and files belong to their owners. This repo keeps them only to preserve the old website.
+Zoo Tycoon, Zoo Tycoon 2, Dinosaur Digs and Marine Mania are trademarks of Microsoft Corporation. The recovered pages, images and files belong to their owners. This repo keeps them only to preserve the old website.

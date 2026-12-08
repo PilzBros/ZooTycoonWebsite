@@ -1,0 +1,93 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+
+	<title>Zoo Tycoon 2&reg; : Extinct Animals - Block Bash Game</title>
+<script type="text/javascript" src="js/swfobject.js"></script>
+
+<script type="text/javascript">
+
+
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		zt_ea_bb_noFlash_01_03_over = newImage("images/zt_ea_bb_noFlash_01_03-over.jpg");
+		preloadFlag = true;
+	}
+}
+
+
+</script>
+
+	<style type="text/css" media="screen">
+		@import url(css/shell.css);
+	</style>
+	
+</head>
+
+<body bgcolor="#DDDDDD" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onload="preloadImages();">
+
+	
+	<div align="center">
+	<table cellspacing="0" cellpadding="0" border="0" width="100%" height="100%">
+		<tr>
+			<td width="100%" height="99%" align="center" valign="middle">
+				<div class="flashcontainer">
+					<div id="flashcontent">
+					<table id="Table_01" width="601" height="292" border="0" cellpadding="0" cellspacing="0" align="center">
+	<tr>
+		<td colspan="3">
+			<img src="images/zt_ea_bb_noFlash_01_01.jpg" width="601" height="187" alt=""></td>
+	</tr>
+	<tr>
+		<td>
+			<img src="images/zt_ea_bb_noFlash_01_02.jpg" width="260" height="105" alt=""></td>
+		<td>
+			<a href="http://www.adobe.com/go/getflashplayer"
+				onmouseover="changeImages('zt_ea_bb_noFlash_01_03', 'images/zt_ea_bb_noFlash_01_03-over.jpg'); return true;"
+				onmouseout="changeImages('zt_ea_bb_noFlash_01_03', 'images/zt_ea_bb_noFlash_01_03.jpg'); return true;"
+				onmousedown="changeImages('zt_ea_bb_noFlash_01_03', 'images/zt_ea_bb_noFlash_01_03-over.jpg'); return true;"
+				onmouseup="changeImages('zt_ea_bb_noFlash_01_03', 'images/zt_ea_bb_noFlash_01_03-over.jpg'); return true;">
+				<img name="zt_ea_bb_noFlash_01_03" src="images/zt_ea_bb_noFlash_01_03.jpg" width="90" height="105" border="0" alt="Get Flash 8 Player"></a></td>
+		<td>
+			<img src="images/zt_ea_bb_noFlash_01_04.jpg" width="251" height="105" alt=""></td>
+	</tr>
+</table>
+					</div>
+					<div class="tray">
+						<p>&copy; Copyright 2007 Microsoft Corporation. All rights reserved.</p>
+					</div>
+				</div>
+				
+			</td>
+		</tr>
+	</table>
+	</div>
+	
+	<script type="text/javascript">
+	   var so = new SWFObject("shell.swf", "shell", "800", "600", "8", "#000");
+	   so.addVariable("configUrl", getQueryParamValue("configUrl"));
+	   so.write("flashcontent");
+	</script>
+
+</body>
+</html>
