@@ -90,6 +90,7 @@ DEFAULTS = {
         "history_index": True,
         "index_to_dir": "if-page",
         "query_pages": [],
+        "show": {},
     },
     "placeholders": {"enabled": False, "flash": False, "fill": "", "border": "", "text": "",
                      "spacers": [], "menus": {}},

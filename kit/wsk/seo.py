@@ -49,7 +49,7 @@ class Indexer:
         self.history_versions = {rel: v for rel, (_page, v) in full.items()}
         self.patterns = site["seo"]["noindex"]
         # The latest version of each page (see original_url).
-        self.latest = {p["page"]: p["versions"][-1]
+        self.latest = {p["page"]: versions.main_version(site, p)
                        for p in versions.load_pages(site) if p.get("versions")}
 
     def kind(self, rel, text):

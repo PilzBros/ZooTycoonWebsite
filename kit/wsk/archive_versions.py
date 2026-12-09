@@ -72,7 +72,7 @@ def older(site):
     """(page, version) for each version that the site does not show."""
     out = []
     for page in versions.load_pages(site):
-        shown = {v["rel"] for v in versions.shown(site, page["versions"])}
+        shown = {v["rel"] for v in versions.shown(site, page["versions"], page["page"])}
         for v in page["versions"]:
             if v["rel"] not in shown and v.get("capture"):
                 out.append((page, v))

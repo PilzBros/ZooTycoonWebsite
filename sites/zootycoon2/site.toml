@@ -93,6 +93,13 @@ index_to_dir = "always"              # "always": dir/index.html and dir/default.
 # On zootycoon.com the root "/" is the region selector, but "/default.htm" is
 # the English home page. Thus "/default.htm" is its own page.
 aliases = { "/default.htm" = "/default.htm", "/default.html" = "/default.htm" }
+# From Aug 2006, "/" and "/default.htm" show a Flash language selector. The
+# server then used a cookie to send the English home page, and the crawler had
+# no cookie, so no later English home page was archived. The selector buttons
+# do not work in Ruffle and cannot set a page on a static site. Thus these two
+# pages show the last English home page (Flash portal menu). The selector
+# captures stay in PAGE HISTORY.
+show = { "/" = "20060721103436", "/default.htm" = "20060614141656" }
 
 [placeholders]
 enabled = true                        # true: a box with the alt text for each image that was not archived

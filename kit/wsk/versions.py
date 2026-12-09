@@ -19,6 +19,13 @@ This build step does these things for each page in versions.json:
      each month at most. The other versions stay in captures/ but are not built.
   5. It writes the /history/ index page.
 
+[versions] show chooses another capture for a page, for example
+    show = { "/" = "20060721103436" }
+The page then shows that capture. All other versions, also the latest, are in
+/history/ and in the bar, which tells that the page shows a chosen capture. Use
+it only when the later captures cannot work on a static site (for example a
+start page that a server cookie replaced with the real home page).
+
 With [versions] history = false, the site shows only the latest capture of each
 page: no bar, no /history/ files and no /history/ index. The older versions stay
 in versions.json; the archive_versions tool packs them into the site folder.
@@ -126,21 +133,23 @@ def load_pages(site):
         return json.load(fh)["pages"]
 
 
-def displayed(versions, limit):
+def displayed(versions, limit, pin=None):
     """The versions that the bar shows. Up to `limit` versions: all of them.
-    Above `limit`: the first, the latest, each version where the text changed,
-    and at most one "same text" version for each month."""
+    Above `limit`: the first, the latest, the chosen version ([versions] show),
+    each version where the text changed, and at most one "same text" version
+    for each month."""
     if len(versions) <= limit:
         return list(versions)
     keep, months = [], set()
     last = len(versions) - 1
-    # The first and the latest versions are always shown. When they are
-    # "same text" versions, they use the place of their month.
-    for i in (0, last):
+    always = {0, last} | {i for i, v in enumerate(versions) if pin and v["ts"] == pin}
+    # The first, the latest and the chosen versions are always shown. When
+    # they are "same text" versions, they use the place of their month.
+    for i in always:
         if not versions[i].get("text_changed"):
             months.add(versions[i]["ts"][:6])
     for i, v in enumerate(versions):
-        if i in (0, last) or v.get("text_changed"):
+        if i in always or v.get("text_changed"):
             keep.append(v)
             continue
         month = v["ts"][:6]
@@ -156,12 +165,41 @@ def history_on(site):
     return bool(site["versions"].get("history", True))
 
 
-def shown(site, versions):
-    """The versions that the site shows for one page, oldest first. The last
-    one is the page itself. With [versions] history = false: only the latest."""
+def pinned(site, page_path):
+    """The timestamp of the capture that [versions] show chooses for a page, or None."""
+    return (site["versions"].get("show") or {}).get(page_path)
+
+
+def main_version(site, page, versions=None):
+    """The version that the page itself shows: the [versions] show capture,
+    else the latest one."""
+    versions = page["versions"] if versions is None else versions
+    ts = pinned(site, page["page"])
+    if ts:
+        for v in versions:
+            if v["ts"] == ts:
+                return v
+    return versions[-1]
+
+
+def shown(site, versions, page_path=None):
+    """The versions that the site shows for one page, oldest first. Without
+    [versions] show, the last one is the page itself. With [versions]
+    history = false: only the version of the page."""
+    pin = pinned(site, page_path) if page_path else None
     if not history_on(site):
+        if pin:
+            return [v for v in versions if v["ts"] == pin][:1] or list(versions[-1:])
         return list(versions[-1:])
-    return displayed(versions, site["versions"]["max_versions"])
+    return displayed(versions, site["versions"]["max_versions"], pin)
+
+
+def old_versions(site, page):
+    """The shown versions of a page that are files in /history/ (all shown
+    versions but the one of the page itself), oldest first."""
+    vs = shown(site, page["versions"], page["page"])
+    main = main_version(site, page, vs)
+    return [v for v in vs if v is not main]
 
 
 def history_map(site, full=False):
@@ -170,7 +208,7 @@ def history_map(site, full=False):
     for the canonical link of old versions."""
     out = {}
     for page in load_pages(site):
-        for v in shown(site, page["versions"])[:-1]:
+        for v in old_versions(site, page):
             out[v["rel"]] = (page["page"], v) if full else page["page"]
     return out
 
@@ -179,24 +217,33 @@ def wayback_view(url):
     return url.replace("id_/", "/", 1)   # the normal Wayback viewer, not raw bytes
 
 
-def picker(site, page, versions, cur):
+def picker(site, page, versions, cur, main=None):
     n, i = len(versions), versions.index(cur)
     latest = versions[-1]
+    main = main or latest           # the version of the page itself
 
     def href(v):
-        return page["page"] if v is latest else "/" + v["rel"]
+        return page["page"] if v is main else "/" + v["rel"]
 
-    if cur is latest:
+    if cur is main and main is latest:
         cls, lab = "vp", "PAGE HISTORY"
         older = "1 older version goes" if n == 2 else "%d older versions go" % (n - 1)
         msg = ("Showing the <b>latest</b> capture of this page, from <b>%s</b>. "
                "%s back to %s." % (nice_date(cur["ts"]), older, nice_date(versions[0]["ts"])))
+    elif cur is main:
+        cls, lab = "vp", "PAGE HISTORY"
+        later = "1 later version goes" if n - 1 - i == 1 else "%d later versions go" % (n - 1 - i)
+        msg = ("Showing the capture of this page from <b>%s</b>. The later captures do not "
+               "work on this archive. %s to %s (<a href=\"%s\">latest</a>)."
+               % (nice_date(cur["ts"]), later, nice_date(latest["ts"]),
+                  html.escape(href(latest))))
     else:
-        cls, lab = "vp vp-old", "OLDER VERSION"
+        cls, lab = "vp vp-old", "OLDER VERSION" if i < versions.index(main) else "OTHER VERSION"
+        back = "latest version" if main is latest else "version of this page"
         msg = ('You are viewing version <b>%d of %d</b>, captured <b>%s</b>. '
-               '<a href="%s">Return to the latest version (%s)</a>.'
-               % (i + 1, n, nice_date(cur["ts"]), html.escape(href(latest)),
-                  nice_date(latest["ts"])))
+               '<a href="%s">Return to the %s (%s)</a>.'
+               % (i + 1, n, nice_date(cur["ts"]), html.escape(href(main)), back,
+                  nice_date(main["ts"])))
 
     def btn(v, text, title):
         if v is None:
@@ -212,6 +259,8 @@ def picker(site, page, versions, cur):
         tags = []
         if v is latest:
             tags.append('<span class="vp-new">latest</span>')
+        if v is main and main is not latest:
+            tags.append('<span class="vp-new">shown on the page</span>')
         if k == 0:
             tags.append("earliest")
         elif not v["text_changed"]:
@@ -339,7 +388,7 @@ def history_index(site, pages, limit):
     hosts = ", ".join(site["site"]["original_hosts"]) or site["site"]["name"]
     rows = []
     for p in pages:
-        shown = displayed(p["versions"], limit)
+        shown = displayed(p["versions"], limit, pinned(site, p["page"]))
         if len(shown) < 2:
             continue
         live = p["page"]
@@ -347,10 +396,10 @@ def history_index(site, pages, limit):
                     'Machine, %d distinct versions (%d with different text).</p>\n<ol reversed>'
                     % (html.escape(live), html.escape(live), p.get("captures", len(p["versions"])),
                        len(shown), sum(1 for v in shown if v["text_changed"])))
-        last = shown[-1]
+        last = main_version(site, p, shown)
         for v in reversed(shown):
             href = live if v is last else "/" + v["rel"]
-            note = "latest, shown on the page" if v is last else (
+            note = ("latest, shown on the page" if v is shown[-1] else "shown on the page") if v is last else (
                 "text changed" if v["text_changed"] else "same text, layout or ads differ")
             rows.append('<li><a href="%s">%s</a> <span class="meta">(%s) &middot; '
                         '<a href="%s">Wayback</a></span></li>'
@@ -372,7 +421,8 @@ a { color: %(link)s; }
 </head>
 <body>
 <h1>%(hosts)s: page history</h1>
-<p>Each page of this site shows its <em>latest</em> real capture. The Internet
+<p>Each page of this site shows its <em>latest</em> real capture (a small number of
+pages show an earlier capture, when the later ones do not work here). The Internet
 Archive also has older versions of many pages. This list gives each distinct
 version. You can also use the <b>PAGE HISTORY</b> bar at the top of each page.
 &ldquo;Same text&rdquo; means that only the layout, ads or session codes changed.</p>
@@ -397,8 +447,15 @@ def run(site, check=False):
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             write(dest, text)
 
+    show_cfg = site["versions"].get("show") or {}
+    known = {p["page"]: p for p in pages}
+    for path, ts in show_cfg.items():
+        if path not in known:
+            errors.append("[versions] show: %s is not a page" % path)
+        elif not any(v["ts"] == ts for v in known[path]["versions"]):
+            errors.append("[versions] show: %s has no version %s" % (path, ts))
     for page in pages:
-        versions = shown(site, page["versions"])
+        versions = shown(site, page["versions"], page["page"])
         shown_rels = {v["rel"] for v in versions}
         for v in page["versions"]:
             path = os.path.join(site.public, v["rel"])
@@ -409,7 +466,7 @@ def run(site, check=False):
             elif "capture" in v and not os.path.isfile(path) and not check:
                 if materialize(site, v, strip):
                     n_made += 1
-        latest = versions[-1]
+        latest = main_version(site, page, versions)   # the version of the page itself
         latest_path = os.path.join(site.public, latest["rel"])
         targets = main_files(site.public, page)
         if os.path.isfile(latest_path):
@@ -436,7 +493,7 @@ def run(site, check=False):
                 # when the page is in the folder of its original address.
                 text = read(os.path.join(site.public, rel))
             if len(versions) > 1:
-                main_text = inject(text, picker(site, page, versions, latest))
+                main_text = inject(text, picker(site, page, versions, latest, latest))
             else:
                 main_text = BLOCK_RE.sub("", text)
             if main_text is None and NO_BODY_OK_RE.search(text[:20000]):
@@ -455,7 +512,9 @@ def run(site, check=False):
                 os.removedirs(os.path.dirname(latest_path))
             except OSError:
                 pass
-        for v in versions[:-1]:
+        for v in versions:
+            if v is latest:
+                continue
             path = os.path.join(site.public, v["rel"])
             if not os.path.isfile(path):
                 if check and "capture" in v:
@@ -463,7 +522,7 @@ def run(site, check=False):
                 errors.append("%s: version %s not built" % (page["page"], v["rel"]))
                 continue
             old_text = read(path)
-            text = inject(old_text, picker(site, page, versions, v))
+            text = inject(old_text, picker(site, page, versions, v, latest))
             if text is None and NO_BODY_OK_RE.search(old_text[:20000]):
                 text = old_text          # a frame set or a redirect page: no bar
             if text is None:

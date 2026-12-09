@@ -107,8 +107,8 @@ class Frames:
         self.count = {}        # file of a page (or of an old version) -> (page path, versions shown)
         self.old = {}          # file of an old version -> (version, page path)
         for p in self.pages:
-            shown = versions.shown(site, p["versions"])
-            for v in shown[:-1]:
+            shown = versions.shown(site, p["versions"], p["page"])
+            for v in versions.old_versions(site, p):
                 if v.get("rel"):
                     self.old[v["rel"]] = (v, p["page"])
             for rel in [sitepaths.url_to_rel(u) for u in p.get("urls", []) + [p["page"]]]:

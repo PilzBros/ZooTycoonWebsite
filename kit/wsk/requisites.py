@@ -66,7 +66,7 @@ def find(site, external=None):
     vpath = site.path("versions")
     if os.path.isfile(vpath):
         for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
-            for v in shown(site, p["versions"]):
+            for v in shown(site, p["versions"], p["page"]):
                 sources.append((os.path.join(site.path("captures"), v["capture"]), v["original"]))
     mpath = os.path.join(site.dir, "manifest.json")
     if os.path.isfile(mpath):

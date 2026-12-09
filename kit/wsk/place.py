@@ -289,7 +289,7 @@ def main():
         from wsk.versions import shown
         sources = []
         for p in pages:
-            for v in shown(site, p["versions"]):
+            for v in shown(site, p["versions"], p["page"]):
                 src = os.path.join(site.path("captures"), v["capture"])
                 if os.path.isfile(src):
                     with open(src, "rb") as fh:
@@ -351,15 +351,14 @@ def main():
     # 3. Files of old versions.
     hist, hfiles = {}, {}
     placed_digest = {"/" + rel: r.get("sha256") for rel, r in plan.items()}
-    from wsk.versions import shown as shown_versions
+    from wsk.versions import main_version, old_versions
     # With [versions] files_at_page_time, the latest version gets the files of
     # its own time too (when a file changed after the last capture of the page).
     at_page_time = bool(site["versions"].get("files_at_page_time", False))
     for p in pages:
-        vs = shown_versions(site, p["versions"])
-        todo = [(v, [v["rel"]]) for v in vs[:-1]]
-        if at_page_time and vs:
-            last = vs[-1]
+        todo = [(v, [v["rel"]]) for v in old_versions(site, p)]
+        if at_page_time and p["versions"]:
+            last = main_version(site, p)
             todo.append((last, [sitepaths.url_to_rel(u) for u in [p["page"]] + p.get("urls", [])]
                          + [last["rel"]]))
         for v, rels in todo:

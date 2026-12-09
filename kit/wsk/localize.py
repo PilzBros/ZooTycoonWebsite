@@ -44,6 +44,11 @@ change. It runs after versions and before sitemap. For each page:
  12. A link to a file that is too large to deploy (manifest.json "media",
      see the place tool) goes to the capture of that file (the "id_"
      address).
+ 13. With [site] case_insensitive, 404.html gets a small script. When the
+     address has capital letters in its path, the script opens the same
+     address in lowercase. Links in Flash movies and links from other sites
+     can have capital letters ("/About/a.htm"); the old server (IIS) ignored
+     the case, but Cloudflare Pages does not.
 
 Usage:
     bash kit/wsk localize <site> [--check]
@@ -84,6 +89,10 @@ POPUP_JS = ("<!-- popup-window:start --><script>(function(){var t=window.top;"
             "t.frames[n].location.href=new URL(u,document.baseURI).href;return t.frames[n];}}catch(e){}"
             "if(u){t.location.href=new URL(u,document.baseURI).href;}return t;};})();</script>"
             "<!-- popup-window:end -->\n")
+CASE_BLOCK = block_re("case-redirect")
+CASE_JS = ("<!-- case-redirect:start --><script>(function(){var p=location.pathname,l=p.toLowerCase();"
+           "if(p!==l)location.replace(l+location.search+location.hash);})();</script>"
+           "<!-- case-redirect:end -->\n")
 HEADER_START = "# localize:start"
 HEADER_END = "# localize:end"
 
@@ -112,7 +121,8 @@ class Localizer:
         vpath = site.path("versions")
         if os.path.isfile(vpath):
             for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
-                ts = p["versions"][-1]["ts"]
+                # The time of the version that the page shows ([versions] show).
+                ts = (site["versions"].get("show") or {}).get(p["page"]) or p["versions"][-1]["ts"]
                 for u in p.get("urls", []) + [p["page"]]:
                     self.page_ts[sitepaths.url_to_rel(u)] = ts
                     self.main_rel[u] = sitepaths.url_to_rel(p["page"])
@@ -135,8 +145,8 @@ class Localizer:
         own = site["site"]["host"].lower()
         self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
         self.popups = site.cfg.get("localize", {}).get("popups", "keep")
-        self.stats = {"pop-up pages": 0, "local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
-                      "wayback file": 0, "wayback ftp": 0, "missing, same form": 0}
+        self.stats = {"pop-up pages": 0, "404 case script": 0, "local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
+                      "wayback file": 0, "own base": 0, "wayback ftp": 0, "missing, same form": 0}
 
     # ---- helpers ---------------------------------------------------------
     def exists(self, path):
@@ -259,9 +269,23 @@ class Localizer:
         # links on that host: "/img/a.gif" is that host's file.
         origin, orig_path = self.sp.original_of(page_path)
         base_url = origin + orig_path
+        # An archived <base href="http://<original host>/..."> (for example the
+        # template address of a content system) is the base of all links on
+        # the page, as in the old browser. The tag gets our path of that
+        # address; else the browser sends all links to the dead host.
+        own_base = None
+        if m and re.match(r"(?i)https?://", m.group(1)):
+            bp = urllib.parse.urlsplit(html.unescape(m.group(1)))
+            if bp.hostname and self.sp.own_host(bp.hostname):
+                base_url = html.unescape(m.group(1))
+                own_base = self.sp.norm_path(bp.hostname, bp.path or "/")
+                self.stats["own base"] += 1
 
         def swap(mm, is_link):
             if (mm.groupdict().get("tag") or "").lower() == "base":
+                if own_base:
+                    return '%s"%s"' % (mm.group("lead"),
+                                       html.escape(urllib.parse.quote(own_base, safe="/%~._-"), quote=True))
                 return mm.group(0)      # the base of the page: it is already our path
             val = mm.group("dq") if mm.group("dq") is not None else (
                 mm.group("sq") if mm.group("sq") is not None else mm.group("uq"))
@@ -284,6 +308,11 @@ class Localizer:
                 else:
                     new = POPUP_JS + new
                 self.stats["pop-up pages"] += 1
+        if self.sp.ci and rel == "404.html":
+            new = CASE_BLOCK.sub("", new)
+            hm = HEAD_RE.search(new)
+            new = (new[:hm.end()] + "\n" + CASE_JS + new[hm.end():]) if hm else CASE_JS + new
+            self.stats["404 case script"] += 1
         qblock = self.query_block(rel)
         if qblock:
             new = QR_BLOCK.sub("", new)

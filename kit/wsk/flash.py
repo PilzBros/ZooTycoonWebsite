@@ -26,6 +26,15 @@ to an address in [download] scope of an original host goes to the same path
 on our site (the host of the page). A link to a host in the link map with a
 live site goes to that site, as the crosslinks step does for HTML links. Set
 [flash] rewrite_links = false to turn this off.
+
+Case of paths: with [site] case_insensitive, all files of the site have
+lowercase paths, but a movie can ask for "../AWERegionSelector.xml" or
+"/Images/Btn.gif", as the old server (IIS) ignored the case. Cloudflare Pages
+does not. Thus the Ruffle block of such a site gets a small script before
+Ruffle: a request (fetch) of Ruffle to an address on our site with capital
+letters in its path goes to the lowercase path. A movie that opens a page
+with capital letters ("/About/a.htm") gets the 404 page, and the localize
+step gives that page a script that opens the lowercase address.
 """
 import json
 import re
@@ -45,6 +54,17 @@ FLASH_RE = re.compile(
     r"\.swf\b|clsid:D27CDB6E-AE6D-11cf-96B8-444553540000|application/x-shockwave-flash"
     r"|Shockwave Flash|MM_FlashDispatch|swfobject|FlashObject|AC_FL_RunContent|detectFlash",
     re.IGNORECASE)
+
+# Ruffle loads movies, XML and images with window.fetch. On a site with
+# lowercase paths, a same-site request with capital letters in its path goes
+# to the lowercase path.
+LOWERCASE_FETCH_JS = (
+    "(function(){var f=window.fetch;if(!f)return;window.fetch=function(r,o){try{"
+    "var s=typeof r=='string'?r:(r instanceof URL?r.href:(r&&r.url));"
+    "if(s){var u=new URL(s,document.baseURI);"
+    "if(u.origin==location.origin&&/[A-Z]/.test(u.pathname)){u.pathname=u.pathname.toLowerCase();"
+    "r=(typeof r=='string'||r instanceof URL)?u.href:new Request(u.href,r);}}}catch(e){}"
+    "return f.call(this,r,o);};})();")
 
 AUTOPLAY = ("auto", "on", "off")
 UNMUTE_OVERLAY = ("visible", "hidden")
@@ -92,8 +112,9 @@ def rewrite_rules(site):
     return rules
 
 
-def ruffle_config(autoplay="auto", unmute_overlay="visible", rules=()):
-    """The script that sets window.RufflePlayer.config."""
+def ruffle_config(autoplay="auto", unmute_overlay="visible", rules=(), lowercase=False):
+    """The script that sets window.RufflePlayer.config. With lowercase, the
+    script also sends Ruffle's requests to lowercase paths on our site."""
     if autoplay not in AUTOPLAY:
         raise SystemExit("[flash] autoplay must be one of %s, not %r" % (AUTOPLAY, autoplay))
     if unmute_overlay not in UNMUTE_OVERLAY:
@@ -108,12 +129,14 @@ def ruffle_config(autoplay="auto", unmute_overlay="visible", rules=()):
     if rules:
         js += "window.RufflePlayer.config.urlRewriteRules=[%s];" % ",".join(
             "[%s,%s]" % (rx, repl) for rx, repl in rules)
+    if lowercase:
+        js += LOWERCASE_FETCH_JS
     return js
 
 
-def block(url, autoplay="auto", unmute_overlay="visible", rules=()):
+def block(url, autoplay="auto", unmute_overlay="visible", rules=(), lowercase=False):
     return ("<!-- ruffle:start -->\n<script>%s</script>\n<script src=\"%s\"></script>\n"
-            "<!-- ruffle:end -->" % (ruffle_config(autoplay, unmute_overlay, rules), url))
+            "<!-- ruffle:end -->" % (ruffle_config(autoplay, unmute_overlay, rules, lowercase), url))
 
 
 def has_flash(text):
@@ -149,7 +172,8 @@ def main():
     config.need_public(site)
     f = site["flash"]
     rules = rewrite_rules(site) if f.get("rewrite_links", True) else []
-    tag = block(f["ruffle_url"], f.get("autoplay", "auto"), f.get("unmute_overlay", "visible"), rules)
+    tag = block(f["ruffle_url"], f.get("autoplay", "auto"), f.get("unmute_overlay", "visible"), rules,
+                bool(site["site"].get("case_insensitive", False)))
     counts = {}
     for path, _rel in pages(site.public):
         count(counts, process(path, tag, args.check))
