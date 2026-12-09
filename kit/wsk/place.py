@@ -15,7 +15,10 @@ gives the other files. It reads the fetch log of the raw store and writes:
   3. Files of old page versions: when an old version in versions.json used a
      file that had different bytes at that time, the capture from that time
      goes to static/history/_files/<timestamp>/<path>. The build changes the
-     link on that old version only.
+     link on that old version only. With [versions] files_at_page_time = true,
+     the latest version of a page gets the files of its time in the same way.
+     Use it when files changed after the last capture of some pages (for
+     example a Flash menu that loads other movies).
   4. sites/<site>/manifest.json: for each file in static/ that this tool
      wrote, the original address, the capture time and the SHA-256. It also
      has the query pages and the old-version files, for the build.
@@ -27,6 +30,10 @@ gives the other files. It reads the fetch log of the raw store and writes:
      "substitute_for" (the address that the page used). The tool writes the
      list of these files in a block of MISSING.md, between
      "<!-- substitutes:start -->" and "<!-- substitutes:end -->".
+  6. Large files: a file that is larger than [checks] max_file_bytes (25 MiB)
+     cannot go on Cloudflare Pages. It goes to sites/<site>/media/<path>, not
+     to static/. manifest.json lists it in "media" with its capture, and the
+     build (localize) changes each link to it into a link to that capture.
 
 A second run replaces the files that the first run wrote (manifest.json lists
 them). It does not touch other files in static/.
@@ -212,6 +219,18 @@ def file_entry(rec):
             "wayback": "https://web.archive.org/web/%sid_/%s" % (rec["_ts"], rec["_original"])}
 
 
+def split_large(groups, sdir, max_bytes):
+    """Remove the files that are larger than max_bytes from the groups
+    ({rel: record}) and give them back as {rel: record}. Cloudflare Pages does
+    not deploy them; they go to media/ and the links go to their capture."""
+    large = {}
+    for group in groups:
+        for rel in sorted(group):
+            if os.path.getsize(os.path.join(sdir, group[rel]["stored"])) > max_bytes:
+                large[rel] = group.pop(rel)
+    return large
+
+
 def refs_of(data):
     text = data.decode("latin-1")
     for m in REF_RE.finditer(text):
@@ -267,11 +286,10 @@ def main():
     subs = {}
     sub_recs = substitute_records(site, sdir, sp)
     if sub_recs:
-        limit = site["versions"]["max_versions"]
-        from wsk.versions import displayed
+        from wsk.versions import shown
         sources = []
         for p in pages:
-            for v in displayed(p["versions"], limit):
+            for v in shown(site, p["versions"]):
                 src = os.path.join(site.path("captures"), v["capture"])
                 if os.path.isfile(src):
                     with open(src, "rb") as fh:
@@ -306,12 +324,18 @@ def main():
     # 2. Query pages.
     qmap, qfiles = {}, {}
     for (path, query), recs in sorted(queries.items()):
-        real = []
+        real, short = [], []
         for r in sorted(recs, key=lambda r: r["_ts"]):
             with open(os.path.join(sdir, r["stored"]), "rb") as fh:
-                ok, _ = is_real(site, fh.read(), r["_ts"], vol)
+                ok, why = is_real(site, fh.read(), r["_ts"], vol)
             if ok:
                 real.append(r)
+            elif why == "too little text":
+                short.append(r)
+        if not real and short:
+            # As for pages (make_versions): when all captures in the official
+            # dates are short (a page in a small frame), the short ones are real.
+            real = short
         if not real:
             skip("query page with no real capture in the official dates")
             continue
@@ -327,11 +351,18 @@ def main():
     # 3. Files of old versions.
     hist, hfiles = {}, {}
     placed_digest = {"/" + rel: r.get("sha256") for rel, r in plan.items()}
-    limit = site["versions"]["max_versions"]
-    from wsk.versions import displayed
+    from wsk.versions import shown as shown_versions
+    # With [versions] files_at_page_time, the latest version gets the files of
+    # its own time too (when a file changed after the last capture of the page).
+    at_page_time = bool(site["versions"].get("files_at_page_time", False))
     for p in pages:
-        shown = displayed(p["versions"], limit)
-        for v in shown[:-1]:
+        vs = shown_versions(site, p["versions"])
+        todo = [(v, [v["rel"]]) for v in vs[:-1]]
+        if at_page_time and vs:
+            last = vs[-1]
+            todo.append((last, [sitepaths.url_to_rel(u) for u in [p["page"]] + p.get("urls", [])]
+                         + [last["rel"]]))
+        for v, rels in todo:
             src = os.path.join(site.path("captures"), v["capture"])
             if not os.path.isfile(src):
                 continue
@@ -352,14 +383,26 @@ def main():
                 if r.get("sha256") == placed_digest[apath]:
                     continue
                 target = "/history/_files/%s%s" % (r["_ts"], apath)
-                hist.setdefault(v["rel"], {})[apath] = target
+                for rel in rels:
+                    hist.setdefault(rel, {})[apath] = target
                 hfiles[target.lstrip("/")] = r
+
+    # 4. Files that are too large to deploy go to media/, not to static/.
+    large = split_large((plan, hfiles), sdir, site["checks"]["max_file_bytes"])
+    for v_rel in list(hist):
+        hist[v_rel] = {a: t for a, t in hist[v_rel].items() if t.lstrip("/") not in large}
+        if not hist[v_rel]:
+            del hist[v_rel]
+    media = {"/" + rel: file_entry(r) for rel, r in large.items()
+             if not rel.startswith("history/_files/")}
 
     # Write.
     mpath = os.path.join(site.dir, "manifest.json")
-    old = {}
+    mdir = os.path.join(site.dir, "media")
+    old, old_media = {}, {}
     if os.path.isfile(mpath):
-        old = json.load(open(mpath, encoding="utf-8")).get("files", {})
+        man = json.load(open(mpath, encoding="utf-8"))
+        old, old_media = man.get("files", {}), man.get("media", {})
     files = {}
     for group in (plan, qfiles, hfiles):
         for rel, r in group.items():
@@ -385,23 +428,43 @@ def main():
                 shutil.copyfile(src, dest)
                 os.chmod(dest, 0o644)
                 n_new += 1
+        for path in old_media:
+            if path not in media:
+                f = os.path.join(mdir, path.lstrip("/"))
+                if os.path.isfile(f):
+                    os.remove(f)
+        for path, entry in media.items():
+            r = large[path.lstrip("/")]
+            stale = os.path.join(static, path.lstrip("/"))
+            if os.path.isfile(stale):
+                os.remove(stale)
+            dest = os.path.join(mdir, path.lstrip("/"))
+            if os.path.isfile(dest) and _sha256(dest) == r.get("sha256"):
+                continue
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copyfile(os.path.join(sdir, r["stored"]), dest)
+            os.chmod(dest, 0o644)
+            n_new += 1
         with open(mpath, "w", encoding="utf-8") as fh:
             json.dump({"generator": "WaybackSiteKit place",
                        "note": "Files in static/ that the place tool wrote: original address, "
                                "capture time and SHA-256. 'queries' maps a page and its query "
                                "string to a file. 'history_files' maps the files of old "
-                               "versions.",
+                               "versions. 'media' lists the files that are too large to "
+                               "deploy: they are in media/, and the links go to 'wayback'.",
                        "files": dict(sorted(files.items())),
-                       "queries": qmap, "history_files": hist}, fh, indent=1, sort_keys=False)
+                       "queries": qmap, "history_files": hist,
+                       "media": dict(sorted(media.items()))}, fh, indent=1, sort_keys=False)
             fh.write("\n")
         if site["substitute"]["hosts"]:
             md_path = os.path.join(site.dir, "MISSING.md")
             md = open(md_path, encoding="utf-8").read() if os.path.isfile(md_path) else ""
             with open(md_path, "w", encoding="utf-8") as fh:
                 fh.write(put_block(md, substitutes_block(site, subs), SUB_START, SUB_END))
-    print("place: %d files, %d query pages, %d files of old versions, %d substitute files "
-          "(%d written)%s" % (len(plan), len(qfiles), len(hfiles), len(subs), n_new,
-                              " (dry run)" if args.dry_run else ""))
+    print("place: %d files, %d query pages, %d files of old versions, %d substitute files, "
+          "%d large files in media/ (%d written)%s"
+          % (len(plan), len(qfiles), len(hfiles), len(subs), len(media), n_new,
+             " (dry run)" if args.dry_run else ""))
     for why in sorted(skipped, key=lambda k: -skipped[k]):
         print("  skipped: %5d  %s" % (skipped[why], why))
 

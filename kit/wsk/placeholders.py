@@ -23,6 +23,11 @@ each page:
      same size with the text "Flash movie not archived" and the file name.
      Without it, the Flash player shows a large error panel in its place.
      The archive notice and MISSING.md still tell about the file.
+     [placeholders.menus] gives a menu for a lost Flash menu: the key is the
+     file name of the .swf, the value is a list of [label, address] pairs.
+     Such a movie becomes a bar of the same size with these links, and with
+     the text "MENU (NOT ORIGINAL)". Use it when the menu of a page was a Flash
+     movie that was not archived. The addresses go through the link check.
   4. Each page with images gets a small script. When a script of the old page
      changes an image to a file that is not there (a rollover), the script
      shows the same kind of placeholder. Without JavaScript, step 1 still
@@ -65,6 +70,8 @@ SPACER_RE = re.compile(r"(?:^|[/_-])(clear|spacer|space|pixel|pix|blank|dot|tran
                        r"[\w-]*\.(gif|png|jpe?g)$", re.IGNORECASE)
 TITLE = "This image was not archived"
 FLASH_TITLE = "This Flash movie was not archived"
+MENU_LABEL = "MENU (NOT ORIGINAL)"
+MENU_TITLE = "The Flash menu of this page was not archived. We made this menu. It is not original."
 OBJECT_RE = re.compile(r"<object\b[^<>]*>.*?</object\s*>", re.IGNORECASE | re.DOTALL)
 EMBED_RE = re.compile(r"<embed\b[^<>]*>(?:\s*</embed\s*>)?", re.IGNORECASE)
 PARAM_RE = re.compile(r"<param\b[^<>]*>", re.IGNORECASE)
@@ -151,14 +158,7 @@ def movie_src(tag):
 
 def flash_box(tag, src, colours):
     """An <img> placeholder with the size of the Flash block."""
-    a = attrs(re.match(r"<[^<>]*>", tag).group(0))
-    if not (size(a.get("width")) and size(a.get("height"))):
-        for e in EMBED_RE.findall(tag):
-            ea = attrs(e)
-            if size(ea.get("width")) and size(ea.get("height")):
-                a = ea
-                break
-    w, h = size(a.get("width")), size(a.get("height"))
+    w, h = flash_size(tag)
     name = posixpath.basename(src.split("?", 1)[0].split("#", 1)[0])
     label = "Flash movie not archived: %s" % name
     return ('<img src="%s"%s%s alt="%s" title="%s">' % (
@@ -167,7 +167,42 @@ def flash_box(tag, src, colours):
         html.escape(label, quote=True), FLASH_TITLE))
 
 
-def process(site, path, rel, colours, check, stats, flash=False, spacers=(), found=None):
+def flash_size(tag):
+    """Width and height of an <object> or <embed> block (None when not given)."""
+    a = attrs(re.match(r"<[^<>]*>", tag).group(0))
+    if not (size(a.get("width")) and size(a.get("height"))):
+        for e in EMBED_RE.findall(tag):
+            ea = attrs(e)
+            if size(ea.get("width")) and size(ea.get("height")):
+                a = ea
+                break
+    return size(a.get("width")), size(a.get("height"))
+
+
+def menu_box(tag, items, colours):
+    """A bar of links with the size of the Flash block, for a lost Flash menu."""
+    w, h = flash_size(tag)
+    box = ["display:inline-block", "box-sizing:border-box", "vertical-align:top",
+           "overflow:hidden", "white-space:nowrap", "text-align:center",
+           "background:%s" % colours["fill"], "border:1px solid %s" % colours["border"],
+           "font-family:Arial,Helvetica,sans-serif", "font-size:8pt", "font-weight:bold",
+           "color:%s" % colours["text"]]
+    if w:
+        box.append("width:%dpx" % w)
+    if h:
+        box += ["height:%dpx" % h, "line-height:%dpx" % max(h - 2, 1)]
+    else:
+        box.append("padding:4px 0")
+    link = ("color:%s;text-decoration:none;margin:0 7px" % colours["link"])
+    links = "".join('<a href="%s" style="%s">%s</a>' % (
+        html.escape(href, quote=True), link, html.escape(label)) for label, href in items)
+    return ('<span class="wsk-menu" title="%s" style="%s"><span style="font-weight:normal;'
+            'font-size:7pt;margin-right:5px;">%s:</span>%s</span>'
+            % (html.escape(MENU_TITLE, quote=True), ";".join(box), MENU_LABEL, links))
+
+
+def process(site, path, rel, colours, check, stats, flash=False, spacers=(), found=None,
+            menus=None):
     text = read(path)
     if is_redirect_shim(text):
         return "skipped-redirect-page"
@@ -225,6 +260,10 @@ def process(site, path, rel, colours, check, stats, flash=False, spacers=(), fou
         if found is not None:
             _fs, target = resolve_internal(public, src_rel, src)
             found.add(("flash", "/" + (target or src), rel))
+        name = posixpath.basename(src.split("?", 1)[0].split("#", 1)[0]).lower()
+        if menus and name in menus:
+            stats["menus"] = stats.get("menus", 0) + 1
+            return menu_box(tag, menus[name], colours)
         return flash_box(tag, src, colours)
 
     new = BLOCK_RE.sub("", text)
@@ -255,19 +294,31 @@ def main():
         return
     t = site["theme"]
     colours = {"fill": cfg["fill"] or t["body_bg"], "border": cfg["border"] or t["accent"],
-               "text": cfg["text"] or t["body_fg"]}
+               "text": cfg["text"] or t["body_fg"], "link": t.get("link") or t["body_fg"]}
+    menus = {}
+    for name, items in (cfg.get("menus") or {}).items():
+        if not (isinstance(items, list) and all(
+                isinstance(i, list) and len(i) == 2 and all(isinstance(x, str) for x in i)
+                for i in items)):
+            raise SystemExit("[placeholders.menus] %r must be a list of [label, address] pairs"
+                             % name)
+        menus[name.lower()] = items
+    if menus and not cfg["flash"]:
+        raise SystemExit("[placeholders.menus] needs [placeholders] flash = true")
     counts, stats = {}, {"images": 0, "spacers": 0, "flash": 0}
     spacers = {x.lower() for x in cfg.get("spacers", [])}
     found = set() if args.list else None
     for path, rel in pages(site.public):
         if os.path.basename(path) == "404.html":
             continue
-        count(counts, process(site, path, rel, colours, args.check, stats, cfg["flash"], spacers, found))
+        count(counts, process(site, path, rel, colours, args.check, stats, cfg["flash"], spacers, found,
+                              menus))
     report("placeholders", "checked" if args.check else "processed", counts)
     print("  images with a placeholder: %d, spacer images made transparent: %d"
           % (stats["images"], stats["spacers"]))
     if cfg["flash"]:
-        print("  Flash movies with a placeholder: %d" % stats["flash"])
+        print("  Flash movies with a placeholder: %d (menus that we made: %d)"
+              % (stats["flash"], stats.get("menus", 0)))
     if found is not None:
         with open(args.list, "w", encoding="utf-8") as fh:
             fh.write("kind\tmissing\tpage\n")

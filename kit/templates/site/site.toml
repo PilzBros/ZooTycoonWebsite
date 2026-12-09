@@ -80,6 +80,7 @@ publisher = ""
 
 [versions]
 max_versions = 50
+history = true                        # false: show only the latest capture of each page (see archive_versions)
 volatile = []                         # regex of text that changes on each visit (session codes)
 not_real_titles = []                  # title text of captures that are not real pages
 not_real_text = []                    # page text of captures that are not real pages
@@ -87,6 +88,7 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+files_at_page_time = false            # true: the latest version of a page also gets the files of its own time
 query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
 
 [placeholders]
@@ -96,9 +98,15 @@ fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
 spacers = []                          # more file names of spacer images, for example ["P2.gif"]
+# A menu of links for a lost Flash menu (needs flash = true). The key is the file name
+# of the .swf; the bar says "MENU (NOT ORIGINAL)". For example:
+# [placeholders.menus]
+# "nav.swf" = [["HOME", "/index.html"], ["NEWS", "/news.html"]]
 
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+autoplay = "auto"                     # "on": start each movie with no click (muted until a click)
+unmute_overlay = "visible"            # "hidden": no mute icon over a muted movie
 
 [localize]
 wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)

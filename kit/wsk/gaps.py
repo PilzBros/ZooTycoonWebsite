@@ -168,6 +168,12 @@ def run_linkcheck(site, known_hand):
             return json.load(fh)
 
 
+def md_name(text, limit=60):
+    """A file name for a Markdown code span: one line, short, no backticks."""
+    text = re.sub(r"\s+", " ", text).replace("`", "'")
+    return text if len(text) <= limit else text[:limit - 3] + "..."
+
+
 def md_block(site, items, anchors):
     by_reason = {}
     for rel, (reason, n) in items.items():
@@ -208,8 +214,8 @@ def md_block(site, items, anchors):
         for folder in sorted(folders):
             group = folders[folder]
             lines.append("- `/%s` (%d): %s" % (
-                folder + "/" if folder else "", len(group),
-                ", ".join("`%s`%s" % (posixpath.basename(rel) or rel,
+                md_name(folder + "/" if folder else ""), len(group),
+                ", ".join("`%s`%s" % (md_name(posixpath.basename(rel) or rel),
                                       " (%d links)" % n if n > 1 else "")
                           for rel, n in group)))
         lines.append("")

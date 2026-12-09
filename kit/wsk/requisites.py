@@ -37,7 +37,7 @@ import time
 import urllib.parse
 
 from wsk import cdx, config, lanes, sitepaths, store
-from wsk.versions import displayed
+from wsk.versions import shown
 
 ASSET_RE = re.compile(
     r"""(?:<(?:img|script|embed|input|frame|iframe|bgsound)\b[^<>]*?\b(?:src|lowsrc)"""
@@ -66,7 +66,7 @@ def find(site, external=None):
     vpath = site.path("versions")
     if os.path.isfile(vpath):
         for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
-            for v in displayed(p["versions"], site["versions"]["max_versions"]):
+            for v in shown(site, p["versions"]):
                 sources.append((os.path.join(site.path("captures"), v["capture"]), v["original"]))
     mpath = os.path.join(site.dir, "manifest.json")
     if os.path.isfile(mpath):

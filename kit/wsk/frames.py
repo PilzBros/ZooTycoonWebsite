@@ -14,10 +14,11 @@ This build step does these things:
      /_archive/frames/<page>.html. It has the label of the notice, a link to
      the full notice, and the PAGE HISTORY links of the frame set and of each
      frame that has older versions. These links open in the full window.
-  2. Each page that is in a frame of a frame set gets a small script after
-     its notice and bar. When the page shows in one of our frame sets (the
-     top window has the notice frame), the script hides the notice and the
-     bar of the page. When the page opens alone, or with no JavaScript, the
+  2. Each page gets a small script after its notice and bar (when the site
+     has frame sets). When the page shows in one of our frame sets (the top
+     window has the notice frame), for example as the first page of a frame
+     or after a link with target="<frame>", the script hides the notice and
+     the bar of the page. When the page opens alone, or with no JavaScript, the
      page shows the full notice and bar.
   3. The /history/ index page gets an anchor for each page, so that the
      links of the notice frame go to the versions of that page.
@@ -30,6 +31,17 @@ Settings in site.toml:
     [frames]
     enabled = true      # false: do not change frame sets
     height = 26         # height of the notice frame, in pixels
+    fill = "#000000"    # colour around a frame set of a fixed size
+
+    [[frames.fixed]]    # a frame set that opened in a small window of a fixed size
+    regex = "(^|/)(past|future)\\.html$"
+    width = 700
+    height = 500
+
+A frame set in [[frames.fixed]] keeps its size in a large window: it shows
+in the middle, below the notice row, with the "fill" colour around it. The
+old site opened such frame sets in a pop-up window of that size. Without
+this, the browser stretches the frames of a fixed size to the full window.
 """
 import html
 import json
@@ -51,6 +63,9 @@ WRAP_START = "<!-- archive-frames:start -->"
 WRAP_END = "<!-- archive-frames:end -->"
 WRAP_RE = re.compile(r"<!-- archive-frames:start -->.*?<!-- archive-frames:end -->\n?", re.DOTALL)
 CLOSE_MARK = "<!-- archive-frames:close -->"
+CLOSE_END = "<!-- archive-frames:closeend -->"
+CLOSE_RE = re.compile(r"<!-- archive-frames:close -->.*?<!-- archive-frames:closeend -->", re.DOTALL)
+FILL_PAGE = "fill.html"
 HIDE_RE = block_re("archive-frame-hide")
 VP_END = "<!-- version-picker:end -->"
 BANNER_END = "<!-- archive-banner:end -->"
@@ -89,11 +104,10 @@ class Frames:
         self.public = site.public
         self.height = int(site.cfg.get("frames", {}).get("height", 26))
         self.pages = versions.load_pages(site)
-        limit = site["versions"]["max_versions"]
         self.count = {}        # file of a page (or of an old version) -> (page path, versions shown)
         self.old = {}          # file of an old version -> (version, page path)
         for p in self.pages:
-            shown = versions.displayed(p["versions"], limit)
+            shown = versions.shown(site, p["versions"])
             for v in shown[:-1]:
                 if v.get("rel"):
                     self.old[v["rel"]] = (v, p["page"])
@@ -184,19 +198,36 @@ body{margin:0;background:%(bg)s;color:%(fg)s;%(style)s}
        "label": label, "me": esc(me), "sep": " &middot; " if links else "",
        "links": " &middot; ".join(links), "full": full}
 
+    def fixed_size(self, rel):
+        """(width, height) when the frame set has a fixed size, else None."""
+        page = re.sub(r"^history/(.+)/\d{14}\.html$", r"\1", rel)
+        for f in self.site.cfg.get("frames", {}).get("fixed", []):
+            if re.search(f["regex"], rel) or re.search(f["regex"], page):
+                return int(f["width"]), int(f["height"])
+        return None
+
     def wrap(self, text, rel):
         """The frame set with the notice row at the top."""
-        work = WRAP_RE.sub("", text).replace(CLOSE_MARK + "</FRAMESET>", "")
+        work = CLOSE_RE.sub("", WRAP_RE.sub("", text)).replace(CLOSE_MARK + "</FRAMESET>", "")
         m = FRAMESET_OPEN_RE.search(work)
         if not m:
             return None
         src = "/" + NOTICE_DIR + "/" + rel
-        head = ('%s<FRAMESET ROWS="%d,*" FRAMEBORDER="0" BORDER="0" FRAMESPACING="0">'
-                '<FRAME NAME="%s" SRC="%s" SCROLLING="NO" NORESIZE MARGINWIDTH="0" MARGINHEIGHT="0">'
-                '%s\n' % (WRAP_START, self.height, NOTICE_NAME, html.escape(src, quote=True), WRAP_END))
+        frame = ('<FRAME %sSRC="%s" SCROLLING="NO" NORESIZE MARGINWIDTH="0" MARGINHEIGHT="0">')
+        notice = frame % ('NAME="%s" ' % NOTICE_NAME, html.escape(src, quote=True))
+        size = self.fixed_size(rel)
+        if size:
+            fill = frame % ("", "/" + NOTICE_DIR + "/" + FILL_PAGE)
+            head = ('%s<FRAMESET ROWS="%d,%d,*" FRAMEBORDER="0" BORDER="0" FRAMESPACING="0">%s'
+                    '<FRAMESET COLS="*,%d,*" FRAMEBORDER="0" BORDER="0" FRAMESPACING="0">%s%s\n'
+                    % (WRAP_START, self.height, size[1], notice, size[0], fill, WRAP_END))
+            tail = CLOSE_MARK + fill + "</FRAMESET>" + fill + "</FRAMESET>" + CLOSE_END
+        else:
+            head = ('%s<FRAMESET ROWS="%d,*" FRAMEBORDER="0" BORDER="0" FRAMESPACING="0">%s%s\n'
+                    % (WRAP_START, self.height, notice, WRAP_END))
+            tail = CLOSE_MARK + "</FRAMESET>" + CLOSE_END
         work = work[:m.start()] + head + work[m.start():]
         closes = list(FRAMESET_CLOSE_RE.finditer(work))
-        tail = CLOSE_MARK + "</FRAMESET>"
         if closes:
             at = closes[-1].end()
             work = work[:at] + tail + work[at:]
@@ -226,7 +257,7 @@ body{margin:0;background:%(bg)s;color:%(fg)s;%(style)s}
             text = read(path)
             if not is_frameset(text):
                 continue
-            kids = self.frames_of(rel, WRAP_RE.sub("", text))
+            kids = self.frames_of(rel, CLOSE_RE.sub("", WRAP_RE.sub("", text)))
             children.update(c for _n, c in kids)
             new = self.wrap(text, rel)
             if new is None:
@@ -239,19 +270,33 @@ body{margin:0;background:%(bg)s;color:%(fg)s;%(style)s}
                 os.makedirs(os.path.dirname(dest), exist_ok=True)
                 write(dest, self.notice_page(rel, kids))
         for rel in sorted(children):
-            path = os.path.join(self.public, rel)
-            if not os.path.isfile(path):
+            if not os.path.isfile(os.path.join(self.public, rel)):
                 count(counts, "frame page not found")
-                continue
-            text = read(path)
-            if is_frameset(text):
-                continue        # a frame set in a frame: its own notice row is enough
-            new = self.add_hide(text)
-            count(counts, "page in a frame" if new != text else "page in a frame unchanged")
-            if new != text and not check:
-                write(path, new)
+        # Each page can show in a frame of our frame sets: the first pages of
+        # the frames, and the pages that links open in a frame (target=...).
+        # So each page gets the script. It hides the notice and the bar only
+        # when the top window is one of our frame sets with the notice row.
+        if children or any(k.startswith("frame set") for k in counts):
+            for path, rel in pages(self.public):
+                if rel.startswith(NOTICE_DIR + "/"):
+                    continue
+                text = read(path)
+                if is_frameset(text):
+                    continue    # a frame set in a frame: its own notice row is enough
+                new = self.add_hide(text)
+                kind = "page in a frame" if rel in children else "other page"
+                count(counts, kind if new != text else kind + " unchanged")
+                if new != text and not check:
+                    write(path, new)
         if children and self.history and not check:
             self.anchor_history()
+        if self.site.cfg.get("frames", {}).get("fixed") and not check:
+            dest = os.path.join(self.public, NOTICE_DIR, FILL_PAGE)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            write(dest, '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
+                  '<meta name="robots" content="noindex"><title>Archive</title></head>'
+                  '<body style="margin:0;background:%s"></body></html>\n'
+                  % html.escape(self.site.cfg.get("frames", {}).get("fill", "#000000")))
         return counts
 
     def anchor_history(self):

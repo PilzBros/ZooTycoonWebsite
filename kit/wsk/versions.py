@@ -19,6 +19,10 @@ This build step does these things for each page in versions.json:
      each month at most. The other versions stay in captures/ but are not built.
   5. It writes the /history/ index page.
 
+With [versions] history = false, the site shows only the latest capture of each
+page: no bar, no /history/ files and no /history/ index. The older versions stay
+in versions.json; the archive_versions tool packs them into the site folder.
+
 The bar is plain HTML (<details> and links), so it works without JavaScript.
 The small script only closes the menu on an outside click or Escape. Styles are
 inline, because many old captures load no style sheet. The colours come from
@@ -146,14 +150,27 @@ def displayed(versions, limit):
     return keep
 
 
+def history_on(site):
+    """False when [versions] history = false: the site shows only the latest
+    capture of each page. There is no PAGE HISTORY bar and no /history/ folder."""
+    return bool(site["versions"].get("history", True))
+
+
+def shown(site, versions):
+    """The versions that the site shows for one page, oldest first. The last
+    one is the page itself. With [versions] history = false: only the latest."""
+    if not history_on(site):
+        return list(versions[-1:])
+    return displayed(versions, site["versions"]["max_versions"])
+
+
 def history_map(site, full=False):
     """For each built /history/ file: the address of the latest page (or, with
     full=True, the pair (page address, version record)). The seo step uses this
     for the canonical link of old versions."""
     out = {}
-    limit = site["versions"]["max_versions"]
     for page in load_pages(site):
-        for v in displayed(page["versions"], limit)[:-1]:
+        for v in shown(site, page["versions"])[:-1]:
             out[v["rel"]] = (page["page"], v) if full else page["page"]
     return out
 
@@ -273,19 +290,43 @@ def add_base(text, href):
     return tag + text
 
 
-def materialize(site, v, strip):
-    """Write one version from captures/ to public/<rel>. Return False when the
-    capture file is not there."""
+FRAG_HREF_RE = re.compile(r"""(\bhref\s*=\s*["']?)(#[^"'\s>]*)""", re.IGNORECASE)
+
+
+def capture_text(site, v, strip, dest_rel):
+    """The text of a capture for the file public/<dest_rel>, or None when the
+    capture file is not there.
+
+    When the file is not in the folder of the original address (an old
+    version in /history/), the text gets <base href>, so that relative links
+    still work. A link to an anchor of the page itself ("#" or "#top") then
+    gets the address of the file, because with <base> the browser sends "#"
+    to the base folder (old menus use <a href="#" onClick=...>)."""
     src = os.path.join(site.path("captures"), v["capture"])
     if not os.path.isfile(src):
-        return False
+        return None
     with open(src, "rb") as fh:
         data = fh.read()
     for pat in strip:
         data = pat.sub(b"", data)
-    text, _ = normalize_charset.decode(data, normalize_charset.fallback_for(site, v["rel"]))
-    text = add_base(text, base_dir(v["url"]))
-    dest = os.path.join(site.public, v["rel"])
+    text, _ = normalize_charset.decode(data, normalize_charset.fallback_for(site, dest_rel))
+    base = base_dir(v["url"])
+    own = "/" + dest_rel.rsplit("/", 1)[0] + "/" if "/" in dest_rel else "/"
+    if base != own:
+        text = add_base(text, base)
+        me = "/" + dest_rel
+        text = FRAG_HREF_RE.sub(lambda m: m.group(1) + me + m.group(2), text)
+    return text
+
+
+def materialize(site, v, strip, dest_rel=None):
+    """Write one version from captures/ to public/<rel> (or public/<dest_rel>).
+    Return False when the capture file is not there."""
+    dest_rel = dest_rel or v["rel"]
+    text = capture_text(site, v, strip, dest_rel)
+    if text is None:
+        return False
+    dest = os.path.join(site.public, dest_rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     write(dest, text)
     normalize_charset.process(dest, False)
@@ -357,11 +398,11 @@ def run(site, check=False):
             write(dest, text)
 
     for page in pages:
-        versions = displayed(page["versions"], limit)
-        shown = {v["rel"] for v in versions}
+        versions = shown(site, page["versions"])
+        shown_rels = {v["rel"] for v in versions}
         for v in page["versions"]:
             path = os.path.join(site.public, v["rel"])
-            if v["rel"] not in shown:
+            if v["rel"] not in shown_rels:
                 n_hidden += 1
                 if os.path.isfile(path) and not check:
                     os.remove(path)
@@ -387,20 +428,33 @@ def run(site, check=False):
             if rel not in targets and not os.path.isfile(os.path.join(site.public, rel)):
                 put(rel, redirect_page(page["page"]))
                 n_alias += 1
-        if len(versions) > 1:
-            main_text = inject(latest_text, picker(site, page, versions, latest))
-        else:
-            main_text = BLOCK_RE.sub("", latest_text)
-        if main_text is None and NO_BODY_OK_RE.search(latest_text[:20000]):
-            main_text = latest_text      # a frame set or a redirect page: no bar
-        if main_text is None:
-            errors.append("%s: latest capture has no <body>" % page["page"])
-            continue
+        failed = False
         for rel in targets:
+            text = latest_text
+            if "capture" in latest and not check and materialize(site, latest, strip, rel):
+                # The latest capture at the address of the page: no <base>
+                # when the page is in the folder of its original address.
+                text = read(os.path.join(site.public, rel))
+            if len(versions) > 1:
+                main_text = inject(text, picker(site, page, versions, latest))
+            else:
+                main_text = BLOCK_RE.sub("", text)
+            if main_text is None and NO_BODY_OK_RE.search(text[:20000]):
+                main_text = text         # a frame set or a redirect page: no bar
+            if main_text is None:
+                errors.append("%s: latest capture has no <body>" % page["page"])
+                failed = True
+                break
             put(rel, main_text)
             n_main += 1
+        if failed:
+            continue
         if not check and os.path.isfile(latest_path) and latest["rel"] not in targets:
             os.remove(latest_path)   # the page itself is now this version
+            try:                     # no empty /history/<page>/ folders
+                os.removedirs(os.path.dirname(latest_path))
+            except OSError:
+                pass
         for v in versions[:-1]:
             path = os.path.join(site.public, v["rel"])
             if not os.path.isfile(path):
@@ -417,7 +471,7 @@ def run(site, check=False):
                 continue
             put(v["rel"], text)
             n_old += 1
-    if pages and site["versions"]["history_index"] and not check:
+    if pages and site["versions"]["history_index"] and history_on(site) and not check:
         history_index(site, pages, limit)
     print("versions: %d pages, %d page files set to their latest capture, %d older versions "
           "given the bar, %d made from captures/, %d not shown (over %d versions), "
