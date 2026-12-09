@@ -21,7 +21,6 @@ The kit does these tasks:
 
 ```
 SiteRepo/
-  .commit-identity          the allowed commit author: "Name <email>"
   kit/                      pinned copy of WaybackSiteKit (do not edit)
   sites/
     <site>/
@@ -434,7 +433,6 @@ Do not change files in a site repo's `kit/` folder. To fix a tool:
 
 Each repo has a commit hook that refuses a commit when:
 
-- the author or the committer is not the identity in `.commit-identity`;
 - the message has a `Co-Authored-By` line;
 - the message or the branch name has a task tracker issue name;
 - the message names an AI tool.

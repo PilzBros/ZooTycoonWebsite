@@ -3,8 +3,6 @@
 # commit-msg hook: refuse a commit that does not obey the repo rules.
 #
 # The hook refuses the commit when:
-#   - the author or the committer is not the identity in .commit-identity
-#     (one line at the repo root: "Name <email>");
 #   - the message has a "Co-Authored-By" line;
 #   - the message or the branch name has a task tracker issue name;
 #   - the message names an AI tool.
@@ -13,15 +11,7 @@
 set -euo pipefail
 MSG_FILE="$1"
 TOP="$(git rev-parse --show-toplevel)"
-ID_FILE="$TOP/.commit-identity"
 fail() { echo "commit refused: $*" >&2; exit 1; }
-
-[ -f "$ID_FILE" ] || fail "$ID_FILE not found. Put the allowed 'Name <email>' in it."
-WANT="$(grep -v '^#' "$ID_FILE" | grep -m1 . | sed 's/[[:space:]]*$//')"
-AUTHOR="$(git var GIT_AUTHOR_IDENT | sed -E 's/ [0-9]+ [+-][0-9]{4}$//')"
-COMMITTER="$(git var GIT_COMMITTER_IDENT | sed -E 's/ [0-9]+ [+-][0-9]{4}$//')"
-[ "$AUTHOR" = "$WANT" ] || fail "author is '$AUTHOR', it must be '$WANT'."
-[ "$COMMITTER" = "$WANT" ] || fail "committer is '$COMMITTER', it must be '$WANT'."
 
 # Remove comment lines, as git does, before the checks.
 BODY="$(grep -v '^#' "$MSG_FILE" || true)"

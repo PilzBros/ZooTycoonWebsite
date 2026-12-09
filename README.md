@@ -36,7 +36,6 @@ The `zootycoon2` site has two original sites on one host:
 ## Repo layout
 
 ```
-.commit-identity         the allowed commit author
 social-preview.png       repo picture and share image (1280 x 640), from the 2005 home page art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/

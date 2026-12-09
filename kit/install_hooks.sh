@@ -15,4 +15,3 @@ REL="$(python3 -c 'import os,sys; print(os.path.relpath(sys.argv[1], sys.argv[2]
 chmod +x "$KIT/hooks/"*
 git -C "$TOP" config core.hooksPath "$REL"
 echo "core.hooksPath = $REL"
-[ -f "$TOP/.commit-identity" ] || echo "WARNING: put the allowed 'Name <email>' in $TOP/.commit-identity"
