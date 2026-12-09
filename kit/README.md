@@ -166,8 +166,8 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 3 | `versions` | Shows the latest capture on each page. Adds the PAGE HISTORY bar and the `/history/` pages. Makes redirect pages for the other addresses of a page (for example `default.asp`). |
 | 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site and links to FTP files (`ftp://`) to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
 | 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. `[contents] intro` replaces the text below the heading. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
-| 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. |
-| 6 | `seo` | Adds the description, canonical address, Open Graph, Twitter, hreflang and JSON-LD tags. |
+| 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. Each address is the one that Cloudflare Pages serves with a 200: `/a/b` for `a/b.html`, `/a/` for `a/index.html`. |
+| 6 | `seo` | Adds the description, canonical address, Open Graph, Twitter, hreflang and JSON-LD tags. The addresses have no `.html`, as in the sitemap. |
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
 | 8 | `banner` | Adds the archive notice to each page. |
@@ -175,7 +175,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 8c | `compat` | Adds the style sheets of `[[compat]]` to the pages that they select. |
 | 9 | `flash` | Adds the Ruffle Flash player to the pages that have Flash, and to the pages with a Flash detection script (for example `MM_FlashDispatch`). |
 | 10 | `linkcheck` | Fails when an internal link or an anchor is broken. A link to `#top` is always correct, because the browser then goes to the top of the page. |
-| 11 | `seo_check` | Fails when an indexable page has no title, description or canonical address, or when the sitemap is not correct. |
+| 11 | `seo_check` | Fails when an indexable page has no title, description or canonical address, when the sitemap is not correct, or when a sitemap, canonical or `og:url` address ends in `.html` (Pages answers those with a 308 redirect). |
 | 12 | `count_check` | Fails when the output has more than 19,000 files or a file larger than 25 MiB. |
 | 13 | `issueref_check` | Fails when a file in the site or the kit has a task tracker issue name. |
 

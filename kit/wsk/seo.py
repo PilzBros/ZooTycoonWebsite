@@ -13,7 +13,9 @@ For each page, the step:
     there is only one.
 
 Old versions in /history/ get "noindex, follow" and a canonical link to the
-latest page. Redirect pages and pages that already have noindex are not changed.
+latest page. Every address that the block has is the one that Cloudflare Pages
+serves with a 200 (html_util.served_url): "/a/b", not "/a/b.html", which
+Pages answers with a 308 redirect. Redirect pages and pages that already have noindex are not changed.
 A second run replaces the block and does not add a second one.
 """
 import html
@@ -24,7 +26,7 @@ import re
 from wsk import config, sitepaths, versions
 from wsk.html_util import (HEAD_CLOSE_RE, NOINDEX_RE, block_re, count,
                            is_archived_redirect, is_redirect_shim, page_url, pages, read, report,
-                           write)
+                           served_path, served_url, write)
 
 HTML_OPEN_RE = re.compile(r"<html\b[^>]*>", re.IGNORECASE)
 START = "<!-- seo:start -->"
@@ -125,9 +127,9 @@ def alternates(site, rel):
     for e in langs:
         cand = e["prefix"].lstrip("/") + rest
         if os.path.isfile(os.path.join(site.public, cand)):
-            out.append((e["lang"], page_url(site.base_url, cand)))
+            out.append((e["lang"], served_url(site.base_url, cand)))
             if e.get("default"):
-                out.append(("x-default", page_url(site.base_url, cand)))
+                out.append(("x-default", served_url(site.base_url, cand)))
     return out if len(out) > 1 else []
 
 
@@ -248,11 +250,11 @@ def process(site, indexer, path, rel, check):
     if suffix and raw.endswith(suffix):
         raw = raw[: -len(suffix)].rstrip()
     title = html.unescape(raw).strip() or name
-    url = page_url(site.base_url, rel)
+    url = served_url(site.base_url, rel)
     canonical = url
     robots = "index, follow"
     if kind == "history":
-        canonical = site.base_url + indexer.history[rel]
+        canonical = site.base_url + served_path(indexer.history[rel])
         robots = "noindex, follow"
     elif kind == "noindex":
         robots = "noindex, follow"

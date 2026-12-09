@@ -3,13 +3,15 @@
 Hugo's own sitemap knows only the pages that Hugo makes, not the archived
 pages that it copies. This step reads the output folder, so the sitemap has
 every page that search engines may index. Old versions, redirect pages, 404
-pages and pages with noindex are not in it (see seo.Indexer).
+pages and pages with noindex are not in it (see seo.Indexer). Each address is the one
+that Cloudflare Pages serves with a 200: "/a/b" for a/b.html and "/a/" for
+a/index.html (see html_util.served_url), not an address that redirects.
 """
 import os
 import xml.sax.saxutils as sx
 
 from wsk import config, seo
-from wsk.html_util import page_url, pages, read
+from wsk.html_util import pages, read, served_url
 
 
 def indexable_urls(site):
@@ -17,7 +19,7 @@ def indexable_urls(site):
     urls = set()
     for path, rel in pages(site.public):
         if indexer.kind(rel, read(path)) == "index":
-            urls.add(page_url(site.base_url, rel))
+            urls.add(served_url(site.base_url, rel))
     return sorted(urls)
 
 

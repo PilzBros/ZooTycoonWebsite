@@ -138,6 +138,28 @@ def page_url(base_url, rel):
     return base_url.rstrip("/") + path
 
 
+def served_path(path):
+    """The address that Cloudflare Pages serves a page at with a 200.
+    Pages answers "/a/b.html" with a 308 redirect to "/a/b", and
+    "/a/index.html" with a 308 redirect to "/a/". Other names (.htm, .asp,
+    query pages) are served as they are. Only the path part changes."""
+    path, sep, rest = path.partition("?")
+    head, hsep, frag = path.partition("#")
+    if hsep:
+        path, rest, sep = head, frag, "#"
+    if path.endswith("/index.html"):
+        path = path[: -len("index.html")]
+    elif path.endswith(".html") and not path.endswith("/.html"):
+        path = path[: -len(".html")]
+    return path + sep + rest
+
+
+def served_url(base_url, rel):
+    """The full address that search engines and visitors get with a 200: the
+    sitemap, canonical, og:url, hreflang and JSON-LD use this one."""
+    return served_path(page_url(base_url, rel))
+
+
 def nice_date(ts):
     return "%d %s %s" % (int(ts[6:8]), MONTHS[int(ts[4:6]) - 1], ts[:4])
 

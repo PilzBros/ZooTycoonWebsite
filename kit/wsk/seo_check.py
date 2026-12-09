@@ -5,21 +5,32 @@ The check fails when:
     or no canonical address;
   - an old version in /history/ is not "noindex" or its canonical address is
     not the latest page;
-  - the addresses in sitemap.xml are not the same as the indexable pages.
+  - the addresses in sitemap.xml are not the same as the indexable pages;
+  - an address in sitemap.xml, a canonical address or an og:url ends in
+    ".html". Cloudflare Pages answers those with a 308 redirect, so search
+    engines get a redirect and not the page (see html_util.served_url).
 """
 import html
 import os
 import re
 import sys
+import urllib.parse
 
 from wsk import config, seo, sitemap
-from wsk.html_util import page_url, pages, read
+from wsk.html_util import pages, read, served_path, served_url
 
 TITLE_RE = re.compile(r"<title[^>]*>\s*\S.*?</title>", re.IGNORECASE | re.DOTALL)
 DESC_RE = re.compile(r'<meta name="description" content="([^"]+)">')
 CANON_RE = re.compile(r'<link rel="canonical" href="([^"]+)">')
 ROBOTS_RE = re.compile(r'<meta name="robots" content="([^"]+)">')
 LOC_RE = re.compile(r"<loc>([^<]+)</loc>")
+OG_URL_RE = re.compile(r'<meta property="og:url" content="([^"]+)">')
+
+
+def redirects(url):
+    """True when Cloudflare Pages answers the address with a 308 redirect."""
+    path = urllib.parse.urlsplit(url).path
+    return path.endswith(".html")
 
 
 def run(site, show=20):
@@ -36,20 +47,32 @@ def run(site, show=20):
             if missing:
                 errors.append("%s: no %s" % (rel, ", ".join(missing)))
             m = CANON_RE.search(text)
-            if m and html.unescape(m.group(1)) != page_url(site.base_url, rel):
+            if m and redirects(html.unescape(m.group(1))):
+                errors.append("%s: canonical %s ends in .html (a 308 redirect)" % (rel, m.group(1)))
+            elif m and html.unescape(m.group(1)) != served_url(site.base_url, rel):
                 errors.append("%s: canonical %s is not the page address" % (rel, m.group(1)))
+            og = OG_URL_RE.search(text)
+            if og and redirects(html.unescape(og.group(1))):
+                errors.append("%s: og:url %s ends in .html (a 308 redirect)" % (rel, og.group(1)))
         elif kind == "history":
             n_hist += 1
             r, c = ROBOTS_RE.search(text), CANON_RE.search(text)
             if not r or "noindex" not in r.group(1):
                 errors.append("%s: old version is not noindex" % rel)
-            want = site.base_url + indexer.history[rel]
-            if not c or html.unescape(c.group(1)) != want:
+            want = site.base_url + served_path(indexer.history[rel])
+            if c and redirects(html.unescape(c.group(1))):
+                errors.append("%s: canonical %s ends in .html (a 308 redirect)" % (rel, c.group(1)))
+            elif not c or html.unescape(c.group(1)) != want:
                 errors.append("%s: canonical is not the latest page %s" % (rel, want))
     smap = os.path.join(site.public, "sitemap.xml")
     if os.path.isfile(smap):
         with open(smap, encoding="utf-8") as fh:
             listed = {html.unescape(u) for u in LOC_RE.findall(fh.read())}
+        redirecting = sorted(u for u in listed if redirects(u))
+        for u in redirecting[:show]:
+            errors.append("sitemap: %s ends in .html (a 308 redirect)" % u)
+        if len(redirecting) > show:
+            errors.append("sitemap: %d more addresses end in .html" % (len(redirecting) - show))
         want = set(sitemap.indexable_urls(site))
         for u in sorted(want - listed)[:show]:
             errors.append("sitemap: %s is not in sitemap.xml" % u)
