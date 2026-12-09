@@ -28,6 +28,7 @@ The `zootycoon2` site has two original sites on one host:
 | `/games/zootycoon/zoo2/` | `microsoft.com/games/zootycoon/zoo2/` | June 2004 to February 2008 |
 
 - The two sites do not use the same paths. Thus, each page keeps its original address.
+- The root `/` of `zootycoon.com` was a region selector (a Flash movie). The English home page was `/default.htm`. Thus, these are two pages on the site.
 - The archive notice on each page names the original site of that page.
 - The content system of `zootycoon.com` also sent each page from a template address, for example `/ZooTycoonCom/Templates/Secondary.aspx?NRORIGINALURL=/Products/...`. The site uses the normal address of each page. The raw Internet Archive data keeps the template captures.
 - The forums (`forums.zootycoon.com`) are not part of the site.

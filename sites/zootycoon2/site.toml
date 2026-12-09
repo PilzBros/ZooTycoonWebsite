@@ -90,6 +90,9 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "always"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+# On zootycoon.com the root "/" is the region selector, but "/default.htm" is
+# the English home page. Thus "/default.htm" is its own page.
+aliases = { "/default.htm" = "/default.htm", "/default.html" = "/default.htm" }
 
 [placeholders]
 enabled = true                        # true: a box with the alt text for each image that was not archived
