@@ -15,7 +15,7 @@
 #     bash kit/wsk.sh seo simcity3000 --check         # one build step, report only
 #
 # Tools: cdx, download, make_versions, requisites, place, lanes, normalize_charset,
-# versions, localize, contents, sitemap, seo, crosslinks, banner, flash, linkcheck, seo_check, count_check,
+# versions, localize, contents, sitemap, seo, crosslinks, placeholders, unlink, banner, flash, linkcheck, seo_check, count_check,
 # issueref_check, gaps, preview, archive_versions.
 set -euo pipefail
 KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -3,7 +3,7 @@ import os
 import re
 
 # Archived pages keep their original names. All of these are HTML pages.
-PAGE_EXT = (".html", ".htm", ".php", ".phtml", ".asp", ".aspx", ".shtml", ".jsp", ".cfm")
+PAGE_EXT = (".html", ".htm", ".php", ".phtml", ".asp", ".aspx", ".shtml", ".jsp", ".cfm", ".pl", ".cgi")
 # Page types that Cloudflare Pages does not send as text/html (see localize).
 OLD_PAGE_EXT = tuple(e for e in PAGE_EXT if e not in (".html", ".htm"))
 # A page has at least one of these tags near its start.

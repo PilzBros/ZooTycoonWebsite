@@ -11,7 +11,10 @@
 # (7z t), unpacks it to a temporary folder and checks each file against
 # SHA256SUMS. Use a label (for example "phase2") for a second pack of a site.
 #
-# The store folder is WSK_RAW_STORE.
+# The store folder is WSK_RAW_STORE. WSK_7Z_THREADS sets the number of 7z
+# threads (default: all cores). Use 1 or 2 on a host with little free memory:
+# 7z -mx=9 needs about 700 MB for each 2 threads. The test unpack goes to
+# TMPDIR; on a host where /tmp is in memory, set TMPDIR to a disk folder.
 set -euo pipefail
 SITE="${1:-}"
 LABEL="${2:-}"
@@ -41,7 +44,9 @@ COUNT="$(wc -l < "$TMP/SHA256SUMS")"
 echo "    $COUNT files"
 
 echo "==> Pack $ARCHIVE"
-(cd "$STORE" && 7z a -t7z -mx=9 -bd -bso0 "$ARCHIVE" "$SITE")
+MT=()
+if [ -n "${WSK_7Z_THREADS:-}" ]; then MT=("-mmt=$WSK_7Z_THREADS"); fi
+(cd "$STORE" && 7z a -t7z -mx=9 "${MT[@]}" -bd -bso0 "$ARCHIVE" "$SITE")
 (cd "$TMP" && 7z a -t7z -bd -bso0 "$ARCHIVE" SHA256SUMS)
 
 echo "==> Test the 7z file"

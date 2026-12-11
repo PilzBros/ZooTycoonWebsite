@@ -42,8 +42,9 @@ import urllib.parse
 from wsk import cdx, config, sitepaths, store
 
 KM_START, KM_END = "# gaps:start", "# gaps:end"
+QUERY_FILE_RE = re.compile(r"__[^/]*\.html$")
 MD_START, MD_END = "<!-- gaps:start -->", "<!-- gaps:end -->"
-PAGE_EXT = (".html", ".htm", ".shtml", ".phtml", ".php", ".asp", ".aspx", ".jsp", ".cfm")
+PAGE_EXT = (".html", ".htm", ".shtml", ".phtml", ".php", ".asp", ".aspx", ".jsp", ".cfm", ".pl", ".cgi")
 IMAGE_EXT = (".gif", ".jpg", ".jpeg", ".png", ".bmp", ".ico")
 REASONS = [
     ("dynamic", "Server program (form, chat, search or login). A static copy cannot do its work."),
@@ -94,7 +95,8 @@ def kind_of(rel):
 
 
 def index_rows(site, sp):
-    """CDX rows by our path, and by our path in lowercase."""
+    """CDX rows by our path, and by our path in lowercase. A row with a query
+    string is also under the file of its query page ("list.asp__page-2.html")."""
     exact, lower = {}, {}
     for r in cdx.load_rows(site):
         p = urllib.parse.urlsplit(r["original"])
@@ -102,15 +104,20 @@ def index_rows(site, sp):
             continue
         path = sp.norm_path(p.hostname or "", p.path or "/")
         item = (r["timestamp"], r["statuscode"], r["mimetype"])
-        exact.setdefault(path, []).append(item)
-        lower.setdefault(path.lower(), []).append(item)
+        paths = [path]
+        q = sp.norm_query(p.query)
+        if q:
+            paths.append(sitepaths.query_file(path, q))
+        for x in paths:
+            exact.setdefault(x, []).append(item)
+            lower.setdefault(x.lower(), []).append(item)
     return exact, lower
 
 
 def not_sent_paths(site, sdir, sp):
     """Paths that have a fetch-log line with no usable capture."""
     good, tried = set(), set()
-    for rec in store.read_log(sdir):
+    for rec in store.read_logs(sdir, site):
         if rec.get("kind") != "capture":
             continue
         p = urllib.parse.urlsplit(rec.get("original", ""))
@@ -127,17 +134,20 @@ def classify(rel, site, rows, sent_fail, dynamic):
     cands = [path]
     if path.endswith("/index.html"):
         cands.append(path[: -len("index.html")])
-    if any(d in path for d in dynamic):
+    # The file of a query page ("board.pl__read-12.html", a message of a
+    # bulletin board) is a page that the archive has or does not have, not a
+    # server program.
+    if any(d in path for d in dynamic) and not QUERY_FILE_RE.search(path):
         return "dynamic"
     found = []
     for c in cands:
         found += rows[0].get(c, []) or rows[1].get(c.lower(), [])
     if not found:
         return "none"
-    off = site["official"]
+    start, end = site.official_for(path)
     ok = [f for f in found if f[1] == "200"]
     if ok:
-        inside = [f for f in ok if off["start"] <= f[0] <= off["end"]]
+        inside = [f for f in ok if start <= f[0] <= end]
         if not inside:
             return "outside"
         if any(c.lower() in sent_fail for c in cands):

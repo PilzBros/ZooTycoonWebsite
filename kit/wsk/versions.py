@@ -30,6 +30,15 @@ With [versions] history = false, the site shows only the latest capture of each
 page: no bar, no /history/ files and no /history/ index. The older versions stay
 in versions.json; the archive_versions tool packs them into the site folder.
 
+With [versions] alias_files = false, the other addresses of a page get no
+redirect page. The step writes them into one file, /alias-map.json:
+{"addresses": {"/old/address": "/page"}, "patterns": [[regex, replacement]]}
+(the patterns are [versions] alias_patterns, in JavaScript form). The localize
+step changes the links to these addresses, and the 404 page reads the map and
+opens the page. Use it when a
+site has so many addresses for each page (forums) that the redirect pages do
+not fit in the file limit.
+
 The bar is plain HTML (<details> and links), so it works without JavaScript.
 The small script only closes the menu on an outside click or Escape. Styles are
 inline, because many old captures load no style sheet. The colours come from
@@ -157,6 +166,24 @@ def displayed(versions, limit, pin=None):
             months.add(month)
             keep.append(v)
     return keep
+
+
+ALIAS_MAP = "alias-map.json"
+
+
+def alias_files_on(site):
+    """False when [versions] alias_files = false: the other addresses of a
+    page go into /alias-map.json, not into redirect pages."""
+    return bool(site["versions"].get("alias_files", True))
+
+
+def js_patterns(site):
+    """[versions] alias_patterns for the 404 script: "\\1" and "\\g<1>" in the
+    replacement become "$1"."""
+    out = []
+    for rx, repl in site["versions"].get("alias_patterns", []):
+        out.append([rx, re.sub(r"\\g<(\d+)>|\\(\d+)", lambda m: "$" + (m.group(1) or m.group(2)), repl)])
+    return out
 
 
 def history_on(site):
@@ -447,6 +474,8 @@ def run(site, check=False):
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             write(dest, text)
 
+    alias_map = {}
+    alias_files = alias_files_on(site)
     show_cfg = site["versions"].get("show") or {}
     known = {p["page"]: p for p in pages}
     for path, ts in show_cfg.items():
@@ -483,7 +512,10 @@ def run(site, check=False):
         for url in page.get("urls", []):
             rel = url_to_rel(url)
             if rel not in targets and not os.path.isfile(os.path.join(site.public, rel)):
-                put(rel, redirect_page(page["page"]))
+                if alias_files:
+                    put(rel, redirect_page(page["page"]))
+                else:
+                    alias_map[url] = page["page"]
                 n_alias += 1
         failed = False
         for rel in targets:
@@ -532,10 +564,21 @@ def run(site, check=False):
             n_old += 1
     if pages and site["versions"]["history_index"] and history_on(site) and not check:
         history_index(site, pages, limit)
+    if not alias_files and not check:
+        dest = os.path.join(site.public, ALIAS_MAP)
+        patterns = js_patterns(site)
+        if alias_map or patterns:
+            with open(dest, "w", encoding="utf-8") as fh:
+                json.dump({"addresses": alias_map, "patterns": patterns}, fh,
+                          sort_keys=True, separators=(",", ":"))
+                fh.write("\n")
+        elif os.path.isfile(dest):
+            os.remove(dest)
     print("versions: %d pages, %d page files set to their latest capture, %d older versions "
           "given the bar, %d made from captures/, %d not shown (over %d versions), "
-          "%d redirect pages for other addresses%s"
+          "%d %s for other addresses%s"
           % (len(pages), n_main, n_old, n_made, n_hidden, limit, n_alias,
+             "redirect pages" if alias_files else "entries in /" + ALIAS_MAP,
              " (check only)" if check else ""))
     return errors
 

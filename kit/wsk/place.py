@@ -85,7 +85,7 @@ def load_records(site, sdir, sp):
     Each value: {site path: [record, ...]} with record["_ts"], ["_original"]."""
     req_keys = {_key(u) for u in cdx.requisite_originals(site)}
     assets, queries, query_assets = {}, {}, {}
-    for rec in store.read_log(sdir):
+    for rec in store.read_logs(sdir, site):
         if rec.get("kind") != "capture" or rec.get("status") != 200 or not rec.get("stored"):
             continue
         if rec.get("sha256") == EMPTY_SHA256 or rec.get("bytes") == 0:
@@ -103,7 +103,7 @@ def load_records(site, sdir, sp):
         if html and not query:
             # Some servers sent data files (Flash LoadVars text) as text/html.
             # A body with no HTML in it is a file, not a page.
-            with open(os.path.join(sdir, rec["stored"]), "rb") as fh:
+            with open(store.src(sdir, rec), "rb") as fh:
                 html = is_html_bytes(fh.read(8192))
         if html:
             if query:
@@ -128,7 +128,7 @@ def substitute_records(site, sdir, sp):
         return {}
     main = sitepaths.norm_host(mains[0])
     out = {}
-    for rec in store.read_log(sdir):
+    for rec in store.read_logs(sdir, site):
         if rec.get("kind") != "capture" or rec.get("status") != 200 or not rec.get("stored"):
             continue
         if rec.get("sha256") == EMPTY_SHA256 or rec.get("bytes") == 0:
@@ -144,7 +144,7 @@ def substitute_records(site, sdir, sp):
         if path.endswith("/"):
             continue
         if str(rec.get("mimetype", "")).startswith("text/html"):
-            with open(os.path.join(sdir, rec["stored"]), "rb") as fh:
+            with open(store.src(sdir, rec), "rb") as fh:
                 if is_html_bytes(fh.read(8192)):
                     continue
         out.setdefault(path, []).append(dict(rec, _ts=ts, _original=original))
@@ -226,7 +226,7 @@ def split_large(groups, sdir, max_bytes):
     large = {}
     for group in groups:
         for rel in sorted(group):
-            if os.path.getsize(os.path.join(sdir, group[rel]["stored"])) > max_bytes:
+            if os.path.getsize(store.src(sdir, group[rel])) > max_bytes:
                 large[rel] = group.pop(rel)
     return large
 
@@ -246,7 +246,6 @@ def main():
     site = config.Site(config.site_dir(args.site))
     sdir = os.path.join(store.root(args.store), site.id)
     sp = sitepaths.SitePaths(site)
-    off = site["official"]
     static = os.path.join(site.dir, "static")
     vol = [re.compile(v) for v in site["versions"]["volatile"]]
 
@@ -269,7 +268,7 @@ def main():
         if rel in page_files:
             skip("file has the address of a text page")
             continue
-        plan[rel] = pick(recs, off["start"], off["end"])
+        plan[rel] = pick(recs, *site.official_for(path))
 
     # A file cannot have the name of a folder that other files need.
     folders = set()
@@ -296,12 +295,12 @@ def main():
                         sources.append((fh.read(), v["original"]))
         for (path, query), recs in queries.items():
             r = sorted(recs, key=lambda r: r["_ts"])[-1]
-            with open(os.path.join(sdir, r["stored"]), "rb") as fh:
+            with open(store.src(sdir, r), "rb") as fh:
                 sources.append((fh.read(), r["_original"]))
         # Scripts and style sheets can name more files (rollover images).
         for rel, r in plan.items():
             if rel.lower().endswith((".js", ".css")):
-                with open(os.path.join(sdir, r["stored"]), "rb") as fh:
+                with open(store.src(sdir, r), "rb") as fh:
                     sources.append((fh.read(), r["_original"]))
         wanted = used_paths(sp, sources)
         for _round in range(2):
@@ -311,10 +310,10 @@ def main():
                 if rel in plan or rel in subs or rel in page_files or rel in folders:
                     continue
                 if apath in sub_recs:
-                    r = pick(sub_recs[apath], off["start"], off["end"])
+                    r = pick(sub_recs[apath], *site.official_for(apath))
                     subs[rel] = r
                     if rel.lower().endswith((".js", ".css")):
-                        with open(os.path.join(sdir, r["stored"]), "rb") as fh:
+                        with open(store.src(sdir, r), "rb") as fh:
                             more.append((fh.read(), "http://www.%s%s" % (
                                 sitepaths.norm_host(site["site"]["original_hosts"][0]), apath)))
             if not more:
@@ -326,8 +325,8 @@ def main():
     for (path, query), recs in sorted(queries.items()):
         real, short = [], []
         for r in sorted(recs, key=lambda r: r["_ts"]):
-            with open(os.path.join(sdir, r["stored"]), "rb") as fh:
-                ok, why = is_real(site, fh.read(), r["_ts"], vol)
+            with open(store.src(sdir, r), "rb") as fh:
+                ok, why = is_real(site, fh.read(), r["_ts"], vol, path=path)
             if ok:
                 real.append(r)
             elif why == "too little text":
@@ -420,7 +419,7 @@ def main():
         for group in (plan, qfiles, hfiles, subs):
             for rel, r in group.items():
                 dest = os.path.join(static, rel)
-                src = os.path.join(sdir, r["stored"])
+                src = store.src(sdir, r)
                 if os.path.isfile(dest) and _sha256(dest) == r.get("sha256"):
                     continue
                 os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -441,7 +440,7 @@ def main():
             if os.path.isfile(dest) and _sha256(dest) == r.get("sha256"):
                 continue
             os.makedirs(os.path.dirname(dest), exist_ok=True)
-            shutil.copyfile(os.path.join(sdir, r["stored"]), dest)
+            shutil.copyfile(store.src(sdir, r), dest)
             os.chmod(dest, 0o644)
             n_new += 1
         with open(mpath, "w", encoding="utf-8") as fh:

@@ -20,6 +20,11 @@ origin = ""                           # for Wayback links, for example "http://w
 # used as page versions (for example parked or spam pages after the domain lapsed).
 start = "1990-01-01"
 end = "2099-12-31"
+# A folder with its own official dates, for example the pages of a second
+# host in a [site] host_prefix folder. A missing start or end comes from above.
+# [[official.sections]]
+# prefix = "/forums/"
+# end = "2000-12-31"
 
 [paths]
 versions = "versions.json"
@@ -90,6 +95,16 @@ exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
 files_at_page_time = false            # true: the latest version of a page also gets the files of its own time
 query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
+query_pages_missing = "page"          # a link to a query page that we do not have: "page" = to the page without the query; "own" = to its own address (lost messages of a board)
+alias_files = true                    # false: other addresses of a page go into /alias-map.json, not into redirect pages (forums)
+alias_patterns = []                   # [regex, page] pairs, for example [['^/forums/1/(\d+)/x\.aspx$', '/forums/thread/\1.aspx']]
+# The page of a capture from its content, for forums where many addresses show
+# the same page (see the kit README, "Forums"). For example:
+# [[versions.content_keys]]
+# url = '^/forums/permalink/'
+# find = ['PostID=(?P<thread>\d+)', 'Page (?P<page>\d+) of \d+']
+# defaults = { page = "1" }
+# to = "/forums/{page}/{thread}/showthread.aspx"
 
 [placeholders]
 enabled = false                       # true: a box with the alt text for each image that was not archived
@@ -103,6 +118,9 @@ spacers = []                          # more file names of spacer images, for ex
 # [placeholders.menus]
 # "nav.swf" = [["HOME", "/index.html"], ["NEWS", "/news.html"]]
 
+[unlink]
+prefixes = []                         # folders whose pages get no links to pages that we do not have, for example ["/forums/"]
+
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
 autoplay = "auto"                     # "on": start each movie with no click (muted until a click)
@@ -110,6 +128,7 @@ unmute_overlay = "visible"            # "hidden": no mute icon over a muted movi
 
 [localize]
 wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+same_page_anchors = []                # regex of paths whose links with an anchor go to that anchor on the same page, for example ['^/forums/permalink/']
 
 [crosslinks]
 enabled = true
@@ -139,3 +158,4 @@ scope = []                            # host or host/path, for example ["simcity
 match_type = "domain"
 exclude = []                          # regex of original URLs to skip
 store_only = []                       # regex of original URLs to download into the raw store, but not to put on the site
+more_stores = []                      # other folders of the raw store that the site also uses, for example ["game-forums"]

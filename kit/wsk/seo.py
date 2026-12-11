@@ -22,6 +22,7 @@ import html
 import json
 import os
 import re
+import urllib.parse
 
 from wsk import config, sitepaths, versions
 from wsk.html_util import (HEAD_CLOSE_RE, NOINDEX_RE, block_re, count,
@@ -145,6 +146,14 @@ def original_url(site, rel, version=None, latest=None):
         v = latest.get(page_url("", rel) or "/")
         if v:
             return versions.wayback_view(v["wayback"])
+    if latest and site["site"].get("url_map"):
+        # A page with a [site] url_map path has no original address of that
+        # form: use its latest capture.
+        v = latest.get(page_url("", rel) or "/")
+        if v:
+            o = urllib.parse.urlsplit(v["original"])
+            if sitepaths.SitePaths(site).map_url(o.hostname or "", o.path or "/", o.query) is not None:
+                return versions.wayback_view(v["wayback"])
     hosts = site["site"]["original_hosts"]
     if not hosts:
         return ""

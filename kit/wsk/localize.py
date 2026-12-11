@@ -24,7 +24,7 @@ change. It runs after versions and before sitemap. For each page:
      small page with links to the query pages.
   7. The address in <meta http-equiv="refresh" content="0; url=..."> changes
      as a link does (rules 1 to 3).
-  8. When the output has .php, .phtml, .asp, .aspx, .shtml, .jsp or .cfm
+  8. When the output has .php, .phtml, .asp, .aspx, .shtml, .jsp, .cfm, .pl or .cgi
      files, the step adds rules to _headers, so that Cloudflare Pages sends
      them as text/html.
   9. A page in a [site] host_prefix folder resolves its links on its own
@@ -49,6 +49,20 @@ change. It runs after versions and before sitemap. For each page:
      address in lowercase. Links in Flash movies and links from other sites
      can have capital letters ("/About/a.htm"); the old server (IIS) ignored
      the case, but Cloudflare Pages does not.
+ 14. A link to an address that a [site] url_map rule matches goes to our
+     page for it. When we do not have that page, the link goes to the
+     Wayback Machine copy from the time of the page, or, with [versions]
+     query_pages_missing = "own", to our path. A page with a new path
+     resolves its links against its original address (of that version).
+ 15. With [versions] alias_files = false, the other addresses of a page have
+     no file (see versions.py). A link to such an address goes to the page.
+     404.html gets a small script that reads /alias-map.json and opens the
+     page of the address (in lowercase too, with [site] case_insensitive).
+ 16. [localize] same_page_anchors lists regexes of our paths, for example
+     ['^/forums/permalink/']. A link to such a path with an anchor
+     ("/forums/permalink/7/12/showthread.aspx#12") becomes the anchor alone
+     ("#12") when the page has that anchor (name="12" or id="12"). On a
+     forum, the link to each post goes to the post on the same page.
 
 Usage:
     bash kit/wsk localize <site> [--check]
@@ -60,6 +74,7 @@ import re
 import urllib.parse
 
 from wsk import cdx, config, crosslinks, sitepaths
+from wsk.versions import ALIAS_MAP
 from wsk.html_util import (HEAD_RE, OLD_PAGE_EXT, block_re, is_redirect_shim, pages,
                            read, write)
 
@@ -82,6 +97,15 @@ HIST_RE = re.compile(r"^history/.+/(\d{14})\.html$")
 LINK_TAGS = {"a", "area", "form", "frame", "iframe"}
 INERT = ("#", "mailto:", "javascript:", "data:", "about:", "tel:", "news:", "ftp:", "fscommand:")
 QR_BLOCK = block_re("query-redirect")
+# The PAGE HISTORY bar of the versions step has links to our files already.
+# Do not resolve them on the original host of the page.
+BAR_BLOCK = block_re("version-picker")
+HELD_RE = re.compile("\x00held(\\d+)\x00")
+
+
+def clean_query(query):
+    """The query without empty parameters: "&a=1" -> "a=1"."""
+    return "&".join(kv for kv in query.split("&") if kv)
 POPUP_BLOCK = block_re("popup-window")
 POPUP_RE = re.compile(r"\bwindow\.open\s*\(|\bopen\s*\(\s*[\"']", re.IGNORECASE)
 POPUP_JS = ("<!-- popup-window:start --><script>(function(){var t=window.top;"
@@ -93,8 +117,41 @@ CASE_BLOCK = block_re("case-redirect")
 CASE_JS = ("<!-- case-redirect:start --><script>(function(){var p=location.pathname,l=p.toLowerCase();"
            "if(p!==l)location.replace(l+location.search+location.hash);})();</script>"
            "<!-- case-redirect:end -->\n")
+ALIAS_BLOCK = block_re("alias-redirect")
+ALIAS_JS = ("<!-- alias-redirect:start --><script>(function(){var d=location.pathname,s=location.search+location.hash;"
+            "try{d=decodeURIComponent(d);}catch(e){}var k=d;%s"
+            "function go(t){if(t&&t!==d)location.replace(encodeURI(t)+s);}"
+            "function pat(m){var a=m.patterns||[];for(var i=0;i<a.length;i++){var r=new RegExp(a[i][0]);"
+            "if(r.test(k))return k.replace(r,a[i][1]);}return null;}"
+            "fetch('/%s').then(function(r){return r.ok?r.json():{};}).then(function(m){"
+            "go((m.addresses||{})[k]||pat(m)%s);},function(){go(%s);});"
+            "})();</script><!-- alias-redirect:end -->\n")
+A_TAG_RE = re.compile(r"<a\b[^<>]*>", re.IGNORECASE)
+ANCHOR_RE = re.compile(r"""\b(?:name|id)\s*=\s*["']?([^"'\s>]+)""", re.IGNORECASE)
+
+
+def page_anchors(text):
+    """The id= and name= values of the <a> tags of a page. A tag can have
+    both, for example <a id="ctl00_PostAnchor" name="93808">."""
+    return {a for tag in A_TAG_RE.findall(text) for a in ANCHOR_RE.findall(tag)}
 HEADER_START = "# localize:start"
 HEADER_END = "# localize:end"
+
+
+ALTERNATE_RE = re.compile(r"""\brel\s*=\s*["']?alternate\b""", re.IGNORECASE)
+
+
+def is_link_tag(mm):
+    """True when the attribute of an ATTR_RE match is a link to a page: <a>,
+    <area>, <form>, <frame>, <iframe>, and <link rel="alternate"> (a feed or
+    another language), not a style sheet or an image."""
+    tag = mm.group("tag").lower()
+    if tag in LINK_TAGS:
+        return True
+    if tag == "link":
+        end = mm.string.find(">", mm.end())
+        return bool(ALTERNATE_RE.search(mm.string[mm.start():end if end >= 0 else None]))
+    return False
 
 
 class Localizer:
@@ -118,14 +175,47 @@ class Localizer:
         self.media = {p: e["wayback"] for p, e in man.get("media", {}).items()}
         self.page_ts = {}
         self.main_rel = {}        # site path of each address of a page -> file of the page
+        self.mapped_base = {}     # file of a page with a [site] url_map path -> its original address
+        self.main_page = {}       # site path of each other address of a page -> the page
         vpath = site.path("versions")
         if os.path.isfile(vpath):
             for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
+                if self.sp.url_map and p["versions"]:
+                    shown = (site["versions"].get("show") or {}).get(p["page"])
+                    last = [v for v in p["versions"] if v["ts"] == shown] or p["versions"][-1:]
+                    o = urllib.parse.urlsplit(last[0]["original"])
+                    if self.sp.map_url(o.hostname or "", o.path or "/", o.query) is not None:
+                        self.mapped_base[sitepaths.url_to_rel(p["page"])] = last[0]["original"]
+                        for v in p["versions"]:
+                            self.mapped_base[v["rel"]] = v["original"]
                 # The time of the version that the page shows ([versions] show).
                 ts = (site["versions"].get("show") or {}).get(p["page"]) or p["versions"][-1]["ts"]
                 for u in p.get("urls", []) + [p["page"]]:
                     self.page_ts[sitepaths.url_to_rel(u)] = ts
                     self.main_rel[u] = sitepaths.url_to_rel(p["page"])
+                    if u != p["page"]:
+                        self.main_page[u] = p["page"]
+        self.qpages = {q.lower() for q in site["versions"].get("query_pages", [])}
+        # "page": a link to a query page that we do not have goes to the page
+        # without the query (when we have it). "own": to the address of the
+        # query page, so that the gap lists have it.
+        self.qmissing = site["versions"].get("query_pages_missing", "page")
+        # The pages of [versions] query_pages, by the page without the query:
+        # {"/x/board.pl": {"read=12": "/x/board.pl__read-12.html"}}.
+        self.vqueries = {}
+        if self.qpages and os.path.isfile(vpath):
+            for p in json.load(open(vpath, encoding="utf-8"))["pages"]:
+                o = urllib.parse.urlsplit(p["versions"][-1]["original"])
+                query = clean_query(self.sp.norm_query(o.query))
+                if not query or not self.is_query_page(query):
+                    continue
+                path = self.sp.norm_path(o.hostname or "", o.path or "/")
+                if sitepaths.query_file(path, query) == p["page"]:
+                    self.vqueries.setdefault(path, {})[query] = p["page"]
+        self.alias_map = os.path.isfile(os.path.join(self.public, ALIAS_MAP))
+        self.alias_res = [(re.compile(a), b) for a, b in site["versions"].get("alias_patterns", [])]
+        self.anchor_paths = [re.compile(x) for x in site.cfg.get("localize", {}).get("same_page_anchors", [])]
+        self.anchors = set()      # anchors of the page that process() changes now
         self.query_base = {}
         for path, qs in self.queries.items():
             for q in qs.values():
@@ -145,10 +235,27 @@ class Localizer:
         own = site["site"]["host"].lower()
         self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
         self.popups = site.cfg.get("localize", {}).get("popups", "keep")
-        self.stats = {"pop-up pages": 0, "404 case script": 0, "local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
-                      "wayback file": 0, "own base": 0, "wayback ftp": 0, "missing, same form": 0}
+        self.stats = {"pop-up pages": 0, "404 case script": 0, "alias": 0, "same-page anchor": 0, "local": 0, "query": 0, "missing query page": 0, "wayback": 0, "history file": 0, "script path": 0,
+                      "wayback file": 0, "own base": 0, "wayback ftp": 0, "missing, same form": 0,
+                      "mapped": 0}
 
     # ---- helpers ---------------------------------------------------------
+    def is_query_page(self, query):
+        """True when all parameters of the query are in [versions] query_pages."""
+        names = {urllib.parse.unquote_plus(kv.split("=", 1)[0]).lower()
+                 for kv in query.split("&") if kv}
+        return bool(self.qpages and names and names <= self.qpages)
+
+    def query_page_file(self, path, query):
+        """The file of a [versions] query_pages page, or None. The file name
+        is from the query without empty parameters, or from the query as it
+        was in the captured address."""
+        for q in (clean_query(query), query):
+            f = sitepaths.query_file(path, q)
+            if self.exists(f):
+                return f
+        return None
+
     def exists(self, path):
         """True when the site path has a file in the output."""
         rel = sitepaths.url_to_rel(path)
@@ -188,10 +295,31 @@ class Localizer:
             return "https://web.archive.org/web/%sid_/%s" % hit
         if p.scheme not in ("http", "https") or not self.sp.own_host(p.hostname or ""):
             return None
+        if self.sp.url_map and self.sp.in_scope(p.hostname or "", p.path or "/", absu):
+            mapped = self.sp.map_url(p.hostname or "", p.path or "/", p.query)
+            if mapped is not None:
+                if self.exists(mapped):
+                    self.stats["mapped"] += 1
+                    return urllib.parse.quote(mapped, safe="/%~._-") + frag
+                if not is_link:
+                    return None
+                if self.qmissing == "own":
+                    # [versions] query_pages_missing = "own": the link keeps
+                    # our address of the lost page, so that the gap lists
+                    # have it and [unlink] can remove the link.
+                    self.stats["missing query page"] += 1
+                    return urllib.parse.quote(mapped, safe="/%~._-") + frag
+                orig = self.sp.origin_for_host(p.hostname or "") + (p.path or "/") + ("?" + p.query if p.query else "")
+                self.stats["wayback"] += 1
+                return "https://web.archive.org/web/%s/%s%s" % (self.page_ts_of(rel), orig, frag)
         path = self.sp.norm_path(p.hostname or "", p.path or "/")
         query = self.sp.norm_query(p.query)
         new = None
         keep_query = ""
+        if frag and len(frag) > 1 and frag[1:] in self.anchors and \
+                any(x.search(path) for x in self.anchor_paths):
+            self.stats["same-page anchor"] += 1
+            return frag
         if not query and path in self.media and not self.exists(path):
             self.stats["wayback file"] += 1
             return self.media[path]
@@ -199,6 +327,18 @@ class Localizer:
             new = self.queries[path][query]["file"]
             # Keep the query string: scripts on old pages read location.search
             # ("?1" picks the text). The file of the query page does not need it.
+            keep_query = "?" + p.query
+            self.stats["query"] += 1
+        elif query and self.is_query_page(query) and (
+                self.query_page_file(path, query) or self.qmissing == "own"):
+            # A page of [versions] query_pages: make_versions made its file.
+            new = self.query_page_file(path, query) or sitepaths.query_file(path, clean_query(query))
+            if not self.exists(new):
+                # [versions] query_pages_missing = "own": the page (a message
+                # of a bulletin board) was not archived. The link goes to its
+                # own address, so that the gap lists have it.
+                self.stats["missing query page"] += 1
+                return urllib.parse.quote(new, safe="/%~._-") + frag
             keep_query = "?" + p.query
             self.stats["query"] += 1
         elif rel in self.hist and path in self.hist[rel]:
@@ -210,6 +350,14 @@ class Localizer:
                 self.stats["local"] += 1
             else:
                 return None        # the link works as it is
+        elif path in self.main_page and self.exists(self.main_page[path]):
+            # Another address of a page, with no file of its own ([versions]
+            # alias_files = false): the link goes to the page.
+            new = self.main_page[path]
+            self.stats["alias"] += 1
+        elif self.pattern_page(path):
+            new = self.pattern_page(path)
+            self.stats["alias"] += 1
         elif is_link and not self.sp.in_scope(p.hostname or "", p.path or "/", absu):
             orig = self.sp.origin_for_host(p.hostname or "") + (p.path or "/") + ("?" + p.query if p.query else "")
             if self.live_target(p.hostname or "", p.path or "/"):
@@ -228,6 +376,15 @@ class Localizer:
         else:
             return None
         return urllib.parse.quote(new, safe="/%~._-") + keep_query + frag
+
+    def pattern_page(self, path):
+        """The page of a path by [versions] alias_patterns, when we have it."""
+        for rx, repl in self.alias_res:
+            if rx.search(path):
+                g = rx.sub(repl, path, count=1)
+                g = self.main_page.get(g, g)
+                return g if g != path and self.exists(g) else None
+        return None
 
     FTP_TWICE_RE = re.compile(r"^(ftp://)+", re.IGNORECASE)
 
@@ -259,6 +416,7 @@ class Localizer:
         text = read(path)
         if is_redirect_shim(text):
             return "unchanged"
+        self.anchors = page_anchors(text) if self.anchor_paths else set()
         m = BASE_RE.search(text[:6000])
         page_path = m.group(1) if m and m.group(1).startswith("/") else "/" + rel
         if rel in self.query_base:
@@ -269,6 +427,8 @@ class Localizer:
         # links on that host: "/img/a.gif" is that host's file.
         origin, orig_path = self.sp.original_of(page_path)
         base_url = origin + orig_path
+        if rel in self.mapped_base:
+            base_url = self.mapped_base[rel]
         # An archived <base href="http://<original host>/..."> (for example the
         # template address of a content system) is the base of all links on
         # the page, as in the old browser. The tag gets our path of that
@@ -294,11 +454,19 @@ class Localizer:
                 return mm.group(0)
             return '%s"%s"' % (mm.group("lead"), html.escape(new, quote=True))
 
-        new = ATTR_RE.sub(lambda mm: swap(mm, mm.group("tag").lower() in LINK_TAGS), text)
+        held = []
+
+        def hold(mm):
+            held.append(mm.group(0))
+            return "\x00held%d\x00" % (len(held) - 1)
+
+        new = BAR_BLOCK.sub(hold, text)
+        new = ATTR_RE.sub(lambda mm: swap(mm, is_link_tag(mm)), new)
         new = PARAM_RE.sub(lambda mm: swap(mm, False), new)
         new = META_TAG_RE.sub(lambda mm: self._fix_refresh(mm, base_url, rel), new)
         if self.sp.ci:
             new = STR_RE.sub(lambda mm: self._fix_string(mm, base_url), new)
+        new = HELD_RE.sub(lambda mm: held[int(mm.group(1))], new)
         if self.popups == "same-window":
             new = POPUP_BLOCK.sub("", new)
             if POPUP_RE.search(new):
@@ -308,10 +476,17 @@ class Localizer:
                 else:
                     new = POPUP_JS + new
                 self.stats["pop-up pages"] += 1
-        if self.sp.ci and rel == "404.html":
-            new = CASE_BLOCK.sub("", new)
+        if rel == "404.html" and (self.sp.ci or self.alias_map):
+            new = CASE_BLOCK.sub("", ALIAS_BLOCK.sub("", new))
+            if self.alias_map:
+                # The page of an other address, else the lowercase address.
+                low = "k=k.toLowerCase();" if self.sp.ci else ""
+                js = ALIAS_JS % (low, ALIAS_MAP, "||k" if self.sp.ci else "",
+                                 "k" if self.sp.ci else "null")
+            else:
+                js = CASE_JS
             hm = HEAD_RE.search(new)
-            new = (new[:hm.end()] + "\n" + CASE_JS + new[hm.end():]) if hm else CASE_JS + new
+            new = (new[:hm.end()] + "\n" + js + new[hm.end():]) if hm else js + new
             self.stats["404 case script"] += 1
         qblock = self.query_block(rel)
         if qblock:
@@ -360,6 +535,10 @@ class Localizer:
             if sitepaths.url_to_rel(path) == rel or self.main_rel.get(path) == rel:
                 for q, v in qs.items():
                     m.setdefault(q, v["file"])
+        for path, qs in self.vqueries.items():
+            if sitepaths.url_to_rel(path) == rel or self.main_rel.get(path) == rel:
+                for q, f in qs.items():
+                    m.setdefault(q, f)
         if not m:
             return ""
         low = ".toLowerCase()" if self.sp.ci else ""

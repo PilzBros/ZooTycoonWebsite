@@ -1,4 +1,4 @@
-"""Make versions.json and captures/ for a site from the raw store.
+r"""Make versions.json and captures/ for a site from the raw store.
 
 For each text page of the site, the tool finds every distinct real capture in
 the raw store, copies it unchanged into sites/<site>/captures/, and writes the
@@ -33,6 +33,23 @@ Pages:
   - "dir" with no slash is the same page as "dir/" (or as "dir/index.html")
     when the folder "dir/" has pages;
   - [versions] aliases maps other paths to a page ({"/index.php" = "/"});
+  - [versions] alias_patterns maps paths that match a regex to a page:
+    [['^/forums/1/(\d+)/showthread\.aspx$', '/forums/thread/\1.aspx']]. The
+    first pattern that matches is used, and only once;
+  - [[versions.content_keys]] gives the page of a capture from its content,
+    for sites (forums) where many addresses show the same page and the
+    address does not tell which page. For a capture at a path that matches
+    "url", each regex in "find" is searched in the capture. The named groups
+    of the matches, else "defaults", fill the "to" template:
+        [[versions.content_keys]]
+        url = '^/forums/permalink/'
+        find = ['rss\.aspx\?ForumID=\d+&(?:amp;)?PostID=(?P<thread>\d+)',
+                'Page (?P<page>\d+) of \d+']
+        defaults = { page = "1" }
+        to = "/forums/{page}/{thread}/showthread.aspx"
+    alias_patterns then applies to the result. When a value is missing, the
+    capture stays at its own path. An address belongs to the page of its
+    latest capture that has a key;
   - [versions] exclude lists path prefixes that get no history (forums);
   - addresses with a query string get no history. When all the parameters of
     the query are in [versions] query_pages (for example ["languageCode"]),
@@ -109,10 +126,10 @@ FILE_EXT = (".gif", ".jpg", ".jpeg", ".png", ".bmp", ".ico", ".swf", ".dcr", ".j
             ".zip", ".exe", ".mid", ".midi", ".wav", ".au", ".mp3", ".mov", ".avi", ".mpg")
 
 
-def is_real(site, data, ts, vol, allow_short=False):
+def is_real(site, data, ts, vol, allow_short=False, path=None):
     cfg = site["versions"]
-    off = site["official"]
-    if not (off["start"] <= ts <= off["end"]):
+    start, end = site.official_for(path)
+    if not (start <= ts <= end):
         return False, "outside official dates"
     head = data[:4000].lower()
     frame_or_redirect = bool(FRAME_RE.search(data[:20000]) or REFRESH_RE.search(head))
@@ -154,6 +171,10 @@ def main():
     index_always = cfg.get("index_to_dir", "if-page") == "always"
 
     qpages = {q.lower() for q in cfg.get("query_pages", [])}
+    alias_res = [(re.compile(a), b) for a, b in cfg.get("alias_patterns", [])]
+    ckeys = [{"url": re.compile(k["url"]), "find": [re.compile(f) for f in k.get("find", [])],
+              "defaults": dict(k.get("defaults", {})), "to": k["to"]}
+             for k in cfg.get("content_keys", [])]
 
     def page_path(original):
         res = sp.site_path(original)
@@ -177,7 +198,7 @@ def main():
 
     # Every 200 HTML capture that the store has, by page path.
     caps, rejected = {}, {}
-    for rec in store.read_log(sdir):
+    for rec in store.read_logs(sdir, site):
         if rec.get("kind") != "capture" or rec.get("status") != 200 or not rec.get("stored"):
             continue
         if not str(rec.get("mimetype", "")).startswith("text/html"):
@@ -203,9 +224,31 @@ def main():
         if m:
             index_page.setdefault(m.group(1), p)
 
+    def content_key(path, data):
+        """The page of a capture from its content ([[versions.content_keys]]),
+        or None."""
+        for ck in ckeys:
+            if not ck["url"].search(path):
+                continue
+            vals = dict(ck["defaults"])
+            text = data.decode("latin-1")
+            for f in ck["find"]:
+                m = f.search(text)
+                if m:
+                    vals.update({k: v for k, v in m.groupdict().items() if v is not None})
+            try:
+                key = ck["to"].format(**vals)
+            except (KeyError, IndexError):
+                return None
+            return key.lower() if sp.ci else key
+        return None
+
     def group(path):
         if path in aliases:
             return aliases[path]
+        for rx, repl in alias_res:
+            if rx.search(path):
+                return rx.sub(repl, path, count=1)
         m = INDEX_RE.match(path)
         if m and (index_always or m.group(1) in pages):
             return m.group(1)
@@ -221,18 +264,35 @@ def main():
             return folder
         return path
 
+    # The page of each capture. With [[versions.content_keys]], the content
+    # of the capture can give another page than its path. An address belongs
+    # to the page of its latest capture that has a key.
+    groups, path_group, latest_key = {}, {}, {}
+    for path, recs in caps.items():
+        keyed = any(ck["url"].search(path) for ck in ckeys)
+        for rec in recs.values():
+            g = None
+            if keyed:
+                with open(os.path.join(sdir, rec["stored"]), "rb") as fh:
+                    k = content_key(path, fh.read())
+                if k is not None:
+                    g = group(k)
+                    if rec["timestamp"] >= latest_key.get(path, ("",))[0]:
+                        latest_key[path] = (rec["timestamp"], g)
+            groups.setdefault(g or group(path), []).append((rec["timestamp"], path, rec))
+    by_group = {}
+    for path in pages:
+        path_group[path] = latest_key[path][1] if path in latest_key else group(path)
+        by_group.setdefault(path_group[path], set()).add(path)
+
     # Count all captures in the index (also the identical ones) for each page.
     all_counts = {}
     for r in cdx.load_rows(site):
         if r["statuscode"] == "200" and r["mimetype"].startswith("text/html"):
             p = page_path(r["original"])
             if p is not None:
-                all_counts[group(p)] = all_counts.get(group(p), 0) + 1
-
-    groups = {}
-    for path, recs in caps.items():
-        for rec in recs.values():
-            groups.setdefault(group(path), []).append((rec["timestamp"], path, rec))
+                g = path_group.get(p) or group(p)
+                all_counts[g] = all_counts.get(g, 0) + 1
 
     cap_root = site.path("captures")
     history = bool(site["versions"].get("history", True))
@@ -242,10 +302,10 @@ def main():
         versions, seen = [], set()
         why = {}
         for ts, path, rec in sorted(groups[key], key=lambda x: (x[0], x[1])):
-            src = os.path.join(sdir, rec["stored"])
+            src = store.src(sdir, rec)
             with open(src, "rb") as fh:
                 data = fh.read()
-            ok, text = is_real(site, data, ts, vol)
+            ok, text = is_real(site, data, ts, vol, path=path)
             if not ok:
                 why[rec["stored"]] = text      # one entry for each store record
         # A page that has only short captures (a menu in a frame, a small
@@ -256,10 +316,10 @@ def main():
         if short_ok:
             n_short += 1
         for ts, path, rec in sorted(groups[key], key=lambda x: (x[0], x[1])):
-            src = os.path.join(sdir, rec["stored"])
+            src = store.src(sdir, rec)
             with open(src, "rb") as fh:
                 data = fh.read()
-            ok, text = is_real(site, data, ts, vol, allow_short=short_ok)
+            ok, text = is_real(site, data, ts, vol, allow_short=short_ok, path=path)
             if not ok:
                 rejected[text] = rejected.get(text, 0) + 1
                 continue
@@ -290,8 +350,8 @@ def main():
                             "text_changed": n == 0 or versions[n - 1]["text"] != v["text"]})
         # "dir" with no slash gets no file of its own: a file "dir" cannot be
         # next to the folder "dir/", and Cloudflare Pages sends "dir" to "dir/".
-        members = sorted({p for p in pages if group(p) == key
-                          and not (not p.endswith("/") and p + "/" in folders)} | {key})
+        members = sorted({p for p in by_group.get(key, ())
+                          if not (not p.endswith("/") and p + "/" in folders)} | {key})
         index.append({"page": key, "slug": s, "urls": members,
                       "captures": all_counts.get(key, len(entries)), "versions": entries})
 

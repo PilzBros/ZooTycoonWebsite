@@ -15,6 +15,7 @@
 #   6. seo                  description, canonical, Open Graph, JSON-LD, hreflang
 #   7. crosslinks           links to original hosts go to our live sites
 #   7b. placeholders        a box for each image that was not archived (when enabled)
+#   7c. unlink              no links to lost pages in the [unlink] folders (when set)
 #   8. banner               the archive notice on every page
 #   8b. frames              a thin notice row on frame sets; the pages in their frames hide the notice
 #   8c. compat              style fixes from [[compat]] for old browser code (when set)
@@ -71,6 +72,7 @@ step "sitemap";    "$PY" -m wsk.sitemap "$SITE"
 step "seo";        "$PY" -m wsk.seo "$SITE"
 step "crosslinks"; "$PY" -m wsk.crosslinks "$SITE"
 step "placeholders"; "$PY" -m wsk.placeholders "$SITE"
+step "unlink";     "$PY" -m wsk.unlink "$SITE"
 step "banner";     "$PY" -m wsk.banner "$SITE"
 step "frames";     "$PY" -m wsk.frames "$SITE"
 step "compat";     "$PY" -m wsk.compat "$SITE"

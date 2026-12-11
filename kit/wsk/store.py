@@ -148,4 +148,26 @@ def read_log(site_dir):
     return out
 
 
+
+def read_logs(site_dir, site):
+    """read_log of the site folder, then of each [download] more_stores folder
+    (a folder of the same raw store, for example "game-forums"). A record from
+    another folder has "_dir", so that src() finds its file. The download
+    tools use read_log: they add only to the site folder."""
+    out = read_log(site_dir)
+    parent = os.path.dirname(os.path.abspath(site_dir))
+    for name in site["download"].get("more_stores", []):
+        other = os.path.join(parent, name)
+        if not os.path.isdir(other):
+            sys.exit("error: [download] more_stores: %s not found." % other)
+        for rec in read_log(other):
+            rec["_dir"] = other
+            out.append(rec)
+    return out
+
+
+def src(site_dir, rec):
+    """The file of a store record."""
+    return os.path.join(rec.get("_dir") or site_dir, rec["stored"])
+
 TS_RE = re.compile(r"/web/(\d{14})")

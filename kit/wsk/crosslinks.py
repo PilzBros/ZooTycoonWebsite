@@ -17,14 +17,23 @@ the link goes to "/". For another host, the link goes to the same path on that
 host when linkmap.d/<host>.paths lists the path (or when there is no list), and
 to that host's home page when the list does not have the path.
 
+A line of a .paths file can also be "<address><TAB><page>": another address
+of a page (see [versions] alias_files). A link to that address goes to the
+page. Entry fields for another host:
+    case_insensitive = true   compare the path in lowercase (an IIS site)
+    missing = "wayback"       a path that the list does not have goes to its
+                              Wayback Machine copy, not to the home page
+
 Usage:
     bash kit/wsk crosslinks <site>                  # change the links
     bash kit/wsk crosslinks <site> --export-paths   # print the paths of this site
 """
+import json
 import os
 import re
 
 from wsk import config
+from wsk.versions import ALIAS_MAP
 from wsk.html_util import count, pages, read, report, write
 
 try:
@@ -48,15 +57,37 @@ def load_map(path=None):
         e["to_prefix"] = "/" + e.get("to_prefix", "").strip("/") if e.get("to_prefix", "").strip("/") else ""
         e.setdefault("mode", "same-path")
         e.setdefault("live", False)
+        e.setdefault("case_insensitive", False)
+        e.setdefault("missing", "home")
     return entries
 
 
 def load_paths(host):
+    """The paths of another of our sites, as {path: page}. A plain line is a
+    page ({p: p}); a line "<address><TAB><page>" is another address of a page."""
     path = os.path.join(config.KIT_DIR, "linkmap.d", host + ".paths")
     if not os.path.isfile(path):
         return None
+    out = {}
     with open(path, encoding="utf-8") as fh:
-        return {line.strip() for line in fh if line.strip() and not line.startswith("#")}
+        for line in fh:
+            line = line.rstrip("\n")
+            if not line.strip() or line.startswith("#"):
+                continue
+            a, _, b = line.partition("\t")
+            out[a.strip()] = b.strip() or a.strip()
+    return out
+
+
+def known_target(paths, path):
+    """Our path for a link path (with its query and anchor) in a .paths
+    list, or None when the list does not have it."""
+    p = path.split("#", 1)[0].split("?", 1)[0] or "/"
+    rest = path[len(p):]
+    for cand in (p, p + "/", p + ".html"):
+        if cand in paths:
+            return paths[cand] + rest if cand == p else cand + rest
+    return None
 
 
 def served_paths(public):
@@ -137,6 +168,12 @@ class Mapper:
         self.entries = live_entries(site, entries)
         self.own_paths = served_paths(site.public)
         self.paths = {}
+        # Wayback links for missing pages of another site: the capture
+        # nearest to the end of this site's official dates.
+        try:
+            self.wayback_ts = site["official"]["end"]
+        except (KeyError, TypeError):
+            self.wayback_ts = "2099"
 
     def find(self, host, path):
         host = host.lower().removeprefix("www.")
@@ -163,8 +200,16 @@ class Mapper:
         if e["to"] not in self.paths:
             self.paths[e["to"]] = load_paths(e["to"])
         known = self.paths[e["to"]]
-        if known is not None and not has_path(known, path):
-            path = home
+        if known is not None:
+            look = path
+            if e.get("case_insensitive"):
+                q = min([i for i in (path.find("?"), path.find("#")) if i >= 0] or [len(path)])
+                look = path[:q].lower() + path[q:]
+            hit = known_target(known, look)
+            if hit is None and e.get("missing") == "wayback":
+                orig = "http://%s%s" % (host.lower().split(":", 1)[0], path[len(e.get("to_prefix", "")):])
+                return "https://web.archive.org/web/%s/%s" % (self.wayback_ts, orig)
+            path = hit if hit is not None else home
         return "https://%s%s" % (e["to"], path)
 
 
@@ -197,6 +242,12 @@ def main():
     if args.export_paths:
         for p in sorted(served_paths(site.public)):
             print(p)
+        # Other addresses of pages that have no file ([versions] alias_files = false).
+        amap = os.path.join(site.public, ALIAS_MAP)
+        if os.path.isfile(amap):
+            with open(amap, encoding="utf-8") as fh:
+                for a, b in sorted(json.load(fh).get("addresses", {}).items()):
+                    print("%s\t%s" % (a, b))
         return
     if not site["crosslinks"]["enabled"]:
         print("crosslinks: off for this site ([crosslinks] enabled = false)")

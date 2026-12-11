@@ -86,6 +86,9 @@ class PageParser(HTMLParser):
         attr = LINK_ATTRS.get(tag)
         if attr and d.get(attr):
             self.refs.append(d[attr].strip())
+        # A link that the unlink step removed: still a link to a known gap.
+        if tag == "a" and d.get("data-wsk-lost"):
+            self.refs.append(d["data-wsk-lost"].strip())
         # Collect anchor targets: any id, plus <a>/<area> name=.
         if d.get("id"):
             self.anchors.add(d["id"])
