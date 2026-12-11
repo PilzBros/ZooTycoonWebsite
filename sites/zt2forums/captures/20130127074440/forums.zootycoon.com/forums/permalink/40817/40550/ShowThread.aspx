@@ -1,0 +1,1434 @@
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Frameset//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-frameset.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+    
+<head>
+<title>The Official Zoo Tycoon Forum - Which Is Better? Zoo Tycoon 1/2?</title>
+<meta name="GENERATOR" content="CommunityServer 2.0 (Build: 60217.2664)" />
+<link rel="shortcut icon" type="image/ico" href="/favicon.ico" />
+<link rel="alternate" type="application/rss+xml" title="General Discussion  (RSS 2.0)" href="http://forums.zootycoon.com/forums/rss.aspx?ForumID=-1&Mode=0"  />
+<link rel="alternate" type="application/rss+xml" title="Re: Which Is Better? Zoo Tycoon 1/2? (RSS 2.0)" href="http://forums.zootycoon.com/forums/rss.aspx?ForumID=7&PostID=40817"  />
+
+            <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+            <script src="/Utility/global.js?Version=2.0.60217.2664" type="text/javascript"></script>
+            <style type="text/css"> body { font-size: 84%; } </style>
+            <link rel="stylesheet" href="/Themes/default/style/Common.css" type="text/css" media="screen" />
+			<link rel="stylesheet" href="/Themes/default/style/forum.css" type="text/css" media="screen" />
+			<link rel="stylesheet" href="/Themes/default/style/common_print.css" type="text/css" media="print" />
+			<link rel="stylesheet" href="/Themes/default/style/forum_print.css" type="text/css" media="print" />
+        </head>
+
+    <body>
+	<a name="top" width="0px" height="0px"></a>    
+        <form method="post" action="/forums/permalink/40817/40550/ShowThread.aspx" id="ctl00">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTIwMTA0NjYzOTBkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYBBSxjdGwwMCRjdGwwMSRic2NyJGJoY3IkdCRfJFRpdGxlQmFyU2VhcmNoVGV4dOgAveuIrDOc6vRUf4Pq1532ZhrEHAL0l8MdsSo5Duiz" />
+
+
+<script language="javascript" type="text/javascript">
+var RatingControlAJAX = {
+
+"SaveRating": function(id, rating, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Discussions.Controls.RatePost', id, 'SaveRating', [rating], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+}
+
+};
+</script>
+<script language="javascript" type="text/javascript">
+var FavoriteAJAX = {
+
+"AddFavoriteUser": function(id, userID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoriteUser', [userID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+},
+
+"AddFavoritePost": function(id, postID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoritePost', [postID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+},
+
+"AddFavoriteSection": function(id, sectionID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoriteSection', [sectionID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoriteUser": function(id, userID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoriteUser', [userID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoritePost": function(id, postID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoritePost', [postID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoriteSection": function(id, sectionID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoriteSection', [sectionID], clientCallBack, false, false, false, true,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+}
+
+};
+</script><script language="JavaScript">
+<!--
+var sURL = 'http://forums.zootycoon.com/forums/ShowThread.aspx?PostID=40817&PermaPostID=40550;'
+function refresh() {window.location.href = sURL;}
+//-->
+</script>
+<script language="JavaScript1.1">
+<!--
+function refresh(){window.location.replace( sURL );}
+//-->
+</script>
+<script language="JavaScript1.2">
+<!--
+function refresh() { window.location.reload( false );}
+//-->
+</script><script type="text/javascript">
+function showQuickReply(postID) {
+ showPopWin('/forums/QuickReply.aspx?PostID='+postID,600,400,reLoadPage); 
+}
+function reLoadPage(shouldRefresh){	if(shouldRefresh){refresh();}}
+</script>
+
+<script language="javascript" type="text/javascript">
+var ThreadSubscribeLinkButton = {
+
+"ToggleEmailReplies": function(id, threadID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.ThreadSubscribeLinkButton', id, 'ToggleEmailReplies', [threadID], clientCallBack, false, false, false, false,'/forums/permalink/40817/40550/ShowThread.aspx?Ajax_CallBack=true');
+}
+
+};
+</script><script type="text/javascript" src="/utility/modal/submodal.js"></script><script language="javascript">renderPopWin('/utility/modal/close.gif', '/utility/modal/loading.html');</script><script type='text/javascript' language='javascript' src='/Utility/ExpanderPanelScript.js'></script>
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWCAK0xvzCBgLRo5uQAQKR8rv8AQKvwfeWDQLDkufcDwKjn9rGCALd2q/HDwLC2q/HD0tp+Fpoej/xHmWMV0AiGQjARSulaNlXGqz/TyKnSWKA" />
+            
+                <div id="Common">
+                    <div id="CommonHeader">
+                        
+<script language="javascript" type="text/javascript">
+<!--
+function onmouseoverHeader()
+{
+	window.status='http://ZooTycoon.Com';
+} 
+function onmouseoutHeader()
+{
+	window.status='';
+}
+
+function onclickHeader()
+{
+	window.location='http://ZooTycoon.Com';
+}
+-->
+</script>
+
+<div class="CommonTitleBar">
+	<table class="CommonTitleTable" cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr>
+			<td class="CommonTitleBarTitleArea" nowrap="nowrap" width="100%" onclick="onclickHeader();" onmouseover="onmouseoverHeader();" onmouseout="onmouseoutHeader();" title="This link will take you to the Zoo Tycoon Home Page">&nbsp;
+			</td>
+
+		</tr>
+		<tr>
+			<td>
+				<h1 class="CommonTitleBarTitle"><a id="ctl00_ctl01_bscr_bhcr_t___TitleBarSiteName" title="This link will take you to the Zoo Tycoon Forum Home Page." href="/">The Official Zoo Tycoon Forum</a></h1>
+			</td>
+		</tr>	</table>
+	<table class="CommonTitleBarSearchArea" cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr>
+			<td align="left">
+				<div class="CommonSearch">
+					<input name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchText" type="text" maxlength="64" size="15" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchText" onkeydown="KeyDownHandlerctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton(event);" />
+					 in <select name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchDropDownList" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchDropDownList">
+	<option value="S:7">General Discussion  (forum)</option>
+	<option value="G:5">Zoo Tycoon 2 (group)</option>
+	<option value=":">(Entire Site)</option>
+
+</select>
+					<input type="submit" name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchButton" value="Search" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton" />
+				</div>
+			</td>
+			<td align="right" nowrap="true">
+				<div class="CommonUserArea">
+					
+<div id="welcome">
+	
+			Welcome to The Official Zoo Tycoon Forum
+
+<a id="idPPScarab" href="https://login.live.com/login.srf?wa=wsignin1.0&amp;rpsnv=11&amp;ct=1359272679&amp;rver=6.0.5285.0&amp;wp=LBI&amp;wreply=http:%2F%2Fforums.zootycoon.com%2Fforums%2Fpermalink%2F40817%2F40550%2Fshowthread.aspx&amp;lc=1033&amp;cb=RegRU%3Dhttp:%2F%2Fforums.zootycoon.com%2Fforums%2Fpermalink%2F40817%2F40550%2Fshowthread.aspx&amp;id=73228"><img src="http://www.passportimages.com/1033/signin.gif" class="PassportSignIn" alt="Sign in to Windows Live ID" style="border-style:none" id="idSI"/></a>
+
+
+
+
+		
+
+	 |  <a href="/languages/en-US/docs/faq.aspx">Help</a>
+</div>
+  
+				</div>
+			</td>
+		</tr>
+	</table>
+</div>
+<div class="CommonTabBar">
+    <div class="CommonTopGroup" style="width:100%;"><table cellpadding="0" border="0" cellspacing="0">
+	<tr>
+		<td title="" align="left" class="CommonSelectedTopLevelTab" style="padding-bottom:4px;padding-left:15px;padding-right:15px;padding-top:5px;"><nobr><a href="/forums/default.aspx" onclick="event.cancelBubble=true;">Forums</a></nobr></td>
+	</tr>
+</table></div> 
+    
+
+<script language="javascript">
+function tabOver(e)
+{
+	if (e.className!='CommonSimpleTabStripSelectedTab')
+		e.className='CommonSimpleTabStripTabHover';
+}
+function tabOut(e)
+{
+	if (e.className!='CommonSimpleTabStripSelectedTab')
+		e.className='CommonSimpleTabStripTab';
+}
+</script>
+
+
+		<div class="CommonTabBarInner">
+		<table cellspacing="0" cellpadding="0" border="0">
+		<tr valign="middle">
+	
+		<td class="CommonSimpleTabStripSelectedTab" onmouseover="tabOver(this);" onmouseout="tabOut(this);"><a href="/forums/default.aspx">Forums</a></td>
+	
+		</tr>
+		</table>
+		</div>
+	
+
+</div>
+                    </div>
+
+                    <div id="CommonBody">
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%" id="CommonBodyTable">
+                            <tr>
+                                <td valign="top" id="CommonLeftColumn">
+                                    
+                                </td>
+                                
+                                <td valign="top" width="100%" id="CommonBodyColumn">
+                                    
+
+<div class="CommonContentArea">
+	<div class="CommonBreadCrumbArea"><a href="/forums/default.aspx" class="lnk3" title="The Official Zoo Tycoon Forum">The Official Zoo Tycoon Forum</a> » <a href="/forums/default.aspx?GroupID=5" class="lnk3" title="Zoo Tycoon 2">Zoo Tycoon 2</a> » <a href="/forums/7/ShowForum.aspx" class="lnk3" title="General Discussion ">General Discussion </a> » <a href="/forums/thread/40817.aspx" class="lnk3" title="Re: Which Is Better? Zoo Tycoon 1/2?">Re: Which Is Better? Zoo Tycoon 1/2?</a></div>
+	
+	<h2 class="CommonTitle"><span id="ctl00_ctl01_bscr_bcr_ctl00___ForumName">Which Is Better? Zoo Tycoon 1/2?</span></h2>
+	<div class="CommonContent">
+		<div class="CommonDescription"><span id="ctl00_ctl01_bscr_bcr_ctl00___ThreadStats" class="h2Desc">Last post 10-22-2007, 7:58 PM by <a href="/members/BlueCloud.aspx">BlueCloud</a>. 9 replies.</span></div>
+		
+		
+
+		<div class="CommonFormArea">
+		<table cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td colspan="2" align="right" class="CommonFormField CommonPrintHidden">
+					
+				</td>
+			</tr>
+			<tr>
+				<td align="left" class="CommonFormField CommonPrintHidden">
+					
+					<a id="ctl00_ctl01_bscr_bcr_ctl00___TrackingButton" TrackingResourceName="PostFlatView_EnableThreadTrackingOn" NotTrackingResourceName="PostFlatView_EnableThreadTrackingOff"></a>
+					
+				</td>
+				<td align="right" class="CommonFormField CommonPrintHidden">
+					<span id="ctl00_ctl01_bscr_bcr_ctl00___Resourcelabel1">Sort Posts:</span>
+					<select name="ctl00$ctl01$bscr$bcr$ctl00$_$SortOrder" id="ctl00_ctl01_bscr_bcr_ctl00___SortOrder">
+	<option selected="selected" value="0">Oldest to newest</option>
+	<option value="1">Newest to oldest</option>
+
+</select>
+					<a href="/forums/ThreadNavigation.aspx?PostID=40817&amp;NavType=Previous" class="CommonImageTextButton" style="background-image: url(/Themes/default/images/forum/PreviousTopic.gif);">Previous</a>
+					<a href="/forums/ThreadNavigation.aspx?PostID=40817&amp;NavType=Next" class="CommonImageTextButton" style="background-image: url(/Themes/default/images/forum/NextTopic.gif);">Next</a>
+				</td>
+			</tr>
+		</table>
+		</div>
+        
+		
+				<ul class="ForumPostList">
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_0" name="40080"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_0" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-20-2007, 4:56 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Permanent link to this thread (40080)" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a><a></a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Charizard2004 is not online. Last active: 20 Oct 2007, 5:43 AM" />
+										<a href="/members/Charizard2004.aspx">Charizard2004</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-19-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=4882&o=DateDescending">Posts 1</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_0" class="ForumPostContentText">
+										<P>So which is better? Zoo Tycoon 1/2?</P>
+<P>&nbsp;</P>
+<P>List why you think this version is better than the other. Type whats good and bad about the game.</P>
+<P>Including the expansion packs.</P>
+
+
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_0" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40080">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_1" name="40320"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_1" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-20-2007, 10:33 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40320/ShowThread.aspx#40320">40320</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Cuddly Panda is not online. Last active: 12-03-2007, 4:40 AM" />
+										<a href="/members/Cuddly+Panda.aspx">Cuddly Panda</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 200 Contributor" alt="Top 200 Contributor" src="/Themes/default/images/rankicons/rankTop200.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 05-26-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										Kuala Lumpur, Malaysia (but I'm Bri'ish)
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=3776&o=DateDescending">Posts 76</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_1" class="ForumPostContentText">
+										<P>2.</P>
+<UL>
+<LI>It's 3D.</LI>
+<LI>It has more detailed animals.</LI>
+<LI>Educational stuff.</LI>
+<LI>More animals.</LI>
+<LI>More objects.</LI>
+<LI>More realism.</LI>
+<LI>Less freezing.</LI>
+<LI>More expansions.</LI>
+<LI>More FUN!</LI>
+<LI>Better dinosaurs.</LI>
+<LI>Guest mode.</LI>
+<LI>Photo mode.</LI></UL>
+<P>Cannot be bothered to type any more.</P>
+
+<hr size="1" align="left" width="25%"><a href="http://www.cuddlypandafilms.co.nr/" target="_blank" title="http://www.cuddlypandafilms.co.nr/">Cuddly Panda Films!</a><br><a href="http://www.dinosauriaseries.piczo.com/" target="_blank" title="http://www.dinosauriaseries.piczo.com/"><img src="http://i33.piczo.com/view/3/b/w/h/w/a/z/4/c/l/i/1/img/i193337127_88484_7.jpg" border="0" /></a>
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_1" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40320">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_2" name="40381"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_2" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-21-2007, 9:28 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40381/ShowThread.aspx#40381">40381</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Rosey_Unicorn is not online. Last active: 10/26/2008, 11:12 AM" />
+										<a href="/members/Rosey_Unicorn.aspx">Rosey_Unicorn</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2292" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 10 Contributor" alt="Top 10 Contributor" src="/Themes/default/images/rankicons/rankTop10.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 08-25-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2292&o=DateDescending">Posts 2,255</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_2" class="ForumPostContentText">
+										<font color="#ff1493">I think ZT2 is better. It has better grafics, you can go into guest/zookeeper mode and with all of the XPs you have more animals then ZT1.<br><br>At the same time, ZT1 had diferent animals and a more realistic structure in terms of manegment. but it was unrealistic in the way you got animals, all you had to do was keep your zoo running for a year (Game Time) and yoo got all the animals. The Star Fame method is more realalistic.<br><br>All in all ZT2 is better becuse of more relalistic senarios and chalanges more relalistic animal looks and behavior.<br></font>
+
+<hr size="1" align="left" width="25%"><a href="http://imageshack.us" target="_blank" title="http://imageshack.us"><img src="http://img205.imageshack.us/img205/2981/mysignatureoi8.png" border="0" /></a><br><a href="http://z4.invisionfree.com/ZT_Member_Refugee/index.php?act=idx" target="_blank" title="http://z4.invisionfree.com/ZT_Member_Refugee/index.php?act=idx"> Find most of us again here!</a>
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_2" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40381">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_3" name="40435"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_3" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-21-2007, 11:52 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40435/ShowThread.aspx#40435">40435</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="BlueCloud is not online. Last active: 08-07-2008, 7:49 PM" />
+										<a href="/members/BlueCloud.aspx">BlueCloud</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=3939" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 150 Contributor" alt="Top 150 Contributor" src="/Themes/default/images/rankicons/rankTop150.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 06-24-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										The Prairie State
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=3939&o=DateDescending">Posts 112</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_3" class="ForumPostContentText">
+										<P><img src="/emoticons/emotion-13.gif" alt="Angel [A]" />&nbsp;Listed below are animals exclusive to the version of ZT:</P>
+<P><STRONG>ZT CC:</STRONG></P>
+<P>(ZT)&nbsp;:&nbsp;Japanese&nbsp;Serrow, Bigfoot, Yeti, <STRONG>artic wolf!!!!</STRONG>, Mexican grey wolf, Malaysian tapir, <STRONG>giant anteater</STRONG>, <STRONG>clouded leopard</STRONG>,<STRONG> </STRONG>Magnet the polar bear (so cute how he plays with the ball and it has his whole story), <STRONG>bighorn sheep, </STRONG>amur tiger, <STRONG>leopard, </STRONG>unicorn, olive baboon, spotted hyena</P>
+<P>(MM)&nbsp; <STRONG>giant octopus</STRONG>, lion's mane jellyfish, giant&nbsp;squid, harbor porpoise, sperm whale, humpback whale, bowhead whale, sawfish, bluefin tuna, mermaid</P>
+<P>(DD) lambeosaurus,&nbsp; <STRONG>spinosaurus,</STRONG>&nbsp; herrasaurus, wooly mammoth, <STRONG>machruachenia</STRONG>, those prehistoric turtles,<STRONG> allosaurus</STRONG>, iguanodon, plateosaurus, <STRONG>plesiosaurus, loch ness monster</STRONG>, camptosaurus, </P>
+<P>****In boldface are animals I really liked in ZTCC and want to see in ZT2</P>
+<P>__________________________________</P>
+<P><STRONG>ZT2:</STRONG>&nbsp; </P>
+<P>(ZT2) common peafowl, addax,&nbsp;red panda, ring-tailed lemur, Amer. beaver</P>
+<P>(ES):&nbsp;Baird's tapir, scimitar-horned oryx, Spanish lynx, Spectacled bear, wolverine, koala, Galapagos giant tortoise, giant sable antelope, fennec fox, crested gibbon, </P>
+<P>(AA): barbary ape, African spurred tortoise, gelada,&nbsp;caracal, meerkat, white rhino, masai&nbsp;giraffe,&nbsp; aardvark, Ethipian wolf, nile monitor, pygmy hippo, ratel, secratary bird, striped hyena&nbsp;</P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (MM): goblin shark, blacktip reef shark, blue marlin, false killer whale,&nbsp;leatherback sea turtle, rockhopper penguin, short-finned pilot whale,</P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(EA): Stokesosaurus, cave lion, diprotodon, sivatherium, giant warthog, protoarchaeopterix,&nbsp;quagga, thylacine, carnotaurus, American mastodon, deinonochus,&nbsp;dodo, aurochs, bush-antlered deer, bluebuck, dimetrodon,&nbsp; deodicurus, dwarf sicilian elephant, elephant bird, giant camel, gigantopithicus, short-faced bear, warrah,</P>
+<P>___________________________________</P>
+<P>&nbsp;</P>
+<P><STRONG>Advantages of ZT CC:</STRONG></P>
+<P>-better coloring and&nbsp;shape&nbsp;of some&nbsp;animals&nbsp; (moose, bison, megatherium, hippo, bl. rhino, red kangaroo, ostrich, okapi, przewalski's wild horse,)</P>
+<P>-you can sell animals</P>
+<P>-more things for guests to do (aviary, elephant rides, carosal, etc.)</P>
+<P>-guests can go to the bathroom while in restaurants</P>
+<P><STRONG>Advantages of ZT2:</STRONG></P>
+<P>-you can walk in the exhibits 1st person (that's got to be the best)</P>
+<P>-you can release animals into the wild</P>
+<P>-you can read about foliage</P>
+<P>-mini games</P>
+<P><img src="/emoticons/emotion-52.gif" alt="Wilted Flower [W]" /> *sweats* I probably missed some animals. It is good to have different animals in ea. so we can learn about more. ZT2 is better but still needs improvement.</P>
+<P>Also note that I don't have EA yet.</P>
+<P>&nbsp;</P>
+<P>&nbsp;</P>
+
+<hr size="1" align="left" width="25%">See my site: freewebs.com/sky-and-earth<br><br><a href="http://img211.imageshack.us/my.php?image=spiritsignaturese9.png" target="_blank" title="http://img211.imageshack.us/my.php?image=spiritsignaturese9.png"><img src="http://img211.imageshack.us/img211/4959/spiritsignaturese9.th.png" border="0" /></a><br>
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_3" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40435">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_4" name="40462"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_4" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-21-2007, 2:27 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40462/ShowThread.aspx#40462">40462</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Irkendragon is not online. Last active: 05-28-2008, 6:44 PM" />
+										<a href="/members/Irkendragon.aspx">Irkendragon</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=4791" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 150 Contributor" alt="Top 150 Contributor" src="/Themes/default/images/rankicons/rankTop150.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-11-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										Another place...
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=4791&o=DateDescending">Posts 107</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_4" class="ForumPostContentText">
+										Zoo tycoon 2 for sure. Its no contest. It's 3D and you can walk around your zoo and do a whole bunch of other stuff you can't do in zt1.
+
+<hr size="1" align="left" width="25%"><img src="http://i152.photobucket.com/albums/s178/dragongirl_photo/invaderzim.jpg" border="0" /><br>Fantasy Expansion? Heck Yeah! *dances*<br> 
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_4" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40462">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_5" name="40506"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_5" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-21-2007, 4:49 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40506/ShowThread.aspx#40506">40506</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40320/ShowThread.aspx#40320">40320</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Mumble is not online. Last active: 05-27-2008, 7:02 PM" />
+										<a href="/members/Mumble.aspx">Mumble</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2774" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 10 Contributor" alt="Top 10 Contributor" src="/Themes/default/images/rankicons/rankTop10.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 12-12-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										Glomping Simon from Alvin and the Chipmunks &lt;3
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2774&o=DateDescending">Posts 3,243</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_5" class="ForumPostContentText">
+										<BLOCKQUOTE><div><img src="/Themes/default/images/icon-quote.gif"> <strong>Cuddly Panda:</strong></div><div>
+<P>2.</P>
+<UL>
+<LI>It's 3D. 
+<LI>It has more detailed animals. 
+<LI>Educational stuff. 
+<LI>More animals. 
+<LI>More objects. 
+<LI>More realism. 
+<LI>Less freezing. 
+<LI>More expansions. 
+<LI>More FUN! 
+<LI>Better dinosaurs. 
+<LI>Guest mode. 
+<LI>Photo mode.</LI></UL>
+<P>Cannot be bothered to type any more.</P>
+<P></div></BLOCKQUOTE></P>
+<P>I agree. ZT1 had terrible graphics, and you couldn't&nbsp;zoom in or out very&nbsp;much.</P>
+
+<hr size="1" align="left" width="25%">I am Left, also known as Cleft, and I like Tostitos.
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_5" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40506">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_6" name="40550"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_6" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-21-2007, 7:52 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40550/ShowThread.aspx#40550">40550</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40080/ShowThread.aspx#40080">40080</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="dinwrest is not online. Last active: 10-31-2007, 5:55 PM" />
+										<a href="/members/dinwrest.aspx">dinwrest</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 500 Contributor" alt="Top 500 Contributor" src="/Themes/default/images/rankicons/rankTop500.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 07-26-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2157&o=DateDescending">Posts 41</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_6" class="ForumPostContentText">
+										I don't know. Some of my best memories are with ZT1. Yeah, I'm gonna have to say ZT1 wins for me.<br>
+
+<hr size="1" align="left" width="25%">I've counted to infinity. Twice.
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_6" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40550">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_7" name="40622"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_7" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-22-2007, 8:30 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40622/ShowThread.aspx#40622">40622</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40462/ShowThread.aspx#40462">40462</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="GiantPanda is not online. Last active: 06-07-2008, 11:13 AM" />
+										<a href="/members/GiantPanda.aspx">GiantPanda</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 50 Contributor" alt="Top 50 Contributor" src="/Themes/default/images/rankicons/rankTop50.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 08-06-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										Cyprus
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=4235&o=DateDescending">Posts 291</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_7" class="ForumPostContentText">
+										<P>In order to come on a conclusion we must take step by step the game fetures both of the games...</P>
+<P>Firsts the guests AI (artifical intelligence) and entertainment:</P>
+<P>In ZTCC guests have a better AI when it comes to food courts, restrooms and restaurants. For example it happened a lot of times to me to have a guest (in_ZT2)&nbsp;next to a restroom who was looking for&nbsp;a restroom.</P>
+<P>Also in ZTCC guests have better ways for entertainment which are aviarys, insect and primates houses, aquariums, swimming shacks, swim with the dolphins shacks or boat renting shacks.</P>
+<P>Guests in ZTCC would have tour guides for their tours in the zoo.&nbsp;</P>
+<P>In contrast ZT2&nbsp;is more&nbsp;entertaining when it comes in guests behaviours and reactions. For example a guest in ZT2 might hug or pet a red panda&nbsp;and even be attacked by the red panda. Not only that i African Adventure a male guest might enter a the ladies restroom and then all other guests around the restroom lough and make fun on him.</P>
+<P>ZT2 has a small insects house, reptiles house, an octopus-a jellyfish- a tropical fish house. Anyway all other small animals are in small houses... In ZT2 there is a pony ride. Children might interact with fountains and also there are more playgrounds for the kids. The restaurants in the game do not fullfill any restroom needs.</P>
+<P>Guests in ZT2 may have a zoo tour either by sky tram or jeep vechicles.</P>
+<P>Staf members:</P>
+<P>ZTCC: Dino Capture team (with a helicopter), Zookeeper, Maintenance workers, Marine keepers for marine animals and for shows, Scientists for the dinosaurs, TOUR GUIDE</P>
+<P>ZT2: Dino Captute team (with a robot), Zookeeper, Maintenance worker, Educators and Paleontologists</P>
+<P>Game features and game appearence:</P>
+<P>ZTCC is not 3D and this is really bad for the game apperance BUT is good for old computers and slow computers. No special additional equipment is needed for the game to run.</P>
+<P>ZT2 is 3D and this is really good for the game appearance BUT is bad for old and slow computers. Also you need a 3D cart to play the game.</P>
+<P>ZTCC has some interesing unique features for the game such are the tour guides, the endangered animals research and generally the researching button. The biome layout method, the zookeeper recommendations buttons.</P>
+<P>ZT2 has the guest/zookeeper/photographer modes. Also it features mini games such are the animals training, fossil digging, fossil assembling and animal creations. Not only that with certain xps you can interact with objects and swim underwater. You can take care (at some extend) for you animal and feed them for FREE and take pictures of them. Also the tour rides are unique for ZT2.</P>
+<P>ZTCC was full with easter eggs, unlockables and bonus downloads. Also there where cheats for everything even for animals adoption.</P>
+<P>ZT2 has a few bonus downloads, an extra download, it used to have a premium downloadable pack and some unlockable animals in EAxp. There are no easter eggs such as being able to obtain a christmas tree every 25th of December or having a mermaid from a statue. There are no cheats for the game. </P>
+<P>Animals"</P>
+<P>Above there is a post for the unique in game animals so I am not gonna right that list again but I am going to write some drwabacks from&nbsp;both ZTCC and ZT2&nbsp;when it comes to animals</P>
+<P>Animals in ZTCC seem to lack some movements and have very low AI. On the other hand in ZT2 animals are smarter and have more interactions. Especially when EA and&nbsp;AA&nbsp;are installed which&nbsp;include family bonds (EA) and pack&nbsp;&amp; prey behaviours (AA).</P>
+<P>With Marine Mania installed for ZT2 you can see animals swim underwater but this is not achievanle with Marine Mania for ZT1.</P>
+<P>There are more exotic animals selections for ZT2 instead of ZTCC (even though I miss Coelophisis, Giant Mane Jellyish, Giant Anteeater and Spinosaur from ZTCC)</P>
+<P>In ZTCC you could choose what animal you liked best and then adopt it and unfortunately in ZT2 this feature is removed, In ZT2 you can only choose animals from offers in the adoption panel... I like the way I bought animal in ZTCC.</P>
+<P>ZT2 doesn't let you to sell your animals and this bad for me as well...</P>
+<P>ZTCC doesn't let you to release in the wild your animals and this is bad for me.</P>
+<P>Giraffes in ZT2 can interbreed which is more interesting.</P>
+<P>Also ZT2 animals have variant skins.</P>
+<P>So in conclusion I have to say that IF ZT2 had the same animal adoption way with ZTCC, then ZT2 would be the best game ever...</P>
+
+<hr size="1" align="left" width="25%">The Giant Panda is my favourite endangered animal.
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_7" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40622">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_8" name="40623"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_8" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-22-2007, 8:30 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40623/ShowThread.aspx#40623">40623</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40462/ShowThread.aspx#40462">40462</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="GiantPanda is not online. Last active: 06-07-2008, 11:13 AM" />
+										<a href="/members/GiantPanda.aspx">GiantPanda</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 50 Contributor" alt="Top 50 Contributor" src="/Themes/default/images/rankicons/rankTop50.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 08-06-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										Cyprus
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=4235&o=DateDescending">Posts 291</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_8" class="ForumPostContentText">
+										<P>In order to come on a conclusion we must take step by step the game fetures both of the games...</P>
+<P>Firsts the guests AI (artifical intelligence) and entertainment:</P>
+<P>In ZTCC guests have a better AI when it comes to food courts, restrooms and restaurants. For example it happened a lot of times to me to have a guest (in_ZT2)&nbsp;next to a restroom who was looking for&nbsp;a restroom.</P>
+<P>Also in ZTCC guests have better ways for entertainment which are aviarys, insect and primates houses, aquariums, swimming shacks, swim with the dolphins shacks or boat renting shacks.</P>
+<P>Guests in ZTCC would have tour guides for their tours in the zoo.&nbsp;</P>
+<P>In contrast ZT2&nbsp;is more&nbsp;entertaining when it comes in guests behaviours and reactions. For example a guest in ZT2 might hug or pet a red panda&nbsp;and even be attacked by the red panda. Not only that i African Adventure a male guest might enter a the ladies restroom and then all other guests around the restroom lough and make fun on him.</P>
+<P>ZT2 has a small insects house, reptiles house, an octopus-a jellyfish- a tropical fish house. Anyway all other small animals are in small houses... In ZT2 there is a pony ride. Children might interact with fountains and also there are more playgrounds for the kids. The restaurants in the game do not fullfill any restroom needs.</P>
+<P>Guests in ZT2 may have a zoo tour either by sky tram or jeep vechicles.</P>
+<P>Staf members:</P>
+<P>ZTCC: Dino Capture team (with a helicopter), Zookeeper, Maintenance workers, Marine keepers for marine animals and for shows, Scientists for the dinosaurs, TOUR GUIDE</P>
+<P>ZT2: Dino Captute team (with a robot), Zookeeper, Maintenance worker, Educators and Paleontologists</P>
+<P>Game features and game appearence:</P>
+<P>ZTCC is not 3D and this is really bad for the game apperance BUT is good for old computers and slow computers. No special additional equipment is needed for the game to run.</P>
+<P>ZT2 is 3D and this is really good for the game appearance BUT is bad for old and slow computers. Also you need a 3D cart to play the game.</P>
+<P>ZTCC has some interesing unique features for the game such are the tour guides, the endangered animals research and generally the researching button. The biome layout method, the zookeeper recommendations buttons.</P>
+<P>ZT2 has the guest/zookeeper/photographer modes. Also it features mini games such are the animals training, fossil digging, fossil assembling and animal creations. Not only that with certain xps you can interact with objects and swim underwater. You can take care (at some extend) for you animal and feed them for FREE and take pictures of them. Also the tour rides are unique for ZT2.</P>
+<P>ZTCC was full with easter eggs, unlockables and bonus downloads. Also there where cheats for everything even for animals adoption.</P>
+<P>ZT2 has a few bonus downloads, an extra download, it used to have a premium downloadable pack and some unlockable animals in EAxp. There are no easter eggs such as being able to obtain a christmas tree every 25th of December or having a mermaid from a statue. There are no cheats for the game. </P>
+<P>Animals"</P>
+<P>Above there is a post for the unique in game animals so I am not gonna right that list again but I am going to write some drwabacks from&nbsp;both ZTCC and ZT2&nbsp;when it comes to animals</P>
+<P>Animals in ZTCC seem to lack some movements and have very low AI. On the other hand in ZT2 animals are smarter and have more interactions. Especially when EA and&nbsp;AA&nbsp;are installed which&nbsp;include family bonds (EA) and pack&nbsp;&amp; prey behaviours (AA).</P>
+<P>With Marine Mania installed for ZT2 you can see animals swim underwater but this is not achievanle with Marine Mania for ZT1.</P>
+<P>There are more exotic animals selections for ZT2 instead of ZTCC (even though I miss Coelophisis, Giant Mane Jellyish, Giant Anteeater and Spinosaur from ZTCC)</P>
+<P>In ZTCC you could choose what animal you liked best and then adopt it and unfortunately in ZT2 this feature is removed, In ZT2 you can only choose animals from offers in the adoption panel... I like the way I bought animal in ZTCC.</P>
+<P>ZT2 doesn't let you to sell your animals and this bad for me as well...</P>
+<P>ZTCC doesn't let you to release in the wild your animals and this is bad for me.</P>
+<P>Giraffes in ZT2 can interbreed which is more interesting.</P>
+<P>Also ZT2 animals have variant skins.</P>
+<P>So in conclusion I have to say that IF ZT2 had the same animal adoption way with ZTCC, then ZT2 would be the best game ever...</P>
+
+<hr size="1" align="left" width="25%">The Giant Panda is my favourite endangered animal.
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_8" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40623">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostAnchor_9" name="40817"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_Themedimage1_9" border="0" src="/Themes/default/images/icon_post_show.gif" /></a>&nbsp;10-22-2007, 7:58 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/40817/40817/ShowThread.aspx#40817">40817</a> in reply to <a title="Link to this post" href="/forums/permalink/40817/40622/ShowThread.aspx#40622">40622</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="BlueCloud is not online. Last active: 08-07-2008, 7:49 PM" />
+										<a href="/members/BlueCloud.aspx">BlueCloud</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=3939" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 150 Contributor" alt="Top 150 Contributor" src="/Themes/default/images/rankicons/rankTop150.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 06-24-2007
+									</li>
+									<li class="ForumPostUserAttribute">
+										The Prairie State
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=3939&o=DateDescending">Posts 112</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Which Is Better? Zoo Tycoon 1/2?
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_PostViewWrapper_9" class="ForumPostContentText">
+										<P>You know what, tour guides are usually in real zoos. ZT2 has those educators, but we could also use some tour guides.</P>
+<P>And 1 more thing I want to add is that ZT2 is better when it comes to making exhibits because you can stuff the exhibits with plants, rocks, etc and the animals won't complain. You have more freedom in making exhibits.</P>
+
+<hr size="1" align="left" width="25%">See my site: freewebs.com/sky-and-earth<br><br><a href="http://img211.imageshack.us/my.php?image=spiritsignaturese9.png" target="_blank" title="http://img211.imageshack.us/my.php?image=spiritsignaturese9.png"><img src="http://img211.imageshack.us/img211/4959/spiritsignaturese9.th.png" border="0" /></a><br>
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ReportLink_9" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=40817">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				</ul>
+			
+
+		
+
+		<table cellpadding="0" cellspacing="0" width="100%" border="0">
+			<tr>
+				<td colspan="2" align="right">
+					<div class="CommonWebFeedArea CommonPrintHidden">
+						<a href="/forums/rss.aspx?ForumID=7&PostID=40817" id="ctl00_ctl01_bscr_bcr_ctl00___Postrsslink1" name="Postrsslink1"><img src="/utility/images/rss.gif" border="0" alt="View as RSS news feed in XML" /></a>
+					</div>
+				</td>
+			</tr>
+		</table>
+	</div>		
+	
+
+</div>
+
+                                </td>
+                                
+                                <td valign="top" id="CommonRightColumn">
+                                    
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div id="CommonFooter">
+                        <table class='copyright' cellSpacing='0' cellPadding='0' width='100%' border='0' align='center'>
+                            <tr>
+                                <td>
+                                    ©&nbsp;2013&nbsp;Microsoft Corporation.&nbsp;All rights reserved.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href='http://www.microsoftgamesinsider.com/MGSTermsOfUse.htm' target='_blank'>Terms of Use</a>
+                                    <IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>|<IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>
+                                    <a href='http://privacy.microsoft.com/en-us/default.aspx' target='_blank'>TRUSTe Approved Privacy Statement</a>
+                                    <IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>|<IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>
+                                    <a href='http://www.microsoftgamesinsider.com/MGSCodeOfConduct.htm' target='_blank'>Code of Conduct</a>
+                                </td>
+                            </tr>
+                        </table>
+                        <!-- this is the original code
+                        <div class="Copyright">Copyright (c) 2006 Microsoft Corporation</div>
+<a target="_blank" href="http://communityserver.org/r.ashx?1"><img alt="Powered by Community Server, by Telligent Systems " border="0" src="/utility/EULA.GIF"></a>
+                        -->                       
+                        <!--iDSS Tracking code--><script language="javascript">  <!--  //For iDSS  var cImage;  cImage = new Image;  //establish referring file  var RF=escape(parent.document.referrer);  //set up string for Image source  var strSRC;  strSRC = "http://c.zootycoon.com/c.gif?PS=72171&PI=56479&DI=1833&RF=" + RF;  cImage.src = strSRC;//--></script><!--End iDSS Tracking code--> 
+                    </div>
+                </div>
+            
+        
+<script src="/utility/wz_tooltip.js" type="text/javascript"></script><script language="javascript" type="text/javascript">
+<!--
+function KeyDownHandlerctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton(event)
+{
+	if (event.keyCode == 13)
+	{
+		event.returnValue = false;
+		event.cancel = true;
+     __doPostBack('ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchButton','')	}
+}
+
+//-->
+</script>
+</form>
+
+    </body>
+</html>
+
+

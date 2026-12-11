@@ -6,6 +6,7 @@ This repo has an unofficial recreation of the Microsoft Zoo Tycoon websites from
 | --- | --- | --- | --- |
 | `zootycoon` | [zootycoon.pilzbros.com](https://zootycoon.pilzbros.com) | `microsoft.com/games/zootycoon/`, with the Dinosaur Digs and Marine Mania pages | October 2001 to 2007 |
 | `zootycoon2` | [zootycoon2.pilzbros.com](https://zootycoon2.pilzbros.com) | `zootycoon.com`, and `microsoft.com/games/zootycoon/zoo2/` with the Endangered Species and African Adventure pages | June 2004 to 2012 |
+| `zt2forums` | [forums.zootycoon2.pilzbros.com](https://forums.zootycoon2.pilzbros.com) | `forums.zootycoon.com`, the Official Zoo Tycoon Forum | 2006 to 2013 |
 
 Microsoft published Zoo Tycoon and Zoo Tycoon 2. Blue Fang Games developed them. Microsoft does not host or endorse this archive.
 
@@ -31,8 +32,19 @@ The `zootycoon2` site has two original sites on one host:
 - The root `/` of `zootycoon.com` was a region selector (a Flash movie). The English home page was `/default.htm`. Thus, these are two pages on the site.
 - The archive notice on each page names the original site of that page.
 - The content system of `zootycoon.com` also sent each page from a template address, for example `/ZooTycoonCom/Templates/Secondary.aspx?NRORIGINALURL=/Products/...`. The site uses the normal address of each page. The raw Internet Archive data keeps the template captures.
-- The forums (`forums.zootycoon.com`) are not part of the site.
+- The forums (`forums.zootycoon.com`) are a different site, `zt2forums` (see below).
 - Images that the Internet Archive did not keep show as a box with the alt text of the image.
+
+## The forum site
+
+The `zt2forums` site is the Official Zoo Tycoon Forum (`forums.zootycoon.com`, 2006 to 2013). The forum program was Community Server.
+
+- Each thread page shows its latest real capture. There is no PAGE HISTORY bar on this site.
+- Page 1 of a thread is at `/forums/thread/<thread>.aspx`. Page 2 and later pages are at `/forums/<page>/<thread>/showthread.aspx`. These are the addresses of the page links in the threads.
+- The forum had many addresses for one thread page, for example the address of each post (`/forums/permalink/...`). The site does not have a file for each of these addresses. The file `/alias-map.json` gives the page of each address, and the 404 page opens that page.
+- Often the Internet Archive has only page 1 of a thread. A later page is on the site only when a capture of it exists.
+- Search, login, private messages, post ratings and RSS feeds were server functions. They do not work on a static site.
+- The posts are not changed. The site has no search and no list of members.
 
 ## Repo layout
 
@@ -40,7 +52,7 @@ The `zootycoon2` site has two original sites on one host:
 social-preview.png       repo picture and share image (1280 x 640), from the 2005 home page art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
-  zootycoon/  zootycoon2/
+  zootycoon/  zootycoon2/  zt2forums/
     site.toml            settings of the site
     layouts/             home page redirect and 404 page
     static/              recovered files and query pages, at their original paths
@@ -60,7 +72,7 @@ You need Python 3.11 or later and Hugo 0.131.0 or later.
 2. Do this command:
 
    ```bash
-   bash kit/build.sh zootycoon       # or: bash kit/build.sh zootycoon2
+   bash kit/build.sh zootycoon       # or: zootycoon2, zt2forums
    ```
 
 3. The output is in `sites/<site>/public`, for example `sites/zootycoon2/public`.

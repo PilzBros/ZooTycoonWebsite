@@ -1,0 +1,1321 @@
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Frameset//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-frameset.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+    
+<head>
+<title>The Official Zoo Tycoon Forum - Too dark to see the ground</title>
+<meta name="GENERATOR" content="CommunityServer 2.0 (Build: 60217.2664)" />
+<link rel="shortcut icon" type="image/ico" href="/favicon.ico" />
+<link rel="alternate" type="application/rss+xml" title="Help! (RSS 2.0)" href="http://forums.zootycoon.com/forums/rss.aspx?ForumID=-1&Mode=0"  />
+<link rel="alternate" type="application/rss+xml" title="Too dark to see the ground (RSS 2.0)" href="http://forums.zootycoon.com/forums/rss.aspx?ForumID=11&PostID=2939"  />
+
+            <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+            <script src="/Utility/global.js?Version=2.0.60217.2664" type="text/javascript"></script>
+            <style type="text/css"> body { font-size: 84%; } </style>
+            <link rel="stylesheet" href="/Themes/default/style/Common.css" type="text/css" media="screen" />
+			<link rel="stylesheet" href="/Themes/default/style/forum.css" type="text/css" media="screen" />
+			<link rel="stylesheet" href="/Themes/default/style/common_print.css" type="text/css" media="print" />
+			<link rel="stylesheet" href="/Themes/default/style/forum_print.css" type="text/css" media="print" />
+        </head>
+
+    <body>
+	<a name="top" width="0px" height="0px"></a>    
+        <form name="aspnetForm" method="post" action="/forums/thread/2939.aspx" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTIwMTA0NjYzOTBkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYBBSxjdGwwMCRjdGwwMSRic2NyJGJoY3IkdCRfJFRpdGxlQmFyU2VhcmNoVGV4dInV7vQenZ7mCDqUjPnQ/M5h6OrF" />
+
+
+<script language="javascript" type="text/javascript">
+var RatingControlAJAX = {
+
+"SaveRating": function(id, rating, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Discussions.Controls.RatePost', id, 'SaveRating', [rating], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+}
+
+};
+</script>
+<script language="javascript" type="text/javascript">
+var FavoriteAJAX = {
+
+"AddFavoriteUser": function(id, userID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoriteUser', [userID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+},
+
+"AddFavoritePost": function(id, postID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoritePost', [postID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+},
+
+"AddFavoriteSection": function(id, sectionID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'AddFavoriteSection', [sectionID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoriteUser": function(id, userID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoriteUser', [userID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoritePost": function(id, postID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoritePost', [postID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+},
+
+"RemoveFavoriteSection": function(id, sectionID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.FavoritePopupMenu', id, 'RemoveFavoriteSection', [sectionID], clientCallBack, false, false, false, true,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+}
+
+};
+</script><script language="JavaScript">
+<!--
+var sURL = 'http://forums.zootycoon.com/forums/ShowThread.aspx?PostID=2939;'
+function refresh() {window.location.href = sURL;}
+//-->
+</script>
+<script language="JavaScript1.1">
+<!--
+function refresh(){window.location.replace( sURL );}
+//-->
+</script>
+<script language="JavaScript1.2">
+<!--
+function refresh() { window.location.reload( false );}
+//-->
+</script><script type="text/javascript">
+function showQuickReply(postID) {
+ showPopWin('/forums/QuickReply.aspx?PostID='+postID,600,400,reLoadPage); 
+}
+function reLoadPage(shouldRefresh){	if(shouldRefresh){refresh();}}
+</script>
+
+<script language="javascript" type="text/javascript">
+var ThreadSubscribeLinkButton = {
+
+"ToggleEmailReplies": function(id, threadID, clientCallBack) {
+	return Ajax_CallBack('CommunityServer.Controls.ThreadSubscribeLinkButton', id, 'ToggleEmailReplies', [threadID], clientCallBack, false, false, false, false,'/forums/thread/2939.aspx?Ajax_CallBack=true');
+}
+
+};
+</script><script type="text/javascript" src="/utility/modal/submodal.js"></script><script language="javascript">renderPopWin('/utility/modal/close.gif', '/utility/modal/loading.html');</script><script type='text/javascript' language='javascript' src='/Utility/ExpanderPanelScript.js'></script>
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWCALcvsX0BQLRo5uQAQL35aLzAgLA25WLCwLDkufcDwKjn9rGCALd2q/HDwLC2q/HDxGhhCYmBqpQfpHJNgvM1u8YG9ct" />
+            
+                <div id="Common">
+                    <div id="CommonHeader">
+                        
+<script language="javascript" type="text/javascript">
+<!--
+function onmouseoverHeader()
+{
+	window.status='http://ZooTycoon.Com';
+} 
+function onmouseoutHeader()
+{
+	window.status='';
+}
+
+function onclickHeader()
+{
+	window.location='http://ZooTycoon.Com';
+}
+-->
+</script>
+
+<div class="CommonTitleBar">
+	<table class="CommonTitleTable" cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr>
+			<td class="CommonTitleBarTitleArea" nowrap="nowrap" width="100%" onclick="onclickHeader();" onmouseover="onmouseoverHeader();" onmouseout="onmouseoutHeader();" title="This link will take you to the Zoo Tycoon Home Page">&nbsp;
+			</td>
+
+		</tr>
+		<tr>
+			<td>
+				<h1 class="CommonTitleBarTitle"><a id="ctl00_ctl01_bscr_bhcr_t___TitleBarSiteName" title="This link will take you to the Zoo Tycoon Forum Home Page." href="/">The Official Zoo Tycoon Forum</a></h1>
+			</td>
+		</tr>	</table>
+	<table class="CommonTitleBarSearchArea" cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr>
+			<td align="left">
+				<div class="CommonSearch">
+					<input name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchText" type="text" maxlength="64" size="15" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchText" onkeydown="KeyDownHandlerctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton(event);" />
+					 in <select name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchDropDownList" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchDropDownList">
+	<option value="S:11">Help! (forum)</option>
+	<option value="G:6">Help! (group)</option>
+	<option value=":">(Entire Site)</option>
+
+</select>
+					<input type="submit" name="ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchButton" value="Search" id="ctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton" />
+				</div>
+			</td>
+			<td align="right" nowrap="true">
+				<div class="CommonUserArea">
+					
+<div id="welcome">
+	
+			Welcome to The Official Zoo Tycoon Forum
+
+<a id="idPPScarab" href="https://login.live.com/login.srf?wa=wsignin1.0&amp;rpsnv=11&amp;ct=1352040035&amp;rver=6.0.5285.0&amp;wp=LBI&amp;wreply=http:%2F%2Fforums.zootycoon.com%2Fforums%2Fthread%2F2939.aspx&amp;lc=1033&amp;cb=RegRU%3Dhttp:%2F%2Fforums.zootycoon.com%2Fforums%2Fthread%2F2939.aspx&amp;id=73228"><img src="http://www.passportimages.com/1033/signin.gif" class="PassportSignIn" alt="Sign in to Windows Live ID" style="border-style:none" id="idSI"/></a>
+
+
+
+
+		
+
+	 |  <a href="/languages/en-US/docs/faq.aspx">Help</a>
+</div>
+  
+				</div>
+			</td>
+		</tr>
+	</table>
+</div>
+<div class="CommonTabBar">
+    <div class="CommonTopGroup" style="width:100%;"><table cellpadding="0" border="0" cellspacing="0">
+	<tr>
+		<td title="" align="left" class="CommonSelectedTopLevelTab" style="padding-bottom:4px;padding-left:15px;padding-right:15px;padding-top:5px;"><nobr><a href="/forums/default.aspx" onclick="event.cancelBubble=true;">Forums</a></nobr></td>
+	</tr>
+</table></div> 
+    
+
+<script language="javascript">
+function tabOver(e)
+{
+	if (e.className!='CommonSimpleTabStripSelectedTab')
+		e.className='CommonSimpleTabStripTabHover';
+}
+function tabOut(e)
+{
+	if (e.className!='CommonSimpleTabStripSelectedTab')
+		e.className='CommonSimpleTabStripTab';
+}
+</script>
+
+
+		<div class="CommonTabBarInner">
+		<table cellspacing="0" cellpadding="0" border="0">
+		<tr valign="middle">
+	
+		<td class="CommonSimpleTabStripSelectedTab" onmouseover="tabOver(this);" onmouseout="tabOut(this);"><a href="/forums/default.aspx">Forums</a></td>
+	
+		</tr>
+		</table>
+		</div>
+	
+
+</div>
+                    </div>
+
+                    <div id="CommonBody">
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%" id="CommonBodyTable">
+                            <tr>
+                                <td valign="top" id="CommonLeftColumn">
+                                    
+                                </td>
+                                
+                                <td valign="top" width="100%" id="CommonBodyColumn">
+                                    
+
+<div class="CommonContentArea">
+	<div class="CommonBreadCrumbArea"><a href="/forums/default.aspx" class="lnk3" title="The Official Zoo Tycoon Forum">The Official Zoo Tycoon Forum</a> » <a href="/forums/default.aspx?GroupID=6" class="lnk3" title="Help!">Help!</a> » <a href="/forums/11/ShowForum.aspx" class="lnk3" title="Help!">Help!</a> » <a href="/forums/thread/2939.aspx" class="lnk3" title="Too dark to see the ground">Too dark to see the ground</a></div>
+	
+	<h2 class="CommonTitle"><span id="ctl00_ctl01_bscr_bcr_ctl00___ForumName">Too dark to see the ground</span></h2>
+	<div class="CommonContent">
+		<div class="CommonDescription"><span id="ctl00_ctl01_bscr_bcr_ctl00___ThreadStats" class="h2Desc">Last post 11-08-2006, 11:12 AM by <a href="/members/DinoGirl.aspx">DinoGirl</a>. 9 replies.</span></div>
+		
+		
+
+		<div class="CommonFormArea">
+		<table cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td colspan="2" align="right" class="CommonFormField CommonPrintHidden">
+					
+				</td>
+			</tr>
+			<tr>
+				<td align="left" class="CommonFormField CommonPrintHidden">
+					
+					<a id="ctl00_ctl01_bscr_bcr_ctl00___TrackingButton" TrackingResourceName="PostFlatView_EnableThreadTrackingOn" NotTrackingResourceName="PostFlatView_EnableThreadTrackingOff"></a>
+					
+				</td>
+				<td align="right" class="CommonFormField CommonPrintHidden">
+					<span id="ctl00_ctl01_bscr_bcr_ctl00___Resourcelabel1">Sort Posts:</span>
+					<select name="ctl00$ctl01$bscr$bcr$ctl00$_$SortOrder" id="ctl00_ctl01_bscr_bcr_ctl00___SortOrder">
+	<option selected="selected" value="0">Oldest to newest</option>
+	<option value="1">Newest to oldest</option>
+
+</select>
+					<a href="/forums/ThreadNavigation.aspx?PostID=2939&amp;NavType=Previous" class="CommonImageTextButton" style="background-image: url(/Themes/default/images/forum/PreviousTopic.gif);">Previous</a>
+					<a href="/forums/ThreadNavigation.aspx?PostID=2939&amp;NavType=Next" class="CommonImageTextButton" style="background-image: url(/Themes/default/images/forum/NextTopic.gif);">Next</a>
+				</td>
+			</tr>
+		</table>
+		</div>
+        
+		
+				<ul class="ForumPostList">
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl01_PostAnchor" name="2939"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl01_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-30-2006, 4:52 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Permanent link to this thread (2939)" href="/forums/permalink/2939/2939/ShowThread.aspx#2939">2939</a><a></a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="pontypool is not online. Last active: 11-02-2006, 3:34 PM" border="0" />
+										<a href="/members/pontypool.aspx">pontypool</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-31-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2518&o=DateDescending">Posts 7</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl01_PostViewWrapper" class="ForumPostContentText">
+										Grassland appears to be black! I went to my nvidia control panel and turned up the video&nbsp; brightness but it doesnt seem to have an effect. I also have my monitor set too 100% max brightness, I cannot see any in game brightness controls at all, is this normal? im sure grass shouldnt appear as black as this.<br>
+
+
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl01_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2939">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl02_PostAnchor" name="2950"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl02_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-30-2006, 7:09 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/2950/ShowThread.aspx#2950">2950</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2939/ShowThread.aspx#2939">2939</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="ZT2 Rocks is not online. Last active: 03-26-2008, 11:56 AM" border="0" />
+										<a href="/members/ZT2+Rocks.aspx">ZT2 Rocks</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2371" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 500 Contributor" alt="Top 500 Contributor" src="/Themes/default/images/rankicons/rankTop500.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-01-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										California
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2371&o=DateDescending">Posts 59</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl02_PostViewWrapper" class="ForumPostContentText">
+										There are game controls for lightness. You go to options, then advanced settings. Have you tried that?<br><br>
+
+<hr size="1" align="left" width="25%">"I have an underwater camera in my car...incase I crash my car in a lake...and I see a photo opportunity. of a fish."
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl02_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2950">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl03_PostAnchor" name="2952"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl03_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-30-2006, 8:29 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/2952/ShowThread.aspx#2952">2952</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2950/ShowThread.aspx#2950">2950</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="pontypool is not online. Last active: 11-02-2006, 3:34 PM" border="0" />
+										<a href="/members/pontypool.aspx">pontypool</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-31-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2518&o=DateDescending">Posts 7</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl03_PostViewWrapper" class="ForumPostContentText">
+										I saw lightness detail, not brightness, is that the same thing? I just thought it was a quality setting.<br>
+
+
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl03_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2952">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl04_PostAnchor" name="2953"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl04_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-30-2006, 8:32 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/2953/ShowThread.aspx#2953">2953</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2939/ShowThread.aspx#2939">2939</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Zackcat11 is not online. Last active: 02-26-2007, 6:55 PM" border="0" />
+										<a href="/members/Zackcat11.aspx">Zackcat11</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2438" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 500 Contributor" alt="Top 500 Contributor" src="/Themes/default/images/rankicons/rankTop500.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-20-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2438&o=DateDescending">Posts 38</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl04_PostViewWrapper" class="ForumPostContentText">
+										Or it might be your graphic card and the game might not have the Maxuim requierments so I suggest that you check the box.&nbsp; And if it is not the graphic card problem then I suggest that you Call the People that are on the back of the box.&nbsp; Hope this Helps.
+
+<hr size="1" align="left" width="25%">Zackcat11
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl04_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2953">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl05_PostAnchor" name="2955"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl05_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-30-2006, 8:52 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/2955/ShowThread.aspx#2955">2955</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2950/ShowThread.aspx#2950">2950</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="pontypool is not online. Last active: 11-02-2006, 3:34 PM" border="0" />
+										<a href="/members/pontypool.aspx">pontypool</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-31-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2518&o=DateDescending">Posts 7</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl05_PostViewWrapper" class="ForumPostContentText">
+										Also I think the terrain is actually black, outside my park I can view the forest like terrain but inside the park it appears black, even though it should be the same terrain.<br>
+
+
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl05_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2955">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl06_PostAnchor" name="2994"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl06_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-31-2006, 1:39 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/2994/ShowThread.aspx#2994">2994</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2955/ShowThread.aspx#2955">2955</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="Zackcat11 is not online. Last active: 02-26-2007, 6:55 PM" border="0" />
+										<a href="/members/Zackcat11.aspx">Zackcat11</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2438" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 500 Contributor" alt="Top 500 Contributor" src="/Themes/default/images/rankicons/rankTop500.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-20-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2438&o=DateDescending">Posts 38</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl06_PostViewWrapper" class="ForumPostContentText">
+										<P>Yes,&nbsp; lightness setting is the same thing as Brightness deatails so you can adjust that and also Happy Holloween. Tell me if this Helps.</P>
+
+<hr size="1" align="left" width="25%">Zackcat11
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl06_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=2994">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl07_PostAnchor" name="3027"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl07_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;10-31-2006, 6:18 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/3027/ShowThread.aspx#3027">3027</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/2994/ShowThread.aspx#2994">2994</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="pontypool is not online. Last active: 11-02-2006, 3:34 PM" border="0" />
+										<a href="/members/pontypool.aspx">pontypool</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 10-31-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2518&o=DateDescending">Posts 7</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl07_PostViewWrapper" class="ForumPostContentText">
+										Nope.. the light detail setting doesn't make it brighter/darker its just the quality of the light and how realistic it looks. Anyway I am now convinced the ground isn't just too dark to see, the actual textures are just black, because even if it is dark why can I see the grounds directly outside of my park gates but I cannot see them on the inside? and why is a light coloured texture like snow just as black as a dark texture like grasslands? if the screen was dark enough that I couldn't even make out the snow, then nothing would be visible, so it must be a bad texture file.<br>
+
+
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl07_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=3027">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl08_PostAnchor" name="3208"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl08_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;11-05-2006, 12:04 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/3208/ShowThread.aspx#3208">3208</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/3027/ShowThread.aspx#3027">3027</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="DinoGirl is not online. Last active: 07-09-2010, 9:09 AM" border="0" />
+										<a href="/members/DinoGirl.aspx">DinoGirl</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2221" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 10 Contributor" alt="Top 10 Contributor" src="/Themes/default/images/rankicons/rankTop10.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 08-05-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										Costa Rica, Isla Sorna, Jurassic Park
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2221&o=DateDescending">Posts 2,409</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl08_PostViewWrapper" class="ForumPostContentText">
+										<P>Have you tried downloading the patch for zoo tycoon 2</P>
+<P>&nbsp;</P>
+
+<hr size="1" align="left" width="25%"><a href="http://imageshack.us" target="_blank" title="http://imageshack.us"><img src="http://img444.imageshack.us/img444/7836/spinosaurusfz8.jpg" border="0" /></a><br><br>Fan Fiction: DinoGirl10<br>Deviant Art: DinoGIrl10<br>Facebook
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl08_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=3208">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl09_PostAnchor" name="3256"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl09_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;11-06-2006, 10:00 PM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/3256/ShowThread.aspx#3256">3256</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/3027/ShowThread.aspx#3027">3027</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="KimmieBaker is not online. Last active: Sun, Dec 30 2007, 8:35 AM" border="0" />
+										<a href="/members/KimmieBaker.aspx">KimmieBaker</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2556" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Not Ranked" alt="Not Ranked" src="/Themes/default/images/rankicons/rank0.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 11-07-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2556&o=DateDescending">Posts 6</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl09_PostViewWrapper" class="ForumPostContentText">
+										Does it happen all the time for you? or only occasionally? When the "sun" in the game goes down for a minute or 2, some of My terrains turns black inside the park, but come back when the "sun" comes back up. I figure it is supposed to do that. I just wait untill the sun comes back up, or i "zoom" into the ground. You can see it better if you are closer. ( if you want to place objects, and you dont want to wait)
+
+<hr size="1" align="left" width="25%">Great minds discuss ideas, average minds discuss events, small minds discuss people. <br><br>-Hyman Rickover<br>(also widely attributed to Eleanor Roosevelt) 
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl09_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=3256">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				<li>
+				<div class="ForumPostArea">
+					<h4 class="ForumPostHeader">
+						<table cellpadding="0" cellspacing="0" border="0" width="100%">
+							<tr valign="middle">
+								<td align="left"><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl10_PostAnchor" name="3321"><img id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl10_Themedimage1" border="0" src="/Themes/default/images/icon_post_show.gif" border="0" /></a>&nbsp;11-08-2006, 11:12 AM</td>
+								<td align="right" class="ForumPostHeaderControlArea">
+									<a title="Link to this post" href="/forums/permalink/2939/3321/ShowThread.aspx#3321">3321</a> in reply to <a title="Link to this post" href="/forums/permalink/2939/3208/ShowThread.aspx#3208">3208</a>
+										
+								</td>
+							</tr>
+						</table>
+					</h4>
+					<table cellspacing="0" cellpadding="0" border="0" width="100%" style="table-layout: auto;">
+						<tr valign=top>
+							<td rowspan="2" class="ForumPostUserArea">
+								<div class="ForumPostUserContent">
+								<ul class="ForumPostUserPropertyList">
+									<li class="ForumPostUserName">
+										<img src="/Themes/default/images/user_IsOffline.gif" alt="DinoGirl is not online. Last active: 07-09-2010, 9:09 AM" border="0" />
+										<a href="/members/DinoGirl.aspx">DinoGirl</a>
+									</li>
+									<li class="ForumPostUserAvatar CommonPrintHidden">
+										<img src="/users/avatar.aspx?userid=2221" border="1" />
+									</li>
+									<li class="ForumPostUserIcons CommonPrintHidden">
+										<img title="Top 10 Contributor" alt="Top 10 Contributor" src="/Themes/default/images/rankicons/rankTop10.gif" />
+									</li>
+									<li class="ForumPostUserAttribute">
+										Joined on 08-05-2006
+									</li>
+									<li class="ForumPostUserAttribute">
+										Costa Rica, Isla Sorna, Jurassic Park
+									</li>
+									<li class="ForumPostUserAttribute">
+										<a href="/search/SearchResults.aspx?u=2221&o=DateDescending">Posts 2,409</a>
+									</li>
+									<li class="ForumPostUserAttribute">
+										
+									</li>
+									<li class="ForumPostRoleIcons CommonPrintHidden">
+										
+									</li>
+								</ul>
+								</div>
+							</td>
+							<td class="ForumPostContentArea">
+								<div class="ForumPostTitleArea">
+									<h4 class="ForumPostTitle">
+										
+										Re: Too dark to see the ground
+									</h4>
+									
+									<div class="ForumPostAttachment">
+										
+									</div>
+
+									<div class="ForumPostThreadStatus">
+										 
+									</div>
+
+									<div class="ForumPostButtons">
+										
+										
+										
+										
+										
+										
+										
+									</div>
+								</div>
+
+								<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" style="table-layout: fixed;">
+								<tr><td>
+									<div class="ForumPostBodyArea">
+									<div id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl10_PostViewWrapper" class="ForumPostContentText">
+										<P>The patch has these features</P>
+<P>Improved game performance, especially on mid-range and high-end PCs. </P>
+<P>Fixed rendering problems on some NVidia video cards. </P>
+<P>The emperor penguin is no longer counted as a North American animal in the Foreign Zoo scenario. </P>
+<P>Fixed challenges in <EM>African Adventure</EM> that require you to adopt an unavailable animal.</P>
+<P>Click here to download: <A href="http://download.microsoft.com/download/a/0/a/a0a35837-e21f-4f8a-838e-fdc41fb0b662/setup.exe">http://download.microsoft.com/download/a/0/a/a0a35837-e21f-4f8a-838e-fdc41fb0b662/setup.exe</A></P>
+
+<hr size="1" align="left" width="25%"><a href="http://imageshack.us" target="_blank" title="http://imageshack.us"><img src="http://img444.imageshack.us/img444/7836/spinosaurusfz8.jpg" border="0" /></a><br><br>Fan Fiction: DinoGirl10<br>Deviant Art: DinoGIrl10<br>Facebook
+									</div>
+									</div>
+								</td></tr>
+								</table>
+							</td>
+						</tr>
+						<tr valign="bottom">
+							<td class="ForumPostFooterArea">								
+								<ul class="ForumPostStatistics CommonPrintHidden" style="clear: both;">
+									<li></li>
+									<li></li>
+									<li><a id="ctl00_ctl01_bscr_bcr_ctl00___PostRepeater_ctl10_ReportLink" href="/forums/AddPost.aspx?ForumID=1&amp;ReportPostID=3321">Report abuse</a></li>
+									
+								</ul>
+							</td>
+						</tr>
+					</table>
+				</div>
+				</li>
+			
+				</ul>
+			
+
+		
+
+		<table cellpadding="0" cellspacing="0" width="100%" border="0">
+			<tr>
+				<td colspan="2" align="right">
+					<div class="CommonWebFeedArea CommonPrintHidden">
+						<a href="/forums/rss.aspx?ForumID=11&PostID=2939" id="ctl00_ctl01_bscr_bcr_ctl00___Postrsslink1" name="Postrsslink1"><img src="/utility/images/rss.gif" border="0" alt="View as RSS news feed in XML" /></a>
+					</div>
+				</td>
+			</tr>
+		</table>
+	</div>		
+	
+
+</div>
+
+                                </td>
+                                
+                                <td valign="top" id="CommonRightColumn">
+                                    
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div id="CommonFooter">
+                        <table class='copyright' cellSpacing='0' cellPadding='0' width='100%' border='0' align='center'>
+                            <tr>
+                                <td>
+                                    ©&nbsp;2012&nbsp;Microsoft Corporation.&nbsp;All rights reserved.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href='http://www.microsoftgamesinsider.com/MGSTermsOfUse.htm' target='_blank'>Terms of Use</a>
+                                    <IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>|<IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>
+                                    <a href='http://privacy.microsoft.com/en-us/default.aspx' target='_blank'>TRUSTe Approved Privacy Statement</a>
+                                    <IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>|<IMG height='1' src='/Themes/default/images/spacer.gif' width='12'>
+                                    <a href='http://www.microsoftgamesinsider.com/MGSCodeOfConduct.htm' target='_blank'>Code of Conduct</a>
+                                </td>
+                            </tr>
+                        </table>
+                        <!-- this is the original code
+                        <div class="Copyright">Copyright (c) 2006 Microsoft Corporation</div>
+<a target="_blank" href="http://communityserver.org/r.ashx?1"><img alt="Powered by Community Server, by Telligent Systems " border="0" src="/utility/EULA.GIF"></a>
+                        -->                       
+                        <!--iDSS Tracking code--><script language="javascript">  <!--  //For iDSS  var cImage;  cImage = new Image;  //establish referring file  var RF=escape(parent.document.referrer);  //set up string for Image source  var strSRC;  strSRC = "http://c.zootycoon.com/c.gif?PS=72171&PI=56479&DI=1833&RF=" + RF;  cImage.src = strSRC;//--></script><!--End iDSS Tracking code--> 
+                    </div>
+                </div>
+            
+        
+<script src="/utility/wz_tooltip.js" type="text/javascript"></script><script language="javascript" type="text/javascript">
+<!--
+function KeyDownHandlerctl00_ctl01_bscr_bhcr_t___TitleBarSearchButton(event)
+{
+	if (event.keyCode == 13)
+	{
+		event.returnValue = false;
+		event.cancel = true;
+     __doPostBack('ctl00$ctl01$bscr$bhcr$t$_$TitleBarSearchButton','')	}
+}
+
+//-->
+</script>
+</form>
+
+    </body>
+</html>
+
+

@@ -1,0 +1,926 @@
+/* 
+Forum Style Overrides
+*/
+
+#Common
+{
+}
+
+/*
+Forum Styles
+*/
+
+.ForumToolbar
+{
+	background-image: url(../images/Forum/post_toolbar_background.gif); 
+	background-repeat: repeat-x;
+	border-bottom: 1px solid #2557AD;
+	font-size: 80%;
+	vertical-align: middle;
+}
+
+.ForumToolbarButton
+{
+	vertical-align: middle;
+}
+
+/*
+List Styles
+*/
+
+.ForumListCellLeftMostImageOnly
+{
+	padding: 4px;
+	background-color: #627220;
+	font-family: Arial;
+	width: 20px;
+	
+
+}
+
+.ForumListCellImageOnly
+{
+	padding: 4px;
+	border-style: solid;
+	border-width: 0px;
+	border-color: #415318;
+	font-family: Arial;
+	text-align: left;
+	font-size: 0.9em;
+	background-color: #627220;
+	border-top: 1px solid #415318;
+	border-left: 1px solid #415318;
+	color: #FFFFFF;
+}
+
+.ForumSubListCellLeftMost
+{
+	padding: 2px;
+	color: #FFFFFF;
+	font-family: Arial;
+	text-align: left;
+}
+
+.ForumSubListCell
+{
+	padding: 2px;
+	color: #415318;
+	font-family: Arial;
+}
+
+.ForumSubListCellPager
+{
+	padding: 2px;
+	color: #415318;
+	font-family: Arial;
+	font-size: 90%;
+	text-align: right;
+}
+
+
+/*
+Styles within Lists
+*/
+
+A.ForumGroupNameRead
+{
+	font-weight: bold;
+	
+	font-size: 0.8em;
+	background-color: #627220;
+	color: #FFFFFF;
+
+}
+
+.ForumGroupNameRead:LINK
+{
+	font-weight: bold;
+	color: #99aa99;
+}
+
+.ForumGroupNameRead:VISITED
+{
+	font-weight: bold;
+	color: #99aa99;
+}
+
+.ForumGroupNameRead:HOVER
+{
+}
+
+A.ForumGroupNameUnRead
+{
+	font-weight: bold;
+}
+
+.ForumGroupNameUnRead:LINK
+{
+	font-weight: bold;
+	color: #667766;
+}
+
+.ForumGroupNameUnRead:VISITED
+{
+	font-weight: bold;
+	color: #667766;
+}
+
+.ForumGroupNameUnRead:HOVER
+{
+}
+
+/*
+Read/unread links
+*/
+
+A.ForumNameUnRead
+{
+	font-weight: bold;
+}
+
+A.ForumNameRead
+{
+	font-weight: bold;
+}
+
+.ForumNameRead:LINK
+{
+	font-weight: bold;
+	color: #99aa99;
+}
+
+.ForumNameRead:VISITED
+{
+	font-weight: bold;
+	color: #99aa99;
+}
+
+.ForumNameRead:HOVER
+{
+}
+
+.ForumNameUnRead:LINK
+{
+	font-weight: bold;
+	color: #667766;
+}
+
+.ForumNameUnRead:VISITED
+{
+	font-weight: bold;
+	color: #667766;
+}
+
+.ForumNameUnRead:HOVER
+{
+}
+
+/*
+Post Styles
+*/
+
+UL.ForumPostList
+{
+	margin: 0px;
+	padding: 0px;
+	list-style-type: none;
+}
+
+.ForumPostArea
+{
+	margin-top: 12px;
+	margin-bottom: 12px;
+}
+
+.ForumPostHeader
+{
+	background-image: url(../images/bg-darkBlue.jpg);
+	background-repeat:repeat-x,y;
+	padding: 6px;
+	padding-left: 8px;
+	border-style: solid;
+	border-width: 0px;
+	border-color: #627220;
+	background-color: #415318;
+	color: #FFFFFF;
+	font-family: Arial;
+	font-size: 90%;
+	font-weight: bold;
+	margin: 0px;
+}
+
+.ForumPostHeader A, .ForumPostHeader A:VISITED, .ForumPostHeader A:ACTIVE, .ForumPostHeader A:HOVER
+{
+	color: #FFFFFF;
+}
+
+.ForumPostHeaderControlArea
+{
+	color: #FFFFFF;
+}
+
+.ForumPostManagementArea
+{
+	background-color: #415318;
+	border-style: solid;
+	border-width: 0px;
+	border-bottom-width: 1px;
+	border-color: #627220;
+	font-family: Arial;
+	color: #FFFFFF;
+}
+
+.ForumPostTitleArea
+{
+	color: #FFFFFF;
+	background-color: #415318;	
+	border-style: solid;
+	border-width: 0px;
+	border-bottom-width: 1px;
+	border-color: #627220;
+	padding: 4px;
+}
+
+.ForumPostTitle
+{
+	font-family: Arial;
+	font-size: 120%;
+	font-weight: bold;
+	margin: 0px;
+	padding: 0px;
+}
+
+.ForumPostBodyArea
+{
+	color: #627220;
+	background-color: #dddddd;
+	width: 100%;
+	overflow: auto;
+	vertical-align: top;
+}
+
+.ForumPostContentArea
+{
+	font-family: Arial;
+	border-style: solid;
+	border-width: 0px;
+	border-color: #627220;
+	border-right-width: 1px;
+	color: #627220;
+	background-color: #DDDDDD;
+}
+
+.ForumPostUserArea
+{
+	width: 200px;
+	color: #627220;
+	background-color: #415318;
+	padding: 4px;
+	text-align: center;
+	border-style: solid;
+	border-width: 1px;
+	border-top-width: 0px;
+	border-color: #627220;
+}
+
+.ForumPostUserContent
+{
+	width: 190px;
+	overflow: hidden;
+}
+
+.ForumPostFooterArea
+{
+	color: #627220;
+	background-color: #DDDDDD;
+	border-style: solid;
+	border-width: 1px;
+	border-top-width: 0px;
+	border-left-width: 0px;
+	border-color: #627220;
+	font-family: Arial;
+	padding: 4px;
+	line-height: 20px;
+	vertical-align: bottom;	
+}
+
+.ForumPostContentText
+{
+	background-color: #DDDDDD;
+	color: #627220;
+	font-size: 90%;
+	text-align: left;
+	padding: 8px;
+	margin-bottom: 20px;
+}
+
+.ForumPostContentText A, .ForumPostContentText A:Link, .ForumPostContentText A:Hover
+{
+	color: #0000cc;
+	cursor: pointer;
+	text-decoration: underline;
+}
+
+.ForumPostContentText A:Visited
+{
+	color: #551bb7;
+	cursor: pointer;
+	text-decoration: underline;
+}
+
+
+.ForumPostUserName
+{
+	margin: 0px;
+	margin-top: 4px;
+	padding-left: 4px;
+	font-weight: bold;
+	font-size: 150%;
+	color: #627220;
+	font-family: Arial;
+	padding-bottom: 4px;
+}
+
+.ForumPostUserName a:link, .ForumPostUserName a:active, .ForumPostUserName a:visited
+{
+	margin: 0px;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+.ForumPostUserName a:hover
+{
+	margin: 0px;
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+
+.ForumPostUserAvatar
+{
+	padding: 4px;
+	padding-right: 0px;
+}
+
+.ForumPostRoleIcons
+{
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+
+.ForumPostRoleIcons img
+{
+	padding-left: 4px;
+	padding-right: 4px;
+}
+
+.ForumPostAttachment
+{
+	font-family: Arial;
+	font-size: 90%;
+	font-weight: bold;
+	color: #415318;
+	padding: 4px;
+	padding-left: 8px;
+}
+
+.ForumPostThreadStatus
+{
+	float: right;
+	padding: 4px;
+	font-weight: bold;
+}
+
+.ForumPostButtons
+{
+	margin: 4px;
+	margin-left: 0px;
+	padding-left: 4px;
+	text-align: right;
+}
+
+UL.ForumPostStatistics 
+{
+	color: #627220;
+	background-color: #DDDDDD;
+	text-align: right;
+	font-size: 90%;
+	list-style-type: none;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 4px;
+	margin-right: 8px;
+}
+
+UL.ForumPostStatistics LI 
+{
+	color: #627220;
+	background-color: #DDDDDD;
+	display: inline;
+	padding-left: 16px;
+	font-size: 90%;
+}
+
+.ForumPostStatistics A, .ForumPostStatistics A:Visited
+{
+	color: #627220;
+}
+
+.ForumPostStatistics A:Hover
+{
+	color: #95A736;
+}
+
+UL.ForumPostUserPropertyList
+{
+	margin: 0px;
+	padding: 0px;
+	list-style-type: none;	
+	padding-left: 4px;
+}
+
+UL.ForumPostUserPropertyList LI
+{
+	color: #FFFFFF;
+	background-color: #415318;
+	margin: 4px;
+	margin-left: 2px;
+	margin-right: 10px;
+	font-size: 90%;
+}
+
+/*
+Header Definitions
+*/
+
+.ForumThreadImageAndNameHeader
+{
+	text-align: center;
+}
+
+.ForumThreadLastPostHeader
+{
+	text-align: center;
+}
+
+.ForumThreadTotalThreadsHeader
+{
+	text-align: center;
+}
+
+.ForumThreadTotalPostsHeader
+{
+	text-align: center;
+}
+
+.ForumThreadMoveHeader
+{
+	text-align: center;
+}
+
+.ForumMyImageAndNameHeader
+{
+	text-align: center;
+}
+
+.ForumMyRepliesHeader
+{
+	text-align: center;
+}
+
+.ForumMyViewsHeader
+{
+	text-align: center;
+}
+
+.ForumMyLastPostHeader
+{
+	text-align: center;
+}
+
+.ForumGroupImageAndNameHeader
+{
+	text-align: center;
+}
+
+.ForumGroupLastPostHeader
+{
+	text-align: center;
+}
+
+.ForumGroupTotalThreadsHeader
+{
+	text-align: center;
+}
+
+.ForumGroupTotalPostsHeader
+{
+	text-align: center;
+}
+
+/* 
+Column Defitions
+*/
+
+.ForumThreadImageColumn
+{
+	width: 20px;
+}
+
+.ForumThreadNameColumn
+{
+	width: 52%;
+	font-size: 90%;
+}
+
+.ForumThreadLastPostColumn
+{
+	width: 20%;
+	font-size: 70%;
+	text-align: center;
+}
+
+.ForumThreadLastPostColumn a:link, .ForumThreadLastPostColumn a:
+
+
+.ForumThreadTotalThreadsColumn
+{
+	width: 14%;
+	text-align: center;
+}
+
+.ForumThreadTotalPostsColumn
+{
+	width: 14%;
+	text-align: center;
+}
+
+.ForumThreadMoveColumn
+{
+	text-align: center;
+}
+
+.ForumMyImageColumn
+{
+	background-color: #627220;
+	width: 20px;
+}
+
+.ForumMyNameColumn
+{
+	width: 52%;
+	font-size: 90%;
+}
+
+.ForumMyRepliesColumn
+{
+	width: 14%;
+	text-align: center;
+}
+
+.ForumMyViewsColumn
+{
+	width: 14%;
+	text-align: center;
+}
+
+.ForumMyLastPostColumn
+{
+	width: 20%;
+	font-size: 80%;
+	text-align: left;
+}
+
+.ForumGroupImageColumn
+{
+	width: 20px;
+	background-color: #627220;
+	border-top: 1px solid #415318;
+	border-left: 1px solid #415318;
+
+}
+
+.ForumGroupNameColumn
+{
+	width: 52%;
+
+}
+
+.ForumGroupLastPostColumn
+{
+	width: 20%;
+	font-size: 0.7em;
+}
+
+.ForumGroupTotalThreadsColumn
+{
+	width: 14%;
+	text-align: center;
+
+	font-size: 0.7em;
+	background-color: #627220;
+}
+
+.ForumGroupTotalPostsColumn
+{
+	width: 14%;
+	text-align: center;
+
+	font-size: 0.7em;
+	background-color: #627220;
+}
+
+/*
+Quoting
+*/
+
+BLOCKQUOTE
+{
+	border-style: dotted;
+	border-width: 1px;
+	border-color: #627220;
+	padding: 4px;
+	margin: 16px;
+}
+
+.ForumReplyToPostArea
+{
+	padding: 8px;
+	border-style: dotted;
+	border-width: 1px;
+	border-color: #DDDDDD;
+	margin-bottom: 16px;
+	background-color: #627220;
+}
+
+/*
+Sub Forums
+*/
+.ForumSubArea
+{
+	padding-bottom: 15px;
+	margin-top: -10px;
+}
+
+/*
+Thread rating control in post flat view
+*/
+
+.ForumThreadRateControlReadOnly
+{
+	background-color: #ffffff;
+	border-bottom: 1px solid black;
+	border-top: 1px solid white;
+	border-left: 1px solid white;
+	border-right: 1px solid black;
+	padding-top: 5px;
+	padding-right: 3px;
+	padding-left: 3px;
+	padding-bottom: 6px;
+	font-family: Arial;
+	font-size: 80%;
+	font-weight: bold;
+	line-height: normal;
+}
+
+html>body .ForumThreadRateControlActiveReadOnly{
+	position: relative;
+	top: 5px;
+	vertical-align: top;
+	padding-top: 3px;
+	padding-bottom: 5px;
+	margin: 1px;
+	
+}
+
+.ForumThreadRateControlReadOnly img
+{
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.ForumThreadRateControl 
+{
+	background-color: #eeeeee;
+	border-bottom: 1px solid black;
+	border-top: 1px solid white;
+	border-left: 1px solid white;
+	border-right: 1px solid black;
+	cursor: pointer;
+	padding-top: 5px;
+	padding-right: 3px;
+	padding-left: 3px;
+	padding-bottom: 6px;
+	font-family: Arial;
+	font-size: 80%;
+	font-weight: bold;
+	line-height: normal;
+}
+
+html>body .ForumThreadRateControl{
+	position: relative;
+	top: 5px;
+	vertical-align: top;
+	padding-top: 3px;
+	padding-bottom: 5px;
+	margin: 1px;
+	
+}
+
+.ForumThreadRateControl img
+{
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.ForumThreadRateControlActive
+{
+	background-color: #ffcc66;
+	border-bottom: 1px solid black;
+	border-top: 1px solid white;
+	border-left: 1px solid white;
+	border-right: 1px solid black;
+	cursor: pointer;
+	padding-top: 5px;
+	padding-right: 3px;
+	padding-left: 3px;
+	padding-bottom: 6px;
+	font-family: Arial;
+	font-size: 80%;
+	font-weight: bold;
+	line-height: normal;
+}
+
+html>body .ForumThreadRateControlActive{
+	position: relative;
+	top: 5px;
+	vertical-align: top;
+	padding-top: 3px;
+	padding-bottom: 5px;
+	margin: 1px;
+	
+}
+
+.ForumThreadRateControlActive img
+{
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.ForumCollapsedReply, .ForumCollapsedReplyChild
+{
+}
+
+.ForumCollapsedReply span
+{
+	cursor: pointer;
+	color: #02469b;
+}
+
+.ForumCollapsedReplyChild
+{
+	background-color: #eeeeee;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #627220;
+
+	margin-left: 15px;
+	padding-left: 5px;
+}
+
+/*
+Collapse/Expand Group Styles
+*/
+
+.ForumGroupToggleCollapsed
+{
+	display: inline-table;
+	display: -moz-inline-box;
+	display: inline-block;
+	background-image: url(../images/forum/group_expand.gif);
+	background-repeat: no-repeat;
+	width: 15px;
+	height: 14px;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.ForumGroupToggleCollapsed:link, .ForumGroupToggleCollapsed:visited, .ForumGroupToggleCollapsed:active, .ForumGroupToggleCollapsed:hover
+{
+	text-decoration: none;
+}
+
+.ForumGroupToggleExpanded
+{
+	display: inline-table;
+	display: -moz-inline-box;
+	display: inline-block;
+	background-image: url(../images/forum/group_collapse.gif);
+	background-repeat: no-repeat;
+	width: 15px;
+	height: 14px;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.ForumGroupToggleExpanded:link, .ForumGroupToggleExpanded:visited, .ForumGroupToggleExpanded:active, .ForumGroupToggleExpanded:hover
+{
+	text-decoration: none;
+}
+
+.ForumGroupTitleProcessing
+{
+	background-color: #cccccc;
+	border-color: #627220;
+	color: #ffffff;
+}
+
+/* Threaded View Styles */
+
+.ForumSplitterBar
+{ 
+	border: 1px solid #627220;
+	border-top-width: 0px;
+	border-bottom-width: 0px;
+	background-color: #f4f4f4;
+}
+
+.ForumSplitterBarCollapsed
+{
+	border: 0px solid #627220;
+	border-right-width: 1px;
+	background-color: #f4f4f4;
+}
+
+.ForumActiveSplitterBar
+{
+  background-color: #627220;  
+  filter:progid:DXImageTransform.Microsoft.Alpha(opacity=60); 
+  opacity: 0.6;
+}
+
+.ForumSplitterPane
+{
+}
+
+.ForumPostTree
+{
+	padding: 0px;
+}
+
+.ForumPostTreeNode
+{
+	font-family: Arial; 
+	font-size: 11px; 
+	padding: 2px;
+	padding-left: 3px;
+	cursor: pointer;
+}
+
+.ForumPostTreeNodeSelected
+{
+	font-family: Arial; 
+	font-size: 11px; 
+	background-color: #95A736; 
+	padding: 1px;
+	border: solid 1px #627220;
+	color: #000000;
+}
+
+.ForumPostTreeNodeHover
+{
+	font-family: Arial; 
+	font-size: 11px; 
+	padding: 2px;
+	padding-left: 3px;
+	background-color: #95A736;
+	cursor: pointer;
+	color: #000000;
+}
+
+.ForumPostTreeHeading
+{
+	padding: 2px;
+	border: #7C7C94 1px solid; 
+	font-family: Arial;
+	font-size: 11px;
+	color: #627220;
+	text-align: center;
+	background-color: #bbbbbb;
+	background-image: none;
+	border-style: none;
+	border-width: 0px;
+	padding: 4px;
+	
+	font-weight: normal;
+	font-size: 90%;
+	margin: 0px;
+}
+
+.ForumDisplayMessage
+{
+	background-color: #ffeeee;
+	color: #FFCC66;
+	font-weight: bold;
+	font-size: 80%;
+	padding: 4px;
+}

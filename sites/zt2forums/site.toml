@@ -1,0 +1,167 @@
+# Settings of the site "zt2forums" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+
+[site]
+id = "zt2forums"
+name = "Official Zoo Tycoon Forum Archive"               # site name for search engines
+game = "Zoo Tycoon 2"                       # game name in the banner and the JSON-LD
+host = "forums.zootycoon2.pilzbros.com"                       # our host
+original_hosts = ["forums.zootycoon.com"]                   # for example ["simcity.com"]; first one is the main one
+language = "en"
+hugo = true                           # false: copy static/ only, no Hugo
+case_insensitive = true              # true: the old server ignored the case of paths (IIS); use lowercase paths
+ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+moved_hosts = []                      # hosts that had the same site at other times (the site moved), for example ["old.example.com"]
+origin = "http://forums.zootycoon.com"                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
+
+[official]
+# The time when the site was official. Captures outside these dates are not
+# used as page versions (for example parked or spam pages after the domain lapsed).
+start = "2006-01-01"
+end = "2013-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = ""                           # for example "Electronic Arts Inc."
+companies = []                        # companies that do not host or endorse the site
+wayback = ""                          # Wayback link in the banner (default: the main original host)
+
+[theme]
+# Colours, font and width of the banner and the PAGE HISTORY bar.
+# Take them from the old site.
+header_bg = "#333333"
+header_fg = "#FFFFFF"
+body_bg = "#FFFFF0"
+body_fg = "#000000"
+link = "#003399"
+accent = "#AA0000"                    # older-version state and year titles
+old_bg = "#FFF1C9"                    # background of the bar on an older version
+old_fg = ""                           # text of the OLDER VERSION label (default: header_fg); use a dark colour on a light accent
+strong = ""                           # bold text in the PAGE HISTORY bar (default: header_bg); use a light colour on a dark page
+muted = ""                            # grey notes in the versions menu (default: #777 and #555); use a light colour on a dark page
+font = "Arial,Helvetica,sans-serif"
+font_size = "8pt"
+width = "764px"
+
+[banner]
+label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
+era = ""                              # for example "1999 to 2003"
+text = ""                             # full text in HTML; empty = the kit text
+
+[seo]
+site_name = ""                        # default: [site] name
+title_suffix = " | Zoo Tycoon 2 Archive"
+image = ""                            # share image, for example "/images/share.png"
+home_description = ""
+default_description = ""
+noindex = ["404.html"]
+
+[seo.game]
+name = "Zoo Tycoon 2"
+platform = "PC"
+date_published = ""
+developer = ""
+publisher = ""
+
+# [[seo.descriptions]]                # first match gives the description
+# prefix = "news/"
+# text = "News page from the Zoo Tycoon 2 website, from the Internet Archive."
+
+# [[seo.languages]]                   # hreflang between language folders
+# prefix = ""
+# lang = "en"
+# default = true
+
+[versions]
+max_versions = 50
+history = false                       # false: show only the latest capture of each page (see archive_versions)
+volatile = []                         # regex of text that changes on each visit (session codes)
+not_real_titles = []                  # title text of captures that are not real pages
+not_real_text = []                    # page text of captures that are not real pages
+min_text_chars = 200
+redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
+exclude = []                          # path prefixes with no history (forums)
+index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+files_at_page_time = false            # true: the latest version of a page also gets the files of its own time
+query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
+# Each thread page has many addresses (see the kit README, "Forums"). Page 1
+# of a thread is /forums/thread/<thread>.aspx, page N is
+# /forums/<N>/<thread>/showthread.aspx. The other addresses go into
+# /alias-map.json and get no file.
+alias_files = false
+alias_patterns = [['^/forums/1/(\d+)/showthread\.aspx$', '/forums/thread/\1.aspx']]
+
+[[versions.content_keys]]
+url = '^/forums/(thread/\d+\.aspx|\d+/showthread\.aspx|\d+/showpost\.aspx|\d+/\d+/showthread\.aspx|permalink/\d+/\d+/showthread\.aspx)$'
+find = ['rss\.aspx\?ForumID=\d+&(?:amp;)?PostID=(?P<thread>\d+)', 'Page (?P<page>\d+) of \d+']
+defaults = { page = "1" }
+to = "/forums/{page}/{thread}/showthread.aspx"
+
+[placeholders]
+enabled = false                       # true: a box with the alt text for each image that was not archived
+flash = false                         # true: also a box for each Flash movie (.swf) that was not archived
+fill = ""                             # default: [theme] body_bg
+border = ""                           # default: [theme] accent
+text = ""                             # default: [theme] body_fg
+spacers = []                          # more file names of spacer images, for example ["P2.gif"]
+# A menu of links for a lost Flash menu (needs flash = true). The key is the file name
+# of the .swf; the bar says "MENU (NOT ORIGINAL)". For example:
+# [placeholders.menus]
+# "nav.swf" = [["HOME", "/index.html"], ["NEWS", "/news.html"]]
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+autoplay = "auto"                     # "on": start each movie with no click (muted until a click)
+unmute_overlay = "visible"            # "hidden": no mute icon over a muted movie
+
+[localize]
+wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+same_page_anchors = ['^/forums/permalink/']
+
+[crosslinks]
+enabled = true
+live = []                             # our hosts to link to before they are live in linkmap.toml, for example ["simcity4.pilzbros.com"]
+
+[contents]
+enabled = false                       # true: make a page with a link to each recovered page
+path = "/contents/"
+banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
+sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
+labels = {}                           # names for pages with an unclear old title
+intro = ""                            # text below the heading, in HTML; default: a text about a lost Flash menu
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[unlink]
+# Links to forum pages that the Internet Archive did not keep are not links
+# any more (most threads have only page 1).
+prefixes = ["/"]
+
+[gaps]
+dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
+
+[substitute]
+hosts = []                            # sister hosts with the same paths; their files fill gaps (see the kit README)
+note = ""                             # text of the MISSING.md block; empty = the kit text
+
+[download]
+scope = ["forums.zootycoon.com"]                            # host or host/path, for example ["simcity.com"]
+match_type = "host"
+# Server functions that do not work on a static site, and the Passport
+# login page. They are not downloaded.
+exclude = [
+  '(?i)/auth/',
+  '(?i)[?&]ajax_callback=true',
+  '(?i)/forums/(addpost|threadnavigation|rss|topicsnotanswered|topicsactive)\.aspx',
+  '(?i)/(search|msgs|user|members|utility)/',
+  '(?i)/search$',
+]
+store_only = []                       # regex of original URLs to download into the raw store, but not to put on the site
