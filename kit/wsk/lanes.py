@@ -148,7 +148,9 @@ def fetch(lane, url, follow=True, timeout=300):
     os.close(fd)
     hfd, hdr = tempfile.mkstemp(prefix="wsk-", suffix=".hdr", dir=d)
     os.close(hfd)
-    cmd = ["curl", "-s", "-m", str(timeout), "-A", UA, "-o", body, "-D", hdr,
+    # -g: no URL globbing. Old file names can have "[" and "]" (for example
+    # "screenshots/[199]alpacas.jpg"); without -g, curl stops with error 3.
+    cmd = ["curl", "-g", "-s", "-m", str(timeout), "-A", UA, "-o", body, "-D", hdr,
            "-w", "%{http_code} %{url_effective}", "-K", "-"]
     if follow:
         cmd += ["-L", "--max-redirs", "5"]

@@ -83,6 +83,7 @@ DEFAULTS = {
     "versions": {
         "max_versions": 50,
         "history": True,
+        "no_history": [],
         "volatile": [],
         "not_real_titles": [],
         "not_real_text": [],

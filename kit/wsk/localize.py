@@ -375,7 +375,11 @@ class Localizer:
             self.stats["history file"] += 1
         elif self.exists(path):
             new = path
-            if raw.startswith(("http:", "https:", "//")) or path != self._as_given(base_url, raw):
+            # A page with a [site] url_map path is not in the folder of its
+            # old address. Thus a relative link that worked there does not
+            # work as it is: it gets the full path.
+            if raw.startswith(("http:", "https:", "//")) or rel in self.mapped_base or \
+                    path != self._as_given(base_url, raw):
                 self.stats["local"] += 1
             else:
                 return None        # the link works as it is

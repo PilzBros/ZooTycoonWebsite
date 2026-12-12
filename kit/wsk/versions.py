@@ -186,10 +186,16 @@ def js_patterns(site):
     return out
 
 
-def history_on(site):
+def history_on(site, page_path=None):
     """False when [versions] history = false: the site shows only the latest
-    capture of each page. There is no PAGE HISTORY bar and no /history/ folder."""
-    return bool(site["versions"].get("history", True))
+    capture of each page. There is no PAGE HISTORY bar and no /history/ folder.
+    Also False for a page in a [versions] no_history folder: that page shows
+    only its latest capture, but the other pages keep their history."""
+    if not site["versions"].get("history", True):
+        return False
+    if page_path is not None:
+        return not any(page_path.startswith(x) for x in site["versions"].get("no_history", []))
+    return True
 
 
 def pinned(site, page_path):
@@ -214,7 +220,7 @@ def shown(site, versions, page_path=None):
     [versions] show, the last one is the page itself. With [versions]
     history = false: only the version of the page."""
     pin = pinned(site, page_path) if page_path else None
-    if not history_on(site):
+    if not history_on(site, page_path):
         if pin:
             return [v for v in versions if v["ts"] == pin][:1] or list(versions[-1:])
         return list(versions[-1:])
@@ -415,6 +421,8 @@ def history_index(site, pages, limit):
     hosts = ", ".join(site["site"]["original_hosts"]) or site["site"]["name"]
     rows = []
     for p in pages:
+        if not history_on(site, p["page"]):
+            continue
         shown = displayed(p["versions"], limit, pinned(site, p["page"]))
         if len(shown) < 2:
             continue

@@ -232,6 +232,7 @@ A large site can have too many versions for the 20,000-file limit of Cloudflare 
 
 - Each page shows only its latest real capture. There is no PAGE HISTORY bar and no `/history/` folder.
 - `make_versions` still writes all versions to `versions.json`, but it copies only the latest capture of each page into `captures/`. Add `--prune` to remove the other copies from `captures/`.
+- To show only the latest version in some folders, set `[versions] no_history` to their path prefixes, for example `["/exchange/", "/members/"]`. The pages in these folders show only their latest real capture. The other pages keep their PAGE HISTORY. Do not use `[versions] exclude` for this: a page in an `exclude` folder is not a page of the site.
 - To keep the older versions in the repo, pack them. The tool reads them from the raw store:
 
   ```bash

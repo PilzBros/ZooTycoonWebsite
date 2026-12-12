@@ -50,7 +50,9 @@ Pages:
     alias_patterns then applies to the result. When a value is missing, the
     capture stays at its own path. An address belongs to the page of its
     latest capture that has a key;
-  - [versions] exclude lists path prefixes that get no history (forums);
+  - [versions] exclude lists path prefixes that are not pages (forums, which
+    use content_keys); [versions] no_history lists path prefixes of pages that
+    show only their latest capture (captures/ gets only that capture);
   - addresses with a query string get no history. When all the parameters of
     the query are in [versions] query_pages (for example ["languageCode"]),
     the address is a page with history. Its path is the query file of the
@@ -69,6 +71,7 @@ import shutil
 import urllib.parse
 
 from wsk import cdx, config, sitepaths, store
+from wsk.versions import history_on
 
 DEFAULT_NOT_REAL_TITLES = [
     "404 not found", "page not found", "file not found", "403 forbidden",
@@ -305,7 +308,6 @@ def main():
                 all_counts[g] = all_counts.get(g, 0) + 1
 
     cap_root = site.path("captures")
-    history = bool(site["versions"].get("history", True))
     index, n_copied = [], 0
     n_short = 0
     for key in sorted(groups):
@@ -351,8 +353,9 @@ def main():
             dest = os.path.join(cap_root, v["capture"])
             # With [versions] history = false, captures/ has only the capture
             # that the page shows: the [versions] show capture, else the latest
-            # one. The archive_versions tool packs the others.
-            if (history or n == keep) and not os.path.isfile(dest):
+            # one. The same for a page in a [versions] no_history folder.
+            # The archive_versions tool packs the others.
+            if (history_on(site, key) or n == keep) and not os.path.isfile(dest):
                 os.makedirs(os.path.dirname(dest), exist_ok=True)
                 shutil.copyfile(v["src"], dest)
                 n_copied += 1
@@ -382,7 +385,7 @@ def main():
         print("  not real: %5d  %s" % (rejected[why], why))
     if args.prune:
         used = {os.path.normpath(os.path.join(cap_root, v["capture"]))
-                for p in index for v in (p["versions"] if history else
+                for p in index for v in (p["versions"] if history_on(site, p["page"]) else
                                          [p["versions"][shown_index(cfg, p["page"], p["versions"])]])}
         removed = 0
         for root, _dirs, files in os.walk(cap_root, topdown=False):
