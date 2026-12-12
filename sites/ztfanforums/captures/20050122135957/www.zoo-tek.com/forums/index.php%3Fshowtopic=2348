@@ -1,0 +1,1550 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head> 
+<title>Log In</title>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type="text/css">
+	html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+img { border:0; }
+.ip
+{
+	font-size: 12px;color: #333;
+}
+
+body{ 
+	background: #ededed;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0;
+	padding: 0; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+/*background-repeat: no-repeat; */
+/*background-image: url(style_images/pixel/header/bgmain.gif);*/
+}
+
+.pformstrip { font-weight: bold;margin-top: 1px;padding: 4px;color: #ffffff;background-color: #8FCF60; }
+.pformstrip a:active,
+.pformstrip a:visited,
+.pformstrip a:hover,
+.pformstrip a:link,
+.pformstrip { font-style: normal;text-decoration: none;border-bottom: 0px dotted ffffff;color: #ffffff; }
+
+.pformstrip1 { border-bottom: 0px solid #79a4d4;border-left: 1px solid #79a4d4;border-right: 1px solid #4d78af;border-top: 0px solid #79a4d4;padding: 0px;margin: 0px;background-color: #c0c0c0; font-weight: bold;margin-top: 1px;padding: 7px;color: #ffffff;background-color: #8FCF60; }
+
+.pformstrip2 a:active,
+.pformstrip2 a:visited,
+.pformstrip2 a:hover { font-style: normal;text-decoration: none;color: #000; }
+.pformstrip2 a:link,
+.pformstrip2 { font-weight: bold;margin-top: 1px;padding: 5px;color: #ffffff;background-color: #7ba6d6; }
+
+table,
+tr,
+td{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+
+}
+
+table{ /* makes all tables 100% wide */
+	width: 100%;
+}
+.tableborder { padding: 0px;margin: 0px;background-color: #FFF;border: 1px solid #79a4d4; }
+.tableborder1 { border-bottom: 0px solid #79a4d4;border-left: 0px solid #79a4d4;border-right: 0px solid #79a4d4;border-top: 0px solid #79a4d4;padding: 0px;margin: 0px;background-color: #79a4d4;border: 0px solid #79a4d4; }
+.tableborder2 { border: 1px solid #79a4d4;width: 40%;padding: 0px;margin: 1px;background-color: #fff; }
+
+.logobg { font-weight: normal;margin: 0px;padding: 0px;color: #3A4F6C;background-color: #d8e1f1;background-image: url(style_images/pixel/header/bglogo.gif); }
+.bgnav { font-weight: normal;margin: 0px;padding: 0px;color: #3A4F6C;background-color: #ececec; }
+
+.bgfoot { font-weight: normal;margin: 0px;padding: 0px;color: #3A4F6C;background-color: #f1f1f1;background-image: url(style_images/pixel/header/footbg.gif); }
+.bgfoot1 { font-weight: normal;margin: 0px;padding: 0px;color: #3A4F6C;background-color: #f1f1f1;background-image: url(style_images/pixel/header/footcopybg.gif); }
+
+.maintitle { /*border-bottom: 0px solid #FFF;border-left: 1px solid #FFF;border-right: 1px solid #FFF;border-top: 1px solid #FFF;*/
+	color: #6699ce;font-size: 12px;font-weight: bold;padding: 5px 8px 8px 8px;background-color: transparent;background-image: url(style_images/pixel/tile_cat.gif); }
+.maintitle a:link, 
+.maintitle a:visited, 
+.maintitle a:active { text-decoration: none;color: #6699ce;background-color: transparent; }
+.maintitle a:hover { text-decoration: none;color: #000000;background-color: transparent; }
+.titlemedium1 { font-weight: bold;margin: 0px;padding: 0px;color: #3A4F6C;background-color: transparent;background-image: url(style_images/pixel/tile_sub.gif); }
+.titlemedium { font-weight: bold;margin: 0px;padding: 5px;color: #79a4d4;background-color: transparent;background-image: url(style_images/pixel/tile_sub.gif); }
+.titlemedium a:link, 
+.titlemedium a:visited, 
+.titlemedium a:active { text-decoration: none;color: #79a4d4;background-color: transparent; }
+.tcat { font-weight: bold;margin: 0px;padding: 0px;color: #ffffff;background-color: transparent;background-image: url(style_images/pixel/bgcat.gif); }
+.tcat a:link, 
+.tcat a:visited, 
+.tcat a:active { text-decoration: none;color: #ffffff;background-color: transparent; }
+.catend { font-size: 1px;height: 5px;color: #000;background-color: #79a4d4; padding: 5px;}
+.col1 { padding: 7px;background-color: #dee6ee; }
+.col2 { padding: 7px;background-color: #f5f8fd; }
+.col3 { background-color: #f5f8fd; padding: 5px 0px 0px 0px;}
+.col4 { padding: 0px;background-color: #dee6ee; }
+.tborder { color: #333333;background-color: #ffffff;border: 1px solid #79a4d4; padding: 5px;}
+.cat { font-weight: bold;margin: 0px;padding: 0px; color: #6B9CD0; background-color: transparent;background-image: url(style_images/pixel/header/cat/bgcat.gif); }
+.cat a:link { text-decoration: none; color: #6B9CD0;background-color: transparent; }
+.cat a:visited { text-decoration: none; color: #6B9CD0;background-color: transparent; }
+.cat a:hover { text-decoration: none; color: #000000;background-color: transparent; }
+.cat a:active{ text-decoration: none; color: #6B9CD0;background-color: transparent; }
+.cat1 { font-weight: bold;margin: 0px;padding: 0px; color: #6B9CD0; background-color: transparent;background-image: url(style_images/pixel/header/cat/bgcat2.gif); }
+.mtable { background-color: #eeeeee; background-repeat: no-repeat; background-image: url(style_images/pixel/header/mainbg.gif);padding: 5; }
+.mtable2 { padding: 5px;background-color: #fff; }
+.mtable3 { padding: 0px;background-color: #fff; }
+td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 0px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #6799CE;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 0px 20px 0px 20px; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 95%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #79a4d4;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #ece9d8;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #c1d2e9;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #fff;
+	border: 1px solid #79a4d4;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #79a4d4;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/pixel/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+#navstrip { border: 1px solid #ccc;font-size: 12px;font-weight: bold;padding: 8px;color: #999;background-color: #F9F9F9; }
+#navstrip a:link, 
+#navstrip  a:visited, 
+#navstrip a:active { text-decoration: none;color: #222;background-color: #F9F9F9; }
+#navstrip a:hover { text-decoration: none;color: #6498CD;background-color: #F9F9F9; }
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #79a4d4;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #ece9d8 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/pixel/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #79a4d4;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #79a4d4;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+
+.post1 { background-color: #EFEBDE; padding: 5px;}
+.post2 { background-color: #EFEBDE; padding: 5px;}
+.postbg { font-weight: bold;margin: 0px;padding: 2px;color: #3A4F6C;background-color: transparent;background-image: url(style_images/pixel/bgpostbg.gif); }
+.post1shaded { background-color: #DEDBE4; }
+.post2shaded { background-color: #E3DFE7; }
+
+.bg1{ 
+	background: #F5F9FD;
+}
+
+
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1 { background-color: #ffffff; padding: 5px;}
+.row2 { background-color: #DEE7EF; padding: 5px;}
+.row3 { background-color: #f9f9f9; padding: 5px;}
+.row4 { color: #79a4d4;background-color: #ffffff; padding: 5px;}
+.row4 a:link, 
+.row4 a:visited, 
+.row4 a:active { text-decoration: none;color: #79a4d4;background-color: transparent; padding: 5px;}
+
+.darkrow1 { color: #ededed;background-color: #7BA6D6; padding: 5px;}
+.darkrow2 { color: #ffffff;background-color: #79a4d4; padding: 5px;}
+.darkrow3 { color: #ffffff;background-color: #79a4d4; padding: 5px;}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #79a4d4;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+td span,
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px dashed #6B9CD0;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.thin2{ border: 1px dashed #116015;background: #B0EE81;padding: 4px;border-bottom: 0px solid #116015;border-left: 0px solid #116015;width: 90%;}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #c1d2e9;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #B5ED8C;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #c1d2e9;
+}
+
+.celltoday,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+input,
+textarea,
+select{
+	background: #84c455;
+	border: 1px solid #1BA625;
+	color: #116015;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #84c455;
+	border: 1px solid #1ba625;
+	color: #116015;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #ece9d8;border: 1px solid #6B9CD0;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #79a4d4;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+
+.pformleft{
+	background:#ededed;
+	border: 1px solid #79a4d4;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.pformleftw{
+	background:#ededed;
+	border: 1px solid #79a4d4;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #79a4d4;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0;
+	font-weight: normal;
+	width: auto;
+} 
+
+
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #79a4d4;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle a:hover,
+.formsubtitle{ 
+	border: 0;
+	color: #ffffff;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/pixel/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/pixel/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #79a4d4;
+	padding: 0; 
+	margin: 0; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+
+.maintitlecollapse{
+	background: transparent url(style_images/pixel/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 10px;
+}
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.formbuttonrow a:hover,
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #5275B5;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #000;
+}
+
+.subtitlediv,
+.subtitlediv a:active,
+.subtitlediv a:visited,
+.subtitlediv a:link { font-style: normal;text-decoration: none;color: #000; }
+.subtitlediv a:hover { font-style: normal;text-decoration: none;color: #ffffff; }
+
+table th,
+.borderwrap table th,
+.subtitle,
+.postlinksbar{ 
+	background: #7BA6D6;
+	border-bottom: 0px solid #5176B5;
+	color: #fff; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover{ 
+	background: transparent;
+	color: #fff;
+	text-decoration: none;
+ 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #79a4d4 !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	color: #fff;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #ece9d8;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.newslink { border: 1px solid #CCC;font-size: 11px;margin: 0px;padding: 4px;color: #689ACE;background-color: #f9f9f9;background-image: url(style_images/pixel/header/newsbg2.gif);
+             width: 100%; }
+.newslink td { font-size: 11px; padding: 5;}
+.newslink span { font-style: italic;font-weight: normal;color: #689ACE;background-color: transparent; }
+.newslink2 input { font-size: 10px;padding: 3px;vertical-align: middle;border-bottom: 1px solid #999;border-left: 1px solid #999;border-right: 1px solid #999;border-top: 1px solid #999;color: #6498CD;background-color: #FFF; }
+.newslink input.button { vertical-align: top;color: #689ACE;background-color: transparent;border: 0px solid #999; }
+
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap,
+#pmnotewrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+#pmnotewrap{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p,
+#pmnotewrap p{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot{
+	background: #E3C0C0;
+	border-top: 1px solid #992A2A;
+	text-align: right;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited{ 
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active{
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: none;
+}
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #c1d2e9;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #c1d2e9;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #c1d2e9;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #79a4d4;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 5px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/pixel/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#logographic{
+	background: transparent url(style_images/pixel/logo4.gif) no-repeat left;
+	cursor: pointer;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent;
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks { padding: 6; border-bottom: 1px solid #79a4d4;border-left: 1px solid #79a4d4;border-right: 1px solid #79a4d4;border-top: 1px solid #79a4d4;background-color: #ededed; }
+#userlinks td { padding: 6; font-size: 10px;color: #000000; }
+#userlinksguest { padding: 6; border-bottom: 1px solid #07185D;border-left: 1px solid #07185D;border-right: 1px solid #07185D;border-top: 1px solid #07185D;background-color: #27387F; }
+#userlinksguest td { padding: 6; font-size: 10px;color: #ffffff;background-color: transparent; }
+#userlinksguest a:hover { text-decoration: underline;color: #cccccc;background-color: transparent; }
+#userlinksguest a:active { text-decoration: underline;color: #ffffff;background-color: transparent; }
+
+#submenu p,
+#submenu p.home,
+
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+#navstrip{ 
+	background: #ffffff;
+            bordor: #ccc;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 6px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks2 { margin-top: 10px; margin-bottom: 10px; margin-left: 10px; margin-right: 10px; border: 1px dashed #8FCF60; padding: 8px 10px 8px 10px; font-weight: bold; color: #79a4d4;background-color: #DEE6EE; }
+
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+</style> 
+ 
+<script type="text/javascript" src='../javaAMP/js/popFunc.js'></script>
+<script type='text/javascript'>
+var jchamp = 0;
+
+function doPopChamps(javaChamps) {
+popCmsg=window.open('','','width=300,height=300,toolbar=1,scrollbars=1,resizable=1');
+popCmsg.document.write("<HTML><HEAD><TITLE>High Scores</TITLE><style type=text/css media=all>@import url(style_images/css_5.css); </style></HEAD><BODY><div id=ipbwrapper style=margin:0px;><div class=borderwrap><table cellpadding=4 width=300 height=300 valign=top><tr height=11><th align=center valign=top>High Scores</th></tr><tr height=100% valign=top><td class=col4><table width=300 cellpadding=10><tr><td>"+javaChamps+"</td></tr> </table></td></tr></table></div></div></BODY></HTML>");
+}
+
+var jApop = new PopupWindow();
+jApop.offsetX=150;
+jApop.offsetY=20;
+jApop.setSize(560,510);
+jApop.setUrl("../javaAMP/javaAMP.php");
+</script>
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zoo-tek.com/forums/index.php?";
+ var ipb_input_f      = "45";
+ var ipb_input_t      = "2348";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zoo-tek.com";
+ var ipb_var_cookie_path   = "";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+
+<!--Header-->
+
+<table border="0" width="100%" cellspacing="0" cellpadding="0" align="center">
+	<tr>
+		<td><script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('style_images/pixel/header/home2.gif','style_images/pixel/header/forums2.gif','style_images/pixel/header/chat2.gif','style_images/pixel/header/gallery2.gif','style_images/pixel/header/topsite2.gif','style_images/pixel/header/cal2.gif','style_images/pixel/header/faq2.gif','style_images/pixel/header/members2.gif','style_images/pixel/header/Search2.gif');MM_preloadImages('style_images/pixel/header/home2.gif');MM_preloadImages('style_images/pixel/header/forums2.gif');MM_preloadImages('style_images/pixel/header/gallery2.gif');MM_preloadImages('style_images/pixel/header/cal2.gif');MM_preloadImages('style_images/pixel/header/faq2.gif');MM_preloadImages('style_images/pixel/header/members2.gif');MM_preloadImages('style_images/pixel/header/Search2.gif');MM_preloadImages('style_images/pixel/header/blog2.gif') " topmargin="0" bottommargin="0" bgcolor="#85C555" text="#000000">
+<table width="100%"  border="3" cellspacing="1" cellpadding="0" bordercolor="#339933" style="border-width:1px;" class="bgnav">
+  <tr>
+    <td style="border-top-style: none; border-top-width: medium; border-bottom-style: none; border-bottom-width: medium">
+	<table width="100%"  border="0" cellspacing="0" cellpadding="0" class="logobg">
+      <tr>
+        <td width="22%" class="logobg" valign="top"><a href='http://www.zoo-tek.com/forums/index.php?' ID='jA4' NAME='jA4'><img src="style_images/pixel/header/logo.gif" border="0"></a></td>
+        <td width="78%" valign="bottom" class="logobg"><table border="0" width="100%" cellspacing="0" cellpadding="0"><tr><td align="right"><div>
+	<div class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</div>
+</div><br><br><br><br></td></tr><tr><td align="right"><div align="right"> <a href="http://www.zoo-tek.com/forums?act=home" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Home','','style_images/pixel/header/home2.gif',1)"><img src="style_images/pixel/header/home.gif" name="Home" width="70" height="27" border="0"></a><img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=idx" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Forums','','style_images/pixel/header/forums2.gif',1)"><img src="style_images/pixel/header/forums.gif" name="Forums" width="70" height="27" border="0"></a><!--<img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=module&module=gallery" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Gallery','','style_images/pixel/header/gallery2.gif',1)"><img src="style_images/pixel/header/gallery.gif" name="Gallery" width="70" height="27" border="0"></a>--><!--IBF.TSLLINK--><img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=calendar" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Calendar','','style_images/pixel/header/cal2.gif',1)"><img src="style_images/pixel/header/cal.gif" name="Calendar" width="70" height="27" border="0"></a><img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=Help" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('FAQ','','style_images/pixel/header/faq2.gif',1)"><img src="style_images/pixel/header/faq.gif" name="FAQ" width="70" height="27" border="0"></a><img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=Members" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Members','','style_images/pixel/header/members2.gif',1)"><img src="style_images/pixel/header/members.gif" name="Members" width="70" height="27" border="0"></a><img src="style_images/pixel/header/bglogo2.gif"><a href="http://www.zoo-tek.com/forums/index.php?act=Search&amp;f=45" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Search','','style_images/pixel/header/Search2.gif',1)"><img src="style_images/pixel/header/search.gif" name="Search" width="70" height="27" border="0"></a></div></td></tr></table></td><td width="0%" valign="top"><div align="right"><img src="style_images/pixel/header/endlogo.gif" width="15" height="128"></div></td></tr></table>
+      <table width="100%"  border="0" cellspacing="4" cellpadding="2">
+        <tr>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="1%" valign="top" class="mtable3"><img src="style_images/pixel/header/topleft.gif" width="4" height="4"></td>
+              <td width="99%" class="mtable3"><img src="style_images/pixel/header/topmid.gif" width="4" height="4"></td>
+              <td width="0%" valign="top"class="mtable3"><div align="right">
+				<img src="style_images/pixel/header/topright.gif" width="4" height="4"></div></td>
+            </tr>
+          </table>
+            <table width="100%"  border="0" cellspacing="0" cellpadding="5">
+              <tr>
+                <td class="mtable2" align="left">
+<!--End Header--> 
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules">Forum Rules</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.zoo-tek.com/forums/index.php?act=downloads">Downloads</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.zoo-tek.com/forums/index.php?act=Arcade">Arcade</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.zoo-tek.com/forums/works/" target="_blank">ZooTek Nature Encylopedia</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.zoo-tek.com/forums/works/" target="_blank">Zoo Tycoon Brains Trust</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.zoo-tek.com/forums/chat/flashchat.php">Live Chat</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="#" onClick="jApop.showPopup('jA4');return false;">javaAMP</a></center><br />
+<div id="navstrip">&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>Zoo Tek Forums</a>&nbsp;>&nbsp;Log In</div>
+
+<!--IBF.NEWPMBOX-->
+<div class="borderwrap">
+	<div class="formsubtitle">The following errors were found:</div>
+	<div class="tablepad"><span class="postcolor">The board administrator requires all members to log in</span></div>
+</div>
+<br /><script language='JavaScript' type="text/javascript">
+<!--
+function ValidateForm() {
+	var Check = 0;
+	if (document.LOGIN.UserName.value == '') { Check = 1; }
+	if (document.LOGIN.PassWord.value == '') { Check = 1; }
+	if (Check == 1) {
+		alert("Please enter your name and password before continuing");
+		return false;
+	} else {
+		document.LOGIN.submit.disabled = true;
+		return true;
+	}
+}
+//-->
+</script> 
+<form action="http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=01" method="post" name="LOGIN" onsubmit="return ValidateForm()">
+	<input type="hidden" name="referer" value="" />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/pixel/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Log In</div>
+		<div class="formsubtitle">Please enter your details below to log in</div>
+		<div class="errorwrap">
+			<h4>Attention!</h4>
+			<p>You must already have registered for an account before you can log in.<br />If you do not have an account, you may register by clicking the 'register' link near the top of the screen</p>
+			<p><b>I've forgotten my password! <a href="http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=10">Click here!</a></b></p>
+		</div>
+		<table cellspacing="1">
+			<tr>
+				<td width="60%" valign="top">
+					<fieldset>
+						<legend><b>Log In</b></legend>
+						<table cellspacing="1">
+							<tr><td width="50%"><b>Enter your user name</b></td>
+								<td width="50%"><input type="text" size="25" maxlength="64" name="UserName" class="forminput" /></td>							</tr>
+							<tr>
+								<td width="50%"><b>Enter your password</b></td>
+								<td width="50%"><input type="password" size="25" name="PassWord" class="forminput" /></td>
+							</tr>
+						</table>
+					</fieldset>
+				</td>
+				<td width="40%" valign="top">
+					<fieldset>
+						<legend><b>Options</b></legend>
+						<table cellspacing="1">
+							<tr>
+								<td width="10%"><input type="checkbox" name="CookieDate" value="1" checked="checked" /></td>
+								<td width="90%"><b>Remember me?</b><br /><span class="desc">This is not recommended for shared computers</span></td>
+							</tr>
+							<tr>
+								<td width="10%"><input type="checkbox" name="Privacy" value="1" /></td>
+								<td width="90%"><b>Log in as invisible</b><br /><span class="desc">Don't add me to the active users list</span></td>
+							</tr>
+						</table>
+					</fieldset>
+				</td>
+			</tr>
+			<tr>
+				<td class="formbuttonrow" colspan="2"><input class="button" type="submit" name="submit" value="Log me in" /></td>
+			</tr>
+			<tr>
+				<td class="catend" colspan="2"><!-- no content --></td>
+			</tr>
+		</table>
+	</div>
+</form>
+ <br>
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'><a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a> v2.0.0  &copy; 2005 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: ZooTek Forums</div>
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t2348.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 22nd January 2005 - 08:59 AM</td>
+	</tr>
+</table>
+
+<!--Footer-->
+<center>
+<table border="0" width="100%" cellspacing="1" cellpadding="0" class="tableborder2">
+	<tr>
+		<td class="col1"><center><img src="style_images/pixel/bc_new.gif"><br>New Post</center></td>
+		<td class="col1"><center><img src="style_images/pixel/bc_nonew.gif"><br>No New Posts</center></td>
+		<td class="col1"><center><img src="style_images/pixel/f_closed.gif"><br>Closed</center></td>
+	</tr>
+</table>
+</center>
+
+</td>
+              </tr>
+            </table>
+            <table width="100%"  border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="1%" class="mtable3"><img src="style_images/pixel/header/bottomleft.gif"></td>
+                <td width="99%" class="mtable3"><img src="style_images/pixel/header/topmid.gif" width="4" height="4"></td>
+                <td width="0%"><div align="right">
+					<img src="style_images/pixel/header/bottomright.gif" width="4" height="4"></div></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    <table width="100%"  border="0" cellspacing="0" cellpadding="0" class="bgfoot">
+      <tr>
+        <td width="75%"><div align="right">
+			<img src="style_images/pixel/header/footcopleft.gif" width="11" height="42"></div></td>
+        <td width="7%" class="bgfoot1"><div align="left">
+			<a href="javascript:history.go(-1)">
+			<img src="style_images/pixel/header/back.gif" width="23" height="42" border="0"></a><a href="javascript:scroll(0,0);"><img src="style_images/pixel/header/top.gif" width="24" height="42" border="0"></a></div></td>
+        <td width="17%" class="bgfoot1"><div align="right">
+<a href="https://ntechdev.com" target="_blank"><img src="style_images/pixel/header/footcopy.gif" width="176" height="42" border="0"></a></div></td>
+        <td width="1%"><div align="right">
+			<img src="style_images/pixel/header/footcopyright.gif" width="15" height="42"></div></td>
+      </tr>
+    </table></td>
+  </tr>
+</table></td>
+	</tr>
+</table>
+<!--End Footer-->
+</div>

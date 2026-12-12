@@ -1,0 +1,2697 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>Getting to know you.... - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.1.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2005 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+body{ 
+	background: #FFF;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+}
+
+/* 
+ * ========================================
+ * Set up IPB table
+ * ========================================
+ */
+ 
+.ipbtable { width:100% }
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+.post1,
+.bg1{ 
+	background: #F5F9FD;
+}
+
+.post2,
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #DFE6EF; 
+}
+
+.row2{ 
+	background: #E4EAF2; 
+}
+
+.darkrow1{ 
+	background: #BCD0ED;
+	color: #3A4F6C; 
+}
+
+.darkrow3{ 
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7; 
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #E3DFE7;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding:4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding:4px;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+.input-warn,
+.input-green,
+input,
+textarea,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+
+.input-text
+{
+	color: #900;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0px; 
+	margin: 0px; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+	background: url(style_images/1/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0px;
+	padding: 8px;
+}
+
+.maintitle td {
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold;
+}
+
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #FFF;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+	background: #8394B2;
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap {
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+
+.errorwrap h4 {
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p {
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/1/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#logographic{
+	background: transparent url(style_images/1/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks,
+#userlinksguest{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+}
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+#navstrip{ 
+	background: transparent;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+/* ============================================================== */
+/* RTE STYLES
+/* ============================================================== */
+
+.rteimage {
+	/*background: #D3D3D3;*/
+	/*border: 1px outset transparent*/;
+	cursor: pointer;
+	cursor: hand;
+	padding:1px;
+}
+
+.rteImageRaised {
+	/*background: #D3D3D3;*/
+	border: 1px outset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteImageLowered {
+	/*background: #D3D3D3;*/
+	border: 1px inset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteimage:hover {
+	background: #EBEBEB;
+	cursor: pointer;
+	cursor: hand;
+}
+
+.rteVertSep {
+	margin: 0 4px 0 4px;
+}
+
+.rteBack {
+	background: #D3D3D3;
+	border: 1px outset;
+	letter-spacing: 0;
+	padding: 2px;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombutton
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #EBEBEB;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombuttonon
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #D3D3D3;
+}
+
+.rtebuttonbar1 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-bottom:0px;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar2 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-top:1px solid gray;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar1 tbody tr td,
+.rtebuttonbar1 tr td,
+.rtebuttonbar2 tbody tr td,
+.rtebuttonbar2 tr td,
+.rteBack tbody tr td,
+.rteBack tr td
+{
+	/*background: #D3D3D3;*/
+	padding: 0;
+}
+
+.rteDiv {
+	display: block;
+	position: relative;
+	padding:0px;
+	margin:0px;
+}
+
+.rteiframe
+{
+	border:1px solid #777;
+	background-color:#FFF;
+}
+
+.rteselectbox
+{
+	font-size:11px;
+}
+
+
+.dny-edit-title
+{
+	border:0px;
+	padding:3px;
+	margin:0px;
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+
+/* ======================================== */
+/* TABS
+/* ======================================== */
+
+.tabon
+{
+	border-top:1px solid #999;
+	border-left:1px solid #999;
+	border-right:1px solid #999;
+	background-color:#FFF;
+	padding:8px;
+	padding-bottom:9px;
+	font-size:10px;
+	float:left;
+	width:auto;
+	margin-top:3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size:10px;
+	float: left;
+	width: auto;
+	margin-top:3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration:none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration:none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin:1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding:8px;
+	margin:1px;
+	border: 1px solid #777;
+}
+
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+
+.iframeshim
+{
+	position:absolute;
+	display:none;
+	background: #FFF;
+	filter:alpha(opacity=0);
+	border:0px;
+	width:auto;
+	height:auto;
+}
+
+
+
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+
+.popupmenu
+{
+   background: #F0F5FA;
+   border: 1px solid #3A4F6C;
+   text-align:left;
+   font-size:10px;
+   white-space:nowrap;
+   /*padding:3px 5px 3px 3px;*/
+   /*width:300px;*/
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+}
+
+.popmenubutton
+{
+	width:120px;
+	white-space:nowrap;
+	background-color: #C2CFDF;
+	border:1px solid #3A4F6C;
+	color: #3A4F6C;
+	font-weight:bold;
+	float:right;
+	height:18px;
+	text-align:center;
+	margin:0px;
+	font-size:11px;
+	padding:3px;
+}
+
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{ 
+	color: #3A4F6C; 
+	text-decoration: none;
+}
+
+.popmenubutton a:hover, 
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{ 
+	color: #5176B5; 
+	text-decoration: none;
+}
+
+.popupmenu-category
+{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+</style> 
+ 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/1";
+ var ipb_input_f           = "43";
+ var ipb_input_t           = "2194";
+ var ipb_input_p           = "";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset       = "iso-8859-1";
+var ipb_myass_chars_lang = "Not enough characters";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/1/folder_js_skin/ips_menu_html.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/1/logo4.gif' style='vertical-align:top' alt='IPB' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="">Zoo Tycoon Unleashed Forums</a>&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start--><a href="http://zoxaeus.com/ZTForums/index.php?act=module&module=gallery">Gallery</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Arcade">Arcade</a>	<a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=43">Search</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a>
+		<!--ipb.rightlinks.end--></p>
+	</div>
+</div><!-- / End board header -->
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=113'>Zoo Tycoon Unleashed Member Area</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=115'>ZTU Member Forums</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=43'>Member Introductions</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=43&amp;t=2194"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=43" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table><div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;''><div><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Getting to know you....</b>, Getting to know all about you....</div></td>
+	 <td width='1%' align='right'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/1/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+  menu_build_menu(
+  "topicmenu-options",
+  new Array( img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=2194'>Track this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=43&amp;t=2194'>Email this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=43&amp;t=2194'>Print this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=43'>Subscribe to this forum</a>",
+  			 "--NODIV--<div class='popupmenu-category' align='center'>Display Modes</div>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=threaded'>Switch to: Outline</a>",
+  			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=linear'>Standard</a></em></strong>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=linearplus'>Switch to: Linear+</a>"
+		    ) );
+ </script><!--Begin Msg Number 21130-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21130"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 11 2004, 10:17 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21130); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Atlantic Guardian<br />
+        		<img src="style_images/4/folder_team_icons/zoologist.gif" alt="Group Icon" /><br /><br />
+        		Group: Zoologist<br />
+        		Posts: 6124<br />
+        		Joined: 14-May 04<br />
+        		From: Hmmmm....better look under this rock.....<br />
+        		Member No.: 139<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21130'>
+			<!-- THE POST 21130 -->
+			<div class="postcolor" id='post-21130'>Most of you may be to young to remember that song.  :lol: <br /><br />My father emailed me this and I thought it might be a good outline for when you introduce yourself to the community.<br /><br />If you are not comfortable answering any of the questions, by all means, do not.<br />I thought it was a good way to help us know each other better.<br /><br />1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE?  <br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br /><br />3. THE LAST CD YOU BOUGHT? <br />            <br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING?  <br /> <br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br /><br />7. WHAT IS YOUR FAVORITE COLOR?  <br /> <br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br /> <br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br /> <br />14. WHAT&#39;S YOUR FAVORITE DAY?  <br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br /> <br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br /><br />18. WHAT IS YOUR FAVORITE MEAL?  <br /><br />19. DO YOU OWN ANY PETS?<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br /><br /><br />1.   On my own private island in the tropics.<br />2.   My Canada ROOTS hoodie<br />3.   Allison Kraus-Live with the Union Station<br />4.   I have no set time to wake up either morning or any time of the day.<br />5.   Coffee maker<br />6.   Instead of percussion or violin, I would have liked to play the Bassoon <br />      or Bagpipes.<br />7.   Red<br />8.   SUV<br />9.   Bambi<br />10. Summer<br />11. The power to heal anything.<br />12. 2 opposing firearms with 2 roses<br />13. My maternal Great-grandfather<br />14. Thursday<br />15. Blanket, lugs, tire iron, spare, canvas shopping bags, bungie cords, flashlight,<br />     crate to hold it all.<br />16. Hamburger&#33;<br />17. Roses<br />18. Steak, mashed potatoes, sweet corn or beans, rolls,( w/butter), juice or water.<br />19. I have 2 cats.<br />20. I would chose a Manatee. Of course I would need a very large body of water <br />      food, and training to care for it. And no boats&#33; Ok, maybe a row boat or canoe.</div>
+			<!--IBF.ATTACHMENT_21130-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=139','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=139"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=139"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21130); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21130" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21130" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21130',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21130&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21130, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21139-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21139"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=904'>Zendivine</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 11 2004, 01:10 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21139); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Wooly Mammoth<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: DRT<br />
+        		Posts: 1253<br />
+        		Joined: 14-September 04<br />
+        		From: Florida, USA<br />
+        		Member No.: 904<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-21139'>
+			<!-- THE POST 21139 -->
+			<div class="postcolor" id='post-21139'>This is a great idea AQ&#33;  :clap: <br />Here&#39;s Mine:<br /><br />1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br /><span style='color:blue'>Monaco It&#39;s absolutely breathtaking there&#33;</span><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br /><span style='color:blue'>A little gold dress I bought in Key Largo</span><br />3. THE LAST CD YOU BOUGHT? <br /><span style='color:blue'>Norah Jones - Feels Like Home</span><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br /><span style='color:blue'>3:45 AM during the week, around 6 AM on weekends</span><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br /><span style='color:blue'>My Dishwasher...closely followed by the Filtered water dispenser on the fridge door</span><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br /><span style='color:blue'>Piano</span><br />7. WHAT IS YOUR FAVORITE COLOR? <br /><span style='color:blue'>Purple</span><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV?<br /><span style='color:blue'>Sports Car ...I wouldn&#39;t trade my Lexus SC300 for anything&#33;</span><br />9. FAVORITE CHILDREN&#39;S BOOK? <br /><span style='color:blue'>The Giving Tree</span><br />10. WHAT IS YOUR FAVORITE SEASON? <br /><span style='color:blue'>Summer...I&#39;m allergic to any weather under 78F</span>  :lol: <br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br /><span style='color:blue'>The power to fly</span><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br /><span style='color:blue'>Native american inspired Armband</span><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br /><span style='color:blue'>My father-in-law and one of my older brothers...both passed away</span><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br /><span style='color:blue'>Saturday</span><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br /><span style='color:blue'>LOL..um..well Hubby Zen&#39;s guages from work and his tank of freon</span><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br /><span style='color:blue'>Depends on the restraunt</span><br />17. WHAT IS YOUR FAVORITE FLOWER? <br /><span style='color:blue'>Orchids</span><br />18. WHAT IS YOUR FAVORITE MEAL? <br /><span style='color:blue'>Manicotti Formagio</span><br />19. DO YOU OWN ANY PETS?<br /><span style='color:blue'>2 Dogs and my hubby </span> ;) <br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br /><span style='color:blue'>Horses..lots and lots of horses&#33; o0o0o and Sharks&#33;</span></div>
+			<!--IBF.ATTACHMENT_21139-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=904','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=904"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=904"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21139); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21139" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21139" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21139',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21139&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21139, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21161-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21161"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=56'>genkicoll</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 11 2004, 04:50 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21161); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Genkimama<br />
+        		<img src="style_images/4/folder_team_icons/designer.gif" alt="Group Icon" /><br /><br />
+        		Group: Designer<br />
+        		Posts: 1374<br />
+        		Joined: 11-March 04<br />
+        		From: The Great Northwest (Oregon)<br />
+        		Member No.: 56<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21161'>
+			<!-- THE POST 21161 -->
+			<div class="postcolor" id='post-21161'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br /><span style='color:green'>2nd home? I&#39;d like a FIRST home&#33;&#33; :P</span><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br /><span style='color:green'>Broom skirts (y&#39;know, the long crinkle kind)</span><br />3. THE LAST CD YOU BOUGHT? <br /><span style='color:green'>Dishwalla - Opaline (HIGHLY recommended, btw&#33;&#33;)</span><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br /><span style='color:green'>6:40 AM on weekdays, 9 AM (if I&#39;m lucky ^_^ ) on weekends</span><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br /><span style='color:green'>My oven/stove&#33; Gotta get my holiday baking done&#33;</span><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br /><span style='color:green'>Piano</span><br />7. WHAT IS YOUR FAVORITE COLOR? <br /><span style='color:green'>Rich earth-tones, esp. brown</span><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br /><span style='color:green'>SUV</span><br />9. FAVORITE CHILDREN&#39;S BOOK? <br /><span style='color:green'>Where the Red Fern Grows or Island of the Blud Dolphins</span><br />10. WHAT IS YOUR FAVORITE SEASON? <br /><span style='color:green'>Fall</span><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br /><span style='color:green'>Healing</span><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br /><span style='color:green'>Don&#39;t have one :D</span><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br /><span style='color:green'>My elementary-school crush (lasted past when I moved away in 7th grade)</span><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br /><span style='color:green'>Saturday</span><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br /><span style='color:green'>My daughter&#39;s butterfly wings she wore on Halloween</span><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br /><span style='color:green'>The sushi my dad makes - just kombu in the middle (seasoned seaweed)</span><br />17. WHAT IS YOUR FAVORITE FLOWER? <br /><span style='color:green'>Lilys, dahlias, roses</span><br />18. WHAT IS YOUR FAVORITE MEAL? <br /><span style='color:green'>Most anything home-made (I suppose my specialty would be spaghetti)</span><br />19. DO YOU OWN ANY PETS?<br /><span style='color:green'>Not anymore :cry:</span><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br /><span style='color:green'>Hmmm...I&#39;d like to have my sweet kitties back.</span></div>
+			<!--IBF.ATTACHMENT_21161-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=56','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=56"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=56"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21161); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21161" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21161" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21161',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21161&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21161, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21164-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21164"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=73'>SuzZTU</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 11 2004, 05:29 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21164); return false;">#4</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Zoogranny<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Maintenance Worker<br />
+        		Posts: 76<br />
+        		Joined: 11-April 04<br />
+        		From: Oregon<br />
+        		Member No.: 73<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-21164'>
+			<!-- THE POST 21164 -->
+			<div class="postcolor" id='post-21164'>I like this&#33;  Here goes:<br /><br />1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br />Tropical Island anywhere as long as I was the only one there.<br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br />Jeans.  Always comfortable and no one cares if you wear them anywhere.<br /><br />3. THE LAST CD YOU BOUGHT? <br />Can&#39;t remember but I&#39;m sure it was Country&#33;<br /><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br />If left alone without that pesky alarm clock around 8 am.  I like to get up early and start the day before the rest of the world catches up.<br /><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br />Fridge.  It is always there, I don&#39;t have to wait on it and I don&#39;t have to cook with it and it makes good ice cubes&#33;<br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br />Guitar.  I&#39;ve always wanted to play the guitar.<br /><br />7. WHAT IS YOUR FAVORITE COLOR? <br />Purple.  Can be lots of different shades to follow my moods and goes with just about anything.<br /><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br />Sports car.  Mustang to be exact.  Have you seen the new 2005&#33;&#33;&#33;&#33;  I WANT IT&#33;&#33;&#33;&#33;<br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br />Chronicle of Narnia by C.S. Lewis.  First books that really captured my imagination and sent me to another world.  They are how I got hooked on SciFi.<br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br />Summer.  Spring has its upsides but I really don&#39;t like rain so full out Summer no matter how hot it gets.<br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br />I kinda like the idea of turning what I touch into gold but I&#39;d want to be selective about that.  I wouldn&#39;t want EVERYTHING I touched to turn to gold&#33;&#33;<br /><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br />Not yet but I&#39;m working on it&#33;  It will be a dragonfly on my ankle.  I&#39;ve already got it picked out just need to get wealthy enough to get it done.<br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br />My parents.  I miss  them terribly...  :)<br /><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br />Friday.  It is great to wake up knowing it is the last day of the week and you have a whole weekend to look forward to.<br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br />Blankets, picnic supplies.  I like to be prepared for any beach&#33;<br /><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br />Hamburger.  I like things cooked.  <br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br />Rose.  There is something about the colors and the way the different elements such as rain or wind interact with it.  It changes but remains the same.  And the smell is to die for.<br /><br />18. WHAT IS YOUR FAVORITE MEAL? <br />Pizza.  Morning, noon or night&#33;<br /><br />19. DO YOU OWN ANY PETS?<br />Yes.  WAY too many of them.  4 cats, 3 dogs, a convict that is as big as a small nation, and a very large bearded dragon named Zilla.<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br />A horse. I really miss my horses.<br /><br />SuzZTU</div>
+			<!--IBF.ATTACHMENT_21164-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=73','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=73"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=73"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21164); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21164" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21164" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21164',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21164&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21164, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21229-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21229"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=1139'>KrystalKat</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12 2004, 05:34 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21229); return false;">#5</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Orca<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Tour Guide<br />
+        		Posts: 387<br />
+        		Joined: 6-November 04<br />
+        		From: Oz: Down Under :zO<br />
+        		Member No.: 1139<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21229'>
+			<!-- THE POST 21229 -->
+			<div class="postcolor" id='post-21229'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br /><span style='color:red'>I would buy back my old house in South Africa... or have one near Kruger Park.</span><br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br /><span style='color:purple'>Jeans</span><br /><br />3. THE LAST CD YOU BOUGHT? <br /><span style='color:red'>Um... I think it was the Blink 182 one</span><br /><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br /><span style='color:purple'>Between 6 and 9</span><br /><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br /><span style='color:red'>The egg slicing thingo, it can cut you boiled egg into segments without a knife</span><br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br /><span style='color:purple'>Drums... because I&#39;ve always wanted to... :S</span><br /><br />7. WHAT IS YOUR FAVORITE COLOR? <br /><span style='color:blue'>BLUE </span>and <span style='color:gray'>SILVER</span><br /><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br /><span style='color:red'>A Ute... </span><br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br /><span style='color:purple'>Um... There&#39;s a Hippopotamus on our roof eating Cake</span><br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br /><span style='color:red'>Summer for the beach, Winter for the surf</span><br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br /><span style='color:purple'>I could morph into animals... kinda like Animorphs</span><br /><br />12. IF YOU HAVE A TATTOO, WHAT IS IT?<br /><span style='color:red'>nope... don&#39;t gots one </span><br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO?<br /><span style='color:purple'>My uncle... I really wish he was here </span><br /><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br /><span style='color:red'>Friday... because then you know that the next day is Saturday</span><br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK?<br /><span style='color:purple'>Um... I think a box full of my Dad&#39;s Dental lab slips. </span><br /><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br /><span style='color:red'>My home-made sushi</span><br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br /><span style='color:purple'>Magnolia and Jasmine</span><br /><br />18. WHAT IS YOUR FAVORITE MEAL? <br /><span style='color:red'>Laksa, or asparagus</span><br /><br />19. DO YOU OWN ANY PETS?<br /><span style='color:purple'>Yep, Krystal and Shadow (my 2 beautiful cats), 2 fish (Jack and Sally), BB (wild rabbit Shadow caught as a baby- I hand reared him)</span><br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br /><span style='color:red'>um... I would own a Zoo :P</span></div>
+			<!--IBF.ATTACHMENT_21229-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=1139','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=1139"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=1139"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21229); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21229" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21229" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21229',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21229&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21229, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21265-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21265"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=1090'>Uraenia</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12 2004, 04:09 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21265); return false;">#6</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Anteater<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Zoo Visitor<br />
+        		Posts: 5<br />
+        		Joined: 25-October 04<br />
+        		From: Bloomington, Indiana<br />
+        		Member No.: 1090<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-21265'>
+			<!-- THE POST 21265 -->
+			<div class="postcolor" id='post-21265'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE?<br />Out of the places I&#39;ve been to, probably Asheville, North Carolina. Its real pretty out there and it&#39;s close to my sister. I&#39;d really like to build a 2nd house somewhere more interesting or someplace I&#39;ve never been to before like in Germany or Japan.  <br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br />Skirts-- I love wearing them.<br /><br />3. THE LAST CD YOU BOUGHT? <br />Hmm. I haven&#39;t bought a CD in a real long time. I honestly don&#39;t remember.<br /><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br />Usually around 7am. <br /><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br />Stovetop/Oven-- I enjoy cooking (when there&#39;s time). <br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br />Piano<br /><br />7. WHAT IS YOUR FAVORITE COLOR? <br />Dark Green<br /><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br />Sports car<br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br />I don&#39;t remember, but it would probably be something from the fantasy genre since I really like those kinds of books.<br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br />Autumn (my favorite month is October).<br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br />Invisibility-- you can do a lot with that.<br /><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br />I don&#39;t have one.<br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO?<br />My old friend Natalie-- we lost touch and I wonder how she&#39;s doing. <br /><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br />Friday&#33; (I&#39;m sometimes off work)<br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br />Bird seed,jumper cables,jack... i hope that&#39;s it.<br /><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br />Sushi&#33; Rich (bf) makes the best sushi.<br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br />Foxglove. Stargazer Lilies are also pretty.<br /><br />18. WHAT IS YOUR FAVORITE MEAL? <br />It changes over time, but right now its BeeBimBop (a Korean dinner) and all the wonderful Korean side dishes that come with it.<br /><br />19. DO YOU OWN ANY PETS?<br />No<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br />I would really like to own a penguin if I could, but since that&#39;s probably not likely, I&#39;d be real happy with a cat (we&#39;re suppose to get one in the next place we move to).</div>
+			<!--IBF.ATTACHMENT_21265-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=1090','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=1090"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=1090"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21265); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21265" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21265" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21265',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21265&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21265, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21289-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21289"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=163'>Silent_Dragon</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12 2004, 10:33 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21289); return false;">#7</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Dragonkeeper<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: DRT<br />
+        		Posts: 859<br />
+        		Joined: 15-May 04<br />
+        		From: Uk<br />
+        		Member No.: 163<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21289'>
+			<!-- THE POST 21289 -->
+			<div class="postcolor" id='post-21289'>This is a really good idea AQ :clap:  :clap:  :clap: <br /><br />1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br /><span style='color:red'>Cuba</span><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br /><span style='color:red'>A black leather jacket</span><br />3. THE LAST CD YOU BOUGHT? <br /><span style='color:red'>Bring Me To Life~Evanecsence (had to re-buy)</span><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br /><span style='color:red'>Weekdays 6:30, weekends 8:00</span><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br /><span style='color:red'>My combination microwave/oven</span><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br /><span style='color:red'>Guitar</span><br />7. WHAT ARE YOUR FAVORITE COLORS? <br /><span style='color:red'>Red, gold and blue</span><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br /><span style='color:red'>Sports car</span><br />9. FAVORITE CHILDREN&#39;S BOOK? <br /><span style='color:red'>The Wee Free Men~Terry Prachett</span><br />10. WHAT IS YOUR FAVORITE SEASON? <br /><span style='color:red'>Winter, pretty ice everywhere and Christmas</span><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br /><span style='color:red'>Control of fire</span><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br /><span style='color:red'>Thinking of getting a ying-yang dragon tatoo</span><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br /><span style='color:red'>A freind of mine from university (lost touch)</span><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br /><span style='color:red'>Wednesday</span><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br /><span style='color:red'>A cat carrying basket</span><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br /><span style='color:red'>I&#39;m vegeterian</span><br />17. WHAT IS YOUR FAVORITE FLOWER? <br /><span style='color:red'>Azealia(SP?)</span><br />18. WHAT IS YOUR FAVORITE MEAL? <br /><span style='color:red'>Pizza and majorcan exotic salad</span><br />19. DO YOU OWN ANY PETS?<br /><span style='color:red'>2 cats and 3 guinea pigs</span><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br /><span style='color:red'>A dragon, or if that isn&#39;t allowed then a horse</span></div>
+			<!--IBF.ATTACHMENT_21289-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=163','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=163"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=163"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21289); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21289" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21289" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21289',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21289&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21289, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21290-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21290"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=56'>genkicoll</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12 2004, 10:58 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21290); return false;">#8</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Genkimama<br />
+        		<img src="style_images/4/folder_team_icons/designer.gif" alt="Group Icon" /><br /><br />
+        		Group: Designer<br />
+        		Posts: 1374<br />
+        		Joined: 11-March 04<br />
+        		From: The Great Northwest (Oregon)<br />
+        		Member No.: 56<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-21290'>
+			<!-- THE POST 21290 -->
+			<div class="postcolor" id='post-21290'>Ohhh~ SD&#33;&#33;  We have more in common than I thought&#33; :clap: hehe ;)  I also love Evanescence, and am also a vegetarian.<br /><br />AQ, I just noticed you chose the same super-power as me, and Zen, looks like we both wanna play the piano :D  Looks like a lot of people would like to play the guitar... :)</div>
+			<!--IBF.ATTACHMENT_21290-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=56','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=56"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=56"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21290); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21290" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21290" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21290',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21290&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21290, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21510-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21510"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=1007'>AuroraBorealis999</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 16 2004, 07:26 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21510); return false;">#9</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		DayDreamer<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Maintenance Worker<br />
+        		Posts: 58<br />
+        		Joined: 10-October 04<br />
+        		From: Lowell, MA, USA<br />
+        		Member No.: 1007<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21510'>
+			<!-- THE POST 21510 -->
+			<div class="postcolor" id='post-21510'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br />         Australia, it&#39;s so beautiful there....<br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br />         Jeans<br /><br />3. THE LAST CD YOU BOUGHT? <br />         Now 17 :D <br /><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br />         Between 8 &amp; 9<br /><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br />         Microwave<br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br />        I already play the clarinet and alto clarinet...but I think it&#39;d be really cool to  play the guitar.<br /><br />7. WHAT IS YOUR FAVORITE COLOR? <br />        Baby Blue or Lavender<br /><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br />        Sports Car<br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br />        Something by Dr. Suess<br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br />         Summer<br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br />          Invisibility<br /><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br />          Don&#39;t have one yet, but I want to get something Celtic<br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br />           My best friend from Middle School &amp; High School...we got into a big fight summer before my junior year and haven&#39;t spoken since...<br /><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br />           Sunday<br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br />           A spare tire<br /><br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br />           Cheeseburger :D <br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br />           Roses<br /><br />18. WHAT IS YOUR FAVORITE MEAL? <br />           my mom&#39;s London Broil, it&#39;s delicious<br /><br />19. DO YOU OWN ANY PETS?<br />           A dog- 1/2 German Shepard, 1/2 Black Labrador<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br />           A horse <br /><br /><br /><br />That&#39;s me&#33;&#33;<br /><br />~Laura<br /></div>
+			<!--IBF.ATTACHMENT_21510-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=1007','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=1007"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=1007"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21510); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21510" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21510" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21510',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21510&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21510, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21537-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21537"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=921'>tendermama</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 17 2004, 11:25 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21537); return false;">#10</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Yeti<br />
+        		<img src="style_images/4/folder_team_icons/benefactor.gif" alt="Group Icon" /><br /><br />
+        		Group: Benefactor<br />
+        		Posts: 893<br />
+        		Joined: 19-September 04<br />
+        		From: Michigan<br />
+        		Member No.: 921<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-21537'>
+			<!-- THE POST 21537 -->
+			<div class="postcolor" id='post-21537'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br />I have not really been anywhere, so anywhere with warm weather, and an amazing veiw.<br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING? <br />The black pin striped black dress my fiance got me.<br /><br />3. THE LAST CD YOU BOUGHT? <br />Now 16<br /><br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING? <br />I dont. I work nights. I get up around 3 pm<br /><br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE? <br />Dishwasher. I dont have one but my parents do. I miss having one.<br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE? <br />Guitar<br />7. WHAT IS YOUR FAVORITE COLOR? <br />Purple.<br /><br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br />SUV. I have a Jeep Cheroke<br /> <br />9. FAVORITE CHILDREN&#39;S BOOK? <br />Anything Disney.<br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br />Summer. I hate the cold.<br /> <br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br />Teleporting. I have a fear of airplanes. That is why I have not traveled much.<br /><br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br />Not yet. I have my belly button pierced though.<br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br />My best friend Matt. He died when we were 17 in a drunk driving accident.<br /><br />14. WHAT&#39;S YOUR FAVORITE DAY? <br />Saturday.<br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br />Speakers<br /> <br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br />Hamburger. I&#39;ve never tried sushi. I cant bring my self to eat raw fish.<br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br />Oriental lillies.<br /><br />18. WHAT IS YOUR FAVORITE MEAL? <br />Cheese Manacotti from olive garden.<br /><br />19. DO YOU OWN ANY PETS?<br />Yes. My dog Phoebe. She is more like my kid.<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br />A Leopard. Or a White Tiger. As long as they are tame and friendly :D<br /><br /><span class='edit'>This post has been edited by <b>tendermama</b>: Nov 17 2004, 11:30 AM</span></div>
+			<!--IBF.ATTACHMENT_21537-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=921','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=921"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=921"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21537); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21537" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21537" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21537',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21537&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21537, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 21547-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry21547"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=854'>catty</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 17 2004, 03:00 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(21547); return false;">#11</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		White Bengal Tiger<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Maintenance Worker<br />
+        		Posts: 102<br />
+        		Joined: 30-August 04<br />
+        		
+        		Member No.: 854<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-21547'>
+			<!-- THE POST 21547 -->
+			<div class="postcolor" id='post-21547'>1. IF YOU COULD BUILD A SECOND HOUSE ANYWHERE, WHERE WOULD IT BE? <br />[COLOR=purple] Tennessee. I love the privacy of the mountains and the friendly atmosphere of the small towns in and around Gatlinsburg. <br /><br />2. WHAT&#39;S YOUR FAVORITE ARTICLE OF CLOTHING?<br />Tops<br /><br />3. THE LAST CD YOU BOUGHT?<br />Zoo Tycoon 2, of course <br />            <br />4. WHAT TIME DO YOU WAKE UP IN THE MORNING?<br />Between 5 and 6 AM... usually  <br /> <br />5. WHAT IS YOU FAVORITE KITCHEN APPLIANCE?<br />microwave <br /><br />6. IF YOU COULD PLAY AN INSTRUMENT, WHAT WOULD IT BE?<br />guitar <br /><br />7. WHAT IS YOUR FAVORITE COLOR?<br />brown ... earth tones <br /> <br />8. WHICH DO YOU PREFER, SPORTS CAR OR SUV? <br />depends<br /><br />9. FAVORITE CHILDREN&#39;S BOOK? <br />Mother Goose<br /><br />10. WHAT IS YOUR FAVORITE SEASON? <br />Autumn<br /><br />11. IF YOU COULD HAVE ONE SUPER POWER, WHAT WOULD IT BE?<br />reading minds<br /> <br />12. IF YOU HAVE A TATTOO, WHAT IS IT? <br />nope, don&#39;t have one<br /><br />13. THE ONE PERSON/PEOPLE FROM YOUR PAST YOU WISH YOU COULD TALK TO? <br />my mother<br /> <br />14. WHAT&#39;S YOUR FAVORITE DAY?  <br />Friday<br /><br />15. WHAT&#39;S IN THE TRUNK OF YOUR CAR/TRUCK? <br />junk... hopefully a spare tire :blink: <br /> <br />16. WHICH DO YOU PREFER, SUSHI OR HAMBURGER? <br />hamburger<br /><br />17. WHAT IS YOUR FAVORITE FLOWER? <br />pansies<br /><br />18. WHAT IS YOUR FAVORITE MEAL?  <br />chicken, creamy mashed potatoes and peas<br /><br />19. DO YOU OWN ANY PETS?<br />no<br /><br />20. IF YOU COULD OWN ANY TYPE OF PET, WHAT WOULD YOU CHOSE?<br />monkey or tiger<br /><br /><br /></div>
+			<!--IBF.ATTACHMENT_21547-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=854','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=854"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=854"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(21547); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_21547" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=43&amp;t=2194&amp;qpid=21547" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-21547',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=43&amp;t=2194&amp;p=21547&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(21547, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=43" style='font-weight: bold;text-decoration:none'>Member Introductions</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="43" />
+			<input type="hidden" name="topic" value="2194" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=43&amp;t=2194"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=43" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!----></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="47">&nbsp;&nbsp;&#0124;---- Forum FAQs</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTU Member Forums</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43" selected="selected">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="185">&nbsp;&nbsp;&#0124;---- Unleashed Party</option>
+<option value="168">&nbsp;&nbsp;&#0124;---- 2nd Annual ZTU Around the World</option>
+<option value="174">&nbsp;&nbsp;&#0124;------ ATW Fun and Games</option>
+<option value="173">&nbsp;&nbsp;&#0124;------ ATW Contests</option>
+<option value="175">&nbsp;&nbsp;&#0124;------ ATW Polls</option>
+<option value="172">&nbsp;&nbsp;&#0124;---- 1st Annual ZTU Around the World</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="103">&nbsp;&nbsp;&#0124;---- Welcome to Atlantia</option>
+<option value="177">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="104">&nbsp;&nbsp;&#0124;---- Zoo Survivors</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- ZTU Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- Bengal Tiger Club</option>
+<option value="87">&nbsp;&nbsp;&#0124;---- Aqua Artists Club</option>
+<option value="84">&nbsp;&nbsp;&#0124;---- Club Leader Forum</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="62">&nbsp;&nbsp;&#0124;---- Building Workshops</option>
+<option value="125">&nbsp;&nbsp;&#0124;------ Previous Exhibit Workshops</option>
+<option value="126">&nbsp;&nbsp;&#0124;------ Previous Workshop Winners</option>
+<option value="164">&nbsp;&nbsp;&#0124;------ Design Workshops</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- Gallery</option>
+<option value="60">&nbsp;&nbsp;&#0124;---- ZT Gallery</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="127">&nbsp;&nbsp;&#0124;---- Previous Zoo Contests</option>
+<option value="128">&nbsp;&nbsp;&#0124;---- Previous Zoo Contest Winners</option>
+<option value="182">&nbsp;&nbsp;&#0124;---- ZT1 Screenshot Contests</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="159">&nbsp;&nbsp;&#0124;------ ZK Original Animals</option>
+<option value="160">&nbsp;&nbsp;&#0124;------ ZK Dino Digs Animals</option>
+<option value="161">&nbsp;&nbsp;&#0124;------ ZK Marine Mania Animals</option>
+<option value="162">&nbsp;&nbsp;&#0124;------ ZK Objects</option>
+<option value="163">&nbsp;&nbsp;&#0124;------ ZK Companion</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for UCI/Designers</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers Workshop</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="132">&nbsp;&nbsp;&#0124;---- ZT2 Press</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="137">&nbsp;&nbsp;&#0124;---- ZT2 Walkthroughs</option>
+<option value="138">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns &amp; Challenges</option>
+<option value="155">&nbsp;&nbsp;&#0124;------ Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;------ Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="145">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="118">&nbsp;&nbsp;&#0124;---- Zoos</option>
+<option value="119">&nbsp;&nbsp;&#0124;---- Objects</option>
+<option value="120">&nbsp;&nbsp;&#0124;---- Hacks</option>
+<option value="121">&nbsp;&nbsp;&#0124;---- Other</option>
+<option value="28">&nbsp;&nbsp;&#0124;-- ZT2 Theater</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=linear'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=linearplus'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2194&amp;mode=threaded'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=2194'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=43&amp;t=2194'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=43&amp;t=2194'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=43'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br /></div>
+<script type='text/javascript'>
+//<![CDATA[
+ document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+ // Scroll to PID?
+ topic_scroll_to_post( parseInt("") );
+//]]>
+</script><!--TASK--><img src='http://zoxaeus.com/ZTForums/index.php?act=task' border='0' height='1' width='1' alt='' /><!--ETASK-->
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t2194.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 18th November 2005 - 07:05 AM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.1.3 &copy; 2005 &nbsp;IPS, Inc.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

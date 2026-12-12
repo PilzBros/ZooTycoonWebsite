@@ -1,0 +1,2568 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head> 
+<title>Forums -> My favourite British food</title>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.0.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2004 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+body{ 
+	background: #FFF;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0;
+	padding: 0; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+}
+
+table,
+tr,
+td{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table{ /* makes all tables 100% wide */
+	width: 100%;
+}
+
+td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+.post1,
+.bg1{ 
+	background: #F5F9FD;
+}
+
+.post2,
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #DFE6EF; 
+}
+
+.row2{ 
+	background: #E4EAF2; 
+}
+
+.darkrow1{ 
+	background: #BCD0ED;
+	color: #3A4F6C; 
+}
+
+.darkrow3{ 
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+input,
+textarea,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0;
+	font-weight: normal;
+	width: auto;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0; 
+	margin: 0; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+	background: transparent url(style_images/1/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 8px;
+}
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #FFF;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+	background: #8394B2;
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap,
+#pmnotewrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+#pmnotewrap{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p,
+#pmnotewrap p{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot{
+	background: #E3C0C0;
+	border-top: 1px solid #992A2A;
+	text-align: right;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited{ 
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active{
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: none;
+}
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/1/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks,
+#userlinksguest{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+}
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+#navstrip{ 
+	background: transparent;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+</style> 
+
+<script type='text/javascript'>
+var jchamp = 0;
+
+function doPopChamps(javaChamps) {
+popCmsg=window.open('','','width=300,height=300,toolbar=1,scrollbars=1,resizable=1');
+popCmsg.document.write("<HTML><HEAD><TITLE>High Scores</TITLE><style type=text/css media=all>@import url(style_images/css_2.css); </style></HEAD><BODY><div id=ipbwrapper style=margin:0px;><div class=borderwrap><table cellpadding=4 width=300 height=300 valign=top><tr height=11><th align=center valign=top>High Scores</th></tr><tr height=100% valign=top><td class=row2><table width=300 cellpadding=10><tr><td>"+javaChamps+"</td></tr> </table></td></tr></table></div></div></BODY></HTML>");
+}
+</script>
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zoo-tek.com/forums/index.php?";
+ var ipb_input_f      = "50";
+ var ipb_input_t      = "2123";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zoo-tek.com";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://www.zoo-tek.com/forums/index.php?'><!--ipb.logo.start--><img src='style_images/1/logo4.gif' style='vertical-align:top' alt='IPB' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.zoo-tek.com/forums?act=home">Portal</a>&nbsp;<a href="http://www.zoo-tek.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->
+<!--<a href="http://www.zoo-tek.com/forums/index.php?act=module&module=gallery">Gallery</a> -->
+<a href="http://www.zoo-tek.com/forums/index.php?act=downloads">Downloads</a><a href='http://www.zoo-tek.com/forums/index.php?act=Arcade'>Arcade</a><a href="http://www.zoo-tek.com/forums/index.php?act=Help">Help</a><a href="http://www.zoo-tek.com/forums/index.php?act=Search&amp;f=50">Search</a><a href="http://www.zoo-tek.com/forums/index.php?act=Members">Members</a><a href="http://www.zoo-tek.com/forums/index.php?act=calendar">Calendar</a><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+		<!--ipb.rightlinks.end--></p>
+	</div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>Forums</a>&nbsp;>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=68'>Tek Life</a>&nbsp;>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=50'>The Kitchen Sink</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div><span class="pagelink"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=2123',19,15);">2 Pages</a></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;st=15" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;st=15" title="Next page">&gt;</a></span>&nbsp;<!--
+	( <a href="http://www.zoo-tek.com/forums/index.php?act=ST&amp;f=50&amp;t=2123&amp;view=getnewpost">Go to first unread post</a> )
+--></div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=50" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=50"><img src='style_images/1/t_poll.gif' border='0'  alt='Start Poll' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>My favourite British food</b>, Read on</p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://www.zoo-tek.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=2123">Track this topic</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Forward&amp;f=50&amp;t=2123">Email this topic</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=printer&amp;f=50&amp;t=2123">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 34250-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34250"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 09:50 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34250); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1115(){"
+						+ "var jChampDat1115 = \"\";"
+						+ "doPopChamps(jChampDat1115);}"
+						+ "function getNum1115(){"
+						+ "var Cdat1115 = new Array();"
+						+ "Cdat1115 = \"\";"
+						+ "var cDatAry1115 = Cdat1115.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1115.length;"
+						+ "document.write(\"<a href=javascript:getChamps1115(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1115();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34250 -->
+			<div class="postcolor">Black Pudding<br /><br />A particular delicacy in the Midlands,rich in iron&#33;<br /><br />Ingredients <br /><br />  1 1/4 qt fresh pig&#39;s blood<br />  8 7/8 oz bread cut into cubes<br />  1 1/4 qt skim milk<br />      1 lb cooked barley<br />      1 lb fresh beef suet<br />      8 oz fine oatmeal<br />      1 ts salt<br />      2 ts ground black pepper<br />      2 ts dried and crumbled mint<br /><br />Instructions<br /><br />Put the bread cubes to soak in the milk in a warm oven. Do not heat<br />the milk beyond blood temperature&#33; Have the blood ready in a large<br />bowl, and pour the warm milk and bread into it. Stir in the cooked<br />barley. Grate the beef suet into the mixture and stir it up with the<br />oatmeal. Season with the salt, pepper and mint.<br /><br />Have ready 2 or three large roasting pans. Divide the mixture<br />between them ~- they should not be more than 3/4 full. Bake in a<br />moderate oven -- 350 F ~- for about an hour or until the pudding is<br />well cooked through. This makes a beautifully light pudding which<br />will keep well in a cold larder.<br /><br />Cut into squared and fry till heated through and the outside is<br />crisp, in bacon fat or butter. Delicious for breakfast, or for<br />supper with fried apples and mashed potato. <!--IBF.ATTACHMENT_34250--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34250); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34250" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34250" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34252-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34252"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 09:52 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34252); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps724(){"
+						+ "var jChampDat724 = \"\";"
+						+ "doPopChamps(jChampDat724);}"
+						+ "function getNum724(){"
+						+ "var Cdat724 = new Array();"
+						+ "Cdat724 = \"\";"
+						+ "var cDatAry724 = Cdat724.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry724.length;"
+						+ "document.write(\"<a href=javascript:getChamps724(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum724();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 34252 -->
+			<div class="postcolor">Haggis<br /><br />Ingredients: <br />Set of sheep&#39;s heart, lungs and liver (cleaned by a butcher) <br />One beef bung <br />3 cups finely chopped suet <br />One cup medium ground oatmeal <br />Two medium onions, finely chopped <br />One cup beef stock <br />One teaspoon salt <br />½ teaspoon pepper <br />One teaspoon nutmeg <br />½ teaspoon mace <br />Method: <br /> Trim off any excess fat and sinew from the sheep&#39;s intestine and, if present, discard the windpipe. Place in a large pan, cover with water and bring to the boil. Reduce the heat and simmer for an hour or possibly longer to ensure that they are all tender. Drain and cool. <br /><br />Some chefs toast the oatmeal in an oven until it is thoroughly dried out (but not browned or burnt&#33;) <br /><br />Finely chop the meat and combine in a large bowl with the suet, oatmeal, finely chopped onions, beef stock, salt, pepper, nutmeg and mace. Make sure the ingredients are mixed well. Stuff the meat and spices mixture into the beef bung which should be over half full. Then press out the air and tie the open ends tightly with string. Make sure that you leave room for the mixture to expand or else it may burst while cooking. If it looks as though it may do that, prick with a sharp needle to reduce the pressure. <br /><br />Place in a pot and cover with water. Bring to the boil and immediately reduce the heat and simmer, covered, for three hours. Avoid boiling vigorously to avoid bursting the skin. <br /><br />Serve hot with &quot;champit tatties and ba#@*&#33; neeps&quot; (mashed/creamed potato and turnip/swede). For added flavour, you can add some nutmeg to the potatoes and allspice to the turnip/swede. Some people like to pour a little whisky over their haggis - Drambuie is even better&#33; Don&#39;t go overboard on this or you&#39;ll make the hggis cold. At Burns Suppers, the haggis is traditionally piped in and Burns&#39; &quot;Address to the Haggis&quot; recited over it. <!--IBF.ATTACHMENT_34252--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34252); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34252" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34252" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34254-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34254"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 09:55 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34254); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps803(){"
+						+ "var jChampDat803 = \"\";"
+						+ "doPopChamps(jChampDat803);}"
+						+ "function getNum803(){"
+						+ "var Cdat803 = new Array();"
+						+ "Cdat803 = \"\";"
+						+ "var cDatAry803 = Cdat803.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry803.length;"
+						+ "document.write(\"<a href=javascript:getChamps803(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum803();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34254 -->
+			<div class="postcolor">Steak &amp; Kidney Pudding<br /><br />1 Kidney, beef <br />4 tb Shortening <br />2 Onion; chopped <br />2 lb Round steak; cubed <br />1 1/2 tb Worcester sauce <br />1/2 ts Salt <br />1/2 ts Pepper <br />2 tb Butter; softened <br />2 tb Flour <br />2 tb Parsley; minced <br />1 ts Rosemary <br />1 ts Orégano <br /><br />PASTRY: <br />1 c Flour; + 2 t <br />1/4 ts Salt <br />1/3 c Shortening <br />2 tb ;Water, cold <br /><br /><br />Instructions<br /><br />Calories per serving: 654 Fat grams per serving: 36 Approx. Cook Time: <br />2:30 <br />Wash the kidney, remove membranes and fat, and cut kidney in 1&quot; cubes. Cube the steak into 1&quot; cubes. Melt the shortening in a heavy pot. Add the onions and cook, stirring often, until well browned. Add the steak and kidneys. When the meat is browned on all sides, pour on 2 cups of boiling water, Worcester, salt, and pepper. Cove and cook over a very low heat for 1 1/2 hours, or until the steak is tender. Preheat the oven to 400 F. Blend the butter with the flour to make a beurre manie. Drop small pellets of this paste into the sauce and stir to thicken it. Put meat and sauce into a deep pie plate and sprinkle with parsley. If you wish to use a pastry topping, roll out the dough and cover the pie plate. Slash the top, crimp the edges, and bake about 30 minutes, or until well browned. <br />Pastry: Mix the flour and salt. Cut in the shortening with a pastry blender. Combine lightly only until the mixture resembles coarse meal or very tine peas; its texture will not be uniform but will contain crumbs and small bits and pieces. Sprinkle water over the flour mixture, a tablespoon at a time, and mix lightly with a fork, using only enough water so that the pastry will hold together when pressed gently into a ball. <!--IBF.ATTACHMENT_34254--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34254); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34254" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34254" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34256-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34256"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 09:58 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34256); return false;">#4</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps255(){"
+						+ "var jChampDat255 = \"\";"
+						+ "doPopChamps(jChampDat255);}"
+						+ "function getNum255(){"
+						+ "var Cdat255 = new Array();"
+						+ "Cdat255 = \"\";"
+						+ "var cDatAry255 = Cdat255.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry255.length;"
+						+ "document.write(\"<a href=javascript:getChamps255(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum255();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 34256 -->
+			<div class="postcolor">Spotted #@*&#33;<br /><br />The following recipe is a traditional one for making this great pudding and will serve four normal people, two greedy ones or one pig.<br /><br />Recipe for Spotted #@*&#33; 2 oz white breadcrumbs <br />2 oz self raising flour <br />4 oz shredded suet <br />8 oz prepared stoned raisins <br />1/8 teaspoon salt <br />1/2 grated nutmeg <br />1/2 teaspoon ground ginger <br />1/8 teaspoon mace <br />1 oz whole candidied peel, finely chopped <br />grated zest of one orange <br />3 eggs <br />3 tablespoons brandy <br /><br />Mix the breadcrumbs with the suet and flour in a large bowl. Add the raisins making sure that noneare stuck together. When these ingredients are well mixed, add the salt, nutmeg, ginger, mace, candidied peel and orange zest, mixing thoroughly. <br /><br />In a small basin beat the eggs well and add them with the brandy to the mixture, stirring for at least five minutes to amalgamate the contents thoroughly. Pack the pudding basin with the mixture, cover with greas-proof paper and foil and tie down with a string. Steam for four hours, making sure that the saucepan doesn&#39;t boil dry. Serve with lashings of hot custard. <!--IBF.ATTACHMENT_34256--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34256); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34256" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34256" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34257-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34257"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:01 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34257); return false;">#5</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps669(){"
+						+ "var jChampDat669 = \"\";"
+						+ "doPopChamps(jChampDat669);}"
+						+ "function getNum669(){"
+						+ "var Cdat669 = new Array();"
+						+ "Cdat669 = \"\";"
+						+ "var cDatAry669 = Cdat669.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry669.length;"
+						+ "document.write(\"<a href=javascript:getChamps669(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum669();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34257 -->
+			<div class="postcolor">Chicken Tikka Masala<br />Chicken Tikka Masala <br />Part A:<br />2 lbs. boneless chicken breast<br />1/4 cup yogurt<br />3 t. minced ginger<br />3 t. crushed garlic<br />1/4 t. white pepper<br />1/4 t. cumin powder<br />1/4 t. mace<br />1/4 t. nutmeg<br />1/4 t. green cardamom powder<br />1/4 t. chili powder<br />1/4 t. turmeric<br />3 T. lemon juice<br />4 T. vegetable oil<br />Melted margarine (for basting)<br /><br /><br />Part B:<br />5 oz. tomato paste<br />10 oz. tomato puree<br />2 lbs. tomatoes, chopped<br />2 t. ginger paste<br />2 t. garlic paste<br />2 t. green chilies<br />1 T. red chili powder<br />2 t. cloves<br />8 green cardamoms<br />salt to taste<br />3 T. butter<br />2/3 cup cream<br />1 t. fenugreek<br />2 t. ginger, julienned<br />honey to taste<br /><br /><br />  <br />Whisk all of the ingredients in Part A together in a large bowl. Add the chicken breast, cut into 2 inch cubes. Marinate overnight in the refrigerator. Preheat oven to 350ºF. Bake the chicken for 8 minutes, basting with margarine twice. Drain excess marinade and bake for another 2 minutes. <br />While doing this, make the sauce in Part B. Deseed and chop green chilies. Put tomatoes, tomato paste and tomato puree in a pot and add approximately 4-1/4 cups of water. Add ginger and garlic paste, green chilies, red chili powder, cloves, cardamoms, and salt. Cook over low heat until reduced to a thick sauce. Strain through a strainer and bring to a boil. Add butter and cream. Stir. If the sauce tastes sour, add honey to taste. Add fenugreek and ginger juliennes, stir, and serve with the chicken. <!--IBF.ATTACHMENT_34257--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34257); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34257" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34257" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34267-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34267"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=3'>Savannahjan</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:26 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34267); return false;">#6</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek Diva<br />
+        		<img src="mod.gif" alt="Group Icon" /><br /><br />
+        		Group: Super Moderator<br />
+        		Posts: 2,998<br />
+        		Joined: 28-June 03<br />
+        		From: Alabama<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1490(){"
+						+ "var jChampDat1490 = \"\";"
+						+ "doPopChamps(jChampDat1490);}"
+						+ "function getNum1490(){"
+						+ "var Cdat1490 = new Array();"
+						+ "Cdat1490 = \"\";"
+						+ "var cDatAry1490 = Cdat1490.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1490.length;"
+						+ "document.write(\"<a href=javascript:getChamps1490(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1490();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 34267 -->
+			<div class="postcolor">Oh Professor, the Chicken Tikki Masala sounds wonderful and I would also love to try the Spotted #@*&#33;.  The shredded suet, I assume, is some type of animal or vegetable fat; could you describe that ingredient in more detail, Paul?<br /><br />The others are very, er um, ::um,moo?::  interesting, but I don&#39;t think I can get those ingredients here;  ;) yeah, that&#39;s it&#33;  I can&#39;t get the ingredients.  Oh, such a shame I won&#39;t be able to try those robust dishes.   ::frustrated:: <!--IBF.ATTACHMENT_34267--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=3"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=3"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34267); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34267" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34267" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34268-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34268"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:30 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34268); return false;">#7</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps299(){"
+						+ "var jChampDat299 = \"\";"
+						+ "doPopChamps(jChampDat299);}"
+						+ "function getNum299(){"
+						+ "var Cdat299 = new Array();"
+						+ "Cdat299 = \"\";"
+						+ "var cDatAry299 = Cdat299.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry299.length;"
+						+ "document.write(\"<a href=javascript:getChamps299(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum299();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34268 -->
+			<div class="postcolor">Suet is grated fat,either type will do.<br /><br />By the way,that comment from Alabama?Where,if you run it over you get to eat  it? ::tada&#33;::<br /><br /><span class='edit'>This post has been edited by <b>professorpaul</b>: Mar 18, 2004, 10:36 AM</span> <!--IBF.ATTACHMENT_34268--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34268); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34268" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34268" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34269-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34269"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=91'>Zoogrammy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:33 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34269); return false;">#8</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Garden Zoo Designer<br />
+        		<img src="MOY.gif" alt="Group Icon" /><br /><br />
+        		Group: Member of the Year<br />
+        		Posts: 1,578<br />
+        		Joined: 27-July 03<br />
+        		From: Lawton, Oklahoma<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1944(){"
+						+ "var jChampDat1944 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "doPopChamps(jChampDat1944);}"
+						+ "function getNum1944(){"
+						+ "var Cdat1944 = new Array();"
+						+ "Cdat1944 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "var cDatAry1944 = Cdat1944.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1944.length;"
+						+ "document.write(\"<a href=javascript:getChamps1944(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1944();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 34269 -->
+			<div class="postcolor">Prof., my grandmother made what you call Spotted #@*&#33; but she called it plum pudding.  We always enjoyed it at Christmas with a rum or vanilla sauce.  <br /><br />My grandmother came to America when she was 12.   My mother alway fed us strange things and now I know where she got them.  LOL <!--IBF.ATTACHMENT_34269--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=91','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=91"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=91"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34269); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34269" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34269" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34270-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34270"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:39 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34270); return false;">#9</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1989(){"
+						+ "var jChampDat1989 = \"\";"
+						+ "doPopChamps(jChampDat1989);}"
+						+ "function getNum1989(){"
+						+ "var Cdat1989 = new Array();"
+						+ "Cdat1989 = \"\";"
+						+ "var cDatAry1989 = Cdat1989.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1989.length;"
+						+ "document.write(\"<a href=javascript:getChamps1989(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1989();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34270 -->
+			<div class="postcolor">Plum Pudding is a seperate type of pudding,known as Christmas Pudding here.It contains more alchohol &amp; a different variety of fruits,its also much darker in colour than spotted #@*&#33;.<br /><br />My granny used to make hers a year before they were to be eaten&#33; <!--IBF.ATTACHMENT_34270--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34270); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34270" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34270" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34276-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34276"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=91'>Zoogrammy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 18, 2004, 10:51 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34276); return false;">#10</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Garden Zoo Designer<br />
+        		<img src="MOY.gif" alt="Group Icon" /><br /><br />
+        		Group: Member of the Year<br />
+        		Posts: 1,578<br />
+        		Joined: 27-July 03<br />
+        		From: Lawton, Oklahoma<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1012(){"
+						+ "var jChampDat1012 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "doPopChamps(jChampDat1012);}"
+						+ "function getNum1012(){"
+						+ "var Cdat1012 = new Array();"
+						+ "Cdat1012 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "var cDatAry1012 = Cdat1012.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1012.length;"
+						+ "document.write(\"<a href=javascript:getChamps1012(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1012();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 34276 -->
+			<div class="postcolor">I&#39;m sure that that was some powerful pudden&#33;&#33; ::tada&#33;:: <!--IBF.ATTACHMENT_34276--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=91','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=91"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=91"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34276); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34276" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34276" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 34667-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry34667"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=125'>Nornironer</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 20, 2004, 12:22 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(34667); return false;">#11</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Acting suspiciously :whistle:<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 2,161<br />
+        		Joined: 23-August 03<br />
+        		From: Belfast in Northern Ireland not that other one lol<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps135(){"
+						+ "var jChampDat135 = \"\";"
+						+ "doPopChamps(jChampDat135);}"
+						+ "function getNum135(){"
+						+ "var Cdat135 = new Array();"
+						+ "Cdat135 = \"\";"
+						+ "var cDatAry135 = Cdat135.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry135.length;"
+						+ "document.write(\"<a href=javascript:getChamps135(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum135();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 34667 -->
+			<div class="postcolor">Oh haggis, delicious, howver it&#39;s got nada on an Ulster fry with oysters :lol: <!--IBF.ATTACHMENT_34667--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=125','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=125"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=125"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(34667); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_34667" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=34667" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 44513-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry44513"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Apr 7, 2004, 03:04 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(44513); return false;">#12</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1999(){"
+						+ "var jChampDat1999 = \"\";"
+						+ "doPopChamps(jChampDat1999);}"
+						+ "function getNum1999(){"
+						+ "var Cdat1999 = new Array();"
+						+ "Cdat1999 = \"\";"
+						+ "var cDatAry1999 = Cdat1999.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1999.length;"
+						+ "document.write(\"<a href=javascript:getChamps1999(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1999();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 44513 -->
+			<div class="postcolor">Boiled Eggs<br /><br />1.Heat a pan of water to 100 degrees Centigrade<br /><br />2.Add unshelled eggs<br /><br />3.Wait three minutes<br /><br />4.Serve <!--IBF.ATTACHMENT_44513--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(44513); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_44513" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=44513" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 44514-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry44514"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Apr 7, 2004, 03:06 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(44514); return false;">#13</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src="ZTBT.gif" alt="Group Icon" /><br /><br />
+        		Group: ZTBT Moderator<br />
+        		Posts: 2,670<br />
+        		Joined: 26-July 03<br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1827(){"
+						+ "var jChampDat1827 = \"\";"
+						+ "doPopChamps(jChampDat1827);}"
+						+ "function getNum1827(){"
+						+ "var Cdat1827 = new Array();"
+						+ "Cdat1827 = \"\";"
+						+ "var cDatAry1827 = Cdat1827.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1827.length;"
+						+ "document.write(\"<a href=javascript:getChamps1827(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1827();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 44514 -->
+			<div class="postcolor">Toast<br /><br />1.Turn toaster on<br /><br />2.Insert bread<br /><br />3.Wait<br /><br />4.Spread with butter/margarine and a conserve of choice<br /><br />5.Serve <!--IBF.ATTACHMENT_44514--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(44514); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_44514" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=44514" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 44548-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry44548"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=3'>Savannahjan</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Apr 7, 2004, 03:57 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(44548); return false;">#14</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek Diva<br />
+        		<img src="mod.gif" alt="Group Icon" /><br /><br />
+        		Group: Super Moderator<br />
+        		Posts: 2,998<br />
+        		Joined: 28-June 03<br />
+        		From: Alabama<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps32(){"
+						+ "var jChampDat32 = \"\";"
+						+ "doPopChamps(jChampDat32);}"
+						+ "function getNum32(){"
+						+ "var Cdat32 = new Array();"
+						+ "Cdat32 = \"\";"
+						+ "var cDatAry32 = Cdat32.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry32.length;"
+						+ "document.write(\"<a href=javascript:getChamps32(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum32();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 44548 -->
+			<div class="postcolor">Gee, Paul&#33;  Why do you have to post such complicated recipes?  What do you think we all are, Drs. of Zoology or something? <!--IBF.ATTACHMENT_44548--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=3"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=3"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(44548); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_44548" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=44548" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 44553-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry44553"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=91'>Zoogrammy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Apr 7, 2004, 04:04 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(44553); return false;">#15</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Garden Zoo Designer<br />
+        		<img src="MOY.gif" alt="Group Icon" /><br /><br />
+        		Group: Member of the Year<br />
+        		Posts: 1,578<br />
+        		Joined: 27-July 03<br />
+        		From: Lawton, Oklahoma<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps947(){"
+						+ "var jChampDat947 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "doPopChamps(jChampDat947);}"
+						+ "function getNum947(){"
+						+ "var Cdat947 = new Array();"
+						+ "Cdat947 = \"<img src='arcade/images/militaryhg2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=182'>Mili &amp; Tary HQ Champion!</a><br /><br />\";"
+						+ "var cDatAry947 = Cdat947.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry947.length;"
+						+ "document.write(\"<a href=javascript:getChamps947(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum947();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 44553 -->
+			<div class="postcolor">I don&#39;t know if I got those right.  My eggs bounce and my toast is black. ::YIKES&#33;:: <br /><br /><b><span class="edit">Attached thumbnail(s)</span></b><br /><a href="http://www.zoo-tek.com/forums/index.php?act=Attach&amp;type=post&amp;id=3076" title="egg173.gif - Size: 0bytes, Downloads: 1" target="_blank"><img src="http://www.zoo-tek.com/forums/uploads/post-50-1081371859_thumb.jpg" width="64" height="200" class="attach" alt="Attached Image" /></a> </div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=91','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=91"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=91"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(44553); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_44553" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123&amp;qpid=44553" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://www.zoo-tek.com/forums/index.php?showforum=50" style='font-weight: bold;text-decoration:none'>The Kitchen Sink</a>
+	&middot; <a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://www.zoo-tek.com/forums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="50" />
+			<input type="hidden" name="topic" value="2123" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div><span class="pagelink"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=2123',19,15);">2 Pages</a></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;st=15" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=2123&amp;st=15" title="Next page">&gt;</a></span></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=50&amp;t=2123"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/1/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=50" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=50"><img src='style_images/1/t_poll.gif' border='0'  alt='Start Poll' /></a>--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=50&amp;t=2123">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=50&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=choose&amp;f=50&amp;t=2123">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zoo-tek.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="66">Tek Central</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- Site Discussion</option>
+<option value="71">Zoo Tycoon 1 - The first ZT Game</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- Zoo Tycoon Brains Trust</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- Animals</option>
+<option value="35">&nbsp;&nbsp;&#0124;---- Plants and Rocks</option>
+<option value="48">&nbsp;&nbsp;&#0124;-- Zoo Tycoon</option>
+<option value="3">&nbsp;&nbsp;&#0124;---- General Discussion</option>
+<option value="45">&nbsp;&nbsp;&#0124;---- Screenshots</option>
+<option value="2">&nbsp;&nbsp;&#0124;---- APE</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Articles</option>
+<option value="7">&nbsp;&nbsp;&#0124;---- Current Projects</option>
+<option value="6">&nbsp;&nbsp;&#0124;---- Wish List</option>
+<option value="18">&nbsp;&nbsp;&#0124;---- Resources</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- Downloads</option>
+<option value="4">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="16">&nbsp;&nbsp;&#0124;---- Download Information</option>
+<option value="49">&nbsp;&nbsp;&#0124;-- Tek Clubs</option>
+<option value="11">&nbsp;&nbsp;&#0124;---- General Club Area</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Contests</option>
+<option value="73">Zoo Tycoon 2</option>
+<option value="76">&nbsp;&nbsp;&#0124;-- ZT2 General Discussion</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- ZT2 Screenshots</option>
+<option value="74">&nbsp;&nbsp;&#0124;-- ZT2 Wish List</option>
+<option value="77">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- ZT2 Game Support</option>
+<option value="68">Tek Life</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Introductions</option>
+<option value="14">&nbsp;&nbsp;&#0124;-- Member Chat</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- The Fireplace</option>
+<option value="21">&nbsp;&nbsp;&#0124;-- Posts Gone Wild</option>
+<option value="36">&nbsp;&nbsp;&#0124;-- Literary works</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Poetry</option>
+<option value="41">&nbsp;&nbsp;&#0124;---- Commentary</option>
+<option value="38">&nbsp;&nbsp;&#0124;---- Fiction</option>
+<option value="40">&nbsp;&nbsp;&#0124;---- Non-Zoo Tycoon Articles</option>
+<option value="50" selected="selected">&nbsp;&nbsp;&#0124;-- The Kitchen Sink</option>
+<option value="70">Game Tek</option>
+<option value="63">&nbsp;&nbsp;&#0124;-- Tek Tournaments</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Tek Cubed</option>
+<option value="51">&nbsp;&nbsp;&#0124;-- PS2 Tek</option>
+<option value="67">Tek Support</option>
+<option value="60">&nbsp;&nbsp;&#0124;-- PC Support</option>
+<option value="54">&nbsp;&nbsp;&#0124;-- Coding Support</option>
+<option value="79">&nbsp;&nbsp;&#0124;---- IPB 2.0 Tutorials</option>
+<option value="55">&nbsp;&nbsp;&#0124;-- Graphics Support</option>
+<option value="62">&nbsp;&nbsp;&#0124;-- Homework Support</option>
+<option value="72">Archives</option>
+<option value="58">&nbsp;&nbsp;&#0124;-- Tek AI</option>
+<option value="59">&nbsp;&nbsp;&#0124;-- Team S.A.L.E.M.</option>
+<option value="52">&nbsp;&nbsp;&#0124;-- DigiTek</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t2123.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 1st November 2004 - 12:52 AM</td>
+	</tr>
+</table>
+ 
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'><a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a> v2.0.0  &copy; 2004 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: ZooTek Forums</div>
+</div>
+</body> 
+</html>

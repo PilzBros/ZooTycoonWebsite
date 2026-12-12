@@ -1,0 +1,342 @@
+<html>
+<head>
+<script>
+if (!document.layers&&!document.all&&!document.getElementById)
+event="test"
+function showtip(current,e,text){
+
+if (document.all||document.getElementById){
+thetitle=text.split('<br>')
+if (thetitle.length>1){
+thetitles=''
+for (i=0;i<thetitle.length;i++)
+thetitles+=thetitle[i]
+current.title=thetitles
+}
+else
+current.title=text
+}
+
+else if (document.layers){
+document.tooltip.document.write('<layer bgColor="white" style="border:1px solid black;font-size:12px;">'+text+'</layer>')
+document.tooltip.document.close()
+document.tooltip.left=e.pageX+5
+document.tooltip.top=e.pageY+5
+document.tooltip.visibility="show"
+}
+}
+function hidetip(){
+if (document.layers)
+document.tooltip.visibility="hidden"
+}
+
+</script>
+<style>
+body, p, td {font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; 
+scrollbar-face-color: #dadada; 
+                scrollbar-shadow-color: #000000; 
+                scrollbar-highlight-color: #FFFFFF; 
+                scrollbar-3dlight-color: #000000; 
+                scrollbar-darkshadow-color: #dadada; 
+                scrollbar-track-color: #FFFFFF; 
+                scrollbar-arrow-color: #000000; }
+    </style>
+ </head>          
+ <body topmargin="0" leftmargin="0" link="#000080" vlink="#000080" alink="#000080" bgcolor="#FFFFFF">
+
+           <div align="center">
+             <center>
+             <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber17">
+               <tr>
+                 <td width="100%" valign="top" bgcolor="#D4D2DF">
+                 &nbsp;<br>
+&nbsp;</td>
+               </tr>
+               <tr>
+                 <td width="100%" valign="top" background="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/cnet/nnet2002_toolbar_bg.gif">
+                 <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" id="AutoNumber20" width="760">
+                   <tr>
+                     <td valign="top" width="1">
+                     <map name="FPMap0">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php" onMouseover="showtip(this,event,'Return home');" onMouseout="hidetip()" shape="rect" coords="39, 3, 63, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=signup" onMouseover="showtip(this,event,'New Member Sign-up');" onMouseout="hidetip()" shape="rect" coords="65, 2, 90, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=archive" onMouseover="showtip(this,event,'Latest Article Submission');" onMouseout="hidetip()" shape="rect" coords="93, 3, 124, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=submit" onMouseover="showtip(this,event,'Submit your article');" onMouseout="hidetip()" shape="rect" coords="121, 3, 152, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=members" onMouseover="showtip(this,event,'NePHP Member List');" onMouseout="hidetip()" shape="rect" coords="155, 3, 179, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=profile" onMouseover="showtip(this,event,'My Profile');" onMouseout="hidetip()" shape="rect" coords="185, 2, 210, 27">
+                     <area href="http://www.zoo-tek.com/forums/works/help.html" shape="rect" onMouseover="showtip(this,event,'Click here for additional help');" onMouseout="hidetip()" coords="260, 3, 277, 20">
+                     </map>
+                     <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/cnet/nnet2002_toolbar.gif" width="360" height="78" usemap="#FPMap0"></td>
+                     <td valign="top">
+                     <form method="POST" action="browse.php">
+                     <input type=hidden name=mod value="find">
+					<div align="right">
+                         <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" id="AutoNumber21">
+                           <tr>
+                             <td valign="top">
+                             <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/cnet/nnet2002_toolbar_quiksearch.gif" width="84" height="36">&nbsp;&nbsp;
+                             </td>
+                             <td><input type="text" name="keywords" size="20"></td>
+                             <td valign="top">
+                             <input border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/cnet/nnet2002_toolbar_go.gif" name="I1" width="27" height="36" type="image"></td>
+                           </tr>
+                         </table>
+                       </div>
+                     </form>
+                     <p>&nbsp;</td>
+                   </tr>
+                 </table>
+                 </td>
+               </tr>
+               <tr>
+                 <td width="100%" valign="top">
+                 <div align="left">
+                   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="760" id="AutoNumber22">
+                     <tr>
+                       <td valign="top" width="1"><img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/trans.gif" width="177" height="1"></td>
+                       <td valign="top"><img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/trans.gif" width="208" height="1"></td>
+                       <td valign="top" width="1">
+                       <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/trans.gif" width="177" height="1"></td>
+                     </tr>
+                     <tr>
+                       <td valign="top">&nbsp;</td>
+                       <td valign="top">&nbsp;</td>
+                       <td valign="top">&nbsp;</td>
+                     </tr>
+                     <tr>
+                       <td valign="top" colspan="3">
+                       <div align="center">
+                         <center>
+                         <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="96%" id="AutoNumber23">
+                           <tr>
+      <td valign="top">
+     
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber13">
+                <tr>
+                  <td width="167" valign="top">
+                  <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="96%" id="AutoNumber12">
+                <tr>
+                  <td width="100%" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000; border-left-width:1; border-right-width:1; border-bottom-width:1" bgcolor="#FFFFFF">
+                  <!-- Scrolling Marquee -->
+
+                  &nbsp; </td>
+                </tr>
+                <tr>
+                  <td width="100%" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" bgcolor="#FFFFFF">&nbsp;<!-------- Start of HTML Code -------->
+                  <!-------- End of HTML Code -------->
+&nbsp;</td>
+                </tr>
+                <tr>
+                  <td width="100%" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" bgcolor="#FFFFFF">
+                  <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/front/main_anet.gif" width="166" height="20"></td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#CCCCFF" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000; border-left-width:1; border-right-width:1; border-top-style:solid; border-top-width:1; border-bottom-width:1">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#CCCCFF" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000">
+                                    <p align="center"><br>
+                                    <br>
+                                    <input type="button" value="write your review" name="B1ff" style="font-size: 8pt; font-family: Verdana" onclick="location='http://www.zoo-tek.com/forums/works/browse.php?mod=reviews&opt=write&id=22562&catid=3';"><br>
+                                    <br>
+                                    <br>
+                                    <br>
+                                    <br>
+&nbsp;<br>
+&nbsp;</td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#CCCCFF" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000">
+                  <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/front/main_anet_affiliates.gif" width="166" height="20"></td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#FFFFFF" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#FFFFFF" style="border-left-width: 1; border-right-width: 1; border-top-width: 1; border-bottom-style: solid; border-bottom-width: 1; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:8pt; color:#000000; scrollbar-face-color:#dadada; scrollbar-shadow-color:#000000; scrollbar-highlight-color:#FFFFFF; scrollbar-3dlight-color:#000000; scrollbar-darkshadow-color:#dadada; scrollbar-track-color:#FFFFFF; scrollbar-arrow-color:#000000">
+                  <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/banners/linuxmaxll.gif" width="140" height="33"></td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#FFFFFF" style="border-left-width: 1; border-right-width: 1; border-top-width: 1; border-bottom-style: solid; border-bottom-width: 1; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:8pt; color:#000000; scrollbar-face-color:#dadada; scrollbar-shadow-color:#000000; scrollbar-highlight-color:#FFFFFF; scrollbar-3dlight-color:#000000; scrollbar-darkshadow-color:#dadada; scrollbar-track-color:#FFFFFF; scrollbar-arrow-color:#000000">
+                  <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/banners/techiest.gif" width="140" height="79"></td>
+                </tr>
+                <tr>
+                  <td width="100%" bgcolor="#FFFFFF" style="border-left-width: 1; border-right-width: 1; border-top-width: 1; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:8pt; color:#000000; scrollbar-face-color:#dadada; scrollbar-shadow-color:#000000; scrollbar-highlight-color:#FFFFFF; scrollbar-3dlight-color:#000000; scrollbar-darkshadow-color:#dadada; scrollbar-track-color:#FFFFFF; scrollbar-arrow-color:#000000">
+                  <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/banners/foxservll.gif" width="140" height="91"></td>
+                </tr>
+              </table>
+                  </td>
+                  <td valign="top" bordercolor="#000000">
+                   <div align="center">
+                     <center><table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="98%" id="AutoNumber6" height="37">
+          <tr>
+            <td width="72%" valign="top" height="18" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000">
+            <div align="center">
+              <center>
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber11">
+                <tr>
+                  <td width="100%" valign="top" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" colspan="2">
+                  <b>
+                  <a style="color: #0000FF" href="http://www.zoo-tek.com/forums/works/browse.php">Home</a> ›› <a href="browse.php?opt=browse&catid=3" class="link_nav">Zoo Tek Nature Encylopedia</a></b></td>
+                </tr>
+                <tr>
+                  <td width="50%" valign="top" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" bgcolor="#EFEEEE">&nbsp;</td>
+                  <td width="50%" valign="top" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" bgcolor="#EFEEEE">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td width="100%" valign="top" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" colspan="2">
+                  <div align="center">
+                    <center>
+                    <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber14" height="243">
+                      <tr>
+                        <td width="100%" valign="bottom" height="29"><b>
+                        <font size="2">Hemidactylus matschiei</font></b></td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="1"></td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" bgcolor="#808080" height=6 background="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/cnet/line.gif">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="13">&nbsp;&nbsp;&nbsp; </td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="112">
+                        <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber15">
+                          <tr>
+                            <td width="50%">
+                            <p align="center">
+                            <img src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/no_image.gif"></td>
+                            <td width="50%">
+                             <form method="POST" action="http://www.zoo-tek.com/forums/works/browse.php">
+                            <input type=hidden name=mod value="article">
+                            <input type=hidden name=opt value="rate">
+                            <input type=hidden name=id value="22562">
+
+                              <b>0% </b><font size="2" face="Verdana">
+                            <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/good.gif" width="13" height="8"></font>&nbsp;<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                            0</b><b class="g5">% </b>
+                            <font size="2" face="Verdana">
+                <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/bad.gif" width="13" height="8"></font><br>
+                              <br>
+                          <i><font size="2">Posted by: <b>Administrator</b><br>
+                              </font>
+                              </i>Posted on: Thu, 5 May 2005<b><font face="Arial" size="2"><br>
+                          Rate:</font> </b><font size="2">
+                          <img src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/stars/0.gif"> 
+                          (</font><b><font size="4"> </font>
+                          <font face="Arial" size="2">0</font></b><font size="2"> 
+                          out of 10 )<br>
+                              </font><select size="1" name="rate_name">
+                          <option selected>10</option>
+                          <option>9</option>
+                          <option>8</option>
+                          <option>7</option>
+                          <option>6</option>
+                          <option>5</option>
+                          <option>4</option>
+                          <option>3</option>
+                          <option>2</option>
+                          <option>1</option>
+                          </select>
+                          <input type="image" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/browse_rate.gif" border="0" name="I5" width="33" height="19"><p>
+<br></form>
+&nbsp;</td>
+                          </tr>
+                        </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="13">
+                        &nbsp; </td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="24" bgcolor="#F5F4F4">
+                        <map name="FPMap1">
+                        <area href="#comments" shape="rect" coords="426, 3, 507, 20">
+                        <area coords="167, 0, 234, 21" shape="rect" href="http://www.zoo-tek.com/forums/works/browse.php?mod=article&opt=printable&id=22562">
+                        <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=edit&id=22562" shape="rect" coords="232, 0, 288, 21">
+                        <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=del&id=22562" shape="rect" coords="292, 1, 358, 21">
+                        <area href="http://www.zoo-tek.com/forums/works/browse.php?mod=email&id=22562" shape="rect" coords="362, 1, 425, 21">
+                        </map>
+                        <img border="0" src="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/front/main_tool_bar.gif" width="509" height="22" usemap="#FPMap1"></td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top" height="46">
+                        <table border="0" cellpadding="10" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="AutoNumber16" height="87">
+                          <tr>
+                            <td width="100%" background="http://www.zoo-tek.com/forums/works/skins/metallic/gfx/front/main_zoom_grid.gif" height="54">
+                            Gecko species,from East Africa</td>
+                          </tr>
+                          <tr>
+                            <td width="100%" valign="top" height="13">
+                            <p align="right"><b>
+                            <a href="http://www.zoo-tek.com/forums/works/browse.php?mod=article&opt=view&id=22562&style=details">Read Full Article</a></b></td>
+                          </tr>
+                        </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top">
+                        <b>&nbsp;REVIEWS:</b>&nbsp; <font face="Verdana"></font></td>
+                      </tr>
+                      <tr>
+                        <td width="100%" valign="top">
+                        <div align="center">
+                          <center>
+                          <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="98%" id="AutoNumber17">
+                            <tr>
+                              <td width="100%">&nbsp; <br>
+                              <br><br>Be the first one to write a review</td>
+                            </tr>
+                          </table>
+                          </center>
+                        </div>
+                        </td>
+                      </tr>
+                    </table>
+                    </center>
+                  </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="100%" valign="top" style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; scrollbar-face-color: #dadada; scrollbar-shadow-color: #000000; scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #000000; scrollbar-darkshadow-color: #dadada; scrollbar-track-color: #FFFFFF; scrollbar-arrow-color: #000000" colspan="2">
+
+                  
+                  </td>
+                </tr>
+              </table>
+              </center>
+            </div>
+            </td>
+          </tr>
+          </table>
+                  
+                     </center>
+                   </div>
+                  
+                  </td>
+                </tr>
+              </table>
+
+      </td>
+                           </tr>
+                           </table>
+                         </center>
+                       </div>
+                       </td>
+                     </tr>
+                     </table>
+                 </div>
+                 </td>
+               </tr>
+               </table>
+             </center>
+           </div>
+      <script>
+      function loginbox(){document.location='index.php?action=login&username='+document.all.username.value+'&opt=o0o&password='+document.all.password.value;}
+           </script>
+
+      </body>
+      </html>

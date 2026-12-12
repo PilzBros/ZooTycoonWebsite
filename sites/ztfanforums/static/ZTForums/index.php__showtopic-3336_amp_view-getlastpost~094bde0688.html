@@ -1,0 +1,2223 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>John Ball Zoo - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.1.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2005 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+body{ 
+	background: #FFF;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+}
+
+/* 
+ * ========================================
+ * Set up IPB table
+ * ========================================
+ */
+ 
+.ipbtable { width:100% }
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+.post1,
+.bg1{ 
+	background: #F5F9FD;
+}
+
+.post2,
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #DFE6EF; 
+}
+
+.row2{ 
+	background: #E4EAF2; 
+}
+
+.darkrow1{ 
+	background: #BCD0ED;
+	color: #3A4F6C; 
+}
+
+.darkrow3{ 
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7; 
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #E3DFE7;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding:4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding:4px;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+.input-warn,
+.input-green,
+input,
+textarea,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+
+.input-text
+{
+	color: #900;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0px; 
+	margin: 0px; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+	background: url(style_images/1/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0px;
+	padding: 8px;
+}
+
+.maintitle td {
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold;
+}
+
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #FFF;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+	background: #8394B2;
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap {
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+
+.errorwrap h4 {
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p {
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/1/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#logographic{
+	background: transparent url(style_images/1/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks,
+#userlinksguest{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+}
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+#navstrip{ 
+	background: transparent;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+/* ============================================================== */
+/* RTE STYLES
+/* ============================================================== */
+
+.rteimage {
+	/*background: #D3D3D3;*/
+	/*border: 1px outset transparent*/;
+	cursor: pointer;
+	cursor: hand;
+	padding:1px;
+}
+
+.rteImageRaised {
+	/*background: #D3D3D3;*/
+	border: 1px outset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteImageLowered {
+	/*background: #D3D3D3;*/
+	border: 1px inset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteimage:hover {
+	background: #EBEBEB;
+	cursor: pointer;
+	cursor: hand;
+}
+
+.rteVertSep {
+	margin: 0 4px 0 4px;
+}
+
+.rteBack {
+	background: #D3D3D3;
+	border: 1px outset;
+	letter-spacing: 0;
+	padding: 2px;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombutton
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #EBEBEB;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombuttonon
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #D3D3D3;
+}
+
+.rtebuttonbar1 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-bottom:0px;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar2 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-top:1px solid gray;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar1 tbody tr td,
+.rtebuttonbar1 tr td,
+.rtebuttonbar2 tbody tr td,
+.rtebuttonbar2 tr td,
+.rteBack tbody tr td,
+.rteBack tr td
+{
+	/*background: #D3D3D3;*/
+	padding: 0;
+}
+
+.rteDiv {
+	display: block;
+	position: relative;
+	padding:0px;
+	margin:0px;
+}
+
+.rteiframe
+{
+	border:1px solid #777;
+	background-color:#FFF;
+}
+
+.rteselectbox
+{
+	font-size:11px;
+}
+
+
+.dny-edit-title
+{
+	border:0px;
+	padding:3px;
+	margin:0px;
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+
+/* ======================================== */
+/* TABS
+/* ======================================== */
+
+.tabon
+{
+	border-top:1px solid #999;
+	border-left:1px solid #999;
+	border-right:1px solid #999;
+	background-color:#FFF;
+	padding:8px;
+	padding-bottom:9px;
+	font-size:10px;
+	float:left;
+	width:auto;
+	margin-top:3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size:10px;
+	float: left;
+	width: auto;
+	margin-top:3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration:none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration:none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin:1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding:8px;
+	margin:1px;
+	border: 1px solid #777;
+}
+
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+
+.iframeshim
+{
+	position:absolute;
+	display:none;
+	background: #FFF;
+	filter:alpha(opacity=0);
+	border:0px;
+	width:auto;
+	height:auto;
+}
+
+
+
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+
+.popupmenu
+{
+   background: #F0F5FA;
+   border: 1px solid #3A4F6C;
+   text-align:left;
+   font-size:10px;
+   white-space:nowrap;
+   /*padding:3px 5px 3px 3px;*/
+   /*width:300px;*/
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+}
+
+.popmenubutton
+{
+	width:120px;
+	white-space:nowrap;
+	background-color: #C2CFDF;
+	border:1px solid #3A4F6C;
+	color: #3A4F6C;
+	font-weight:bold;
+	float:right;
+	height:18px;
+	text-align:center;
+	margin:0px;
+	font-size:11px;
+	padding:3px;
+}
+
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{ 
+	color: #3A4F6C; 
+	text-decoration: none;
+}
+
+.popmenubutton a:hover, 
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{ 
+	color: #5176B5; 
+	text-decoration: none;
+}
+
+.popupmenu-category
+{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+</style> 
+ 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/1";
+ var ipb_input_f           = "34";
+ var ipb_input_t           = "3336";
+ var ipb_input_p           = "";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset       = "iso-8859-1";
+var ipb_myass_chars_lang = "Not enough characters";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/1/folder_js_skin/ips_menu_html.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/1/logo4.gif' style='vertical-align:top' alt='IPB' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="">Zoo Tycoon Unleashed Forums</a>&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start--><a href="http://zoxaeus.com/ZTForums/index.php?act=module&module=gallery">Gallery</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Arcade">Arcade</a>	<a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=34">Search</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a>
+		<!--ipb.rightlinks.end--></p>
+	</div>
+</div><!-- / End board header -->
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=113'>Zoo Tycoon Unleashed Member Area</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=75'>Zoologically Speaking</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=34'>A Day at the Zoo</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=34&amp;t=3336"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=34" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table><div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;''><div><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>John Ball Zoo</b>, Special ATW May article by AQ</div></td>
+	 <td width='1%' align='right'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/1/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+  menu_build_menu(
+  "topicmenu-options",
+  new Array( img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=3336'>Track this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=34&amp;t=3336'>Email this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=34&amp;t=3336'>Print this topic</a>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=34'>Subscribe to this forum</a>",
+  			 "--NODIV--<div class='popupmenu-category' align='center'>Display Modes</div>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=threaded'>Switch to: Outline</a>",
+  			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=linear'>Standard</a></em></strong>",
+  			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=linearplus'>Switch to: Linear+</a>"
+		    ) );
+ </script><!--Begin Msg Number 32300-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry32300"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> May 8 2005, 10:30 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(32300); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Atlantic Guardian<br />
+        		<img src="style_images/4/folder_team_icons/zoologist.gif" alt="Group Icon" /><br /><br />
+        		Group: Zoologist<br />
+        		Posts: 6021<br />
+        		Joined: 14-May 04<br />
+        		From: Hmmmm....better look under this rock.....<br />
+        		Member No.: 139<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-32300'>
+			<!-- THE POST 32300 -->
+			<div class="postcolor" id='post-32300'>The John Ball Zoo is one of our featured charities for ATW.<br />I began researching this when a topic was started one the board from a member concerning her home zoo.<br /><br />Tendermama wrote:<br />I hope this is where I should post this. I heard something disturbing today and I knew you all would understand. The local zoo here in my city is small. The exhibits are not even close to being big enough. For example, three lions in an enclosure that is not big enough for one. Everything is cramped. The zoo was ok at one time, but they keep bringing in more without the room. Any way, there was a vote to move the zoo and make it bigger and better. The community got to vote. A man, high in the wealth of the city, offered a large amount of his land, I believe a huge unfinished golf course, and it may have cost people maybe &#036;28 a year in taxes. If not less. The community actually voted no. How could they have not voted yes? I could not believe that. This zoo has been a part of our community for decades. Why not make it better? Not only for the patrons, but especially for the animals people go to see. You can tell these animals are depressed. It is a shame. I voted yes. It was a close vote too. Well I guess they are trying another angle and voting again. I just pray that it goes through this time. I was upset when I heard this, and needed to vent. My love for animals is strong, but my friends do not share my passion. I know everyone here shares my love for animals. Any thoughts? Thanks for listening.<br />Of course this brought up questions to my mind and concern. <br />Often, I forget what the general public sees when they go to the zoo. <br />I began researching the issue and corresponding my concern to the zoos Executive Director. <br />Please read the thread for the entire postings:<br /><a href='http://zoxaeus.com/ZTForums/index.php?show...indpost&p=22312' target='_blank'><span style='color:darkgoldenrod'><b>My home zoo, I don&#39;t believe it/Tendermama</b></span></a><br /><br />I would also like to share with you the response to an email I sent with my concerns from Brenda Stringer, Zoo Society Executive Director: (posted with permission)<br /><br />“AQ (name changed to forum id)--Thank you for your note regarding the posting on the website.  John Ball Zoo is currently owned by Kent County. For several years we have been raising private funds and slowly renovating our facility. In 2000 we brought to the public a revised master plan which included expansion of the zoo.  Many people in the neighborhood where we are located objected to that expansion. After two years of public hearings, a threat of historical designation and a construction moratorium, a local philanthropist made an offer of 160 acres of land to build a new wildlife park. He was also willing to match up to &#036;25 million in private contributions.  At that point we created a vision plan for a new park and sought a referendum to provide additional funds for building and operations. Unfortunately that vote failed last August. There were several requests on that county wide ballot including libraries, police and fire.  They all failed.  The consensus was that people were fed up with taxes and showed their anger. <br /> Since that time we have been developing a new plan for the current zoo which takes into consideration topography, climate, expertise, conservation programs, and financial sustainability.  We are once again very excited about the potential for the revitalization of our zoo.  John Ball Zoo is accredited and is a good, well staffed facility. There are some older exhibits which we have wanted to demolish for several years but due to everything that was occurring we really couldn&#39;t move forward. The bulk of the zoo is thriving. We have a fantastic chimp exhibit--one of the largest in the country that opened just a few years ago. A solid aquarium, great reptile and amphibian collection and other interesting features. We only have one lion--an older female who has arthritis and other problems associated with age.  Our male, also older, died of cancer last year. When she passes we do not intend to obtain any new lions until we can build a new exhibit. The lion/tiger exhibit and the bear exhibit are the two areas we most want to change. Both are old and will be the high priority items when renovation begins probably yet this year.<br />As far as writing letters, etc., the offer of land from the philanthropist was a one-time offer. There will not be another vote.  The County and the Zoo Society are committed to providing the best facility possible at the current site of the zoo.<br />Thank you for your concern, Brenda Stringer, Zoo Society Executive Director”<br /><br />After some correspondence with Ms. Stringer, I updated the thread with some info.<br />Tendermama also has written an article about the zoo for us to read. (Attached below)<br /><br />These are things zoos are faced with every single day of the year.<br />Jim and I were doing research on the London Zoo and abandoned the idea when it was discovered by Jim they were being considered for closing and the instances that took place with an animal attack and funding. It was heartbreaking and we abandoned the article.<br /><br /> It is very sad that the public is not more knowledgeable about what truly occurs in zoos.<br />A zoo is a business as well as a sanctuary. <br />They give and help animals have a place to live that is safe. <br />As with all businesses, if you do not get the revenue coming in, you can not survive. <br />The general public is not aware, that in almost all circumstances, what you see as a small exhibit is usually sufficient, if not beyond the means, for the animal’s needs it contains. <br />There are instances a zoo will need to house another ‘adoptee’, but it is usually only temporary. <br /><br />Think about our game. I make all of my exhibits 10 x 10 at the minimum&#33; <br />So many of our game animals can live in exhibits much smaller and be very content. <br />Know that zoos research the habitat requirements and meet them before they gain any animals. <br />In many instances, an ‘adoptee’ is turned away because the zoo can not provide an adequate exhibit or care for it. They always take into consideration what is best for the animal, not the zoo.<br /><br />If you go to a zoo, and something disturbs you so much that you feel it is of concern to the animals, make an appointment to see the director or appropriate staff to address these concerns. Don’t be like our game guests that say, “I don’t like this zoo, I’m leaving.” <br />It is very important they know what you think, what you see when you come to visit, so that they can continue it, improve it or get rid of it, and explain it to you.<br />Do not hesitate donating to a zoo if you see something you don’t like. <br />All the more reason you should donate along with your concern&#33; <br />It isn’t like a waitress that messes up your order so you leave less of a tip. <br />When you do not donate, it doesn’t hurt the zoo mainly, it hurts the animals within that zoo.<br />It is no different than you walking up and killing an animal at the zoo. <br />Yes, a harsh comparison, but I feel necessary to help you understand the sacrifice at hand when revenue is withheld publicly from zoos for our own selfishness. <br />Zoos compete for national funding, or program funding, and therefore rely on the public support they receive to great extent.<br />Most of us never consider what harm it is really doing by not donating.<br />Another thing you may not realize is the cost it takes to staff a zoo, feed the animals and provide proper care for them. <br />Article by JimB: The Vanishing Wild: Lions: “In zoos, male lions are fed about 15 lbs. (6.8 kg) of meat a day, and lionesses about 11 lbs. (5 kg)--usually for five days, then they fast for two days.”<br />Those are just the Lions&#33; What would it cost you to eat that much in one day? <br />Multiply that by how many animals in a zoo and how much each one eats and I know most of us would not make enough in a year to live very long without starving&#33; <br />(Whether it be meat or fruit/veggies, etc.—really give it some thought).<br />The staff it takes to properly care for a zoo is tremendous as well.<br />Most people involved are professionals, such as: Veterinarians, Nutritionists, and Zoologists.<br />They attend a University for years to gain their knowledge. <br />You wouldn’t trust your doctor if he/she only had a high school degree would you?<br />Zoos rely on volunteers in some cases to help them save money. <br />Why not volunteer at your local zoo? What a great way to help out and learn something.<br />Have we succumbed to being paid for everything? <br />What is the cost of an extinct species? A very high price and a great loss.<br />Volunteer and know you are helping to make the world a better place for animals and humans.<br /><br />When you visit a zoo, and I hope you will visit many and go often, keep in mind what it takes to make that zoo happen. <br />Fill out a card letting them know what your experience has been, be it negative or positive.<br />Most of all, regardless whether you go to the zoo or not, donate to zoos of your choice by researching them. The best place is to start locally. Join a Zoological Society and enjoy many of the great benefits they offer. Even adopt an animal. It’s a great way to be a part of helping a zoo and helping animals.<br /><br />In many of my articles I stress the importance of taking the time to enjoy the zoo and what they have to offer; not just passing through saying “oh, elephant 15 looks overjoyed”. <br />Join the events, go to the shows, stay for lunch, ride the train if they have one, take pictures (its fun to compare them to ones yeas later), study the animals, and ask the keepers and guides questions. <br />But, it is most important you donate to the zoo.<br /><br />I hope this article, the article by Tendermama and the thread information helps you understand a bit more about zoos. (This includes conservatories, aquariums, etc.)<br /> Most of all, I helps you to see zoos from an inside view and what it takes to run them.<br /><br />If you would like to know more about the John Ball Zoological Society:<br /><a href='http://www.johnballzoosociety.org/zoo_information.shtml' target='_blank'><span style='color:darkviolet'><b>John Ball Zoo Society</b></span></a><br /><br />If you would like to sponsor an animal or give a gift membership, remember that zoo memberships are great gifts for any occasion, and kids of all ages&#33;<br /><a href='http://www.johnballzoosociety.org/support.shtml#footsteps' target='_blank'><span style='color:darkorange'><b>John Ball Zoo memberships/sponsors</b></span></a><br /><br /><b><span style='color:hotpink'>Please donate to the John Ball Zoo:</b><br />You can donate by check:<br />“The John Ball Zoo always welcomes general donations or memorial donations in any amount. Funding for the various educational programs and special events as well as the daily operation of the Zoo Society can be a difficult thing to accomplish at times. However through generous contributions from donors we are better able to provide first rate programs.</span><br /><br />You can donate in these ways:<br /><br />1. send paypal payment to admin@zootycoonunlimited.com and note that it is for the John Ball Zoo fundraiser. At the end of the fundraiser all donations will be forwarded in the form of a check to the zoo.<br /><br />2. You can send a check yourself to John Ball Zoo Society, General Donations, PO Box 2506, Grand Rapids MI 49501-2506<br /><br />3. Make a secure credit card payment direct to the zoo here:<a href='https://dnbweb1.blackbaud.com/OPXDONATE/AddDonor.asp?cguid=3ADB7F8D%2DE442%2D406F%2D8FAC%2D55B99BCCA124&sTarget=https%3A%2F%2Fdnbweb1%2Eblackbaud%2Ecom%2FOPXDONATE%2FDonate%2Easp%3Fcguid%3D3ADB7F8D%2DE442%2D406F%2D8FAC%2D55B99BCCA124&sid=9159708C%2D5EA7%2D41A8%2D9DBE%2DC207BD3AAC14' target='_blank'><span style='color:indigo'><b> online here</b></span></a><br /><br />Thank you&#33;  AQ :snorkle:<br /><br />Information/Photos: The John Ball Zoological Society.<br />Special Thanks&#33; To: <br />Tendermama for having concern and caring about her local zoo <br />(She has also started a donation box at work&#33;)<br />Brenda Stringer, Zoo Society Executive Director for her patience, understanding, and for taking the time to help address the concerns so that we may understand more about zoos and what they face on a daily basis.<br /><br /><br />A Howler Monkey will be celebrating its first birthday on May 26th.<br /> John Ball is the only Michigan Zoo with a Komodo Dragon&#33; <br />A Bongo, celebrated her first year in April. <br />You can learn more on the John Ball Zoo Happenings page.<br /><br /><span class='edit'>This post has been edited by <b>Atlantean_Queen</b>: Aug 5 2005, 06:50 AM</span></div>
+			<br /><br /><b><span class="edit">Attached image(s)</span></b><br /><img src="http://zoxaeus.com/ZTForums/uploads/post-139-1116253379.jpg" alt="Attached Image" /> <img src="http://zoxaeus.com/ZTForums/uploads/post-139-1116253387.jpg" alt="Attached Image" /> <img src="http://zoxaeus.com/ZTForums/uploads/post-139-1116253370.jpg" alt="Attached Image" /> <br /><br /><b><span class="edit">Attached File(s)</span></b><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=2330" title="Download attachment" target="_blank"><img src="style_images/1/folder_mime_types/doc.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=2330" title="Download attachment" target="_blank">John_Ball_2_by_Tendermama.doc</a> ( 21k )
+<span class="desc">Number of downloads: 9</span><br />
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=139','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=139"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=139"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(32300); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_32300" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=34&amp;t=3336&amp;qpid=32300" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-32300',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=34&amp;t=3336&amp;p=32300&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(32300, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 41110-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry41110"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Aug 5 2005, 06:59 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(41110); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Atlantic Guardian<br />
+        		<img src="style_images/4/folder_team_icons/zoologist.gif" alt="Group Icon" /><br /><br />
+        		Group: Zoologist<br />
+        		Posts: 6021<br />
+        		Joined: 14-May 04<br />
+        		From: Hmmmm....better look under this rock.....<br />
+        		Member No.: 139<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-41110'>
+			<!-- THE POST 41110 -->
+			<div class="postcolor" id='post-41110'><span style='color:purple'><b>UPDATE:</b></span> Wonderful and great news for the John Ball Zoo&#33;<br /><br />Tendermama sent me a recent article in her local paper on the John Ball zoo .<br />It is a very exciting update and we wanted to share with eveyone the great news&#33;<br /><br /><span style='font-size:14pt;line-height:100%'><b>The zoo of the future? <br />County plan would give John Ball animals room to roam </b></span><br />Tuesday, August 02, 2005 <br />By Kyla King<br />Imagine traveling a path with lemurs leaping through the forest ahead of you. Or walking behind waterfalls and river bends to view a grizzly bear catching fish 20 feet below. <br />How about riding an old-fashioned cable car to view the city from a giant tree house? <br />All that and more is part of an ambitious &#036;75 million to &#036;100 million plan for John Ball Zoo.    <br /><br />Expected to be unveiled today, Kent County officials hope it provides the answer to reinventing the 114-year-old attraction after voters rejected building a new zoo a year ago. <br /><br />&quot;Everybody wanted a happy ending,&quot; said Brenda Stringer, executive director of the nonprofit society that raises money for zoo expansion. &quot;We really tried to turn it all upside down. In order to get excited again, you really had to shake it up.&quot; <br /><br />Zoo Director Bert Vescolani said county leaders have kept the plan under wraps, but worked closely with West Side neighbors to avoid another fight over encroachment into the surrounding park. To that end, zoo officials have embraced the once-rejected ideas of a University of Michigan professor, including expanding upward into the facility&#39;s untouched hills. <br /><br />&quot;The devil is always in the details, but from what we&#39;ve seen so far, we are very impressed,&quot; said John Ball Park Community Association President Peter Carlberg, in a prepared statement. <br /><br />Carlberg, who has long fought expansion into the park, was out of town for today&#39;s unveiling but was given a preview of the plan. <br /><br />&quot;We do not see any immediately controversial issues and feel pretty optimistic that final plans and details can be worked out to our mutual satisfaction,&quot; Carlberg wrote. <br /><br /><b>Using only privately raised funds,</b> the plan eventually would rebuild the entire 19-acre zoo, bordered by Fulton and Butterworth streets, east of Int. 196. The concept calls for keeping only the recent additions, such as the chimpanzee exhibit, the aquarium and the animal hospital. <br /><br />Page 2 of 2<br />It could take years to complete, though a few exhibits could open as early as 2007. <br /><br />When finished, the zoo would more than double its size to 45-plus acres -- land already owned by the county. Kent County commissioners would need to sign off on the plan later this month before fund-raising strategies could be mapped out and detailed design could begin. <br /><br />One highlight of the plan includes building cable car-like &quot;inclines,&quot; or &quot;funiculars,&quot; that would travel uphill to bring visitors to a giant tree house. The cars are similar to ones used for public transportation in Pittsburgh and throughout Europe, Vescolani said.     <br /><br />&quot;They&#39;re wonderful because they kind of turn back the clock in time,&quot; he said. <br /><br />Once up high, visitors eventually might be able to travel quickly back down the incline by riding a &quot;zipline&quot; or pulley system, similar to what&#39;s used in the rain forests of Costa Rica, Stringer said. <br /><br />Vescolani said the zoo&#39;s hilly topography is &quot;challenging,&quot; but also is what makes the facility special. <br /><br />&quot;Sometimes the biggest challenges present the most unique opportunities,&quot; he said. &quot;We are not going to be San Diego Wildlife Park, but we are going to be a very cool and different experience. <br /><br />&quot;That&#39;s what we can do to distinguish ourselves.&quot; <br /><br />Don&#39;t forget that many of your private donations make such wonderful things possible for any zoo, preserve, or the like. <br />It doesn&#39;t seem like much, but &#036;10.00 can go a long way if 100 people give &#036;10.00 each. It all adds up and the best part, is it helps the animals we care about.<br />Just look at the wonderful things private donations are doing for the John Ball Zoo&#33;<br />It is so wonderful to see that it can and does happen&#33;&#33;&#33; :bounce:<br />You can find information on donating to this Zoo in the post #1 article above.<br /><br />Bravo and thank you to those who do not give in the face of rejection&#33; :clap:<br /><br /><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3410&view=findpost&p=32963' target='_blank'><span style='color:green'><b>ATW charity feature</b></span></a><br /><br /><span class='edit'>This post has been edited by <b>Atlantean_Queen</b>: Aug 5 2005, 07:05 PM</span></div>
+			<!--IBF.ATTACHMENT_41110-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=139','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=139"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=139"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(41110); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_41110" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=34&amp;t=3336&amp;qpid=41110" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-41110',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=34&amp;t=3336&amp;p=41110&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(41110, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 41150-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry41150"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=2075'>anyajoy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Aug 5 2005, 11:09 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(41150); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		My Alter Ego<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: DRT<br />
+        		Posts: 2179<br />
+        		Joined: 10-April 05<br />
+        		From: Michigan<br />
+        		Member No.: 2075<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-41150'>
+			<!-- THE POST 41150 -->
+			<div class="postcolor" id='post-41150'>What a perfect lead-in to my day-at-the-zoo experience at John Ball on August 1&#33; We had a wonderful time and I took lots of photos which I&#39;ll post after resizing them.<br /><br />BTW, I made a donation after our ATW event and asked for our forum to get some credit--I hope we did.  :D  Here&#39;s to Susan&#39;s zoo&#33; (Our new granddaughter, Susan, lives in a nearby suburb... so we call it Susan&#39;s zoo now.)  :)</div>
+			<!--IBF.ATTACHMENT_41150-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=2075','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=2075"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=2075"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(41150); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_41150" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=34&amp;t=3336&amp;qpid=41150" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-41150',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=34&amp;t=3336&amp;p=41150&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(41150, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 41180-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry41180"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=921'>tendermama</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Aug 6 2005, 09:51 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(41180); return false;">#4</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Yeti<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Zookeeper<br />
+        		Posts: 882<br />
+        		Joined: 19-September 04<br />
+        		From: Michigan<br />
+        		Member No.: 921<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-41180'>
+			<!-- THE POST 41180 -->
+			<div class="postcolor" id='post-41180'>It is great timing after your visit.  :D I am glad you donated too. Every dollar can help. I was so excited when I saw this article in the paper. I cant wait for everything to get going.</div>
+			<!--IBF.ATTACHMENT_41180-->
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=921','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=921"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=921"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(41180); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_41180" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=34&amp;t=3336&amp;qpid=41180" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-41180',
+	new Array(  img_item + " <a title='Full edit screen with all options' href='http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=edit_post&amp;f=34&amp;t=3336&amp;p=41180&amp;st='>Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(41180, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=34" style='font-weight: bold;text-decoration:none'>A Day at the Zoo</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="34" />
+			<input type="hidden" name="topic" value="3336" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=34&amp;t=3336"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=34" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!----></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="47">&nbsp;&nbsp;&#0124;---- Forum FAQs</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTU Member Forums</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="185">&nbsp;&nbsp;&#0124;---- Unleashed Party</option>
+<option value="168">&nbsp;&nbsp;&#0124;---- 2nd Annual ZTU Around the World</option>
+<option value="174">&nbsp;&nbsp;&#0124;------ ATW Fun and Games</option>
+<option value="173">&nbsp;&nbsp;&#0124;------ ATW Contests</option>
+<option value="175">&nbsp;&nbsp;&#0124;------ ATW Polls</option>
+<option value="172">&nbsp;&nbsp;&#0124;---- 1st Annual ZTU Around the World</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="103">&nbsp;&nbsp;&#0124;---- Welcome to Atlantia</option>
+<option value="177">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="104">&nbsp;&nbsp;&#0124;---- Zoo Survivors</option>
+<option value="34" selected="selected">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- ZTU Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- Bengal Tiger Club</option>
+<option value="87">&nbsp;&nbsp;&#0124;---- Aqua Artists Club</option>
+<option value="84">&nbsp;&nbsp;&#0124;---- Club Leader Forum</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="62">&nbsp;&nbsp;&#0124;---- Building Workshops</option>
+<option value="125">&nbsp;&nbsp;&#0124;------ Previous Exhibit Workshops</option>
+<option value="126">&nbsp;&nbsp;&#0124;------ Previous Workshop Winners</option>
+<option value="164">&nbsp;&nbsp;&#0124;------ Design Workshops</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- Gallery</option>
+<option value="60">&nbsp;&nbsp;&#0124;---- ZT Gallery</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="127">&nbsp;&nbsp;&#0124;---- Previous Zoo Contests</option>
+<option value="128">&nbsp;&nbsp;&#0124;---- Previous Zoo Contest Winners</option>
+<option value="182">&nbsp;&nbsp;&#0124;---- ZT1 Screenshot Contests</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="159">&nbsp;&nbsp;&#0124;------ ZK Original Animals</option>
+<option value="160">&nbsp;&nbsp;&#0124;------ ZK Dino Digs Animals</option>
+<option value="161">&nbsp;&nbsp;&#0124;------ ZK Marine Mania Animals</option>
+<option value="162">&nbsp;&nbsp;&#0124;------ ZK Objects</option>
+<option value="163">&nbsp;&nbsp;&#0124;------ ZK Companion</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for UCI/Designers</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers Workshop</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="132">&nbsp;&nbsp;&#0124;---- ZT2 Press</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="137">&nbsp;&nbsp;&#0124;---- ZT2 Walkthroughs</option>
+<option value="138">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns &amp; Challenges</option>
+<option value="155">&nbsp;&nbsp;&#0124;------ Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;------ Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="145">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="118">&nbsp;&nbsp;&#0124;---- Zoos</option>
+<option value="119">&nbsp;&nbsp;&#0124;---- Objects</option>
+<option value="120">&nbsp;&nbsp;&#0124;---- Hacks</option>
+<option value="121">&nbsp;&nbsp;&#0124;---- Other</option>
+<option value="28">&nbsp;&nbsp;&#0124;-- ZT2 Theater</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=linear'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=linearplus'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3336&amp;mode=threaded'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=3336'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=34&amp;t=3336'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=34&amp;t=3336'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=34'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br /></div>
+<script type='text/javascript'>
+//<![CDATA[
+ document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+ // Scroll to PID?
+ topic_scroll_to_post( parseInt("") );
+//]]>
+</script><!--TASK--><img src='http://zoxaeus.com/ZTForums/index.php?act=task' border='0' height='1' width='1' alt='' /><!--ETASK-->
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t3336.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 13th November 2005 - 09:16 PM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.1.3 &copy; 2005 &nbsp;IPS, Inc.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

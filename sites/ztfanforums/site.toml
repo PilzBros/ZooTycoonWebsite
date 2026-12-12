@@ -1,0 +1,202 @@
+# Settings of the site "ztfanforums" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+#
+# This site has four fan forums for Zoo Tycoon. The official site linked to
+# them from its "Fan Sites" page. Three forums keep their old folders at the
+# root (/ZTForums/, /forums/, /Zoo_People/). Magician's Spot also used
+# /forums/, so it is in /magicianspot/.
+
+[site]
+id = "ztfanforums"
+name = "Zoo Tycoon Fan Forum Archive"
+game = "Zoo Tycoon"
+host = "fanforums.zootycoon.pilzbros.com"
+original_hosts = ["zoxaeus.com", "zoo-tek.com", "x3.invisionfree.com", "zootycoon.magicianspot.com"]
+host_prefix = { "zootycoon.magicianspot.com" = "/magicianspot" }
+host_origin = { "zoo-tek.com" = "http://www.zoo-tek.com", "x3.invisionfree.com" = "http://x3.invisionfree.com", "zootycoon.magicianspot.com" = "http://zootycoon.magicianspot.com" }
+language = "en"
+hugo = true
+case_insensitive = false
+# Session codes. "amp;s" is the same code in addresses that a crawler took
+# from HTML with "&amp;".
+ignore_query = ["s", "amp;s", "sid", "amp;sid", "PHPSESSID"]
+moved_hosts = []
+origin = "http://zoxaeus.com"
+# Invision Power Board (Zoo Tycoon Unleashed, Zoo Tek): one page for each
+# topic page and each board page, also when the address has a session code,
+# "&amp;" or a post code. Other addresses keep their own query files.
+url_map = [
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?showtopic=(\d+)(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?(?:st|start)=0*([1-9]\d*)(?:&|$))(?:(?:amp;)?(?:showtopic|st|start|s|pid|p|hl)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:showtopic|st|start|s|pid|p|hl)=[^&#]*|amp;?|))*', '\1/showtopic/\2/st-\3/'],
+  ['(/ZTForums|/forums)/index\.php\?(?!(?=.*[?&;](?:pid|p)=)(?!.*[?&;]st=))(?=(?:[^&]*&)*?(?:amp;)?showtopic=(\d+)(?:&|$))(?:(?:amp;)?(?:showtopic|st|start|s|pid|p|hl)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:showtopic|st|start|s|pid|p|hl)=[^&#]*|amp;?|))*', '\1/showtopic/\2/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?act=ST(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?t=(\d+)(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?st=0*([1-9]\d*)(?:&|$))(?:(?:amp;)?(?:act|f|t|st|s|hl)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:act|f|t|st|s|hl)=[^&#]*|amp;?|))*', '\1/showtopic/\2/st-\3/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?act=ST(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?t=(\d+)(?:&|$))(?:(?:amp;)?(?:act|f|t|st|s|hl)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:act|f|t|st|s|hl)=[^&#]*|amp;?|))*', '\1/showtopic/\2/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?showforum=(\d+)(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?st=0*([1-9]\d*)(?:&|$))(?:(?:amp;)?(?:showforum|st|s)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:showforum|st|s)=[^&#]*|amp;?|))*', '\1/showforum/\2/st-\3/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?showforum=(\d+)(?:&|$))(?:(?:amp;)?(?:showforum|st|s)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:showforum|st|s)=[^&#]*|amp;?|))*', '\1/showforum/\2/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?act=SF(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?f=(\d+)(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?st=0*([1-9]\d*)(?:&|$))(?:(?:amp;)?(?:act|f|st|s)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:act|f|st|s)=[^&#]*|amp;?|))*', '\1/showforum/\2/st-\3/'],
+  ['(/ZTForums|/forums)/index\.php\?(?=(?:[^&]*&)*?(?:amp;)?act=SF(?:&|$))(?=(?:[^&]*&)*?(?:amp;)?f=(\d+)(?:&|$))(?:(?:amp;)?(?:act|f|st|s)=[^&#]*|amp;?|)(?:&(?:(?:amp;)?(?:act|f|st|s)=[^&#]*|amp;?|))*', '\1/showforum/\2/'],
+]
+
+[official]
+start = "2001-01-01"
+end = "2020-12-31"
+
+[[official.sections]]
+prefix = "/forums/"
+end = "2008-12-31"
+
+[[official.sections]]
+prefix = "/magicianspot/"
+end = "2004-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = ""
+companies = []
+wayback = ""
+
+[theme]
+# Colours of the Zoo Tycoon Unleashed skin.
+header_bg = "#7D0B08"
+header_fg = "#F8F1DE"
+body_bg = "#F8F1DE"
+body_fg = "#000000"
+link = "#540604"
+accent = "#7D0B08"
+old_bg = "#FFF1C9"
+old_fg = ""
+strong = ""
+muted = ""
+font = "Verdana,Tahoma,Arial,sans-serif"
+font_size = "8pt"
+width = "100%"
+
+[banner]
+label = "UNOFFICIAL ARCHIVE OF FAN FORUMS"
+era = "2001 to 2010"
+text = """This site is an unofficial archive of four fan forums for <i>Zoo Tycoon</i>. We rebuilt them from captures in the {wayback_link}. The forum members wrote the posts. Microsoft and Blue Fang Games did not make these forums. They and the owners of the forums do not host or endorse this site."""
+
+[[banner.sections]]
+prefix = "/ZTForums/"
+host = "zoxaeus.com"
+era = "2004 to 2010"
+wayback = "https://web.archive.org/web/2008/http://zoxaeus.com/ZTForums/"
+text = """This site is an unofficial archive of <b>zoxaeus.com</b>, a fan forum for <i>Zoo Tycoon</i> (2004 to 2010). We rebuilt it from captures in the {wayback_link}. The forum members wrote the posts. Microsoft and Blue Fang Games did not make this forum. They and the owners of Zoo Tycoon Unleashed do not host or endorse this site. Accounts, posts, search and downloads do not work."""
+
+[[banner.sections]]
+prefix = "/forums/"
+host = "zoo-tek.com"
+era = "2004 to 2007"
+wayback = "https://web.archive.org/web/2005/http://www.zoo-tek.com/forums/"
+text = """This site is an unofficial archive of <b>zoo-tek.com</b>, a fan forum for <i>Zoo Tycoon</i> (2004 to 2007). We rebuilt it from captures in the {wayback_link}. The forum members wrote the posts. Microsoft and Blue Fang Games did not make this forum. They and the owners of Zoo Tek do not host or endorse this site. Accounts, posts, search and downloads do not work."""
+
+[[banner.sections]]
+prefix = "/Zoo_People/"
+host = "x3.invisionfree.com"
+era = "2004 to 2009"
+wayback = "https://web.archive.org/web/2007/http://x3.invisionfree.com/Zoo_People/"
+text = """This site is an unofficial archive of <b>x3.invisionfree.com</b>, a fan forum for <i>Zoo Tycoon</i> (2004 to 2009). We rebuilt it from captures in the {wayback_link}. The forum members wrote the posts. Microsoft and Blue Fang Games did not make this forum. They and the owners of Zoo People do not host or endorse this site. Accounts, posts, search and downloads do not work."""
+
+[[banner.sections]]
+prefix = "/magicianspot/"
+host = "zootycoon.magicianspot.com"
+era = "2001 to 2003"
+wayback = "https://web.archive.org/web/2002/http://zootycoon.magicianspot.com/forums/"
+text = """This site is an unofficial archive of <b>zootycoon.magicianspot.com</b>, a fan forum for <i>Zoo Tycoon</i> (2001 to 2003). We rebuilt it from captures in the {wayback_link}. The forum members wrote the posts. Microsoft and Blue Fang Games did not make this forum. They and the owners of Magician's Spot do not host or endorse this site. Accounts, posts, search and downloads do not work."""
+
+[seo]
+site_name = ""
+title_suffix = " | Zoo Tycoon Fan Forum Archive"
+image = ""
+home_description = "Archive of four Zoo Tycoon fan forums from 2001 to 2010: Zoo Tycoon Unleashed, Zoo Tek, Zoo People and Magician's Spot. Rebuilt from the Internet Archive."
+default_description = "Page from a Zoo Tycoon fan forum, rebuilt from the Internet Archive."
+noindex = ["404.html"]
+
+[seo.game]
+name = "Zoo Tycoon"
+platform = "PC"
+date_published = "2001"
+developer = "Blue Fang Games"
+publisher = "Microsoft"
+
+[versions]
+max_versions = 50
+history = false
+volatile = []
+not_real_titles = []
+not_real_text = []
+min_text_chars = 200
+redirects_are_pages = false
+exclude = []
+index_to_dir = "always"
+files_at_page_time = false
+query_pages = []
+query_pages_missing = "page"
+alias_files = true
+alias_patterns = []
+
+[placeholders]
+enabled = false
+flash = false
+fill = ""
+border = ""
+text = ""
+spacers = []
+
+[unlink]
+# Links to forum pages that the Internet Archive did not keep are not links
+# any more.
+prefixes = ["/"]
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+autoplay = "auto"
+unmute_overlay = "visible"
+
+[localize]
+wayback_hosts = []
+same_page_anchors = []
+not_own = []
+
+[crosslinks]
+enabled = true
+live = []
+
+[contents]
+enabled = false
+path = "/contents/"
+banner_link = true
+sections = []
+labels = {}
+intro = ""
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[gaps]
+dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]
+
+[substitute]
+hosts = []
+note = ""
+
+[download]
+store = "zootycoon-forums"
+scope = ["zoxaeus.com/ZTForums", "zoo-tek.com/forums", "x3.invisionfree.com/Zoo_People", "zootycoon.magicianspot.com/forums"]
+match_type = "prefix"
+exclude = [
+  '(?i)[?&]act=(login|reg|post|msg|search|usercp|profile|mail|forward|print|attach|calendar|help|stats|members|online|boardrules|track|report|rssout|buddy|mod|warn|findpost|getnewpost|markread|ucp|legends|module|search)',
+  '(?i)[?&](showuser|code)=',
+  '(?i)/lofiversion/',
+  '(?i)(rss|\.xml|ajax|admin|modcp)',
+  # phpBB 1.x forum on zootycoon.magicianspot.com: the same kind of functions.
+  '(?i)/(search|profile|privmsg|login|posting|viewonline|memberlist|faq|groupcp|bb_profile|bb_register|bb_memberlist|sendpassword|prefs|newtopic|reply|editpost|bb_smilies)\.php',
+]
+store_only = []
+more_stores = []

@@ -1,0 +1,2235 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Zootek - Where The Animals Play!</title>
+<META name="Description" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+<meta name="language" content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="rating" content="general">
+<meta name="distribution" content="global">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+}
+
+body
+{
+	background: #7246B9;
+	color: #000;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	text-align: center;
+}
+
+table,
+tr,
+td
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table
+{
+	width: 100%;
+}
+
+td,
+.divpad
+{
+	padding: 5px;
+}
+
+form
+{
+	display: inline;
+}
+
+img
+{
+	vertical-align: middle;
+	border: none;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #000;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 94%;
+	background: transparent;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #551A8B;
+	border: 1px solid #E6E8FA;
+	padding: 1px 3px 1px 3px;
+	background-color: #551A8B;
+	color: #E6E8FA;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #551A8B;
+	background-color: #551A8B;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.pagecurrent
+{
+	background: #314E8C;
+	background-color: #314E8C;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #E6E8FA;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+	color: #E6E8FA;
+	background-color: #551A8B;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+	color: #E6E8FA;
+}
+
+.fauxbutton
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	background-color: #E6E8FA;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #551A8B;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+	background-color: #E6E8FA;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #551A8B;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #551A8B;
+}
+
+.fullimagewrap
+{
+	background: #E6E8FA;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #E6E8FA;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #FFF;
+	border: 0 !important;
+	border-bottom: 1px solid #551A8B !important;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #FFF;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #D9D9F3 !important;
+	border: 0 !important;
+	border-top: 1px solid #551A8B !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #D9D9F3 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrapp p.pin
+{
+	background: #D9D9F3 !important;
+	text-align: center !important;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/purplerain/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	line-height: 150%;
+	background-color: #D9D9F3;
+	color: #000;
+}
+
+#ucpmenu p
+{
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+#ucpcontent p
+{
+	padding: 10px;
+	background-color: #D9D9F3;
+	background: #D9D9F3;
+}
+
+.activeuserstrip
+{
+	background: #E6E8FA;
+	padding: 6px;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.signature
+{
+	background: transparent;
+	color: #551A8B;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+	color: #551A8B;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.post2,
+.bg3
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #F8E0FF;
+	background: #F8E0FF;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8E0FF;
+	color: #000;
+	background: #F8E0FF;
+}
+
+.row1
+{
+	background: #E6E8FA;
+	color: #000;
+	background-color: #E6E8FA;
+}
+
+.row2
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.darkrow1
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	color: #000;
+}
+
+.darkrow3
+{
+	background: #D6CFEF;
+	color: #3A4F6C;
+	background-color: #D6CFEF;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #D6CFEF;
+	border: 1px solid #551A8B;
+	background-color: #D6CFEF;
+	color: #000;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+	background: transparent;
+	border: 1px solid #551A8B;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #040404;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #000;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #E6E8FA;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: transparent;
+	border: transparent;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #FFF;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	background-color: #CCCCFF;
+	background: #CCCCFF;
+}
+
+.calday,
+.calweekday
+{
+	background: #AAAAFF;
+	color: #000;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	text-align: right;
+	background-color: #D6CFEF;
+}
+
+.calweekday
+{
+	border-right: 1px solid #551A8B;
+	color: #551A8B;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #D6CFEF;
+	background: #D6CFEF;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #CCCCFF;
+	height: 100px;
+	vertical-align: top;
+	background-color: #CCCCFF;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #D6CFEF;
+	height: auto;
+	background-color: #D6CFEF;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.celltoday,
+.mcelltoday
+{
+	background-color: #551A8B;
+	background: #551A8B;
+}
+
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+input.button
+{
+	width: auto;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	border: 1px solid #551A8B;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: transparent;
+}
+
+.gobutton
+{
+	background: transparent;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	vertical-align: middle;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+	background-color: #D9D9F3;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.formtable td.formright,
+.pformright
+{
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D6CFEF;
+	border: 1px solid #FFF;
+	font-weight: normal;
+	background-color: #D6CFEF;
+}
+
+.formsubtitle
+{
+	color: #000;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip
+{
+	background: #E6E8FA;
+	border: #551A8B;
+	font-weight: normal;
+	background-color: #E6E8FA;
+}
+
+.quotetop
+{
+	background: #D6CFEF url(style_images/purplerain/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+	background-color: #D6CFEF;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+	background-color: #FAFCFE;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/purplerain/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #000;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+	background-color: #FAFCFE;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #000;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+	background-color: #FAFCFE;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	background-color: #551A8B;
+	color: #FFF;
+}
+
+.borderwrapm
+{
+	margin: 3px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #551A8B;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	text-align: center;
+}
+
+.subtitlediv
+{
+	border: 1px solid #551A8B;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8247B7url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: #8247B7 url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #B4D1D0;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1D0;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #8247B7;
+	border: 1px solid #551A8B;
+	background-color: #8247B7;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background:#8247B7;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: #transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #F9F9F9;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #EEE;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: transparent url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #551A8B;
+	background-color: #F4E7EA;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+
+</style> 
+ 
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zootek.thecrazyturtle.com/forums/index.php?";
+ var ipb_input_f      = "57";
+ var ipb_input_t      = "1313";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zootek.thecrazyturtle.com";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.thecrazyturtle.com">Zootek</a>&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->	<!--<a href="http://www.in2skinz.invisionzone.com/pd_04_index.htm">Gallery</a>--></a><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade'>Arcade</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=store'>IBStore</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads">Downloads</a>
+<br />
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Search&amp;f=57">Search</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members">Members</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=calendar">Calendar</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help'>Help</a ><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+
+		<!--ipb.rightlinks.end--></p>
+	</div><div id="logostrip"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?'><!--ipb.logo.start--><left><img src='style_images/purplerain/logo_left.jpg' alt='' width='100%' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<!--GFMESSAGE-->
+<div id="navstrip">&nbsp;
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules"> <font face="Comic Sans MS Bold" size=4>Forum Rules</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads"><font face="Comic Sans MS Bold" size=4>Downloads</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade"><font face="Comic Sans MS Bold" size=4>Arcade</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/chat/flashchat.php"><font face="Comic Sans MS Bold" size=4>Live Chat</font></a>
+<br /><br />
+<a href="http://www.zootek.thecrazyturtle.com/index.php" target="_blank"><font face="Comic Sans MS Bold" size=4>ZooTek Nature Encylopedia</font></a>&nbsp;&nbsp;&nbsp;&nbsp;</a>
+</center><br /><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=idx'>Zootek Evolved</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=56'>ZooTek International</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=57'>United Kingdom</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/purplerain/p_mq_add.gif";
+var removequotebutton  = "style_images/purplerain/p_mq_remove.gif";
+var unselectedbutton = "style_images/purplerain/topic_unselected.gif";
+var selectedbutton   = "style_images/purplerain/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1313"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=57" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=57"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1313&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1313&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1313&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Magna Carta</b>, The first&#33;</p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1313">Track this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Forward&amp;f=57&amp;t=1313">Email this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=printer&amp;f=57&amp;t=1313">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 9884-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9884"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 10 2005, 09:37 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9884); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 843<br />
+      Monkey Biscuits: 4,215<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9884 -->
+			<div class="postcolor">This is the Magna Carta,possibly the first statement of the rights of man to freedom,predating the Declaration of Independence by some 560 years&#33;<br /><br />The Great Charter of English liberty granted (under considerable duress) by King John at Runnymede on June 15, 1215<br /><br />John, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine, and Count of Anjou, to his archbishops, bishops, abbots, earls, barons, justices, foresters, sheriffs, stewards, servants, and to all his officials and loyal subjects, greeting.<br /><br />Know that before God, for the health of our soul and those of our ancestors and heirs, to the honour of God, the exaltation of the holy Church, and the better ordering of our kingdom, at the advice of our reverend fathers Stephen, archbishop of Canterbury, primate of all England, and cardinal of the holy Roman Church, Henry archbishop of Dublin, William bishop of London, Peter bishop of Winchester, Jocelin bishop of Bath and Glastonbury, Hugh bishop of Lincoln, Walter Bishop of Worcester, William bishop of Coventry, Benedict bishop of Rochester, Master Pandulf subdeacon and member of the papal household, Brother Aymeric master of the Knights of the Temple in England, William Marshal, earl of Pembroke, William earl of Salisbury, William earl of Warren, William earl of Arundel, Alan de Galloway constable of Scotland, Warin Fitz Gerald, Peter Fitz Herbert, Hubert de Burgh seneschal of Poitou, Hugh de Neville, Matthew Fitz Herbert, Thomas Basset, Alan Basset, Philip Daubeny, Robert de Roppeley, John Marshal, John Fitz Hugh, and other loyal subjects:<br /><br /><br /> 1. First, that we have granted to God, and by this present charter have confirmed for us and our heirs in perpetuity, that the English Church shall be free, and shall have its rights undiminished, and its liberties unimpaired. That we wish this so to be observed, appears from the fact that of our own free will, before the outbreak of the present dispute between us and our barons, we granted and confirmed by charter the freedom of the Church&#39;s elections - a right reckoned to be of the greatest necessity and importance to it - and caused this to be confirmed by Pope Innocent III. This freedom we shall observe ourselves, and desire to be observed in good faith by our heirs in perpetuity. We have also granted to all free men of our realm, for us and our heirs for ever, all the liberties written out below, to have and to keep for them and their heirs, of us and our heirs: <br /><br />2. If any earl, baron, or other person that holds lands directly of the Crown, for military service, shall die, and at his death his heir shall be of full age and owe a `relief&#39;, the heir shall have his inheritance on payment of the ancient scale of `relief&#39;. That is to say, the heir or heirs of an earl shall pay for the entire earl&#39;s barony, the heir or heirs of a knight l00s. at most for the entire knight&#39;s `fee&#39;, and any man that owes less shall pay less, in accordance with the ancient usage of `fees&#39;<br /><br />3. But if the heir of such a person is under age and a ward, when he comes of age he shall have his inheritance without `relief&#39; or fine. <br /><br />4. The guardian of the land of an heir who is under age shall take from it only reasonable revenues, customary dues, and feudal services. He shall do this without destruction or damage to men or property. If we have given the guardianship of the land to a sheriff, or to any person answerable to us for the revenues, and he commits destruction or damage, we will exact compensation from him, and the land shall be entrusted to two worthy and prudent men of the same `fee&#39;, who shall be answerable to us for the revenues, or to the person to whom we have assigned them. If we have given or sold to anyone the guardianship of such land, and he causes destruction or damage, he shall lose the guardianship of it, and it shall be handed over to two worthy and prudent men of the same `fee&#39;, who shall be similarly answerable to us. <br /><br />5. For so long as a guardian has guardianship of such land, he shall maintain the houses, parks, fish preserves, ponds, mills, and everything else pertaining to it, from the revenues of the land itself. When the heir comes of age, he shall restore the whole land to him, stocked with plough teams and such implements of husbandry as the season demands and the revenues from the land can reasonably bear. <br /><br />6. Heirs may be given in marriage, but not to someone of lower social standing. Before a marriage takes place, it shall be&#39; made known to the heir&#39;s next-of-kin. <br /><br />7. At her husband&#39;s death, a widow may have her marriage portion and inheritance at once and without trouble. She shall pay nothing for her dower, marriage portion, or any inheritance that she and her husband held jointly on the day of his death. She may remain in her husband&#39;s house for forty days after his death, and within this period her dower shall be assigned to her.<br /><br /><br />8. No widow shall be compelled to marry, so long as she wishes to remain without a husband. But she must give security that she will not marry without royal consent, if she holds her lands of the Crown, or without the consent of whatever other lord she may hold them of. <br /><br />9. Neither we nor our officials will seize any land or rent in payment of a debt, so long as the debtor has movable goods sufficient to discharge the debt. A debtor&#39;s sureties shall not be distrained upon so long as the debtor himself can discharge his debt. If, for lack of means, the debtor is unable to discharge his debt, his sureties shall be answerable for it. If they so desire, they may have the debtor&#39;s lands and rents until they have received satisfaction for the debt that they paid for him, unless the debtor can show that he has settled his obligations to them. <br /><br />10. If anyone who has borrowed a sum of money from Jews dies before the debt has been repaid, his heir shall pay no interest on the debt for so long as he remains under age, irrespective of whom he holds his lands. If such a debt falls into the hands of the Crown, it will take nothing except the principal sum specified in the bond. <br /><br /> 11. If a man dies owing money to Jews, his wife may have her dower and pay nothing towards the debt from it. If he leaves children that are under age, their needs may also be provided for on a scale appropriate to the size of his holding of lands. The debt is to be paid out of the residue, reserving the service due to his feudal lords. Debts owed to persons other than Jews are to be dealt with similarly. <br /><br />12. No `scutage&#39; or `aid&#39; may be levied in our kingdom without its general consent, unless it is for the ransom of our person, to make our eldest son a knight, and (once) to marry our eldest daughter. For these purposes ouly a reasonable `aid&#39; may be levied. `Aids&#39; from the city of London are to be treated similarly. <br /><br />13. The city of London shall enjoy all its ancient liberties and free customs, both by land and by water. We also will and grant that all other cities, boroughs, towns, and ports shall enjoy all their liberties and free customs. <br /><br />14. To obtain the general consent of the realm for the assessment of an `aid&#39; - except in the three cases specified above - or a `scutage&#39;, we will cause the archbishops, bishops, abbots, earls, and greater barons to be summoned individually by letter. To those who hold lands directly of us we will cause a general summons to be issued, through the sheriffs and other officials, to come together on a fixed day (of which at least forty days notice shall be given) and at a fixed place. In all letters of summons, the cause of the summons will be stated. When a summons has been issued, the business appointed for the day shall go forward in accordance with the resolution of those present, even if not all those who were summoned have appeared. <br /><br />15. In future we will allow no one to levy an `aid&#39; from his free men, except to ransom his person, to make his eldest son a knight, and (once) to marry his eldest daughter. For these purposes only a reasonable `aid&#39; may be levied. <br /><br />16. No man shall be forced to perform more service for a knight&#39;s `fee&#39;, or other free holding of land, than is due from it. <br /><br />17. Ordinary lawsuits shall not follow the royal court around, but shall be held in a fixed place. <br /><br />18. Inquests of novel disseisin, mort d&#39;ancestor, and darrein presentment shall be taken only in their proper county court. We ourselves, or in our absence abroad our chief justice, will send two justices to each county four times a year, and these justices, with four knights of the county elected by the county itself, shall hold the assizes in the county court, on the day and in the place where the court meets. <br /><br />19. If any assizes cannot be taken on the day of the county court, as many knights and freeholders shall afterwards remain behind, of those who have attended the court, as will suffice for the administration of justice, having regard to the volume of business to be done. <br /><br />20. For a trivial offence, a free man shall be fined only in proportion to the degree of his offence, and for a serious offence correspondingly, but not so heavily as to deprive him of his livelihood. In the same way, a merchant shall be spared his merchandise, and a husbandman the implements of his husbandry, if they fall upon the mercy of a royal court. None of these fines shall be imposed except by the assessment on oath of reputable men of the neighbourhood. <br /><br /> 21. Earls and barons shall not be amerced save through their peers, and only according to the measure of the offence. <br /><br />22. No clerk shall be amerced for his lay tenement ecept according to the manner of the other persons aforesaid; and not according to the amount of his ecclesiastical benefice. <br /><br />23. Neither a town nor a man shall be forced to make bridges over the rivers, with the exception of those who, from of old and of right ought to do it. <br /><br />24. No sheriff, constable, coroners, or other bailiffs of ours shall hold the pleas of our crown. <br /><br />25. All counties, hundreds, wapentakes, and trithings--our demesne manors being exccepted--shall continue according to the old farms, without any increase at all. <br /><br />26. If any one holding from us a lay fee shall die, and our sheriff or bailiff can show our letters patent containing our summons for the debt which the dead man owed to us,--our sheriff or bailiff may be allowed to attach and enroll the chattels of the dead man to the value of that debt, through view of lawful men; in such way, however, that nothing shall be removed thence until the debt is paid which was plainly owed to us. And the residue shall be left to the executors that they may carry out the will of the dead man. And if nothing is owed to us by him, all the chattels shall go to the use prescribed by the deceased, saving their reasonable portions to his wife and children. <br /><br />27. If any freeman shall have died intestate his chattels shall be distributed through the hands of his near relatives and friends, by view of the church; saving to any one the debts which the dead man owed him. <br /><br />28. No constable or other bailiff of ours shall take the corn or other chattels of any one except he straightway give money for them, or can be allowed a respite in that regard by the will of the seller. <br /><br />29. No constable shall force any knight to pay money for castleward if he be willing to perform that ward in person, or--he for a reasonable cause not being able to perform it himself--through another proper man. And if we shall have led or sent him on a military expedition, he shall be quit of ward according to the amount of time during which, through us, he shall have been in military service. <br /><br />30. No sheriff nor bailiff of ours, nor any one else, shall take the horses or carts of any freeman for transport, unless by the will of that freeman. <br /><br /> 31. Neither we nor our bailiffs shall take another&#39;s wood for castles or for other private uses, unless by the will of him to whom the wood belongs. <br /><br />32. We shall not hold the lands of those convicted of felony longer than a year and a day; and then the lands shall be restored to the lords of the fiefs. <br /><br />33. Henceforth all the weirs in the Thames and Medway, and throughout all England, save on the sea-coast, shall be done away with entirely. <br /><br />34. Henceforth the writ which is called Praecipe shall not be to served on any one for any holding so as to cause a free man to lose his court. <br /><br />35. There shall be one measure of wine throughout our whole realm, and one measure of ale and one measure of corn--namely, the London quart;--and one width of dyed and russet and hauberk cloths--namely, two ells below the selvage. And with weights, moreover, it shall be as with measures. <br /><br />36. Henceforth nothing shall be given or taken for a writ of inquest in a matter concerning life or limb; but it shall be conceded gratis, and shall not be denied. <br /><br />37. If any one hold of us in fee-farm, or in socage, or in burkage, and hold land of another by military service, we shall not, by reason of that fee-farm, or socage, or burkage, have the wardship of his heir or of his land which is held in fee from another. Nor shall we have the wardship of that fee-farm, or socage, or burkage unless that fee-farm owe military service. We shall not, by reason of some petit-serjeanty which some one holds of us through the service of giving us knives or arrows or the like, have the wardship of his heir or of the land which he holds of another by military service. <br /><br />38. No bailiff, on his own simple assertion, shall henceforth any one to his law, without producing faithful witnesses in evidence. <br /><br />39. No freeman shall be taken, or imprisoned, or disseized, or outlawed, or exiled, or in any way harmed--nor will we go upon or send upon him--save by the lawful judgment of his peers or by the law of the land. <br /><br />40. To none will we sell, to none deny or delay, right or justice. <br /><br /> 41. All merchants may safely and securely go out of England, and come into England, and delay and pass through England, as well by land as by water, for the purpose of buying and selling, free from all evil taxes, subject to the ancient and right customs--save in time of war, and if they are of the land at war against us. And if such be found in our land at the beginning of the war, they shall be held, without harm to their bodies and goods, until it shall be known to us or our chief justice how the merchants of our land are to be treated who shall, at that time, be found in the land at war against us. And if ours shall be safe there, the others shall be safe in our land. <br /><br />42. Henceforth any person, saving fealty to us, may go out of our realm and return to it, safely and securely, by land and by water, except perhaps for a brief period in time of war, for the common good of the realm. But prisoners and outlaws are excepted according to the law of the realm; also people of a land at war against us, and the merchants, with regard to whom shall be done as we have said. <br /><br />43. If any one hold from any escheat--as from the honour of Walingford, Nottingham, Boloin, Lancaster, or the other escheats which are in our hands and are baronies--and shall die, his heir shall not give another relief, nor shall he perform for us other service than he would perform for a baron if that barony were in the hand of a baron; and we shall hold it in the same way in which the baron has held it. <br /><br />44. Persons dwelling without the forest shall not henceforth come before the forest justices, through common summonses, unless they are impleaded or are the sponsors of some person or persons attached for matters concerning the forest. <br /><br />45. We will not make men justices, constables, sheriffs, or bailiffs unless they are such as know the law of the realm, and are minded to observe it rightly. <br /><br />46. All barons who have founded abbeys for which they have charters of the king of England, or ancient right of tenure, shall have, as they ought to have, their custody when vacant. <br /><br />47- A11 forests constituted as such in our time shall straightway be annulled; and the same shall be done for river banks made into places of defence by us in our time. <br /><br />48. A11 evil customs concerning forests and warrens, and concerning foresters and warreners, sheriffs and their servants, river banks and their guardians, shall straightway be inquired into each county, through twelve sworn knights from that county, and shall be eradicated by them, entirely, so that they shall never be renewed, within forty days after the inquest has been made; in such manner that we shall first know about them, or our justice if we be not in England. <br /><br />49. We shall straightway return all hostages and charters which were delivered to us by Englishmen as a surety for peace or faithful service. <br /><br />50. We shall entirey remove from their bailwicks the relatives of Gerard de Athyes, so that they shall henceforth have no bailwick in England: Engelard de Cygnes, Andrew Peter and Gyon de Chanceles, Gyon de Cygnes, Geoffrey de Martin and his brothers, Philip Mark and his brothers, and Geoffrey his nephew, and the whole following of them. <br /><br /> 51. And straightway after peace is restored we shall remove from the realm all the foreign soldiers, crossbowmen, servants, hirelings, who may have come with horses and arms to the harm of the realm. <br /><br />52. If any one shall have been disseized by us, or removed, without a legal sentence of his peers, from his lands, castles, liberties or lawful right, we shall straightway restore them to him. And if a dispute shall arise concerning this matter it shall be settled according to the judgment of the twenty-five barons who are mentioned below as sureties for the peace. But with regard to all those things of which any one was, by king Henry our father or king Richard our brother, disseized or dispossessed without legal judgment of his peers, which we have in our hand or which others hold, and for which we ought to give a guarantee: We shall have respite until the common term for crusaders. Except with regard to those concerning which a plea was moved, or an inquest made by our order, before we took the cross. But when we return from our pilgrimage, or if, by chance, we desist from our pilgrimage, we shall straightway then show full justice regarding them. <br /><br />53. We shall have the same respite, moreover, and in the same manner, in the matter of showing justice with regard to forests to be annulled and forests to remain, which Henry our father or Richard our brother constituted; and in the matter of wardships of lands which belong to the fee of another--wardships of which kind we have hitherto enjoyed by reason of the fee which some one held from us in military service;--and in the matter of abbeys founded in the fee of another than ourselves--in which the lord of the fee may say that he has jurisdiction. And when we return, or if we desist from our pilgrimage, we shall straightway exhibit full justice to those complaining with regard to these matters. <br /><br />54. No one shall be taken or imprisoned on account of the appeal of a woman concerning the death of another than her husband. <br /><br />55. All fines imposed by us unjustly and contrary to the law of the land, and all amerciaments made unjustly and contrary to the law of the land, shall be altogether remitted, or it shall be done with regard to them according to the judgment of the twenty five barons mentioned below as sureties for the peace, or according to the judgment of the majority of them together with the aforesaid Stephen archbishop of Canterbury, if he can be present, and with others whom he may wish to associate with himself for this purpose. And if he can not be present, the affair shall nevertheless proceed without him; in such way that, if one or more of the said twenty five barons shall be concerned in a similar complaint, they shall be removed as to this particular decision, and, in their place, for this purpose alone, others shall be subtituted who shall be chosen and sworn by the remainder of those twenty five. <br /><br />56. If we have disseized or dispossessed Welshmen of their lands or liberties or other things without legal judgment of their peers, in England or in Wales,--they shall straightway be restored to them. And if a dispute shall arise concerning this, then action shall be taken upon it in the March through judgment of their peers- -concerning English holdings according to the law of England, concerning Welsh holdings according to the law of Wales, concerning holdings in the March according to the law of the March. The Welsh shall do likewise with regard to us and our subjects. <br /><br />57. But with regard to all those things of which any one of the Welsh by king Henry our father or king Richard our brother, disseized or dispossessed without legal judgment of his peers, which we have in our hand or which others hold, and for which we ought to give a guarantee: we shall have respite until the common term for crusaders. Except with regard to those concerning which a plea was moved, or an inquest made by our order, before we took the cross. But when we return from our pilgrimage, or if, by chance, we desist from our pilgrimage, we shall straightway then show full justice regarding them, according to the laws of Wales and the aforesaid districts. <br /><br />58. We shall straightway return the son of Llewelin and all the Welsh hostages, and the charters delivered to us as surety for the peace. <br /><br />59. We shall act towards Alexander king of the Scots regarding the restoration of his sisters, and his hostages, and his liberties and his lawful right, as we shall act towards our other barons of England; unless it ought to be otherwise according to the charters which we hold from William, his father, the former king of the Scots. And this shall be done through judgment of his peers in our court. <br /><br />60. Moreover all the subjects of our realm, clergy as well as laity, shall, as far as pertains to them, observe, with regard to their vassals, all these aforesaid customs and liberties which we have decreed shall, as far as pertains to us, be observed in our realm with regard to our own. <br /><br /> 61. Inasmuch as, for the sake of God, and for the bettering of our realm, and for the more ready healing of the discord which has arisen between us and our barons, we have made all these aforesaid concessions,--wishing them to enjoy for ever entire and firm stability, we make and grant to them the folIowing security: that the baron, namely, may elect at their pleaure twenty five barons from the realm, who ought, with all their strength, to observe, maintain and cause to be observed, the peace and privileges which we have granted to them and confirmed by this our present charter. In such wise, namely, that if we, or our justice, or our bailiffs, or any one of our servants shall have transgressed against any one in any respect, or shall have broken one of the articles of peace or security, and our transgression shall have been shown to four barons of the aforesaid twenty five: those four barons shall come to us, or, if we are abroad, to our justice, showing to us our error; and they shall ask us to cause that error to be amended without delay. And if we do not amend that error, or, we being abroad, if our justice do not amend it within a term of forty days from the time when it was shown to us or, we being abroad, to our justice: the aforesaid four barons shall refer the matter to the remainder of the twenty five barons, and those twenty five barons, with the whole land in common, shall distrain and oppress us in every way in their power,--namely, by taking our castles, lands and possessions, and in every other way that they can, until amends shall have been made according to their judnnent. Saving the persons of ourselves, our queen and our children. And when amends shall have been made they shall be in accord with us as they had been previously. And whoever of the land wishes to do so, shall swear that in carrying out all the aforesaid measures he will obey the mandates of the aforesaid twenty five barons, and that, with them, he will oppress us to the extent of his power. And, to any one who wishes to do so, we publicly and freely give permission to swear; and we will never prevent any one from swearing. Moreover, all those in the land who shall be unwilling, themselves and of their own accord, to swear to the twenty five barons as to distraining and oppressing us with them: such ones we shall make to wear by our mandate, as has been said. And if any one of the twenty five barons shall die, or leave the country, or in any other way be prevented from carrying out the aforesaid measures,--the remainder of the aforesaid twenty five barons shall choose another in his place, according to their judgment, who shall be sworn in the same way as the others. Moreover, in all things entrusted to those twenty five barons to be carried out, if those twenty five shall be present and chance to disagree among themselves with regard to some matter, or if some of them, having been summoned, shall be unwilling or unable to be present: that which the majority of those present shall decide or decree shall be considered binding and valid, just as if all the twenty five had consented to it. And the aforesaid twenty five shall swear that they will faithfully observe all the foregoing, and will caue them be observed to the extent of their power. And we shall obtain nothing from any one, either through ourselves or through another, by which any of those concessions and liberties may be revoked or diminished. And if any such thing shall have been obtained, it shall be vain and invalid, and we shall never make use of it either through ourselves or through another. <br /><br />62. And we have fully remitted to all, and pardoned, all the ill- will, anger and rancour which have arisen between us and our subjects, clergy and laity, from the time of the struggle. Moreover have fully remitted to all, clergy and laity, and--as far as pertains to us--have pardoned fully all the transgressions committed, on the occasion of that same struggle, from Easter of the sixteenth year of our reign until the re-establishment of peace. In witness of which, more-over, we have caused to be drawn up for them letters patent of lord Stephen, archbishop of Canterbury, lord Henry, archbishop of Dubland the aforesaid bishops and master Pandulf, regarding that surety and the aforesaid concessions. <br /><br />63. Wherefore we will and firmly decree that the English church shall be free, and that the subjects of our realm shall have and hold all the aforesaid liberties, rights and concessions, duly and in peace, freely and quietly, fully and entirely, for themselves and their heirs from us and our heirs, in all matters and in all places, forever, as has been said. Moreover it has been sworn, on our part as well as on the part of the barons, that all these above mentioned provisions shall observed with good faith and without evil intent. The witnesses being the above mentioned and many others. Given through our hand, in the plain called Runnymede between Windsor and Stanes, on the fifteenth day of June, in the seventeenth year of our reign.<br /><br /> <!--IBF.ATTACHMENT_9884--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9884); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9884" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1313&amp;qpid=9884" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1313&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=57" style='font-weight: bold;text-decoration:none'>United Kingdom</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1313&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://www.zootek.thecrazyturtle.com/forums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="57" />
+			<input type="hidden" name="topic" value="1313" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1313"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/purplerain/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=57" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=57"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a>--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=57&amp;t=1313">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=57&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=choose&amp;f=57&amp;t=1313">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zootek.thecrazyturtle.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="3">Tek News Desk</option>
+<option value="4">&nbsp;&nbsp;&#0124;-- Website Discussion</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Signature Images</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- Arcade and IBStore Discussion</option>
+<option value="6">Zoo Tycoon 1 - The First ZT Game</option>
+<option value="7">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="50">&nbsp;&nbsp;&#0124;---- ZT1 Wishlist</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- Zoo Tycoon 1 Articles</option>
+<option value="65">&nbsp;&nbsp;&#0124;---- ZooTek Download Lists</option>
+<option value="10">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="11">&nbsp;&nbsp;&#0124;-- APE</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Current Projects</option>
+<option value="13">Zoo Tycoon 2</option>
+<option value="14">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="15">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="16">&nbsp;&nbsp;&#0124;-- Wish Lists</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="18">Downloads and Resources</option>
+<option value="19">&nbsp;&nbsp;&#0124;-- New Zootek Downloads</option>
+<option value="20">&nbsp;&nbsp;&#0124;-- Zootek Downloads discussion</option>
+<option value="21">&nbsp;&nbsp;&#0124;-- Other Zoo Tycoon fansites</option>
+<option value="22">Zootek Clubs &amp; Contests</option>
+<option value="23">&nbsp;&nbsp;&#0124;-- General Club Area</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Critter Keepers of the Zootek Ark</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- The Dragon Riders</option>
+<option value="26">&nbsp;&nbsp;&#0124;---- The Llama Stealing Moose</option>
+<option value="52">&nbsp;&nbsp;&#0124;---- The Lion&#39;s Pride</option>
+<option value="27">&nbsp;&nbsp;&#0124;-- Contests</option>
+<option value="28">Tek Life</option>
+<option value="29">&nbsp;&nbsp;&#0124;-- Introductions</option>
+<option value="30">&nbsp;&nbsp;&#0124;-- Member Chat</option>
+<option value="48">&nbsp;&nbsp;&#0124;---- Literary Work</option>
+<option value="31">&nbsp;&nbsp;&#0124;-- Prof. Paul&#39;s Study</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- Posts Gone Wild</option>
+<option value="33">&nbsp;&nbsp;&#0124;-- Game Tek</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- Pc Games</option>
+<option value="35">&nbsp;&nbsp;&#0124;---- Game Cube</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- PS2</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- XBox</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- The Kitchen Sink</option>
+<option value="39">&nbsp;&nbsp;&#0124;-- Tek Garden Club</option>
+<option value="40">&nbsp;&nbsp;&#0124;-- Computers &amp; PC Support</option>
+<option value="51">&nbsp;&nbsp;&#0124;-- Investigative Reports</option>
+<option value="55">&nbsp;&nbsp;&#0124;-- BooTek Oktoberfest</option>
+<option value="64">&nbsp;&nbsp;&#0124;-- ZooTek Art Gallery</option>
+<option value="56">ZooTek International</option>
+<option value="57" selected="selected">&nbsp;&nbsp;&#0124;-- United Kingdom</option>
+<option value="58">&nbsp;&nbsp;&#0124;-- Ireland</option>
+<option value="59">&nbsp;&nbsp;&#0124;-- Sweden</option>
+<option value="60">&nbsp;&nbsp;&#0124;-- Canada</option>
+<option value="61">&nbsp;&nbsp;&#0124;-- New Zealand</option>
+<option value="62">&nbsp;&nbsp;&#0124;-- The Netherlands</option>
+<option value="63">&nbsp;&nbsp;&#0124;-- United States</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t1313.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 6th November 2005 - 12:49 AM</td>
+	</tr>
+</table>
+
+ <div align="center"><font color='#E6E8FA'><b>"ZooTek originally founded by LAwebTek"</b></font></a></div>
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.0.4 &copy; 2005 &nbsp;IPS, Inc.
+        				  <br />Licensed to: thecrazyturtle.com</div></div>
+        				   <!-- / Copyright -->
+</div>
+</body> 
+</html>

@@ -1,0 +1,2066 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Zootek - Where The Animals Play!</title>
+<META name="Description" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+<meta name="language" content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="rating" content="general">
+<meta name="distribution" content="global">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+}
+
+body
+{
+	background: #7246B9;
+	color: #000;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	text-align: center;
+}
+
+table,
+tr,
+td
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table
+{
+	width: 100%;
+}
+
+td,
+.divpad
+{
+	padding: 5px;
+}
+
+form
+{
+	display: inline;
+}
+
+img
+{
+	vertical-align: middle;
+	border: none;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #000;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 94%;
+	background: transparent;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #551A8B;
+	border: 1px solid #E6E8FA;
+	padding: 1px 3px 1px 3px;
+	background-color: #551A8B;
+	color: #E6E8FA;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #551A8B;
+	background-color: #551A8B;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.pagecurrent
+{
+	background: #314E8C;
+	background-color: #314E8C;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #E6E8FA;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+	color: #E6E8FA;
+	background-color: #551A8B;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+	color: #E6E8FA;
+}
+
+.fauxbutton
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	background-color: #E6E8FA;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #551A8B;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+	background-color: #E6E8FA;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #551A8B;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #551A8B;
+}
+
+.fullimagewrap
+{
+	background: #E6E8FA;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #E6E8FA;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #FFF;
+	border: 0 !important;
+	border-bottom: 1px solid #551A8B !important;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #FFF;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #D9D9F3 !important;
+	border: 0 !important;
+	border-top: 1px solid #551A8B !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #D9D9F3 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrapp p.pin
+{
+	background: #D9D9F3 !important;
+	text-align: center !important;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/purplerain/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	line-height: 150%;
+	background-color: #D9D9F3;
+	color: #000;
+}
+
+#ucpmenu p
+{
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+#ucpcontent p
+{
+	padding: 10px;
+	background-color: #D9D9F3;
+	background: #D9D9F3;
+}
+
+.activeuserstrip
+{
+	background: #E6E8FA;
+	padding: 6px;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.signature
+{
+	background: transparent;
+	color: #551A8B;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+	color: #551A8B;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.post2,
+.bg3
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #F8E0FF;
+	background: #F8E0FF;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8E0FF;
+	color: #000;
+	background: #F8E0FF;
+}
+
+.row1
+{
+	background: #E6E8FA;
+	color: #000;
+	background-color: #E6E8FA;
+}
+
+.row2
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.darkrow1
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	color: #000;
+}
+
+.darkrow3
+{
+	background: #D6CFEF;
+	color: #3A4F6C;
+	background-color: #D6CFEF;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #D6CFEF;
+	border: 1px solid #551A8B;
+	background-color: #D6CFEF;
+	color: #000;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+	background: transparent;
+	border: 1px solid #551A8B;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #040404;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #000;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #E6E8FA;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: transparent;
+	border: transparent;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #FFF;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	background-color: #CCCCFF;
+	background: #CCCCFF;
+}
+
+.calday,
+.calweekday
+{
+	background: #AAAAFF;
+	color: #000;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	text-align: right;
+	background-color: #D6CFEF;
+}
+
+.calweekday
+{
+	border-right: 1px solid #551A8B;
+	color: #551A8B;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #D6CFEF;
+	background: #D6CFEF;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #CCCCFF;
+	height: 100px;
+	vertical-align: top;
+	background-color: #CCCCFF;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #D6CFEF;
+	height: auto;
+	background-color: #D6CFEF;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.celltoday,
+.mcelltoday
+{
+	background-color: #551A8B;
+	background: #551A8B;
+}
+
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+input.button
+{
+	width: auto;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	border: 1px solid #551A8B;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: transparent;
+}
+
+.gobutton
+{
+	background: transparent;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	vertical-align: middle;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+	background-color: #D9D9F3;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.formtable td.formright,
+.pformright
+{
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D6CFEF;
+	border: 1px solid #FFF;
+	font-weight: normal;
+	background-color: #D6CFEF;
+}
+
+.formsubtitle
+{
+	color: #000;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip
+{
+	background: #E6E8FA;
+	border: #551A8B;
+	font-weight: normal;
+	background-color: #E6E8FA;
+}
+
+.quotetop
+{
+	background: #D6CFEF url(style_images/purplerain/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+	background-color: #D6CFEF;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+	background-color: #FAFCFE;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/purplerain/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #000;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+	background-color: #FAFCFE;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #000;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+	background-color: #FAFCFE;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	background-color: #551A8B;
+	color: #FFF;
+}
+
+.borderwrapm
+{
+	margin: 3px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #551A8B;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	text-align: center;
+}
+
+.subtitlediv
+{
+	border: 1px solid #551A8B;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8247B7url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: #8247B7 url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #B4D1D0;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1D0;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #8247B7;
+	border: 1px solid #551A8B;
+	background-color: #8247B7;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background:#8247B7;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: #transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #F9F9F9;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #EEE;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: transparent url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #551A8B;
+	background-color: #F4E7EA;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+
+</style> 
+ 
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zootek.thecrazyturtle.com/forums/index.php?";
+ var ipb_input_f      = "";
+ var ipb_input_t      = "1690";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zootek.thecrazyturtle.com";
+ var ipb_var_cookie_path   = "";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.thecrazyturtle.com">Zootek</a>&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->	<!--<a href="http://www.in2skinz.invisionzone.com/pd_04_index.htm">Gallery</a>--></a><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade'>Arcade</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=store'>IBStore</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads">Downloads</a>
+<br />
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Search&amp;f=">Search</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members">Members</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=calendar">Calendar</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help'>Help</a ><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+
+		<!--ipb.rightlinks.end--></p>
+	</div><div id="logostrip"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?'><!--ipb.logo.start--><left><img src='style_images/purplerain/logo_left.jpg' alt='' width='100%' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen">This menu has been disabled</b></p>
+</div>
+<!--GFMESSAGE-->
+<div id="navstrip">&nbsp;
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules"> <font face="Comic Sans MS Bold" size=4>Forum Rules</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads"><font face="Comic Sans MS Bold" size=4>Downloads</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade"><font face="Comic Sans MS Bold" size=4>Arcade</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/chat/flashchat.php"><font face="Comic Sans MS Bold" size=4>Live Chat</font></a>
+<br /><br />
+<a href="http://www.zootek.thecrazyturtle.com/index.php" target="_blank"><font face="Comic Sans MS Bold" size=4>ZooTek Nature Encylopedia</font></a>&nbsp;&nbsp;&nbsp;&nbsp;</a>
+</center><br /><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=idx'>Zootek Evolved</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script language="JavaScript" type="text/javascript">
+<!--
+function contact_admin() {
+  // Very basic spam bot stopper
+	  
+  admin_email_one = 'webmaster';
+  admin_email_two = 'thecrazyturtle.com';
+  
+  window.location = 'mailto:'+admin_email_one+'@'+admin_email_two+'?subject=Error on the forums';
+  
+}
+//-->
+</script>
+<br />
+<div class="borderwrap">
+	<h3><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Board Message</h3><p>Sorry, an error occurred. If you are unsure on how to use a feature, or don't know why you got this error message, try looking through the help files for more information.</p>
+	<div class="errorwrap">
+		<h4>The error returned was:</h4>		<p>Sorry, the link that brought you to this page seems to be out of date or broken.</p>
+	</div>
+	<form action="http://www.zootek.thecrazyturtle.com/forums/index.php" method="post">
+	<input type="hidden" name="act" value="Login" />
+	<input type="hidden" name="CODE" value="01" />
+	<input type="hidden" name="s" value="" />
+	<input type="hidden" name="referer" value="showtopic=1690&amp;st=0" />
+	<input type="hidden" name="CookieDate" value="1" />
+	<h4>You are not logged in, you may log in below</h4>
+	<div class="fieldwrap"><h4>Your account username</h4>
+		<input type="text" size="20" maxlength="64" name="UserName" />		<h4>Your account password</h4>
+		<input type="password" size="20" name="PassWord" />
+		<p class="formbuttonrow1"><input class="button" type="submit" name="submit" value="Log In" /></p>
+	</div>
+</form>
+	<!--IBF.POST_TEXTAREA-->
+	<h4>Useful Links</h4>
+	<ul>
+		<li><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=10">Forgotten Password Recovery</a></li>
+		<li><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=00">Register a new account</a></li>
+		<li><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help&amp;CODE=00">Our help documentation</a></li>
+		<li><a href="javascript:contact_admin();">Contact the forums administrator</a></li>
+	</ul>
+	<p class="formbuttonrow"><b><a href="javascript:history.go(-1)">Go Back</a></b></p>
+</div>
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t1690.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 12th November 2005 - 05:29 AM</td>
+	</tr>
+</table>
+
+ <div align="center"><font color='#E6E8FA'><b>"ZooTek originally founded by LAwebTek"</b></font></a></div>
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.0.4 &copy; 2005 &nbsp;IPS, Inc.
+        				  <br />Licensed to: thecrazyturtle.com</div></div>
+        				   <!-- / Copyright -->
+</div>
+</body> 
+</html>

@@ -1,0 +1,916 @@
+<script type="text/JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_findObj(n, d) { //v4.01
+var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+//-->
+</script>
+
+<script type="text/javascript">
+
+function chekCom() {
+theCom=document.aCom.comment.value; 
+if ((theCom.indexOf("http")!=-1) || (theCom.indexOf("www.")!=-1) || (theCom.indexOf(".com")!=-1) || (theCom.indexOf(".net")!=-1) || (theCom.indexOf(".org")!=-1) || (theCom.indexOf(".uk")!=-1) || (theCom.indexOf(".us")!=-1))
+  {
+alert("URLs are not allowed in comments, please enter something else.");
+  } else { 
+document.aCom.submit();
+            }
+}
+
+
+</script>
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml"> 
+
+<head> 
+
+<title>Tek Forums -> New Buttons on the Site</title> 
+
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+
+ 
+
+
+<style type='text/css'>
+/* FIX IE6 Scrollbars bug - Leave this in! */
+
+html { overflow-x: auto; } 
+
+/* Body entry, change forum page background colour, default font, font size, etc. Leave text-align:center to center board content
+#ipwrapper will set text-align back to left for the forum. Any other tables / divs you use must use text-align:left to re-align the content properly. This is a work around to a known Internet Explorer bug */
+
+BODY { font-family: Verdana; font-size: 11px; color: #000; margin:0px;padding:0px;background-color:#E0DFE1; text-align:center }
+
+TABLE, TR, TD { font-family: Verdana; font-size: 9px; color: #000000; }
+
+/* MAIN WRAPPER: Adjust forum width here. Leave margins alone to auto-center content */
+
+#ipbwrapper { font-size: 11px;text-align:left; width:95%; margin-left:auto;margin-right:auto }
+
+a:link, a:visited, a:active { text-decoration: none; color: #D1601C }
+
+a:hover { color: #D1601C; text-decoration:none }
+
+fieldset.search { padding:6px; line-height:150% }
+
+label      { cursor:pointer; }
+
+form       { display:inline; }
+
+img        { vertical-align:middle; border:0px }
+
+img.attach { border:2px outset #EEF2F7;padding:2px }
+
+.googleroot  { padding:6px; line-height:130% }
+
+.googlechild { padding:6px; margin-left:30px; line-height:130% }
+
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size:11px; color: #3A4F6C; }
+
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size:14px; font-weight:bold; color:#595959; }
+
+.googlepagelinks { font-size:1.1em; letter-spacing:1px }
+
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size:10px; color:#434951 }
+
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+
+ul#help    { padding:0px 0px 0px 15px }
+
+option.cat { font-weight:bold; }
+
+option.sub { font-weight:bold;color:#555 }
+
+.caldate   { text-align:right;font-weight:bold;font-size:10px;color:#FFFFFF;background-color:#ADADAD;padding:2px;margin:0px }
+
+.warngood { color:green }
+
+.warnbad  { color:red }
+
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+
+#profilename { font-size:28px; font-weight:bold; }
+
+#calendarname { font-size:22px; font-weight:bold; }
+
+#photowrap { padding:6px; }
+
+#phototitle { font-size:24px; border-bottom:1px solid black }
+
+#photoimg { text-align:center; margin-top:15px } 
+
+#ucpmenu { line-height:150%;width:22%; border:0px solid #345487;background-color: #FFF; style: border-left: 1px solid #E97434 }
+
+#ucpmenu p { font-size:10px; padding:2px 5px 6px 9px;margin:0px; }
+
+#ucpcontent { background-color: #FFF; border:0px solid #345487;line-height:150%; width:auto }
+
+#ucpcontent p { font-size:10px;padding:10px;margin:0px; }
+
+#ucpcontent2 { background-color: #FFF; border:0px solid #345487;line-height:150%; width:auto }
+
+#ipsbanner { position:absolute;top:1px;right:5%; }
+
+#logostrip { background-color: #E0DFE1; padding:0px;margin:0px; }
+
+#submenu   { background-image: url(style_images/metasoft-534/submenu.jpg); background-color: #DFE6EF;font-size:10px;margin:3px 0px 3px 0px; width: 809px; height: 30px; color:#3A4F6C;font-weight:bold;}
+
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #3A4F6C; }
+
+#userlinks { border:1px solid #D66D24; background-color: #F9E6D6 }
+
+#navstrip  { font-weight:bold;font-size:11px;padding:6px 0px 6px 0px; }
+
+.activeuserstrip { background-image: url(style_images/metasoft-534/darkrow5.gif); height: 34px; }
+
+/* Form stuff (post / profile / etc) */
+
+.pformstrip { background-color: #A6A4A5; background-image: url(style_images/metasoft-534/pformstrip.gif); font-size:11px; color:#3C3A3B; font-weight:bold; padding:2px; border-top:1px solid #AEADAD; border-bottom:1px solid #AEADAD; margin-bottom:1px;}
+
+.pformleft  { background-color: #DCDCDC; padding:6px; margin-top:1px;width:25%; border-top:1px solid #B5B5B5; border-right:1px solid #C2CFDF; }
+
+.pformleftw { background-color: #B5B5B5; padding:6px; margin-top:1px;width:40%; border-top:1px solid #B5B5B5; border-right:1px solid #B5B5B5; }
+
+.pformright { background-color: #EDEDED; padding:6px; margin-top:1px;border-top:1px solid #B5B5B5; }
+
+/* Topic View elements */
+
+.signature   { font-size: 10px; color: #339; line-height:150% }
+
+.postdetails { font-size: 10px }
+
+.postcolor   { font-size: 12px; line-height: 160% }
+
+.normalname { font-size: 12px; font-weight: bold; color: #003 }
+
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+
+.unreg { font-size: 11px; font-weight: bold; color: #900 }
+
+.post1 { background-color: #F7E8DB}
+
+.post2 { background-color: #F7E8DB}
+
+.postlinksbar { background-color:#D1DCEB;padding:7px;margin-top:1px;font-size:10px; background-image: url(style_images/metasoft-534/tile_sub.gif) }
+
+/* Common elements */
+
+.row1 { background-color: #F2F2F2 }
+
+.row2 { font-size: 11px;background-color: #F7E8DB }
+
+.row3 { background-color: #EAEAEA }
+
+.row4 { font-size: 11px;background-color: #F7E8DB }
+
+.darkrow1 { background-color: #CECBCB; color:#4C77B6; }
+
+.darkrow2 { background-image: url(style_images/metasoft-534/tile_bottom.gif); color:#3A4F6C; height: 30px }
+
+.darkrow3 { background-image: url(style_images/metasoft-534/darkrow7.gif); height: 30px; color:#FFFFFF; }
+
+.darkrow6 { background-image: url(style_images/metasoft-534/darkrow6.gif); height: 65px; color:#3A4F6C; }
+
+.hlight { background-color: #DFE6EF }
+
+.dlight { background-color: #EEF2F7 }
+
+.titlemedium { font-size: 11px;font-weight:bold; color:#D1601C; padding:5px; margin:0px; background-image: url(style_images/metasoft-534/tile_sub.gif) }
+
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: underline; color: #3A4F6C }
+
+/* Main table top (dark blue gradient by default) */
+
+.maintitle { vertical-align:middle; font-weight:bold;font-size:10px; color:#403F40; padding:13px 0px 8px 10px; background-image: url(style_images/metasoft-534/tile_back.gif); height: 38px }
+
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #616061 }
+
+.maintitle a:hover { text-decoration: underline }
+
+/* tableborders gives the white column / row lines effect */
+
+.plainborder { border:0px solid #EAEAEA;background-color:#FFFFFF }
+
+.tableborder { border:0px solid #FFFFFF;background-color:#F7E8DB; padding:0; margin:0 }
+
+.tablefill   { border:1px solid #7A7A7A;background-color:#CDCACA;padding:6px;  }
+
+.tablepad    { background-color:#F2F2F2;padding:6px }
+
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+
+.pagelinks   { float:left;line-height:1.2em;width:35% }
+
+.desc { font-size:10px; color:#434951 }
+
+.edit { font-size: 9px }
+
+.searchlite { font-weight:bold; color:#F00; background-color:#FF0 }
+
+#QUOTE { font-family: Verdana, Arial; font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+
+#CODE  { font-family: Courier, Courier New, Verdana, Arial;  font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+
+.codebuttons  { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;border-top:1px solid #FFF;border-bottom:1px solid #FFF }
+
+.purple { color:purple;font-weight:bold }
+
+.red    { color:red;font-weight:bold }
+
+.green  { color:green;font-weight:bold }
+
+.blue   { color:blue;font-weight:bold }
+
+.orange { color:#F90;font-weight:bold }
+
+.tekmenu {
+font-size: 10px;
+height: 17px;
+width: 100px;
+border: 2px inset #CCCCCC;
+margin: 4px;
+}
+</style>
+ 
+
+ 
+<script language='JavaScript'>
+     <!--
+      function edit_friend_popup()
+      {
+           window.open('edit_friend.php','Friends','width=400,height=300,resizable=yes,scrollbars=yes'); 
+      }
+     //-->
+ </script>
+
+</head> 
+
+<body bottommargin="0" marginheight="0" style="font-size: 11px;">
+
+<div id="ipbwrapper">
+
+<table height="100%" bgcolor="#FFFFFF" style="border-right: 1px solid #D66D24; border-left: 1px solid #D66D24" width="684" align="center" cellpadding="0" cellspacing="0" height="100%">
+
+<tr>
+<td>
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td background="style_images/metasoft-534/back_header.gif"><a href='http://www.zoo-tek.com/forums/index.php?' title='Board Home'><img src='style_images/metasoft-534/logo4.gif' alt='Tek Forums' border="0" /></a></td><!-- IE6/Win TABLE FIX -->
+</tr><tr><td background="style_images/metasoft-534/submenu.jpg" align="center">
+<a href="" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('accueil','','style_images/metasoft-534/accueil_up.jpg',1)"><img src="style_images/metasoft-534/accueil.jpg" name="accueil" height='24' border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Downloads" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('downloads','','style_images/metasoft-534/atb_downloads_up.jpg',1)"><img src="style_images/metasoft-534/atb_downloads.jpg" name="downloads" height="24" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=module&module=gallery" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('gallery','','style_images/metasoft-534/gallery_up.jpg',1)"><img src="style_images/metasoft-534/gallery.jpg" name="gallery" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Help" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('help','','style_images/metasoft-534/help_up.jpg',1)"><img src="style_images/metasoft-534/help.jpg" name="help" height="24" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Search&amp;f=5" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('search','','style_images/metasoft-534/search_up.jpg',1)"><img src="style_images/metasoft-534/search.jpg" name="search" height="24" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Members" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('members','','style_images/metasoft-534/members_up.jpg',1)"><img src="style_images/metasoft-534/members.jpg" name="members" height="24" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Affiliate" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('affiliate','','style_images/metasoft-534/affiliates_up.jpg',1)"><img src="style_images/metasoft-534/affiliates.jpg" name="affiliate" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=calendar" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('calendar','','style_images/metasoft-534/calendar_up.jpg',1)"><img src="style_images/metasoft-534/calendar.jpg" name="calendar"  height="24" border="0"></a><a href="http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=03" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('deconnex','','style_images/metasoft-534/deconnex_up.jpg',1)"><img src="style_images/metasoft-534/deconnex.jpg" name="deconnex" border="0"></a>&nbsp;
+ </td>
+</tr>
+</table>
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+   <tr>
+    <td width="100%" align="center" class="pformstrip">
+<form name="jump">
+<select name="menu" onChange="location=document.jump.menu.options[document.jump.menu.selectedIndex].value;" value="GO" class="tekmenu">
+<option value="#">&nbsp;&nbsp;&nbsp;&nbsp;Arcade</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=1">Action</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=3">Driving</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=4">Pinball</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=5">Puzzle</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=6">Shooter</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=7">Skill</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=8">Space</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=9">Sport</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade&cat=10">Vegas</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=4">Score to Quarks</option>
+</select>
+</form>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<form name="jump2">
+<select name="menu" onChange="location=document.jump2.menu.options[document.jump2.menu.selectedIndex].value;" value="GO" class="tekmenu">
+<option value="#">&nbsp;&nbsp;&nbsp;&nbsp;MunjPets</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=pets">Main</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=pets&code=create">Create Pets</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=pets&code=adopt">Adopt Pets</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=pets&code=disown">Disown Pets</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=1">Pet Supplies</option>
+</select>
+</form>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<form name="jump3">
+<select name="menu" onChange="location=document.jump3.menu.options[document.jump3.menu.selectedIndex].value;" value="GO" class="tekmenu">
+<option value="#">&nbsp;&nbsp;&nbsp;&nbsp;DigiTek</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store">Main</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=inventory">Inventory</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=bank">Bank</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=donate_money">Send Quarks</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=donate_item">Send Item</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=usershop">Member Shops</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=quiz">Quiz</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=lottery">Lottery</option>
+<option value="#">-----------------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=4">Arcade Items</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=3">Account Items</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=2">Name Effects</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=store&code=shop&category=1">Pet Supply</option>
+</select>
+</form>
+<!--   -->
+</td></tr>
+  </table>
+ <table bgcolor="#F8EDE4" style="border-bottom: 1px solid #D66D24; border-top: 1px solid #D66D24" align="center" width="100%" cellspacing="1">
+   <tr>
+    <td>Welcome Guest ( <a href='http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=00'>Log In</a> | <a href='http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=00'>Register</a> )</td>
+    <td align='right'><a href='http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=reval'>Resend Validation Email</a></td>
+   </tr>
+  </table>
+<!--IBF.BANNER-->
+<br />
+ 
+
+<table cellpadding="0" cellspacing="0" align="center" width="100%"><tr><td>
+
+<div id='navstrip' align='left'><img src='style_images/metasoft-534/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>Tek Forums</a>&nbsp;»&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=SC&amp;c=3'>Tek Central</a>&nbsp;»&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=5'>Site Discussion</a></div>
+<br />
+
+<br><br><br>
+
+<script language='javascript' type='text/javascript'>
+    <!--
+
+    function link_to_post(pid)
+    {
+    	temp = prompt( "Manually copy the direct link to this post below to store the link in your computer's clipboard", "http://www.zoo-tek.com/forums/index.php?showtopic=1697&view=findpost&p=" + pid );
+    	return false;
+    }
+
+    function delete_post(theURL) {
+       if (confirm('Are you sure you want to delete this message?')) {
+          window.location.href=theURL;
+       }
+       else {
+          alert ('Ok, no action has been taken');
+       }
+    }
+
+    function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+    if (posleft != 0) { x = posleft }
+    if (postop  != 0) { y = postop  }
+    if (!scroll) { scroll = 1 }
+    if (!resize) { resize = 1 }
+    if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+      X = (screen.width  - width ) / 2;
+      Y = (screen.height - height) / 2;
+    }
+    if (scroll != 0) { scroll = 1 }
+    var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+	}
+
+	function ShowHide(id1, id2) {
+	  if (id1 != '') expMenu(id1);
+	  if (id2 != '') expMenu(id2);
+	}
+
+	function expMenu(id) {
+	  var itm = null;
+	  if (document.getElementById) {
+		itm = document.getElementById(id);
+	  } else if (document.all){
+		itm = document.all[id];
+	  } else if (document.layers){
+		itm = document.layers[id];
+	  }
+
+	  if (!itm) {
+	   // do nothing
+	  }
+	  else if (itm.style) {
+		if (itm.style.display == "none") { itm.style.display = ""; }
+		else { itm.style.display = "none"; }
+	  }
+	  else { itm.visibility = "show"; }
+	}
+    //-->
+    </script>
+
+<a name='top'></a>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap">
+<a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=1697',7,5);">Pages:</a>
+ (2)&nbsp;<b>[1]</b>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=1697&amp;st=5'>2</a>&nbsp;&nbsp;( <a href='http://www.zoo-tek.com/forums/index.php?act=ST&amp;f=5&amp;t=1697&amp;view=getnewpost'>Go to first unread post</a> )</td>
+ <td align='right' width="80%"><img src='style_images/metasoft-534/t_closed.gif' border='0'  alt='Closed Topic' /><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=5' title='Start a new topic'><img src='style_images/metasoft-534/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=5'><img src='style_images/metasoft-534/t_poll.gif' border='0'  alt='Start Poll' /></a></td>
+</tr>
+</table>
+<br />
+<div class="tableborder">
+    <div class='maintitle'><img src='style_images/metasoft-534/nav_m.gif' border='0'  alt='>' />&nbsp;<b>New Buttons on the Site</b>, What do you think?</div>
+	<script type="text/javascript">
+function go_gadget_show()
+{
+	window.location = "http://www.zoo-tek.com/forums/index.php?&act=ST&f=5&t=1697&mode=show&st=";
+}
+function go_gadget_vote()
+{
+	window.location = "http://www.zoo-tek.com/forums/index.php?&act=ST&f=5&t=1697&st=";
+}
+</script>
+<form action="http://www.zoo-tek.com/forums/index.php?act=Poll&amp;t=1697" method="post">
+<div align="right" class="pformstrip"> &nbsp; </div>
+<div class="tablepad" align="center">
+<table cellpadding="5" align="center">
+<tr>
+ <td colspan='3' align='center'><b>What do you think of the new buttons?</b></td>
+</tr><tr>
+    <td class='row1'>Perfect the way they are.</td>
+    <td class='row1'> [ <b>3</b> ] </td>
+    <td class='row1' align='left'><img src='style_images/metasoft-534/bar_left.gif' border='0' width='4' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar.gif' border='0' width='74' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar_right.gif' border='0' width='4' height='11' align='middle' alt='' />&nbsp;[37.50%]</td>
+    </tr><tr>
+    <td class='row1'>I liked the old ones better</td>
+    <td class='row1'> [ <b>1</b> ] </td>
+    <td class='row1' align='left'><img src='style_images/metasoft-534/bar_left.gif' border='0' width='4' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar.gif' border='0' width='24' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar_right.gif' border='0' width='4' height='11' align='middle' alt='' />&nbsp;[12.50%]</td>
+    </tr><tr>
+    <td class='row1'>I like these, but why red? Shouldn&#39;t they be blue??</td>
+    <td class='row1'> [ <b>4</b> ] </td>
+    <td class='row1' align='left'><img src='style_images/metasoft-534/bar_left.gif' border='0' width='4' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar.gif' border='0' width='100' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar_right.gif' border='0' width='4' height='11' align='middle' alt='' />&nbsp;[50.00%]</td>
+    </tr><tr>
+    <td class='row1'>I didn&#39;t like the old ones and I don&#39;t like these either.</td>
+    <td class='row1'> [ <b>0</b> ] </td>
+    <td class='row1' align='left'><img src='style_images/metasoft-534/bar_left.gif' border='0' width='4' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar.gif' border='0' width='0' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar_right.gif' border='0' width='4' height='11' align='middle' alt='' />&nbsp;[0.00%]</td>
+    </tr><tr>
+    <td class='row1'>I really don&#39;t care, but I felt like voting anyway.</td>
+    <td class='row1'> [ <b>0</b> ] </td>
+    <td class='row1' align='left'><img src='style_images/metasoft-534/bar_left.gif' border='0' width='4' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar.gif' border='0' width='0' height='11' align='middle' alt='' /><img src='style_images/metasoft-534/bar_right.gif' border='0' width='4' height='11' align='middle' alt='' />&nbsp;[0.00%]</td>
+    </tr><tr>
+    <td class='row1' colspan='3' align='center'><strong>Total Votes: 8</strong></td>
+    </tr></table>
+</div>
+<div align="center" class="pformstrip">&nbsp;&nbsp;<!--IBF.SHOW--></div>
+</form>
+	<div align='right' class='postlinksbar'>
+	  <strong><!--{IBF.START_NEW_POLL}--><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=5&amp;t=1697'>Track this topic</a> |
+	  <a href='http://www.zoo-tek.com/forums/index.php?act=Forward&amp;f=5&amp;t=1697'>Email this topic</a> |
+	  <a href='http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=printer&amp;f=5&amp;t=1697'>Print this topic</a></strong>
+	</div><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="185" background="style_images/metasoft-534/barre_post.gif">&nbsp;<i><span class='normalname'><a href='http://www.zoo-tek.com/forums/index.php?showuser=1'>LAwebTek</a></span></i></td><td width="100%" align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><b><a title="Show the link to this post" href="#" onclick="link_to_post(26253); return false;" style="text-decoration:underline">Posted on</a></b> Jan 13, 2004, 06:13 PM</td><td align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src="style_images/metasoft-534/angle_post.gif"></td><td align="right" valign="top" background="style_images/metasoft-534/fond_post.gif"><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=5&amp;t=1697&amp;p=26253'><img src='style_images/metasoft-534/p_quote.gif' border='0'  alt='Quote Post' /></a></td></tr></table>
+    <table width='100%' border='0' cellspacing='0' cellpadding='0'>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'>&nbsp;&nbsp;<br /><br />
+        &nbsp;Programmer / Designer<br />
+        &nbsp;<img src='http://www.zoo-tek.com/forums/html/team_icons/admin.gif' border='0' alt='Group Icon' /><br /><br />
+        &nbsp;Group: Tek Admin<br />
+        &nbsp;Posts: 2,752<br />
+        &nbsp;Quarks: 90<br />
+        &nbsp;Awards: <a href="JavaScript: PopUp('sources/awards.php?mid=1', 'Awards', '600', '300','0','0','1','0','0')">(3)</a><br />
+        
+        &nbsp;Inventory: <a href='http://www.zoo-tek.com/forums/index.php?act=store&code=view_inventory&memberid=1'>View</a><br />
+        
+        
+        &nbsp;Downloads: 23<br />
+        &nbsp;Member No.: 1<br />
+        &nbsp;Joined: 26-June 03<br /><br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<img title='us' src='http://www.zoo-tek.com/forums/html/flags/us.gif' border='0'></a>&nbsp; <img src='style_images/metasoft-534/offline.gif' alt='Member is Offline'><br /><br /><!-- (START ID=4)Image/Text Online/Offline Mod v3.5 by Shadow Fox (END_ID=4) -->
+        <!--$ author[field_1]-->
+        &nbsp;Tournaments Won: 1<br /><br />
+        <img src='style_images/metasoft-534/spacer.gif' alt='' width='185' height='1' /><br />
+      </td>
+      <td width='100%' valign="top" class='post2' height="100%">
+        <!-- THE POST 26253 -->
+<table width="100%" valign='top' height="100%">
+<tr><td width='100%' valign='top' class='post2'>
+ <div class='postcolor'> <br />I am undecided on the new buttons I added, so I was hoping everyone would give me a little input. <br /><br /> ::hmm?:: ~ LA  </div>
+</td></tr>
+<tr><td width='100%' valign='bottom' class='post2'>
+
+</td></tr>
+</table>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr><td colspan='3' style='border-top-width:1px;border-bottom-width:1px;border-style:solid;border-color:#D66D24;border-left:0;border-right:0;background-color:#A6A4A5;background-image: url(style_images/metasoft-534/pformstrip.gif);padding:2px;'><marquee width='100%' scrollamount='3'>&nbsp;<img src='arcade/images/wrx2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=25'>WRX Racing Champion!</a>&nbsp;&nbsp;<img src='arcade/images/ninjakid2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=119'>Ninja Kid Champion!</a>&nbsp;&nbsp;<img src='arcade/images/rshotv42.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=71'>R-Shot v4 Champion!</a>&nbsp;&nbsp;<img src='arcade/images/counterstriketa2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=76'>Counterstrike: TA Champion!</a>&nbsp;&nbsp;<img src='arcade/images/bakeries2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=143'>Greedy&#39;s Bakeries Champion!</a>&nbsp;&nbsp;<img src='arcade/images/protectfire2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=145'>Protect the Fire Champion!</a>&nbsp;&nbsp;<img src='arcade/images/ccrabs2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=157'>Catch a Crab Champion!</a>&nbsp;&nbsp;<img src='arcade/images/lunar2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=162'>Lunar Command Champion!</a>&nbsp;&nbsp;<img src='arcade/images/formulafun2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=193'>Formula Fun Champion!</a>&nbsp;&nbsp;<img src='arcade/images/1kick2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=197'>Soccer Tournament Champion!</a>&nbsp;</marquee></td></tr>
+    <tr>
+      <td valign="baseline" class='darkrow3' align='left'><b><font color="#A2A0A0"></font></b></td>
+      <td height="35" class='darkrow3' nowrap="nowrap" align='left'>
+
+        <!-- PM / EMAIL / WWW / MSGR -->
+
+        <a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=1'><img src='style_images/metasoft-534/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=1'><img src='style_images/metasoft-534/p_email.gif' border='0'  alt='Email Poster' /></a><a href='http://www.lawebtek.com' target='_blank'><img src='style_images/metasoft-534/p_www.gif' border='0'  alt='Users Website' /></a>
+
+        <!-- REPORT / UP -->
+      </td><td>
+         <a href='javascript:scroll(0,0);'><img src='style_images/metasoft-534/p_up.gif' alt='Top' border='0' /></a>
+      </td>
+    </tr>
+    </table><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="185" background="style_images/metasoft-534/barre_post.gif">&nbsp;<i><span class='normalname'><a href='http://www.zoo-tek.com/forums/index.php?showuser=9'>newtycoon</a></span></i></td><td width="100%" align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src='style_images/metasoft-534/icon9.gif' alt='' />&nbsp;&nbsp;<b><a title="Show the link to this post" href="#" onclick="link_to_post(26255); return false;" style="text-decoration:underline">Posted on</a></b> Jan 13, 2004, 06:23 PM</td><td align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src="style_images/metasoft-534/angle_post.gif"></td><td align="right" valign="top" background="style_images/metasoft-534/fond_post.gif"><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=5&amp;t=1697&amp;p=26255'><img src='style_images/metasoft-534/p_quote.gif' border='0'  alt='Quote Post' /></a></td></tr></table>
+    <table width='100%' border='0' cellspacing='0' cellpadding='0'>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'>&nbsp;&nbsp;<br /><br />
+        &nbsp;Crazy, Weird Newt<br />
+        &nbsp;<img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><br /><br />
+        &nbsp;Group: Members<br />
+        &nbsp;Posts: 2,328<br />
+        &nbsp;Quarks: 380<br />
+        
+        
+        &nbsp;Inventory: <a href='http://www.zoo-tek.com/forums/index.php?act=store&code=view_inventory&memberid=9'>View</a><br />
+        &nbsp;User Shop: <a href='http://www.zoo-tek.com/forums/index.php?act=usershop&code=viewshop&shopid=9'>Pond Vendor</a><br />
+        &nbsp;Shop Stock: 24<br />
+        &nbsp;Downloads: 9<br />
+        &nbsp;Member No.: 9<br />
+        &nbsp;Joined: 30-June 03<br /><br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<img title='cr' src='http://www.zoo-tek.com/forums/html/flags/cr.gif' border='0'></a>&nbsp; <img src='style_images/metasoft-534/offline.gif' alt='Member is Offline'><br /><br /><!-- (START ID=4)Image/Text Online/Offline Mod v3.5 by Shadow Fox (END_ID=4) -->
+        <!--$ author[field_1]-->
+        &nbsp;
+        <img src='style_images/metasoft-534/spacer.gif' alt='' width='185' height='1' /><br />
+      </td>
+      <td width='100%' valign="top" class='post1' height="100%">
+        <!-- THE POST 26255 -->
+<table width="100%" valign='top' height="100%">
+<tr><td width='100%' valign='top' class='post1'>
+ <div class='postcolor'> I can read them&#33; I like these a lot better...they should be blue though :)<br />I don&#39;t mean 2 b mean, but the old PM button looked lyk it had the Macintosh logo stamped on it&#33;  ::awwwk::   </div>
+</td></tr>
+<tr><td width='100%' valign='bottom' class='post1'>
+
+</td></tr>
+</table>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr><td colspan='3' style='border-top-width:1px;border-bottom-width:1px;border-style:solid;border-color:#D66D24;border-left:0;border-right:0;background-color:#A6A4A5;background-image: url(style_images/metasoft-534/pformstrip.gif);padding:2px;'><marquee width='100%' scrollamount='3'>&nbsp;<img src='arcade/images/againstwarsm2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=177'>Against War Champion!</a>&nbsp;&nbsp;<img src='arcade/images/fafstreetracer2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=187'>Street Racer Champion!</a>&nbsp;</marquee></td></tr>
+    <tr>
+      <td valign="baseline" class='darkrow3' align='left'><b><font color="#A2A0A0"></font></b></td>
+      <td height="35" class='darkrow3' nowrap="nowrap" align='left'>
+
+        <!-- PM / EMAIL / WWW / MSGR -->
+
+        <a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=9'><img src='style_images/metasoft-534/p_pm.gif' border='0'  alt='PM' /></a><a href='http://get2knowme.blogdrive.com' target='_blank'><img src='style_images/metasoft-534/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_aim.gif' border='0'  alt='AOL' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=YAHOO&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_yim.gif' border='0' alt='Yahoo' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=MSN&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_msn.gif' border='0' alt='MSN' /></a>
+
+        <!-- REPORT / UP -->
+      </td><td>
+         <a href='javascript:scroll(0,0);'><img src='style_images/metasoft-534/p_up.gif' alt='Top' border='0' /></a>
+      </td>
+    </tr>
+    </table><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="185" background="style_images/metasoft-534/barre_post.gif">&nbsp;<div style='FILTER: Glow(Color=F0F7F1, Strength=8); width:100%;'><span class='normalname'><a href='http://www.zoo-tek.com/forums/index.php?showuser=35'>Catfish</a></span></div></td><td width="100%" align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><b><a title="Show the link to this post" href="#" onclick="link_to_post(26256); return false;" style="text-decoration:underline">Posted on</a></b> Jan 13, 2004, 06:30 PM</td><td align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src="style_images/metasoft-534/angle_post.gif"></td><td align="right" valign="top" background="style_images/metasoft-534/fond_post.gif"><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=5&amp;t=1697&amp;p=26256'><img src='style_images/metasoft-534/p_quote.gif' border='0'  alt='Quote Post' /></a></td></tr></table>
+    <table width='100%' border='0' cellspacing='0' cellpadding='0'>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'>&nbsp;&nbsp;<br /><br />
+        &nbsp;Southern-fried<br />
+        &nbsp;<img src='http://www.zoo-tek.com/forums/html/team_icons/coadmin.gif' border='0' alt='Group Icon' /><br /><br />
+        &nbsp;Group: Co-Admin<br />
+        &nbsp;Posts: 2,757<br />
+        &nbsp;Quarks: 114<br />
+        &nbsp;Awards: <a href="JavaScript: PopUp('sources/awards.php?mid=35', 'Awards', '600', '300','0','0','1','0','0')">(7)</a><br />
+        &nbsp;MunjPets: <a href="http://www.zoo-tek.com/forums/index.php?act=pets&amp;code=viewothers&amp;id=35">1</a><br />
+        &nbsp;Inventory: <a href='http://www.zoo-tek.com/forums/index.php?act=store&code=view_inventory&memberid=35'>View</a><br />
+        
+        
+        &nbsp;Downloads: 29<br />
+        &nbsp;Member No.: 35<br />
+        &nbsp;Joined: 16-July 03<br /><br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<img title='us' src='http://www.zoo-tek.com/forums/html/flags/us.gif' border='0'></a>&nbsp; <img src='style_images/metasoft-534/offline.gif' alt='Member is Offline'><br /><br /><!-- (START ID=4)Image/Text Online/Offline Mod v3.5 by Shadow Fox (END_ID=4) -->
+        <!--$ author[field_1]-->
+        &nbsp;
+        <img src='style_images/metasoft-534/spacer.gif' alt='' width='185' height='1' /><br />
+      </td>
+      <td width='100%' valign="top" class='post2' height="100%">
+        <!-- THE POST 26256 -->
+<table width="100%" valign='top' height="100%">
+<tr><td width='100%' valign='top' class='post2'>
+ <div class='postcolor'> I like these; the old ones I never quite got straight so I had to wait for the mouseover to read what they were... ::um,moo?::<br /><br />Although I would prefer blue, the red makes me think it is a locked topic or something. ::hmm?::   </div>
+</td></tr>
+<tr><td width='100%' valign='bottom' class='post2'>
+
+</td></tr>
+</table>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr><td colspan='3' style='border-top-width:1px;border-bottom-width:1px;border-style:solid;border-color:#D66D24;border-left:0;border-right:0;background-color:#A6A4A5;background-image: url(style_images/metasoft-534/pformstrip.gif);padding:2px;'><marquee width='100%' scrollamount='3'>&nbsp;<img src='arcade/images/frogger2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=12'>Frogger Champion!</a>&nbsp;&nbsp;<img src='arcade/images/moolander2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=81'>Moo Lander Champion!</a>&nbsp;&nbsp;<img src='arcade/images/hammered2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=87'>Hammered Champion!</a>&nbsp;&nbsp;<img src='arcade/images/junglequest2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=167'>Jungle Quest Pinball Champion!</a>&nbsp;</marquee></td></tr>
+    <tr>
+      <td valign="baseline" class='darkrow3' align='left'><b><font color="#A2A0A0"></font></b></td>
+      <td height="35" class='darkrow3' nowrap="nowrap" align='left'>
+
+        <!-- PM / EMAIL / WWW / MSGR -->
+
+        <a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=35'><img src='style_images/metasoft-534/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=35'><img src='style_images/metasoft-534/p_email.gif' border='0'  alt='Email Poster' /></a>
+
+        <!-- REPORT / UP -->
+      </td><td>
+         <a href='javascript:scroll(0,0);'><img src='style_images/metasoft-534/p_up.gif' alt='Top' border='0' /></a>
+      </td>
+    </tr>
+    </table><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="185" background="style_images/metasoft-534/barre_post.gif">&nbsp;<i><span class='normalname'><a href='http://www.zoo-tek.com/forums/index.php?showuser=9'>newtycoon</a></span></i></td><td width="100%" align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><b><a title="Show the link to this post" href="#" onclick="link_to_post(26257); return false;" style="text-decoration:underline">Posted on</a></b> Jan 13, 2004, 06:50 PM</td><td align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src="style_images/metasoft-534/angle_post.gif"></td><td align="right" valign="top" background="style_images/metasoft-534/fond_post.gif"><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=5&amp;t=1697&amp;p=26257'><img src='style_images/metasoft-534/p_quote.gif' border='0'  alt='Quote Post' /></a></td></tr></table>
+    <table width='100%' border='0' cellspacing='0' cellpadding='0'>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'>&nbsp;&nbsp;<br /><br />
+        &nbsp;Crazy, Weird Newt<br />
+        &nbsp;<img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><img src='style_images/metasoft-534/pip.gif' border='0'  alt='*' /><br /><br />
+        &nbsp;Group: Members<br />
+        &nbsp;Posts: 2,328<br />
+        &nbsp;Quarks: 380<br />
+        
+        
+        &nbsp;Inventory: <a href='http://www.zoo-tek.com/forums/index.php?act=store&code=view_inventory&memberid=9'>View</a><br />
+        &nbsp;User Shop: <a href='http://www.zoo-tek.com/forums/index.php?act=usershop&code=viewshop&shopid=9'>Pond Vendor</a><br />
+        &nbsp;Shop Stock: 24<br />
+        &nbsp;Downloads: 9<br />
+        &nbsp;Member No.: 9<br />
+        &nbsp;Joined: 30-June 03<br /><br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<img title='cr' src='http://www.zoo-tek.com/forums/html/flags/cr.gif' border='0'></a>&nbsp; <img src='style_images/metasoft-534/offline.gif' alt='Member is Offline'><br /><br /><!-- (START ID=4)Image/Text Online/Offline Mod v3.5 by Shadow Fox (END_ID=4) -->
+        <!--$ author[field_1]-->
+        &nbsp;
+        <img src='style_images/metasoft-534/spacer.gif' alt='' width='185' height='1' /><br />
+      </td>
+      <td width='100%' valign="top" class='post1' height="100%">
+        <!-- THE POST 26257 -->
+<table width="100%" valign='top' height="100%">
+<tr><td width='100%' valign='top' class='post1'>
+ <div class='postcolor'><!--QuoteBegin-Catfish+Jan 13, 2004, 06:30 PM--></div><table border='0' align='center' width='95%' cellpadding='3' cellspacing='1'><tr><td><b>QUOTE</b> (Catfish @ Jan 13, 2004, 06:30 PM)</td></tr><tr><td id='QUOTE'><!--QuoteEBegin--> I like these; the old ones I never quite got straight so I had to wait for the mouseover to read what they were... ::um,moo?:: <!--QuoteEnd--> </td></tr></table><div class='postcolor'> <!--QuoteEEnd--><br /> I agree; I only remembered &quot;AIM&quot; &amp; &quot;PM&quot;<br /><br />p.s. <i>moo</i> ::turtle,turtle::   </div>
+</td></tr>
+<tr><td width='100%' valign='bottom' class='post1'>
+
+</td></tr>
+</table>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr><td colspan='3' style='border-top-width:1px;border-bottom-width:1px;border-style:solid;border-color:#D66D24;border-left:0;border-right:0;background-color:#A6A4A5;background-image: url(style_images/metasoft-534/pformstrip.gif);padding:2px;'><marquee width='100%' scrollamount='3'>&nbsp;<img src='arcade/images/againstwarsm2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=177'>Against War Champion!</a>&nbsp;&nbsp;<img src='arcade/images/fafstreetracer2.gif' border='0'>&nbsp;<a href='index.php?act=Arcade&do=stats&gameid=187'>Street Racer Champion!</a>&nbsp;</marquee></td></tr>
+    <tr>
+      <td valign="baseline" class='darkrow3' align='left'><b><font color="#A2A0A0"></font></b></td>
+      <td height="35" class='darkrow3' nowrap="nowrap" align='left'>
+
+        <!-- PM / EMAIL / WWW / MSGR -->
+
+        <a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=9'><img src='style_images/metasoft-534/p_pm.gif' border='0'  alt='PM' /></a><a href='http://get2knowme.blogdrive.com' target='_blank'><img src='style_images/metasoft-534/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_aim.gif' border='0'  alt='AOL' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=YAHOO&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_yim.gif' border='0' alt='Yahoo' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=MSN&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_msn.gif' border='0' alt='MSN' /></a>
+
+        <!-- REPORT / UP -->
+      </td><td>
+         <a href='javascript:scroll(0,0);'><img src='style_images/metasoft-534/p_up.gif' alt='Top' border='0' /></a>
+      </td>
+    </tr>
+    </table><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="185" background="style_images/metasoft-534/barre_post.gif">&nbsp;<div style='FILTER: Glow(Color=#FF00FF, Strength=8); width:100%;'><span class='normalname'><a href='http://www.zoo-tek.com/forums/index.php?showuser=104'>Mallards14</a></span></div></td><td width="100%" align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><b><a title="Show the link to this post" href="#" onclick="link_to_post(26269); return false;" style="text-decoration:underline">Posted on</a></b> Jan 13, 2004, 08:22 PM</td><td align="center" height="24" background="style_images/metasoft-534/barre_post.gif"><img src="style_images/metasoft-534/angle_post.gif"></td><td align="right" valign="top" background="style_images/metasoft-534/fond_post.gif"><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=5&amp;t=1697&amp;p=26269'><img src='style_images/metasoft-534/p_quote.gif' border='0'  alt='Quote Post' /></a></td></tr></table>
+    <table width='100%' border='0' cellspacing='0' cellpadding='0'>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'>&nbsp;&nbsp;<br /><br />
+        &nbsp;Club Advisor<br />
+        &nbsp;<img src='http://www.zoo-tek.com/forums/html/team_icons/intern.gif' border='0' alt='Group Icon' /><br /><br />
+        &nbsp;Group: Intern<br />
+        &nbsp;Posts: 880<br />
+        &nbsp;Quarks: 816<br />
+        &nbsp;Awards: <a href="JavaScript: PopUp('sources/awards.php?mid=104', 'Awards', '600', '300','0','0','1','0','0')">(5)</a><br />
+        
+        &nbsp;Inventory: <a href='http://www.zoo-tek.com/forums/index.php?act=store&code=view_inventory&memberid=104'>View</a><br />
+        &nbsp;User Shop: <a href='http://www.zoo-tek.com/forums/index.php?act=usershop&code=viewshop&shopid=104'>Mallard&#39;s Nest</a><br />
+        &nbsp;Shop Stock: 24<br />
+        &nbsp;Downloads: 111<br />
+        &nbsp;Member No.: 104<br />
+        &nbsp;Joined: 1-August 03<br /><br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<img title='us' src='http://www.zoo-tek.com/forums/html/flags/us.gif' border='0'></a>&nbsp; <img src='style_images/metasoft-534/offline.gif' alt='Member is Offline'><br /><br /><!-- (START ID=4)Image/Text Online/Offline Mod v3.5 by Shadow Fox (END_ID=4) -->
+        <!--$ author[field_1]-->
+        &nbsp;
+        <img src='style_images/metasoft-534/spacer.gif' alt='' width='185' height='1' /><br />
+      </td>
+      <td width='100%' valign="top" class='post2' height="100%">
+        <!-- THE POST 26269 -->
+<table width="100%" valign='top' height="100%">
+<tr><td width='100%' valign='top' class='post2'>
+ <div class='postcolor'> I like these. Keep them please. ::tada&#33;:: <br /><br /><br /><br /><br />   Dawn ::turtle,turtle::   </div>
+</td></tr>
+<tr><td width='100%' valign='bottom' class='post2'>
+
+</td></tr>
+</table>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    
+    <tr>
+      <td valign="baseline" class='darkrow3' align='left'><b><font color="#A2A0A0"></font></b></td>
+      <td height="35" class='darkrow3' nowrap="nowrap" align='left'>
+
+        <!-- PM / EMAIL / WWW / MSGR -->
+
+        <a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=104'><img src='style_images/metasoft-534/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=104'><img src='style_images/metasoft-534/p_email.gif' border='0'  alt='Email Poster' /></a><a href='http://s3.invisionfree.com/My_Zoo_Tycoon_Forum' target='_blank'><img src='style_images/metasoft-534/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=YAHOO&amp;MID=104','Pager','450','330','0','1','1','1')"><img src='style_images/metasoft-534/p_yim.gif' border='0' alt='Yahoo' /></a>
+
+        <!-- REPORT / UP -->
+      </td><td>
+         <a href='javascript:scroll(0,0);'><img src='style_images/metasoft-534/p_up.gif' alt='Top' border='0' /></a>
+      </td>
+    </tr>
+    </table><table width="100%" background="style_images/metasoft-534/darkrow5.gif" height="34"><tr><td>  <b><font face="verdana" color="#F8EDE4">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</font></b> </td></tr></table>
+	  <div class='row2' style='padding:3px'>0 Members: <b></b></div>
+<table width="100%" background="style_images/metasoft-534/darkrow6.gif" height="65"><tr><td align="center" valign="top">&laquo; <a href='http://www.zoo-tek.com/forums/index.php?showtopic=1697&amp;view=old'>Next Oldest</a> &#0124; <strong><a href='http://www.zoo-tek.com/forums/index.php?showforum=5'>Site Discussion</a></strong> &#0124; <a href='http://www.zoo-tek.com/forums/index.php?showtopic=1697&amp;view=new'>Next Newest</a> &raquo; </td></tr></table>
+</div>
+
+<br />
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap"><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/metasoft-534/t_options.gif' border='0'  alt='Topic Options' /></a>
+<a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=1697',7,5);">Pages:</a>
+ (2)&nbsp;<b>[1]</b>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=1697&amp;st=5'>2</a>&nbsp;</td>
+ <td align='right' width="80%"><img src='style_images/metasoft-534/t_closed.gif' border='0'  alt='Closed Topic' /><!--IBF.QUICK_REPLY_CLOSED--><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=5' title='Start a new topic'><img src='style_images/metasoft-534/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=5'><img src='style_images/metasoft-534/t_poll.gif' border='0'  alt='Start Poll' /></a></td>
+</tr>
+</table>
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id='topic_open' style='display:none;z-index:2;'>
+    <div class="tableborder">
+	  <div class='maintitle'><img src='style_images/metasoft-534/nav_m.gif' border='0'  alt='>' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+	  <div class='tablepad'>
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=5&amp;t=1697'>Track this topic</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a reply has been made to this topic and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=5&amp;type=forum'>Subscribe to this forum</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a new topic is posted in this forum and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=choose&amp;f=5&amp;t=1697'>Download / Print this Topic</a></b>
+	   <br />
+	   <span class='desc'>Download this topic in different formats or view a printer friendly version.</span>
+	 </div>
+   </div>
+</div>
+<br />
+
+<div align='right'><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zoo-tek.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value='-1'>Tek Central</option>
+<option value="5" selected="selected">&nbsp;&nbsp;- Site Discussion </option><!--fx:5-->
+<option value="4">&nbsp;&nbsp;- New Downloads </option><!--fx:4-->
+<option value="16">&nbsp;&nbsp;- Download Information </option><!--fx:16-->
+<option value="26">&nbsp;&nbsp;---- Downloads  (Redirect Forum)</option>
+<option value="8">&nbsp;&nbsp;- Contests </option><!--fx:8-->
+<option value="18">&nbsp;&nbsp;- Resources </option><!--fx:18-->
+<option value='-1'>Tek Life</option>
+<option value="13">&nbsp;&nbsp;- Introductions </option><!--fx:13-->
+<option value="14">&nbsp;&nbsp;- Member Chat </option><!--fx:14-->
+<option value="61">&nbsp;&nbsp;---- The Fireplace </option>
+<option value="52">&nbsp;&nbsp;- DigiTek </option><!--fx:52-->
+<option value="21">&nbsp;&nbsp;- Posts Gone Wild </option><!--fx:21-->
+<option value="36">&nbsp;&nbsp;- Literary works </option><!--fx:36-->
+<option value="37">&nbsp;&nbsp;---- Poetry </option>
+<option value="38">&nbsp;&nbsp;---- Fiction </option>
+<option value="39">&nbsp;&nbsp;---- Zoo Tycoon Articles </option>
+<option value="40">&nbsp;&nbsp;---- Non-Zoo Tycoon Articles </option>
+<option value="41">&nbsp;&nbsp;---- Commentary </option>
+<option value="50">&nbsp;&nbsp;- The Kitchen Sink </option><!--fx:50-->
+<option value="58">&nbsp;&nbsp;- Tek AI </option><!--fx:58-->
+<option value='-1'>Game Tek</option>
+<option value="49">&nbsp;&nbsp;- Tek Clubs </option><!--fx:49-->
+<option value="11">&nbsp;&nbsp;---- General Club Area </option>
+<option value="32">&nbsp;&nbsp;- Zoo Tycoon Brains Trust </option><!--fx:32-->
+<option value="34">&nbsp;&nbsp;---- Animals </option>
+<option value="35">&nbsp;&nbsp;---- Plants and Rocks </option>
+<option value="63">&nbsp;&nbsp;- Tek Tournaments </option><!--fx:63-->
+<option value="53">&nbsp;&nbsp;- Tek Cubed </option><!--fx:53-->
+<option value="51">&nbsp;&nbsp;- PS2 Tek </option><!--fx:51-->
+<option value='-1'>Tek Support</option>
+<option value="60">&nbsp;&nbsp;- PC Support </option><!--fx:60-->
+<option value="12">&nbsp;&nbsp;- Game Support </option><!--fx:12-->
+<option value="54">&nbsp;&nbsp;- Coding Support </option><!--fx:54-->
+<option value="55">&nbsp;&nbsp;- Graphics Support </option><!--fx:55-->
+<option value="62">&nbsp;&nbsp;- Homework Support </option><!--fx:62-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form></div>
+
+<br /> <br><br>
+
+<div align="center">
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----
+MIIG/QYJKoZIhvcNAQcEoIIG7jCCBuoCAQExggEwMIIBLAIBADCBlDCBjjELMAkG
+A1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQw
+EgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UE
+AxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJ
+KoZIhvcNAQEBBQAEgYAkVX5ljZxtzDBI4sTlAufs0W76WAXPWT/+x+P8UVKYvGgi
+YC/3t86RnpYN6rXE5BHpDMa91mrvL9HinxKeqMGIoRqP+Wlipx+5jcpwn+rDDXhg
+XYfbdMHxxBUEMvsnsZyZxyOS/UM553RuqEJugkOLCL+aNmKKCuW8An6g+RIHbzEL
+MAkGBSsOAwIaBQAwewYJKoZIhvcNAQcBMBQGCCqGSIb3DQMHBAiM/SCffgOFPYBY
+0tjU1e2jLccp2PFaUxCdm+hQUIyszWKTQDoKqLJZgubcjACJFrl6ISfVyT0NsRV9
+uCifmyk5Ue0kPsnA3waa0zzQF8FsdA9DK1yxModi2iyVKuodqlQg3qCCA4cwggOD
+MIIC7KADAgECAgEAMA0GCSqGSIb3DQEBBQUAMIGOMQswCQYDVQQGEwJVUzELMAkG
+A1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBh
+bCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEc
+MBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbTAeFw0wNDAyMTMxMDEzMTVaFw0z
+NTAyMTMxMDEzMTVaMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNV
+BAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQL
+FApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYN
+cmVAcGF5cGFsLmNvbTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAwUdO3fxE
+zEtcnI7ZKZL412XvZPugoni7i7D7prCe0AtaHTc97CYgm7NsAtJyxNLixmhLV8py
+IEaiHXWAh8fPKW+R017+EmXrr9EaquPmsVvTywAAE1PMNOKqo2kl4Gxiz9zZqIaj
+Om1fZGWcGS0f5JQ2kBqNbvbg2/Za+GJ/qwUCAwEAAaOB7jCB6zAdBgNVHQ4EFgQU
+lp98u8ZvF71ZP1LXChvsENZklGswgbsGA1UdIwSBszCBsIAUlp98u8ZvF71ZP1LX
+ChvsENZklGuhgZSkgZEwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQG
+A1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNV
+BAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkB
+Fg1yZUBwYXlwYWwuY29tggEAMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEFBQAD
+gYEAgV86VpqAWuXvX6Oro4qJ1tYVIT5DgWpE692Ag422H7yRIr/9j/iKG4Thia/O
+flx4TdL+IFJBAyPK9v6zZNZtBgPBynXb048hsP16l2vi0k5Q2JKiPDsEfBhGI+Hn
+xLXEaUWAcVfCsQFvd2A1sxRr67ip5y2wwBelUecP3AjJ+YcxggGaMIIBlgIBATCB
+lDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFp
+biBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0
+czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5j
+b20CAQAwCQYFKw4DAhoFAKBdMBgGCSqGSIb3DQEJAzELBgkqhkiG9w0BBwEwHAYJ
+KoZIhvcNAQkFMQ8XDTA0MDMwNTA2MDAxMlowIwYJKoZIhvcNAQkEMRYEFALOgRcA
+cghxFk3EphxqdUzo2X0FMA0GCSqGSIb3DQEBAQUABIGADiX9UFHEXDX/Zt5S6Ifw
+Aoa0QjNWpTnpqXaVm8PZ1ieS6cCwibeCycVB6f1/CEDh4oPqD3/v9LI5sVlzN+4F
+TN6Y7AIBXpcHrdIMdyvOXHPGx0HP1UgP+RhNQQy2dOuUXm/+6jMnsTOcd8CNXMVV
+AYhnnWF5N6l5Zf2Qe5EPbQ0=
+-----END PKCS7-----
+">
+</form>
+</div>
+
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'>Powered by <a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a>(R) v1.3 Final &copy; 2003 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: Tek Forums</div>
+
+<table cellpadding="0" cellspacing="0" align="center" width="100%"><tr><td background="style_images/metasoft-534/fond_bottom.gif">
+
+<img src="style_images/metasoft-534/barre_bottom.gif">
+
+</td></tr></table>
+
+</td></tr></table>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</body> 
+
+</html>

@@ -1,0 +1,3269 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>(Advanced) Save the Zoo (MM) - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+	background-color: #540604;
+}
+
+body
+{
+	background: #540604;
+	color: #c59e35;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background-color: #540604;
+}
+
+.ipbtable
+{
+	width: 100%;
+	color: #c59e35;
+	background-color: #7d0b08;
+}
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad
+{
+	padding: 5px;
+}
+
+td.nopad
+{
+	padding: 0;
+}
+
+th
+{
+	text-align: left;
+}
+
+form
+{
+	display: inline;
+	margin: 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+img
+{
+	border: 0;
+	vertical-align: middle;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #34498B;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #DFE6EF;
+}
+
+.pagecurrent
+{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+}
+
+.fauxbutton
+{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #7d0b08;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #808080 url(style_images/Unleashed_images/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap
+{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin
+{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/Unleashed_images/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+	padding: 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+	background-color: #7d0b08;
+}
+
+#ucpmenu p
+{
+	margin: 0;
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #7d0b08;
+}
+
+#ucpcontent p
+{
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip
+{
+	background: #BCD0ED;
+	padding: 6px;
+	color: #c59e35;
+	background-color: #540604;
+}
+
+.signature
+{
+	background: transparent;
+	color: #339;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #F5F9FD;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.post2,
+.bg3
+{
+	background: #EEF2F7;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #C59E35;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8F1DE;
+}
+
+.row1
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.row2
+{
+	background: #E4EAF2;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.rowhighlight
+{
+	background-color: #FFF9BA;
+}
+
+.darkrow1
+{
+	background: #BCD0ED;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.darkrow3
+{
+	background: #D1DCEB;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #F5F9FD;
+	border: 1px solid #C59E35;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #7D0B08;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #434951;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calday,
+.calweekday
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+	background-color: #C59E35;
+}
+
+.calweekday
+{
+	border-right: 1px solid #AAA;
+	color: #7D0B08;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #C59E35;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #F8F1DE;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #7D0B08;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #C59E35;
+	color: #7D0B08;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday
+{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding: 4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding: 4px;
+}
+
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	margin: 0px;
+}
+
+.input-checkbox
+{
+	border: none;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+.input-text
+{
+	color: #900;
+}
+
+input.button
+{
+	margin: 0;
+	width: auto;
+	cursor: pointer;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: #DFE6EF;
+}
+
+.gobutton
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	border: 0;
+	vertical-align: middle;
+	background: transparent;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright
+{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4;
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle
+{
+	border: 0;
+	color: #D59E35;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #7D0B08;
+}
+
+.formtable td.formstrip
+{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.quotetop
+{
+	background: #E4EAF2 url(style_images/Unleashed_images/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 2px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 0 auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/Unleashed_images/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #465584;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	padding: 0px;
+	margin: 0px;
+}
+
+.borderwrapm
+{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: url(style_images/Unleashed_images/tile_cat.gif);
+	border: 1px solid #C59E35;
+	border-bottom: 1px solid #C59E35;
+	color: #F8F1DE;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+	background-color: #C59E35;
+}
+
+.maintitle td
+{
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #FFF;
+	color: #F8F1DE;
+	background-color: #C59E35;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	color: #F8F1DE;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+	color: #F8F1DE;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #F8F1DE;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+.subtitlediv
+{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #7D0B08 !important;
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow
+{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #7D0B08;
+	border: 1px solid #C59E35;
+}
+
+.barc
+{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8394B2;
+	color: #7D0B08;
+	font-size: 1px;
+	height: 5px;
+	background-color: #C59E35;
+}
+
+.newslink
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 0;
+	width: 100%;
+	color: #C59E35;
+}
+
+.newslink td
+{
+	color: #C59E35;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+	background-color: #7D0B08;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #C59E35;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+.errorwrap h4
+{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p
+{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+.ruleswrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap
+{
+	background: #540604;
+	border: 1px solid #C59E35;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#redirectwrap h4
+{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C59E35;
+	color: #540604;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+	background-color: #C59E35;
+}
+
+#redirectwrap p
+{
+	margin: 0;
+	padding: 5px;
+	color: #540604;
+	background-color: #7D0B08;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#gfooter
+{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+	background-color: #540604;
+	color: #C59E35;
+}
+
+#gfooter td
+{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #FFF;
+}
+
+#logostrip
+{
+	background: #540604;
+	border: 0px solid #C59E35;
+	height: 250px;
+	width: 850px	margin;
+	padding: 0;
+	text-align: center;
+	background-color: #540604;
+}
+
+#logographic
+{
+	background: transparent url(style_images/Unleashed_images/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu
+{
+	background: #7D0B08;
+	border: 2px solid #C59E35;
+	border-top: 0;
+	color: #C59E35;
+	margin: 0;
+	height: 29px;
+	text-align: right;
+	background-color: #7D0B08;
+}
+
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub-lite.gif);
+	float: right;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 0.5px;
+	margin: 0px;
+	padding: 7px 0 7px 0;
+	width: auto;
+	border-left: 1px solid #dce3ee;
+	color: #C59E35;
+}
+
+.ipb-top-left-link
+{
+	float: left;
+	border-left: 0px;
+	border-right: 1px solid #dce3ee;
+}
+
+.ipb-top-left-link a:link, 
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link, 
+.ipb-top-right-link a:visited
+{
+	background: transparent;
+	color: #C59E35;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+.ipb-top-left-link a:hover, 
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover, 
+.ipb-top-right-link a:active
+{
+	background: transparent;
+	color: #5176B5;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+	background-color: #7D0B08;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #986265;
+	background-color: #7D0B08;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: normal;
+	letter-spacing: 0;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #C59E45;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #C59E35;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #C59E35;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+	background-color: #540604;
+}
+
+.toplinks span
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+	background-color: #540604;
+}
+
+.copyright
+{
+	background: #EEE;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	background-color: #540604;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+.dny-edit-title
+{
+	border: 0px;
+	padding: 3px;
+	margin: 0px;
+	background: #D1DCEB;
+	color: #3A4F6C;
+}
+
+.tabon
+{
+	border-top: 1px solid #999;
+	border-left: 1px solid #999;
+	border-right: 1px solid #999;
+	background-color: #FFF;
+	padding: 8px;
+	padding-bottom: 9px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration: none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration: none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin: 1px;
+	padding: 1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding: 8px;
+	margin: 1px;
+	border: 1px solid #777;
+}
+
+.mya-content-tbl
+{
+	background: #F0F5FA;
+	border: 1px solid #777;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	margin: 1px;
+}
+
+.mya-fieldwrap
+{
+	background: transparent;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	padding: 4px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.iframeshim
+{
+	position: absolute;
+	display: none;
+	background: #FFF;
+	filter: alpha(opacity=0);
+	border: 0px;
+	width: auto;
+	height: auto;
+}
+
+.popupmenu,
+.popupmenu-new
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	white-space: nowrap;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popmenubutton-new,
+.popmenubutton
+{
+	width: 120px;
+	white-space: nowrap;
+	background-color: #540604;
+	border: 1px solid #C59E35;
+	color: #C59E35;
+	font-weight: bold;
+	float: right;
+	height: 18px;
+	text-align: center;
+	margin: 0px;
+	font-size: 11px;
+	padding: 3px;
+}
+
+.popmenubutton-new
+{
+	float: none;
+	width: auto;
+	text-align: left;
+	height: auto;
+	padding: 3px;
+	font-weight: normal;
+	background-color: #540604;
+	background-image: url(style_images/Unleashed_images/menu_action_down-padded.gif);
+	background-repeat: no-repeat;
+	background-position: right;
+}
+
+.popmenubutton-new-out
+{
+	padding: 4px;
+}
+
+.popupmenu-new
+{
+	background-color: #DFE6EF;
+}
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popmenubutton-new a:link, 
+.popmenubutton-new a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popupmenu-category
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+#loading-layer-inner
+{
+	width: 220px;
+	height: 28px;
+	padding: 18px 10px 10px 10px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #CCC #666 #666 #CCC;
+	background-color: #FCF8C7;
+}
+
+#ipd-msg-wrapper
+{
+	display: none;
+	width: 220px;
+}
+
+#ipd-msg-inner
+{
+	width: 100%;
+	height: 45px;
+	padding: 6px 4px 4px 4px;
+	margin: 0px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #ccc #666 #666 #ccc;
+	background-color: #FCF8C7;
+	filter: alpha(opacity=75);
+	opacity: .75;
+}
+
+#ipd-msg-title
+{
+	width: 100%;
+	height: 20px;
+	margin: 0px;
+	padding: 6px 4px 4px 4px;
+	background: transparent url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #3A4F6C;
+	border-bottom: 0px;
+	color: #FFF;
+}
+
+.linked-image
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+}
+
+.resized-linked-image
+{
+	margin: 1px 0px 0px 0px;
+	padding: 0px;
+	background-color: #000;
+	border: 0px;
+	color: #FFF;
+	font-size: 10px;
+	width: auto;
+	-moz-border-radius-topleft: 7px;
+	-moz-border-radius-topright: 7px;
+}
+
+.resized-linked-image-zoom
+{
+	width: 200px;
+	height: 30px;
+	filter: alpha(opacity=85);
+	opacity: .85;
+	background-color: #FFF;
+	padding-top: 6px;
+	padding-left: 5px;
+	top: 0px;
+	left: 0px;
+	position: absolute;
+	display: none;
+}
+
+.post-edit-reason
+{
+	background: #E7EAEF;
+	margin-top: 9px;
+	margin-bottom: 0px;
+	padding: 4px;
+	color: #333;
+	font-size: 10px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.pp-name
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0px;
+	padding: 10px;
+}
+
+.pp-name h3
+{
+	margin: 0px;
+	padding: 0px 0px 5px 0px;
+	font-size: 24px;
+}
+
+.pp-header
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	color: #3A4F6C;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0px 0px 1px 0px;
+	padding: 5px;
+}
+
+.pp-title
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-datebox
+{
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin: 0px;
+	font-size: 18px;
+	font-weight: bold;
+	line-height: 100%;
+	letter-spacing: -1px;
+	float: right;
+	width: auto;
+}
+
+.pp-datebox em
+{
+	color: #AAA;
+	font-weight: normal;
+	font-style: normal;
+}
+
+.pp-contentbox-back
+{
+	background-image: url(style_images/Unleashed_images/folder_profile_portal/pp-css-contentblock.gif);
+	background-repeat: repeat-x;
+	background-color: #ACBFD9;
+	padding: 6px;
+}
+
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #EEF2F7;
+	border: 1px solid #888888;
+	line-height: 140%;
+	padding: 8px;
+	margin-bottom: 6px;
+	height: 200px;
+	overflow: auto;
+	overflow-x: auto;
+}
+
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #FCECCD;
+}
+
+.pp-contentbox-entry-noheight-mod
+{
+	background-color: #FDF1DA;
+}
+
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	height: auto;
+	margin-bottom: 1px;
+}
+
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 52px;
+	height: 52px;
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 27px;
+	height: 27px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+	float: right;
+}
+
+.pp-tiny-text
+{
+	color: gray;
+	font-size: 10px;
+}
+
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #F5F9FD;
+	padding: 6px;
+	border-bottom: 1px dotted #555555;
+	clear: both;
+	width: auto;
+	height: 60px;
+}
+
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #E3DFE7;
+}
+
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	height: auto;
+}
+
+.pp-tabclear,
+.pp-maintitle
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-tabclear
+{
+	border: 0px;
+	border-right: 1px solid #072A66;
+	border-left: 1px solid #072A66;
+}
+
+.pp-tabon
+{
+	border-top: 1px solid #3363A1;
+	border-left: 1px solid #072A66;
+	border-right: 1px solid #072A66;
+	background-color: #6696D6;
+	color: #FFFFFF;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_on.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-taboff,
+.pp-tabshaded
+{
+	border-top: 1px solid #759BC7;
+	border-left: 1px solid #759BC7;
+	border-right: 1px solid #759BC7;
+	background-color: #3363A1;
+	color: #3363A1;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_off.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-tabshaded
+{
+	background-image: url(style_images/Unleashed_images/css_pp_tab_shaded.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	color: #516795;
+	border-top: 1px solid #7f9BBC;
+	border-left: 1px solid #7f9BBC;
+	border-right: 1px solid #7f9BBC;
+}
+
+.pp-tabon a:link, 
+.pp-tabon a:visited, 
+.pp-tabon a:active
+{
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.pp-taboff a:link, 
+.pp-taboff a:visited, 
+.pp-taboff a:active,
+.pp-tabshaded a:link, 
+.pp-tabshaded a:visited, 
+.pp-tabshaded a:active
+{
+	text-decoration: none;
+	color: #3363A1;
+}
+
+.pp-tabwrap
+{
+	height: 34px;
+	margin: 0px;
+	padding: 0px;
+}
+
+
+</style> 
+<style type='text/css'>
+@import url( "http://zoxaeus.com/ZTForums/style_images/Unleashed_images/folder_editor_images/css_rte.css" );
+</style> 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/Unleashed_images";
+ var ipb_input_f           = "39";
+ var ipb_input_t           = "9784";
+ var ipb_input_p           = "0";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset           = "iso-8859-1";
+ var ipb_myass_chars_lang  = "Not enough characters";
+ var ajax_load_msg		   = "Loading Content...";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ips_ipsclass.js'></script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/Unleashed_images/folder_js_skin/ips_menu_html.js'></script>
+<script type="text/javascript" src='cache/lang_cache/en/lang_javascript.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+var ipsclass = new ipsclass();
+ipsclass.init();
+ipsclass.settings['do_linked_resize'] = parseInt( "1" );
+ipsclass.settings['resize_percent']   = parseInt( "50" );
+//]]>
+</script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/20_ztu_banner.jpg' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<!--ipb.leftlinks.start-->
+		
+				
+		
+	<div class='ipb-top-left-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a></div>
+
+		<!--ipb.leftlinks.end-->
+		<!--ipb.rightlinks.start-->
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a></div>
+		<div class='ipb-top-right-link' id="ipb-tl-search"><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=39">Search</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a></div>
+		
+			<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=munjpets">Munjpets</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=downloads">Downloads</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=arcade">Arcade</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=gallery">Gallery</a></div>
+		
+		<div class='popupmenu-new' id='ipb-tl-search_menu' style='display:none;width:210px'>
+			<form action="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=01" method="post">
+				<input type='hidden' name='forums' id='gbl-search-forums' value='all' /> 
+				<input type="text" size="20" name="keywords" id='ipb-tl-search-box' />
+				<input class="button" type="image" style='border:0px' src="style_images/Unleashed_images/login-button.gif" />
+				
+					<br /><input type='checkbox' id='gbl-search-checkbox' value='1' onclick='gbl_check_search_box()' checked='checked' /> Search this forum only?
+				
+			</form>
+			<div style='padding:4px'>
+				<a href='http://zoxaeus.com/ZTForums/index.php?act=Search'>More Search Options</a>
+			</div>
+		</div>
+		<script type="text/javascript">
+			ipsmenu.register( "ipb-tl-search", 'document.getElementById("ipb-tl-search-box").focus();' );
+			gbl_check_search_box();
+		</script>
+		<!--ipb.rightlinks.end-->
+	</div>
+</div>
+
+<!-- / End board header -->
+
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )
+
+
+
+
+
+
+
+	</p>
+</div>
+<div id="navstrip"><img src='style_images/Unleashed_images/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=108'>Zoo Tycoon 1</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=38'>ZT1 Tour Guides</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=39'>Scenario Walkthroughs</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/Unleashed_images/p_mq_add.gif";
+var removequotebutton  = "style_images/Unleashed_images/p_mq_remove.gif";
+var unselectedbutton = "style_images/Unleashed_images/topic_unselected.gif";
+var selectedbutton   = "style_images/Unleashed_images/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+var js_no_empty_post = "You cannot submit an empty post";
+//-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<script type="text/javascript" src="jscripts/ips_text_editor_lite.js"></script>
+<script type='text/javascript'>
+//<![CDATA[
+topic_rate = new topic_rate();
+//]]>
+</script>
+<a name="top"></a>
+
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=39&amp;t=9784"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=39" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+
+<div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;'><div><img src='style_images/Unleashed_images/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>(Advanced) Save the Zoo (MM)</b></div></td>
+	 
+	 <td width='1%' align='right' nowrap='nowrap'>
+		
+		
+			
+		
+		
+     </td>
+	 <td width='1%' align='right' nowrap='nowrap'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/Unleashed_images/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>
+	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+<!--
+menu_build_menu(
+"topicmenu-options",
+new Array(   img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=9784'>Track this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=39&amp;t=9784'>Email this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=39&amp;t=9784'>Print this topic</a>",
+             img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=39&amp;t=9784'>Download this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=39'>Subscribe to this forum</a>",
+ 			 "~~NODIV~~<div class='popupmenu-category' align='center'>Display Modes</div>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=threaded&amp;pid=287796'>Switch to: Outline</a>",
+ 			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=linear&amp;view=findpost&amp;p=287796'>Standard</a></em></strong>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=linearplus&amp;view=findpost&amp;p=287796'>Switch to: Linear+</a>"
+	    ) );
+topic_rate.settings['allow_rating']       = parseInt("0");
+topic_rate.settings['default_rating']     = parseInt("0");
+topic_rate.settings['img_base_url']       = ipb_var_image_url + '/folder_topic_view';
+topic_rate.settings['div_rating_wrapper'] = 'topic-rating-wrapper';
+topic_rate.settings['text_rating_image']  = 'topic-rating-img-';
+topic_rate.languages['img_alt_rate']      = "Rate this topic, click on desired star to send rating";
+topic_rate.languages['rate_me']           = "Rate Topic:";
+topic_rate.init_rating_images();
+-->
+</script><!--Begin Msg Number 148084-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry148084"></a>
+			
+				<div id="post-member-148084" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=6112'>Lam</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-148084_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/photo-thumb-6112.jpg' width='38' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-6112' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=6112">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=6112'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-148084", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2007, 10:51 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(148084); return false;">#1</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=6112" title="View Member Profile"><img src='http://zoxaeus.com/ZTForums/uploads/av-6112.jpg' border='0' width='90' height='82' alt='' /></a><br /><br />
+				
+        		Green Eggs &#39;n Lam<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: #9400d3; font-weight: bold; height: 2px;'></font>DRT<i> [Mod]</i></span><br />
+        		Posts: 6775<br />
+                        
+Points: 13510<br />
+
+        		Joined: 26-October 06<br />
+                        <br />
+        		From: Lost somewhere in the pages of a Dr. Seuss Book<br />
+        		Member No.: 6112<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-148084'>
+			<!-- THE POST 148084 -->
+			<div class="postcolor" id='post-148084'>
+				<b>Save the Zoo</b><br /><b>Starting Money - &#036;75,000<br />Winning Conditions – Improve the exhibit suitability  rating of the initial animals to 90; Achieve an average animal happiness rating  of 90 for the initial animals in the zoo; Earn an exhibit suitability rating of  at least 90 for 9 exhibits; Achieve an average guest happiness rating of 85;  Earn a total profit of &#036;750 for all Orca shows; Purchase 1 Crustacean House;  Purchase 1 Tropical Aquarium; Purchase 1 Aquatic Gift Shop; Purchase 1 Lobby&#39;s  Restaurant; Purchase 1 Aquatic Restroom<br />Time to Complete – 24 months</b><br /><br />                        <b>The Story<br /></b>Unless you can revitalize  this zoo in a short period of time, it is going to be destroyed by greedy  landowners.  In addition to repairing the  damaged terrain and making the animals that currently dwell there comfortable,  you must prove that the zoo is dedicated to opening new and improved  exhibits.  To that end, you are  challenged to add an aquatic area with healthy marine animals.<br /><br /><b>The Walkthrough</b><br />This is a very fun  scenario.  It&#39;s also quite challenging  because it requires a lot of patience &amp; micro-managing – especially if you  decide to leave the majority of the original items in place.  You definitely need a plan of attack for this  scenario so pause the game as soon as you open it.  There are many obvious things that need  fixing &amp; some not so obvious.  There  are six exhibits that need improvements, broken things that need to be  recycled, and money guzzlers that should be sold or adjusted.  Let&#39;s get into some of the details . . .<br /><br />        The first priority is to  improve the existing exhibits.  It&#39;s  probably best to do as much of this as possible with the game paused (altho&#39;  NOT pausing the game is an interesting option to try).  I fixed up the tiger and polar bear exhibits  first, assigned the already-hired zoo keeper to both &amp; dropped him in with  the Bengal so he&#39;d be ready to go when I un-paused the game.  Next I deleted all the existing tank filters  &amp; purchased new ones. Then I improved all the marine animal exhibits except  for the bottlenose dolphin (the only thing wrong there was a dirty tank which  would only get better once the game was running).  I also had a different plan for this area of  the zoo, which I&#39;ll go into a little bit later.   I hired 3 more marine specialists to bring the total to 4; assigned each  one to it&#39;s own exhibit (&amp; dropped them in) and was almost ready to start  the game.  The show tank was set to run  shows continuously so I changed it to never: you need Orca shows to win the  scenario, not dolphin shows.  I deleted  the 10 grandstands closest to the zoo wall &amp; the 4 grandstands on the  opposite side – grandstands have an upkeep cost every month &amp; since I  wasn&#39;t running any shows right away, they would just be eating up my cash.  I deleted the compost heap &amp; double  checked the prices on all the food court items.   The pizza, ice cream, hot dogs, ring toss &amp; swim shack prices were  set way too high &amp; needed to be lowered before my guests would spend any  money there (something I discovered during my first attempt at this  scenario).  If you&#39;ve read any of my  other walkthroughs, you&#39;ll know it was very difficult for me to even consider  keeping the snack shacks.  I&#39;m pretty  much of a &quot;restaurant only&quot; kind of person when it comes to scenarios but I decided  to go with original stuff as much as possible just to prove it could be  done.  I did, however, sell the pizza  place &amp; put in a drink stand.<br /><br />    Finally, I was ready to  un-pause the game &amp; braced myself for the onslaught of whining and  complaining.  The tank filters take a  while to clean the tanks &amp; the marine specialists struggle to keep up with  all the demands even when they only have one exhibit to worry about.  If all the negative messages are hard for you  to handle, you could try assigning 2 marine specialists to each exhibit for  awhile so they can share the load but be sure to fire the extra ones after a  couple of months because 8 marine specialist salaries will drain your cash  reserves very quickly.  While I waited  for the tanks to get clean &amp; for the animals to get happier, I got rid of the  broken lampposts &amp; benches.  I also  turned on the research for Aquatic Houses so the Aquarium and Crustacean House  would be available when I was ready for them.   I sold the family restroom and replaced it with an Aquatic Restroom  since that&#39;s one of the winning conditions.   I purchased the Lobby&#39;s Restaurant &amp; the Aquatic Gift Shop and then  checked all my animals &amp; exhibits to make sure they were progressing as  planned.<br /><br />When I got all the animal  rights groups off my back &amp; was finally able to adopt animals, I put my  &quot;Orca Plan&quot; in motion.  I built a large  tank adjacent to the show tank &amp; dolphin tank, sold the dolphins, and  combined the Orca and dolphin tanks.<br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15306" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15306" title="Download attachment" target="_blank">save_mm_animals3.jpg</a> ( 203.61K )
+<span class="desc">Number of downloads: 23</span><br /><br />I  purchased 2 Orcas and by the time I finished making their exhibit suitable it  was the end of March &amp; I had &#036;3000 left.   I set the show tank to &quot;infrequent:&quot; assigned a marine specialist to  both tanks &amp; started building my last 3 exhibits.  I soon ran out of money but received the  &#036;10,000 emergency bail out so there were no worries.  I decided to adopt the Bluefin Tuna and Great  Barracuda and since my Bengal Tigers were so prolific, I built another tiger  exhibit for my 9<sup>th</sup> &amp; final exhibit.  Of course, my funds kept running low but I  received some help in June with the &#036;5000 bonus for taking such good care of my  animals &amp; then received another &#036;15,000 for making my Bluefin Tuna exhibit  99 suitable.  I purchased the Tropical  Aquarium and Crustacean House and by September of Year 1 I had met all the  winning conditions so I just had to wait 15 months for time to run out.  I turned off the Orca shows (force of habit,  but probably not necessary for this scenario) and went to watch the  Cubs/Diamondbacks baseball game. J I paid occasional visits to make sure all the staff  was working properly, &quot;depopulate&quot; crowded exhibits, and take care any cranky  guests. When January 1, Year 2 rolled around I won the scenario with final  stats of: Zoo Rating 86; Animal Happiness 98; Guest Happiness 94.  &amp; what was my final judgment on leaving  in the snack shacks?  Since there was a  restaurant, they didn&#39;t cause me too much pain but there were far more guests  with unmet needs than if I&#39;d had just a restaurant or two.  Also, zoo rating and high guest happiness  were not winning conditions, so the snack shack problems were not highlighted  as much as they are in a very advanced scenario that requires both of those to  be in the high 90&#39;s.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15304" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15304" title="Download attachment" target="_blank">save_mm_animals.jpg</a> ( 313.64K )
+<span class="desc">Number of downloads: 41</span><br /><br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15305" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=15305" title="Download attachment" target="_blank">save_mm_animals2.jpg</a> ( 282.46K )
+<span class="desc">Number of downloads: 38</span><br /><br /><br /><br />                    <b>Possible stumbling blocks to winning the scenario</b><br />*Selling the original animals  before making them happy or making their exhibits highly suitable will result  in a loss because you are unable to adopt any new animals until those 2  conditions are met.<br />*Trying to make all  improvements with the game running might cause you to run out of time before  your guest happiness rating gets back up to 85 (I can&#39;t imagine this actually  happening in a 2 year long game but I suppose it&#39;s possible).<br />*Running your Orca shows near  the end of the scenario instead of near the beginning might leave you with too  little time to make the required &#036;750.<br /><br />            <b>Alternative methods of playing this scenario<br />*</b>Sell all  the food court &amp; guest amenity items.   Purchase restaurant(s) and &quot;better&quot; money making items such as the  Carousel &amp; Animal Theater.<br />*Recycle everything including  the existing animal exhibits (but don&#39;t sell the animals).  Create you own layout &amp; build new  exhibits from &quot;scratch.&quot;<br />*Don&#39;t pause the game at  all.  See if you can fix everything with  the game running &amp; still have enough time left for your zoo to &quot;recover.&quot;
+				<br /><br /><span class='edit'>This post has been edited by <b>Lam</b>: Oct 7 2007, 10:52 PM</span>
+				
+				<!--IBF.ATTACHMENT_148084-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature">A Very Merry Christmas &amp; Happy New Year to Everyone</div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(148084); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_148084" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=148084" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 212530-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry212530"></a>
+			
+				<div id="post-member-212530" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9469'>trexifier</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-212530_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/photo-thumb-9469.jpg' width='50' height='38' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		<img src='style_images/Unleashed_images/folder_profile_portal/gender_male.png' id='pp-entry-gender-img-9469' style='vertical-align:top' alt='' border='0' />
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9469">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9469'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-212530", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 30 2008, 03:39 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(212530); return false;">#2</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9469" title="View Member Profile"><img src='style_avatars/AQs Avatars/reindeer.jpg' border='0' alt='' /></a><br /><br />
+				
+        		Giant Panda<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Maintenance Worker<br />
+        		Posts: 79<br />
+                        
+Points: 70<br />
+
+        		Joined: 29-May 07<br />
+                        <br />
+        		From: somewhere in my house<br />
+        		Member No.: 9469<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-212530'>
+			<!-- THE POST 212530 -->
+			<div class="postcolor" id='post-212530'>
+				ok so for this scenario i deleted everything, even the exhibits, and made completely new exhibits. i have all the animals except the belugas in suitable exhibits, but my shortfin makos wont become happy no matter what&#33; does anyone have any advice to make them happy? they&#39;re in a 100% suitable exhibit already but they&#39;re not becoming happy.
+				
+				
+				<!--IBF.ATTACHMENT_212530-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature">Trust in the Lord with all your heart, and lean not on your own understanding.</div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(212530); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_212530" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=212530" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 212780-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry212780"></a>
+			
+				<div id="post-member-212780" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=6112'>Lam</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-212780_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/photo-thumb-6112.jpg' width='38' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-6112' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=6112">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=6112'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-212780", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Dec 1 2008, 11:16 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(212780); return false;">#3</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=6112" title="View Member Profile"><img src='http://zoxaeus.com/ZTForums/uploads/av-6112.jpg' border='0' width='90' height='82' alt='' /></a><br /><br />
+				
+        		Green Eggs &#39;n Lam<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: #9400d3; font-weight: bold; height: 2px;'></font>DRT<i> [Mod]</i></span><br />
+        		Posts: 6775<br />
+                        
+Points: 13510<br />
+
+        		Joined: 26-October 06<br />
+                        <br />
+        		From: Lost somewhere in the pages of a Dr. Seuss Book<br />
+        		Member No.: 6112<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-212780'>
+			<!-- THE POST 212780 -->
+			<div class="postcolor" id='post-212780'>
+				If the exhibit&#39;s 100% suitable, they&#39;ll get happy eventually - you just have to be patient.  Pick up a marine specialist &amp; drop him/her in the tank a few times; that will help speed the process a bit.
+				
+				
+				<!--IBF.ATTACHMENT_212780-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature">A Very Merry Christmas &amp; Happy New Year to Everyone</div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(212780); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_212780" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=212780" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 248103-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry248103"></a>
+			
+				<div id="post-member-248103" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=38069'>Leafbreeze</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-248103_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-38069' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=38069">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=38069'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-248103", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jul 7 2009, 02:25 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(248103); return false;">#4</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=38069" title="View Member Profile"><img src='http://img14.imageshack.us/img14/8310/mortw.jpg' border='0' width='81' height='90' alt='' /></a><br /><br />
+				
+        		Mako Shark<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Tour Guide<br />
+        		Posts: 292<br />
+                        
+Points: 2920<br />
+
+        		Joined: 1-July 09<br />
+                        <br />
+        		
+        		Member No.: 38069<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-248103'>
+			<!-- THE POST 248103 -->
+			<div class="postcolor" id='post-248103'>
+				I have the same problem.  I&#39;ve improved all exhibits to at least 93 suitability, and the other animals are happy (there&#39;s already some baby tigers&#33;), but the Shortfin Makos refuse to be happy.  They have 100 suitability, but I keep getting messages saying, &quot;Shortfin Mako Shark 2 is not happy&quot; <img src="style_emoticons/default/dry.gif" style="vertical-align:middle" emoid="&lt;_&lt;" border="0" alt="dry.gif" />
+				
+				
+				<!--IBF.ATTACHMENT_248103-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature">Signature has been edited by TazLover. Please read and follow the <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=12022" target="_blank">siggy guidelines</a> before changing your signature again.</div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(248103); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_248103" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=248103" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 248396-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry248396"></a>
+			
+				<div id="post-member-248396" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=18500'>Firehawke</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-248396_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-18500' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=18500">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=18500'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-248396", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jul 8 2009, 11:35 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(248396); return false;">#5</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=18500" title="View Member Profile"><img src='http://i450.photobucket.com/albums/qq229/Firehawke1/bluepoisondartfrogavatar.jpg' border='0' width='90' height='90' alt='' /></a><br /><br />
+				
+        		&quot;Is that a frog?&quot;<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Zookeeper<br />
+        		Posts: 569<br />
+                        
+Points: 4650<br />
+
+        		Joined: 29-April 08<br />
+                        <br />
+        		From: Nebraska<br />
+        		Member No.: 18500<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-248396'>
+			<!-- THE POST 248396 -->
+			<div class="postcolor" id='post-248396'>
+				It&#39;s been a while since I&#39;ve worked on this scenerio.  Can you purchase more shortfin mako sharks, or are you stuck with the ones given to you?<br />You might want to change the depth of the tank.  Sometimes that affects happiness.  Also, are there too many sharks in the exhibit?<br />You could always force the specialist to hang out in the tank more.<br /><br />Good luck&#33;
+				
+				
+				<!--IBF.ATTACHMENT_248396-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><!--coloro:#008000--><span style="color:#008000"><!--/coloro-->The knitting, crochetting, <u>Redwall</u> reading, frog loving, Zoo Tycoon 1 playing member<!--colorc--></span><!--/colorc--><br /><!--coloro:#0000FF--><span style="color:#0000FF"><!--/coloro-->Check out this frog from the HDZ&#33;<!--colorc--></span><!--/colorc--><br /><img src="http://i450.photobucket.com/albums/qq229/Firehawke1/Swordfishblinkie.gif" border="0" class="linked-sig-image" /><img src="http://i450.photobucket.com/albums/qq229/Firehawke1/pandablinkie.gif" border="0" class="linked-sig-image" /><img src="http://i450.photobucket.com/albums/qq229/Firehawke1/Tunablinkie.gif" border="0" class="linked-sig-image" /><img src="http://i450.photobucket.com/albums/qq229/Firehawke1/SpeedyDesign.jpg" border="0" class="linked-sig-image" /></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(248396); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_248396" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=248396" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 248453-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry248453"></a>
+			
+				<div id="post-member-248453" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=38069'>Leafbreeze</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-248453_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-38069' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=38069">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=38069'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-248453", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jul 9 2009, 02:37 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(248453); return false;">#6</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=38069" title="View Member Profile"><img src='http://img14.imageshack.us/img14/8310/mortw.jpg' border='0' width='81' height='90' alt='' /></a><br /><br />
+				
+        		Mako Shark<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Tour Guide<br />
+        		Posts: 292<br />
+                        
+Points: 2920<br />
+
+        		Joined: 1-July 09<br />
+                        <br />
+        		
+        		Member No.: 38069<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-248453'>
+			<!-- THE POST 248453 -->
+			<div class="postcolor" id='post-248453'>
+				I&#39;ve gotten them happy <img src="style_emoticons/default/smile.gif" style="vertical-align:middle" emoid=":)" border="0" alt="smile.gif" /> So the only problem is- I was an idiot and sold the dolphins D:<br />So now I&#39;m starting it over
+				
+				
+				<!--IBF.ATTACHMENT_248453-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature">Signature has been edited by TazLover. Please read and follow the <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=12022" target="_blank">siggy guidelines</a> before changing your signature again.</div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(248453); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_248453" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=248453" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 287796-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry287796"></a>
+			
+				<div id="post-member-287796" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-287796_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-33' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=33">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=33'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-287796", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 17 2010, 01:38 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(287796); return false;">#7</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=33" title="View Member Profile"><img src='style_avatars/ZT1/Jaguar.jpg' border='0' alt='' /></a><br /><br />
+				
+        		Responsible for Bart 1 and Bart 2<br />
+        		<img src="style_images/4/folder_team_icons/admin1.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: #4C10A5; font-weight: bold; height: 2px;'></font>Owner <i>[The Boss]</i></span><br />
+        		Posts: 15459<br />
+                        
+Points: 14920<br />
+
+        		Joined: 10-February 04<br />
+                        <br />
+        		From: Eastern US<br />
+        		Member No.: 33<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-287796'>
+			<!-- THE POST 287796 -->
+			<div class="postcolor" id='post-287796'>
+				I just played this scenario for the first time, then came here to see how my results compared with what Lam wrote.  My first time through, my Belugas were taken away from me cause I didn&#39;t get their needs met quickly enough, so I started over.  The second time through, I made some stupid mistake.  But the third time was the charm -- but it took me 21 months to complete the requirements&#33;<br /><br />*Surprisingly, I built an Orca tank in the same place that Lam did.  I kept the dolphins, though, since they count towards the 9 exhibits required.<br />*I did not notice the high price settings on the various buildings.  I sat and watched the zoo for several months, watching my cash balance dwindling each month instead of building up for a construction fund.  It took me <u>months</u> to realize that nobody was using the Shark Tunnel, etc.  I finally noticed and clicked on a guest who walked up to the tunnel, then turned and walked away.  The guest&#39;s comment was something like, &quot;That price is too high.  I&#39;m not going in there.&quot;  First time I have ever seen that guest thought&#33;<br />*I forgot to start the research for the animal houses, so I was late getting them added.<br />*I deleted all of the excess paths (including the path around the back of the polar bear exhibit) to keep guests from wandering too far from amenities.<br />*Even with happy, healthy animals, my guest happiness was still terrible -- around 83 when I finally figured out the pricing issue -- and many guests were tired, thirsty, hungry, so I added two restaurants in October of Year 2.  A rainforest restaurant fits next to the ring toss with only minor modifications to one path.  I deleted the two coral formations near the swim shack and added a regular restaurant there.  It took 3-6 months for all the cranky guests to leave or get happy.  Guest happiness was around 91 by the end of the game.<br />*I really thought I was going to lose this attempt and was prepared to start over again, but fixing the prices and adding the restaurants brought up guest happiness enough that I had 11 Benefactors giving &#036;1649 in contributions in December of Year 2.<br />*Lam&#39;s location for Lobby&#39;s is the best -- catches all the tired swimmers before they go wandering off through the zoo getting more tired and cranky.
+				
+				
+				<!--IBF.ATTACHMENT_287796-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1232397189.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1139689539.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1159969542.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1202216212.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1205201514.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1207636826.gif" border="0" class="linked-sig-image" /><img src="http://zoxaeus.com/ZTForums/uploads/post-33-1224742267.gif" border="0" class="linked-sig-image" /></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(287796); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_287796" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=39&amp;t=9784&amp;qpid=287796" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!-- END TABLE -->
+
+<!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=39" style='font-weight: bold;text-decoration:none'>Scenario Walkthroughs</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="39" />
+			<input type="hidden" name="topic" value="9784" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br />
+<!--IBF.MOD_FULL_WRAPPER-->
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=39&amp;t=9784"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=39" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+<div class="borderwrap" style='padding-bottom:1px;'>
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTUF Member Area</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- Unleashed Benefactor Forums</option>
+<option value="205">&nbsp;&nbsp;&#0124;---- Become a Benefactor -- Forum Open to the Public</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="247">&nbsp;&nbsp;&#0124;---- ZTUF&#39;s 6th Birthday Bash</option>
+<option value="240">&nbsp;&nbsp;&#0124;---- Around The World 6</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="204">&nbsp;&nbsp;&#0124;---- Welcome to Zoologically Speaking</option>
+<option value="177">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="245">&nbsp;&nbsp;&#0124;---- ZS Writers Corner</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="195">Unleashed Contest Center</option>
+<option value="196">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="125">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Building Workshops</option>
+<option value="197">&nbsp;&nbsp;&#0124;---- Previous ZT1 ZOTM Contests</option>
+<option value="198">&nbsp;&nbsp;&#0124;---- Previous ZT1 Screenshot Contests</option>
+<option value="199">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Suitability Workshops</option>
+<option value="200">&nbsp;&nbsp;&#0124;---- Previous ZT1 Special Contests</option>
+<option value="201">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="202">&nbsp;&nbsp;&#0124;---- Previous ZT2 ZOTM Contests</option>
+<option value="203">&nbsp;&nbsp;&#0124;---- Previous ZT2 Screenshot Contests</option>
+<option value="218">&nbsp;&nbsp;&#0124;---- Previous ZT2 Special Contests</option>
+<option value="228">&nbsp;&nbsp;&#0124;-- Unleashed Limited Edition Competitions</option>
+<option value="231">&nbsp;&nbsp;&#0124;---- Limited Voting Forum&#33;</option>
+<option value="232">&nbsp;&nbsp;&#0124;---- Winners Forum</option>
+<option value="246">&nbsp;&nbsp;&#0124;-- Design Contests</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39" selected="selected">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="19">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Animals</option>
+<option value="20">&nbsp;&nbsp;&#0124;---- Dino Digs Animals</option>
+<option value="21">&nbsp;&nbsp;&#0124;---- Marine Mania Animals</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Mixed Exhibits</option>
+<option value="227">&nbsp;&nbsp;&#0124;---- User-Created Animals</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="189">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="155">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;---- ZT2 Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="237">&nbsp;&nbsp;&#0124;---- Unleashed Exclusives</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="219">&nbsp;&nbsp;&#0124;---- ZT2 Story/Pictorial Area</option>
+<option value="229">&nbsp;&nbsp;&#0124;---- ZT2 Adoption Zoos</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="190">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="191">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="212">The Lab</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- ZT1 Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for ZT1 UCI/Designers</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers ZT1 Workshop</option>
+<option value="213">&nbsp;&nbsp;&#0124;-- ZT2 Lab</option>
+<option value="216">&nbsp;&nbsp;&#0124;---- Wishlist for ZT2 UCI/Designers</option>
+<option value="217">&nbsp;&nbsp;&#0124;---- Designers ZT2 Workshop</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- Unleash the Designers Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Designer Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- ZT1 Designers Club</option>
+<option value="83">&nbsp;&nbsp;&#0124;---- ZT2 Designers Club</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="221">&nbsp;&nbsp;&#0124;-- Creative Corner</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=linear&amp;view=findpost&amp;p=287796'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=linearplus&amp;view=findpost&amp;p=287796'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=9784&amp;mode=threaded&amp;pid=287796'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=9784'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=39&amp;t=9784'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=39&amp;t=9784'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=39'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br />
+
+</div>
+<script type='text/javascript'>
+//<![CDATA[
+document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+// Scroll to PID?
+topic_scroll_to_post( parseInt("0") );
+//]]>
+</script><!--TASK--><img src='http://zoxaeus.com/ZTForums/index.php?act=task' border='0' height='1' width='1' alt='' /><!--ETASK-->
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t9784.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 27th December 2010 - 04:54 AM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();
+show_inline_messages();
+// Uncomment this to fix IE png images
+// causes page slowdown, and some missing images occasionally
+// if ( is_ie )
+// {
+//	 ie_fix_png();
+// }
+
+//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	Powered By <a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>IP.Board</a>
+        				  	2.3.4 &copy; 2010 &nbsp;<a href='http://www.invisionpower.com' style='text-decoration:none' target='_blank'>IPS, Inc</a>.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

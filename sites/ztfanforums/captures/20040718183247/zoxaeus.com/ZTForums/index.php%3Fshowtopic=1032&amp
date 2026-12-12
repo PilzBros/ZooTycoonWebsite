@@ -1,0 +1,122 @@
+<!--TEMPLATE: skin_global, Template Part: Redirect-->
+
+<html>
+<head>
+<title>Please stand by...</title>
+<meta http-equiv='refresh' content='2; url=http://zoxaeus.com/ZTForums/index.php?showtopic=1031' />
+<script type="text/javascript"> </script>
+<!--TEMPLATE: skin_global, Template Part: css_inline-->
+
+<style type='text/css'>
+html { overflow-x: auto; }
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;margin: 0px;padding: 0px;text-align: center;color: #047EAD;background-color: #FFF; }
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;color: #047EAD; }
+#ipbwrapper { text-align: left;width: 95%;margin-left: auto;margin-right: auto; }
+#ipbwrapper img { vertical-align: middle;border: 0px; }
+a:link, a:visited, a:active { text-decoration: underline;color: #05B4E6; }
+a:hover { text-decoration: underline;color: #94BCF9; }
+fieldset.search { padding: 6px;line-height: 150%; }
+label { cursor: pointer; }
+form { display: inline; }
+img.attach { padding: 2px;border: 2px outset #EEF2F7; }
+.googleroot { padding: 6px;line-height: 130%; }
+.googlechild { padding: 6px;margin-left: 30px;line-height: 130%; }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size: 11px;color: #3A4F6C; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size: 14px;font-weight: bold;color: #00D; }
+.googlepagelinks { font-size: 1.1em;letter-spacing: 1px; }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size: 10px;color: #434951; }
+li.helprow { padding: 0px;margin: 0px 0px 10px 0px; }
+ul#help { padding: 0px 0px 0px 15px; }
+option.cat { font-weight: bold; }
+option.sub { font-weight: bold;color: #555; }
+.caldate { text-align: right;font-weight: bold;font-size: 11px;padding: 4px;margin: 0px;color: #085877;background-color: #B2EBF4; }
+.warngood { color: green; }
+.warnbad { color: red; }
+#padandcenter { margin-left: auto;margin-right: auto;text-align: center;padding: 14px 0px 14px 0px; }
+#profilename { font-size: 28px;font-weight: bold; }
+#calendarname { font-size: 22px;font-weight: bold; }
+#photowrap { padding: 6px; }
+#phototitle { font-size: 24px;border-bottom: 1px solid black; }
+#photoimg { text-align: center;margin-top: 15px; }
+#ucpmenu { line-height: 150%;width: 22%;background-color: #FFFFFF;border: 1px solid #047EAD; }
+#ucpmenu p { padding: 2px 5px 6px 9px;margin: 0px; }
+#ucpcontent { line-height: 150%;width: auto;background-color: #FFFFFF;border: 1px solid #047EAD; }
+#ucpcontent p { padding: 10px;margin: 0px; }
+#ipsbanner { position: absolute;top: 1px;right: 5%; }
+#logostrip { padding: 0px;margin: 0px;background-color: #FFFFFF; }
+#submenu { font-size: 10px;margin: 3px 0px 3px 0px;font-weight: bold;color: #0556E6;background-color: #FFFFFF;border: 1px solid #5EE1F5; }
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight: bold;font-size: 10px;text-decoration: none;color: #05B4E6; }
+#userlinks { background-color: #FFFFFF;border: 1px solid #5EE1F5; }
+#navstrip { font-weight: bold;padding: 6px 0px 6px 0px; }
+.activeuserstrip { padding: 6px;color: #047EAD;background-color: #B2EBF4;border: 1px solid #085877; }
+.pformstrip { font-weight: bold;padding: 7px;margin-top: 1px;background-color: #B2EBF4;border: 1px solid #047EAD; }
+.pformleft { padding: 6px;margin-top: 1px;width: 25%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.pformleftw { padding: 6px;margin-top: 1px;width: 40%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.pformright { padding: 6px;margin-top: 1px;border-top: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.signature { font-size: 10px;line-height: 150%;color: #339; }
+.postdetails { font-size: 10px; }
+.postcolor { font-size: 12px;line-height: 160%; }
+.normalname { font-size: 12px;font-weight: bold;color: #003; }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px; }
+.unreg { font-size: 11px;font-weight: bold;color: #900; }
+.post1 { color: #003;background-color: #FFFFFF;background-image: url(style_images/2/bg.gif); }
+.post2 { color: #003;background-color: #FFFFFF;background-image: url(style_images/2/bg.gif); }
+.postlinksbar { padding: 7px;margin-top: 1px;font-size: 10px;background-color: #FFFFFF;background-image: url(style_images/2/tile_sub.gif); }
+.row1 { background-color: ##5EE1F5; }
+.row2 { background-color: #FFFFFF;border: 1px solid #047EAD; }
+.row3 { color: #085877;background-color: #FFFFFF; }
+.row4 { background-color: #FFFFFF;border: 1px solid #047EAD; }
+.darkrow1 { background-color: #047EAD; }
+.darkrow2 { color: #3A4F6C;background-color: #B2EBF4; }
+.darkrow3 { color: #3A4F6C;background-color: #5EE1F5; }
+.hlight { background-color: #DFE6EF; }
+.dlight { background-color: #EEF2F7; }
+.titlemedium { font-weight: bold;padding: 7px;margin: 0px;color: #3A4F6C;background-image: url(style_images/2/tile_sub.gif); }
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active { text-decoration: underline;color: #3A4F6C; }
+.maintitle { vertical-align: middle;font-weight: bold;padding: 8px 0px 8px 5px;color: #FFF;background-image: url(style_images/2/tile_back.gif); }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none;color: #FFF; }
+.maintitle a:hover { text-decoration: underline; }
+.plainborder { background-color: #F5F9FD;border: 1px solid #345487; }
+.tableborder { background-color: #FFF;border: 1px solid #345487; }
+.tablefill { padding: 6px;background-color: #FFFFFF;border: 1px solid #345487; }
+.tablepad { padding: 6px;background-color: #FFFFFF; }
+.tablebasic { width: 100%;padding: 0px 0px 0px 0px;margin: 0px;border: 0px; }
+.wrapmini { float: left;line-height: 1.5em;width: 25%; }
+.pagelinks { float: left;line-height: 1.2em;width: 35%; }
+.desc { font-size: 10px;color: #047EAD; }
+.edit { font-size: 9px; }
+.searchlite { font-weight: bold;color: #F00;background-color: #FF0; }
+#QUOTE { white-space: normal;font-family: Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+#CODE { white-space: normal;font-family: Courier, Courier New, Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif;font-size: 9px;line-height: 12px; }
+.codebuttons { font-size: 10px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.forminput, .textinput, .radiobutton, .checkbox { font-size: 11px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.thin { padding: 6px 0px 6px 0px;line-height: 140%;margin: 2px 0px 2px 0px;border-top: 1px solid #FFF;border-bottom: 1px solid #FFF; }
+.purple { font-weight: bold;color: purple; }
+.red { font-weight: bold;color: red; }
+.green { font-weight: bold;color: green; }
+.blue { font-weight: bold;color: blue; }
+.orange { font-weight: bold;color: #F90; }
+
+</style>
+
+</head>
+<body>
+<table width='100%' height='85%' align='center'>
+<tr>
+  <td valign='middle'>
+	  <table align='center' cellpadding="4" class="tablefill">
+	  <tr> 
+		<td width="100%" align="center">
+		  Thanks, 
+		  This topic has moved, taking you to the correct forum<br /><br />
+		  Please wait while we transfer you...<br /><br />
+	      (<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1031'>Or click here if you do not wish to wait</a>)
+	    </td>
+	  </tr>
+	</table>
+  </td>
+</tr>
+</table>
+</body>
+</html>

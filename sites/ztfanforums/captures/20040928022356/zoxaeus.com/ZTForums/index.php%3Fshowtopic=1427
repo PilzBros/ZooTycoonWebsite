@@ -1,0 +1,980 @@
+<html>    <head>      <title>                Zoo Tycoon Unlimited Forums -> Freeform play      </title>            <!--TEMPLATE: skin_global, Template Part: css_inline-->
+
+<style type='text/css'>
+html { overflow-x: auto;scrollbar-face-color: #7D0B08;scrollbar-highlight-color: #C59E35;scrollbar-shadow-color: #000;scrollbar-3dlight-color: #000;scrollbar-arrow-color: #000000;scrollbar-track-color: #540604;scrollbar-darkshadow-color: #000; }
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;margin: 0px;padding: 0px;text-align: center;color: #C59E35;background-color: #540604; }
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;color: #C59E35;background-color: #7D0B08;border: 1px; }
+#ipbwrapper { text-align: left;width: 95%;margin-left: auto;margin-right: auto; }
+#ipbwrapper img { vertical-align: middle;border: 0px; }
+a:link, a:visited, a:active { text-decoration: underline;color: #C59E35; }
+a:hover { text-decoration: underline;color: #000000; }
+fieldset.search { padding: 6px;line-height: 150%; }
+label { cursor: pointer; }
+form { display: inline; }
+img.attach { padding: 2px;border: 2px outset #EEF2F7; }
+.googleroot { padding: 6px;line-height: 130%; }
+.googlechild { padding: 6px;margin-left: 30px;line-height: 130%; }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size: 11px;color: #3A4F6C; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size: 14px;font-weight: bold;color: #00D; }
+.googlepagelinks { font-size: 1.1em;letter-spacing: 1px; }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size: 10px;color: #434951; }
+li.helprow { padding: 0px;margin: 0px 0px 10px 0px; }
+ul#help { padding: 0px 0px 0px 15px; }
+option.cat { font-weight: bold; }
+option.sub { font-weight: bold;color: #555; }
+.caldate { text-align: right;font-weight: bold;font-size: 11px;padding: 4px;margin: 0px;color: #7D0B08;background-color: #C59E35; }
+.warngood { color: green; }
+.warnbad { color: red; }
+#padandcenter { margin-left: auto;margin-right: auto;text-align: center;padding: 14px 0px 14px 0px; }
+#profilename { font-size: 28px;font-weight: bold; }
+#calendarname { font-size: 22px;font-weight: bold; }
+#photowrap { padding: 6px; }
+#phototitle { font-size: 24px;border-bottom: 1px solid black; }
+#photoimg { text-align: center;margin-top: 15px; }
+#ucpmenu { line-height: 150%;width: 22%;background-color: #7D0B08;border: 1px solid #C59E35; }
+#ucpmenu p { padding: 2px 5px 6px 9px;margin: 0px; }
+#ucpcontent { line-height: 150%;width: auto;background-color: #7D0B08;border: 1px solid #C59E35; }
+#ucpcontent p { padding: 10px;margin: 0px; }
+#ipsbanner { position: absolute;top: 1px;right: 5%; }
+#logostrip { padding: 0px;margin: 0px;background-color: #540604; }
+#submenu { font-size: 10px;margin: 3px 0px 3px 0px;font-weight: bold;color: #C59E35;background-color: #7D0B08;border: 1px solid #C59E35; }
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight: bold;font-size: 10px;text-decoration: none;color: #C59E35; }
+#userlinks { color: #C59E35;background-color: #7D0B08;border: 1px solid #C59E35; }
+#navstrip { font-weight: bold;padding: 6px 0px 6px 0px; }
+.activeuserstrip { padding: 6px;color: #C59E35;background-color: #540604;border: 1px solid #085877; }
+.pformstrip { font-weight: bold;padding: 7px;margin-top: 1px;background-color: #7D0B08;border: 1px solid #C59E35; }
+.pformleft { padding: 6px;margin-top: 1px;width: 25%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F8F1DE; }
+.pformleftw { padding: 6px;margin-top: 1px;width: 40%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F8F1DE; }
+.pformright { padding: 6px;margin-top: 1px;border-top: 1px solid #C2CFDF;background-color: #F8F1DE; }
+.signature { font-size: 10px;line-height: 150%;color: #339; }
+.postdetails { font-size: 10px; }
+.postcolor { font-size: 12px;line-height: 160%; }
+.normalname { font-size: 12px;font-weight: bold;color: #003; }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px; }
+.unreg { font-size: 11px;font-weight: bold;color: #900; }
+.post1 { color: #540604;background-color: #ffffff;background-image: url(style_images/3/back.gif); }
+.post2 { color: #540604;background-color: #ffffff;background-image: url(style_images/3/back.gif); }
+.postlinksbar { padding: 7px;margin-top: 1px;font-size: 10px;background-color: #ffffff;background-image: url(style_images/3/tile_sub.gif); }
+.row1 { background-color: #ffffff; }
+.row2 { color: #7D0B08;background-color: #F8F1DE;border: 1px solid #C59E35; }
+.row3 { color: #540604;background-color: #F8F1DE; }
+.row4 { color: #7D0B08;background-color: #F8F1DE;border: 1px solid #C59E35; }
+.darkrow1 { background-color: #C59E35; }
+.darkrow2 { color: #C59E35;background-color: #540604; }
+.darkrow3 { color: #C59E35;background-color: #540604; }
+.hlight { background-color: #DFE6EF; }
+.dlight { background-color: #EEF2F7; }
+.titlemedium { font-weight: bold;padding: 7px;margin: 0px;color: #C59E35;background-image: url(style_images/3/tile_sub.gif); }
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active { text-decoration: underline;color: #7D0B08;background-image: url(style_images/3/tile_sub.gif); }
+.maintitle { vertical-align: middle;font-weight: bold;padding: 8px 0px 8px 5px;color: #FFF;background-image: url(style_images/3/tile_back.gif); }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none;color: #FFF; }
+.maintitle a:hover { text-decoration: underline; }
+.plainborder { background-color: #F5F9FD;border: 1px solid #C59E35; }
+.tableborder { background-color: #FFF;border: 1px solid #C59E35; }
+.tablefill { padding: 6px;background-color: #F8F1DE;border: 1px solid #C59E35; }
+.tablepad { padding: 6px;background-color: #F8F1DE;border: 1px solid #C59E35; }
+.tablebasic { width: 100%;padding: 0px 0px 0px 0px;margin: 0px;border: 0px; }
+.wrapmini { float: left;line-height: 1.5em;width: 25%; }
+.pagelinks { float: left;line-height: 1.2em;width: 35%; }
+.desc { font-size: 10px;color: #7D0B08; }
+.edit { font-size: 9px; }
+.searchlite { font-weight: bold;color: #F00;background-color: #FF0; }
+#QUOTE { white-space: normal;font-family: Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+#CODE { white-space: normal;font-family: Courier, Courier New, Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif;font-size: 9px;line-height: 12px; }
+.codebuttons { font-size: 10px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.forminput, .textinput, .radiobutton, .checkbox { font-size: 11px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.thin { padding: 6px 0px 6px 0px;line-height: 140%;margin: 2px 0px 2px 0px;border-top: 1px solid #FFF;border-bottom: 1px solid #FFF; }
+.purple { font-weight: bold;color: purple; }
+.red { font-weight: bold;color: red; }
+.green { font-weight: bold;color: green; }
+.blue { font-weight: bold;color: blue; }
+.orange { font-weight: bold;color: #F90; }
+
+</style>
+                </head><body bgcolor='#FFFFFF' leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" alink='#000000' vlink='#000000'><!--TEMPLATE: skin_global, Template Part: BoardHeader-->
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+ <table  width="100%" cellspacing="6" id="submenu">
+ <tr>
+ <td>
+<center><img src="style_images/3/atb_members.gif" border="0" alt="" /> <a href='http://www.zoxaeus.com/ztuchat'>ZTU Chat</a>&nbsp;&nbsp;&nbsp;&nbsp;
+   <img src="style_images/3/atb_arcade.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Arcade'>Zoocade</a>&nbsp;&nbsp;&nbsp;<img src="style_images/3/atb_members.gif" border="0" alt="" /> <a href='http://zoxaeus.com/ZTForums/index.php?act=store'>Zuromart</a>&nbsp; &nbsp;&nbsp;<img src="style_images/3/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=pets'>ZooPets</a></center>
+ </td>
+ </tr>
+</table>
+<!--IBF.BANNER-->
+<div id='logostrip'>
+  <a href='http://zoxaeus.com/ZTForums/index.php?' title='Board Home'><img src='style_images/3/logo4.gif' alt='The Ultimate in Zoo Tycoon' border="0" /></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+ <td><a href=''>Zoo Tycoon Unlimited Forums</a><!--IBF.RULES--></td>
+ <td align="right">
+  <img src="style_images/3/atb_help.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Help'>Help</a>&nbsp;&nbsp;&nbsp;
+  <img src="style_images/3/atb_search.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=35'>Search</a>
+   &nbsp; &nbsp;&nbsp;<img src="style_images/3/atb_members.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Members'>Members</a>
+   &nbsp; &nbsp;&nbsp;<img src="style_images/3/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=calendar'>Calendar</a>
+   <!--IBF.CHATLINK-->
+   <!--IBF.TSLLINK-->
+ </td>
+</tr>
+</table>
+<!--TEMPLATE: skin_global, Template Part: Guest_bar-->
+
+  <table width="100%" id="userlinks" cellspacing="6">
+   <tr>
+    <td>Welcome Guest ( <a href='http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00'>Log In</a> | <a href='http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00'>Register</a> )</td>
+    <td align='right'><a href='http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=reval'>Resend Validation Email</a></td>
+   </tr>
+  </table>
+
+<br />
+<!--TEMPLATE: skin_global, Template Part: start_nav-->
+
+<div id='navstrip' align='left'><img src='style_images/3/nav.gif' border='0'  alt='&gt;' />&nbsp;
+<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unlimited Forums</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=SC&amp;c=2'>Zoo Tycoon The Game</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=35'>Information Booth</a><!--TEMPLATE: skin_global, Template Part: end_nav-->
+
+</div>
+<br />
+<!--TEMPLATE: skin_topic, Template Part: PageTop-->
+
+    <script language='javascript' type='text/javascript'>
+    <!--
+    
+    function link_to_post(pid)
+    {
+    	temp = prompt( "Manually copy the direct link to this post below to store the link in your computer's clipboard", "http://zoxaeus.com/ZTForums/index.php?showtopic=1427&view=findpost&p=" + pid );
+    	return false;
+    }
+    
+    function delete_post(theURL) {
+       if (confirm('Are you sure you want to delete this message?')) {
+          window.location.href=theURL;
+       }
+       else {
+          alert ('Ok, no action has been taken');
+       } 
+    }
+    
+    function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+    if (posleft != 0) { x = posleft }
+    if (postop  != 0) { y = postop  }
+    if (!scroll) { scroll = 1 }
+    if (!resize) { resize = 1 }
+    if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+      X = (screen.width  - width ) / 2;
+      Y = (screen.height - height) / 2;
+    }
+    if (scroll != 0) { scroll = 1 }
+    var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+	}
+	
+	function ShowHide(id1, id2) {
+	  if (id1 != '') expMenu(id1);
+	  if (id2 != '') expMenu(id2);
+	}
+	
+	function expMenu(id) {
+	  var itm = null;
+	  if (document.getElementById) {
+		itm = document.getElementById(id);
+	  } else if (document.all){
+		itm = document.all[id];
+	  } else if (document.layers){
+		itm = document.layers[id];
+	  }
+	
+	  if (!itm) {
+	   // do nothing
+	  }
+	  else if (itm.style) {
+		if (itm.style.display == "none") { itm.style.display = ""; }
+		else { itm.style.display = "none"; }
+	  }
+	  else { itm.visibility = "show"; }
+	}
+    //-->
+    </script>
+    
+<a name='top'></a>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap">&nbsp;</td>
+ <td align='right' width="80%"><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=35&amp;t=1427'><img src='style_images/3/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=35' title='Start a new topic'><img src='style_images/3/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=10&amp;f=35'><img src='style_images/3/t_poll.gif' border='0'  alt='Start Poll' /></a></td>
+</tr>
+</table>
+<br />
+<div class="tableborder">
+    <div class='maintitle'><img src='style_images/3/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Freeform play</b>, 21st year</div>
+	<!--{IBF.POLL}-->
+	<div align='right' class='postlinksbar'>
+	  <strong><!--{IBF.START_NEW_POLL}--><a href='http://zoxaeus.com/ZTForums/index.php?act=Track&amp;f=35&amp;t=1427'>Track this topic</a> |
+	  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=35&amp;t=1427'>Email this topic</a> |
+	  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=35&amp;t=1427'>Print this topic</a></strong>
+	</div>
+	
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12765-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12765'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=63'>TheBlueWhale</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12765); return false;" style="text-decoration:underline">Posted:</a></b> Aug 13 2004, 10:36 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12765'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Giant Panda<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Maintenance Worker<br />
+        Posts: 86<br />
+	  Zuros: 388<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=63">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=63'>View</a><br /><br />
+        Member No.: 63<br />
+        Joined: 25-March 04<br /><br />
+	Awards:  <a href='http://zoxaeus.com/ZTForums/index.php?act=Awards&id=63'>1</a><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2'>
+        <!-- THE POST 12765 -->
+        <div class='postcolor'> You know how when ya begin a freeform game, that many animals and accessories are locked, and it takes 15 months to unlock everything? Well to my surprise, after the 20th year of existance...everything that was locked in the beginning of the 1st year, gets locked again and it takes another 15 months to get everything unlocked again. Needless to say the zoo I worked long and hard on to get to the point it was at, went to hell. My system was to sell all animals expected to die within the upcoming months in December of each year, keep any full grown babies of those animals expected to die to keep the guests happy over the course of December. Then in January, sell all grown up babies, repair all the fencing to each exhibit, and adopt a fresh male/female pairing of animals to replace the dying ones. Well being that nearly every animal in my zoo was in the twilight of its life, I sold nearly all of em in December year 20. And when January rolled around, I went to begin repairing the fences. Low and behold I couldn&#39;t purchase any of the fences that I&#39;ve used, because they were locked. Nor could I adopt any animals, since they were all locked. I lost all my benefactors, My guests happiness went from a glorious 96 down to 60, My zoo rating went from 95 down to 45. I lost all the guests in my zoo. And I couldn&#39;t pay my employees. <br />Is there any cheat or something that guests around the lock?  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=63'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=63'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12772-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12772'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=229'>Bengal</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12772); return false;" style="text-decoration:underline">Posted:</a></b> Aug 13 2004, 11:01 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12772'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'><br /><br /><br /><br />
+        White Bengal Tiger<br />
+        <img src='http://zoxaeus.com/ZTForums/html/team_icons/DRT1.gif' border='0' alt='Group Icon' /><br /><br />
+        Group: DRT<br />
+        Posts: 135<br />
+	  Zuros: 445<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=229">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=229'>View</a><br /><br />
+        Member No.: 229<br />
+        Joined: 25-May 04<br /><br />
+	Awards: <i>None</i><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post1'>
+        <!-- THE POST 12772 -->
+        <div class='postcolor'> I would say that the freeform unlock would solve your problem as you don&#39;t have to unlock anything if you install it...except researchable items.  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=229'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=229'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12845-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12845'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=734'>gordon72497</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12845); return false;" style="text-decoration:underline">Posted:</a></b> Aug 14 2004, 07:24 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12845'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Anteater<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Zoo Visitor<br />
+        Posts: 1<br />
+	  Zuros: 19<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=734">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=734'>View</a><br /><br />
+        Member No.: 734<br />
+        Joined: 11-August 04<br /><br />
+	Awards: <i>None</i><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2'>
+        <!-- THE POST 12845 -->
+        <div class='postcolor'> how do you know when your animals are about to die<br />  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=734'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=734'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12853-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12853'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=17'>zootycoonlegolas</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12853); return false;" style="text-decoration:underline">Posted:</a></b> Aug 14 2004, 09:32 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12853'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Elvish Mod<br />
+        <img src='http://zoxaeus.com/ZTForums/html/team_icons/DRT1.gif' border='0' alt='Group Icon' /><br /><br />
+        Group: DRT<br />
+        Posts: 2003<br />
+	  Zuros: 839<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=17">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=17'>View</a><br /><br />
+        Member No.: 17<br />
+        Joined: 14-January 04<br /><br />
+	Awards:  <a href='http://zoxaeus.com/ZTForums/index.php?act=Awards&id=17'>1</a><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post1'>
+        <!-- THE POST 12853 -->
+        <div class='postcolor'> you cant tell if they are about to die unless they are really sick and don&#39;t have someone takeing care of them.. you will get a message that says your animal has died.  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=17'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=17'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12860-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12860'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=63'>TheBlueWhale</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12860); return false;" style="text-decoration:underline">Posted:</a></b> Aug 14 2004, 10:55 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12860'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Giant Panda<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Maintenance Worker<br />
+        Posts: 86<br />
+	  Zuros: 388<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=63">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=63'>View</a><br /><br />
+        Member No.: 63<br />
+        Joined: 25-March 04<br /><br />
+	Awards:  <a href='http://zoxaeus.com/ZTForums/index.php?act=Awards&id=63'>1</a><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2'>
+        <!-- THE POST 12860 -->
+        <div class='postcolor'> What I mean is...for animals about to die, is that some animals die from old age around a certain time. Like when ya adopt an anteater, in about a years time it will die from old age. Well cared for it will live between 11 and 13 month. So I know when the 11th month of the anteaters existance in my zoo, it will die from old age shortly...so if I sell it I can make some kind of revenue. Other animals that live about a year (12 months) are the gazelle, blackbuck, sea lion, penguin, arctic wolf, zebra, wild horse, jaguar, cougar. Kangaroos, giraffes, bison all live 2 years (24 months). Chimps, gorillas, and orangutans I think live about 4 years (48 months).  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=63'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=63'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12861-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12861'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=63'>TheBlueWhale</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12861); return false;" style="text-decoration:underline">Posted:</a></b> Aug 14 2004, 10:57 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12861'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Giant Panda<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Maintenance Worker<br />
+        Posts: 86<br />
+	  Zuros: 388<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=63">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=63'>View</a><br /><br />
+        Member No.: 63<br />
+        Joined: 25-March 04<br /><br />
+	Awards:  <a href='http://zoxaeus.com/ZTForums/index.php?act=Awards&id=63'>1</a><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post1'>
+        <!-- THE POST 12861 -->
+        <div class='postcolor'> What&#39;s the freeform unlock? Is that something I need to download?  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=63'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=63'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12869-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12869'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=2'>zootycoonunlimited</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12869); return false;" style="text-decoration:underline">Posted:</a></b> Aug 15 2004, 12:56 AM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12869'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'><br /><br /><br /><br />
+        ZTU Webmisstress<br />
+        <img src='http://zoxaeus.com/ZTForums/html/team_icons/admin1.gif' border='0' alt='Group Icon' /><br /><br />
+        Group: Admin<br />
+        Posts: 1809<br />
+	  Zuros: 1278<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=2">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=2'>View</a><br /><br />
+        Member No.: 2<br />
+        Joined: 1-January 04<br /><br />
+	Awards:  <a href='http://zoxaeus.com/ZTForums/index.php?act=Awards&id=2'>2</a><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2'>
+        <!-- THE POST 12869 -->
+        <div class='postcolor'> yes, the freeform unlock is a download that we have available....Also, I believe that PZ did an article on the lifespan of animals... It can be found <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=408' target='_blank'>here</a>  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=2'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=2'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a><a href='http://www.zootycoonunlimited.com' target='_blank'><img src='style_images/3/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=MSN&amp;MID=2','Pager','450','330','0','1','1','1')"><img src='style_images/3/p_msn.gif' border='0' alt='MSN' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12891-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12891'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=391'>ACE 72</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12891); return false;" style="text-decoration:underline">Posted:</a></b> Aug 15 2004, 03:40 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12891'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post1'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Gray Wolf<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Maintenance Worker<br />
+        Posts: 19<br />
+	  Zuros: 108<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=391">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=391'>View</a><br /><br />
+        Member No.: 391<br />
+        Joined: 3-July 04<br /><br />
+	Awards: <i>None</i><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post1'>
+        <!-- THE POST 12891 -->
+        <div class='postcolor'> How would it work?  The freeform unlock.  What does it unlock? and finally, I click on the link and it took me to the lifespan page.  A great page, but not freeform unlock.  OH YA, If I got the unlock, would it work for exsisting zoos or only ones started all over?  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=391'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=391'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: RenderRow-->
+
+	<!--Begin Msg Number 12892-->
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry12892'></a><span class='normalname'><a href='http://zoxaeus.com/ZTForums/index.php?showuser=391'>ACE 72</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        <span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(12892); return false;" style="text-decoration:underline">Posted:</a></b> Aug 15 2004, 03:42 PM</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=06&amp;f=35&amp;t=1427&amp;p=12892'><img src='style_images/3/p_quote.gif' border='0'  alt='Quote Post' /></a>
+      </div>
+      
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2'>
+        <span class='postdetails'><br /><br /><br /><br />
+        Gray Wolf<br />
+        <img src='style_images/3/pip.gif' border='0'  alt='*' /><img src='style_images/3/pip.gif' border='0'  alt='*' /><br /><br />
+        Group: Maintenance Worker<br />
+        Posts: 19<br />
+	  Zuros: 108<br />
+	  MunjPets: <a href="http://zoxaeus.com/ZTForums/index.php?act=pets&amp;code=viewothers&amp;id=391">0</a><br />														  
+        Member Inventory: <a href='http://zoxaeus.com/ZTForums/index.php?act=store&code=view_inventory&memberid=391'>View</a><br /><br />
+        Member No.: 391<br />
+        Joined: 3-July 04<br /><br />
+	Awards: <i>None</i><br />
+	
+         </span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/3/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2'>
+        <!-- THE POST 12892 -->
+        <div class='postcolor'> sorry, I found it.  Don&#39;t answer the link question.  </div>
+        
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><b></b></td>
+      <td class='darkrow3' nowrap="nowrap" align='left'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3' style='float:left;width:auto'>
+        <a href='http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=391'><img src='style_images/3/p_pm.gif' border='0'  alt='PM' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=391'><img src='style_images/3/p_email.gif' border='0'  alt='Email Poster' /></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+         
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'><img src='style_images/3/p_up.gif' alt='Top' border='0' /></a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    
+<!--TEMPLATE: skin_topic, Template Part: TableFooter-->
+
+      
+      <!--TEMPLATE: skin_topic, Template Part: topic_active_users-->
+
+	  <div class="activeuserstrip">0 User(s) are reading this topic (0 Guests and 0 Anonymous Users)</div>
+	  <div class='row2' style='padding:6px'>0 Members: </div>
+
+      <div class="activeuserstrip" align="center">&laquo; <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1427&amp;view=old'>Next Oldest</a> &#0124; <strong><a href='http://zoxaeus.com/ZTForums/index.php?showforum=35'>Information Booth</a></strong> &#0124; <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1427&amp;view=new'>Next Newest</a> &raquo;</div>
+</div>
+ 
+<br />
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap"><!--TEMPLATE: skin_topic, Template Part: topic_opts_closed-->
+
+<a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/3/t_options.gif' border='0'  alt='Topic Options' /></a>
+</td>
+ <td align='right' width="80%"><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=35&amp;t=1427'><img src='style_images/3/t_reply.gif' border='0'  alt='Reply to this topic' /></a><!--IBF.QUICK_REPLY_CLOSED--><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=35' title='Start a new topic'><img src='style_images/3/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=10&amp;f=35'><img src='style_images/3/t_poll.gif' border='0'  alt='Start Poll' /></a></td>
+</tr>
+</table>
+<!--IBF.QUICK_REPLY_OPEN-->
+<!--TEMPLATE: skin_topic, Template Part: topic_opts_open-->
+
+<div id='topic_open' style='display:none;z-index:2;'>
+    <div class="tableborder">
+	  <div class='maintitle'><img src='style_images/3/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+	  <div class='tablepad'>
+	   <b><a href='http://zoxaeus.com/ZTForums/index.php?act=Track&amp;f=35&amp;t=1427'>Track this topic</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a reply has been made to this topic and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://zoxaeus.com/ZTForums/index.php?act=Track&amp;f=35&amp;type=forum'>Subscribe to this forum</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a new topic is posted in this forum and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=35&amp;t=1427'>Download / Print this Topic</a></b>
+	   <br />
+	   <span class='desc'>Download this topic in different formats or view a printer friendly version.</span>
+	 </div>
+   </div>
+</div>
+
+<br />
+
+<div align='right'><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value='-1'>News</option>
+<option value="1">&nbsp;&nbsp;- Admin Announcements </option><!--fx:1-->
+<option value="54">&nbsp;&nbsp;- Board Updates </option><!--fx:54-->
+<option value="53">&nbsp;&nbsp;---- Special Events </option>
+<option value="25">&nbsp;&nbsp;- Staff Vacancies </option><!--fx:25-->
+<option value="13">&nbsp;&nbsp;- Bugs &amp; Suggestions </option><!--fx:13-->
+<option value="47">&nbsp;&nbsp;---- Forum FAQs </option>
+<option value='-1'>Zoo Tycoon The Game</option>
+<option value="32">&nbsp;&nbsp;- Zoo Entrance </option><!--fx:32-->
+<option value="35" selected="selected">&nbsp;&nbsp;- Information Booth </option><!--fx:35-->
+<option value="85">&nbsp;&nbsp;---- Hints &amp; Tips </option>
+<option value="36">&nbsp;&nbsp;---- FAQs </option>
+<option value="68">&nbsp;&nbsp;---- Game Info </option>
+<option value="37">&nbsp;&nbsp;---- Tech Support </option>
+<option value="38">&nbsp;&nbsp;- Tour Guides </option><!--fx:38-->
+<option value="39">&nbsp;&nbsp;---- Scenario Walkthroughs </option>
+<option value="62">&nbsp;&nbsp;---- Exhibit Building Workshops </option>
+<option value="57">&nbsp;&nbsp;---- Guides </option>
+<option value="46">&nbsp;&nbsp;---- Articles </option>
+<option value="17">&nbsp;&nbsp;- Zookeepers Area </option><!--fx:17-->
+<option value="24">&nbsp;&nbsp;---- Mixed Exhibits </option>
+<option value="19">&nbsp;&nbsp;---- Zoo Tycoon Animals </option>
+<option value="20">&nbsp;&nbsp;---- Dino Digs Animals </option>
+<option value="21">&nbsp;&nbsp;---- Marine Mania Animals </option>
+<option value="22">&nbsp;&nbsp;---- Microsoft Download Animals </option>
+<option value="23">&nbsp;&nbsp;---- Unlocked Animals </option>
+<option value="5">&nbsp;&nbsp;- Photo Booth</option>
+<option value="61">&nbsp;&nbsp;---- Gallery </option>
+<option value="60">&nbsp;&nbsp;---- ZT Gallery </option>
+<option value="45">&nbsp;&nbsp;- Lab </option><!--fx:45-->
+<option value="91">&nbsp;&nbsp;---- Wishlist </option>
+<option value="95">&nbsp;&nbsp;---- Designers Workshop </option>
+<option value="65">&nbsp;&nbsp;- The Buzz.... </option><!--fx:65-->
+<option value="56">&nbsp;&nbsp;- Publicity </option><!--fx:56-->
+<option value="75">&nbsp;&nbsp;- Zoologically Speaking</option>
+<option value="34">&nbsp;&nbsp;---- Real Life Zoos </option>
+<option value="76">&nbsp;&nbsp;---- Animals </option>
+<option value="77">&nbsp;&nbsp;---- Foliage </option>
+<option value="93">&nbsp;&nbsp;---- Weekly Web Watch </option>
+<option value="94">&nbsp;&nbsp;---- Remaining Wonders </option>
+<option value='-1'>Zoo Tycoon 2</option>
+<option value="26">&nbsp;&nbsp;- News </option><!--fx:26-->
+<option value="64">&nbsp;&nbsp;- Info </option><!--fx:64-->
+<option value="89">&nbsp;&nbsp;- Press </option><!--fx:89-->
+<option value="27">&nbsp;&nbsp;- General Discussion </option><!--fx:27-->
+<option value="28">&nbsp;&nbsp;- Screenshots &amp; Videos </option><!--fx:28-->
+<option value="90">&nbsp;&nbsp;- Wishlist </option><!--fx:90-->
+<option value="88">&nbsp;&nbsp;- Zoo Tycoon 2 Beta </option><!--fx:88-->
+<option value='-1'>ZTU Member Area</option>
+<option value="80">&nbsp;&nbsp;- ZTU Clubs</option>
+<option value="81">&nbsp;&nbsp;---- Club Announcements </option>
+<option value="82">&nbsp;&nbsp;---- Bengal Tiger Club </option>
+<option value="87">&nbsp;&nbsp;---- Aqua Artists Club </option>
+<option value="84">&nbsp;&nbsp;---- Club Leader Forum </option>
+<option value="79">&nbsp;&nbsp;- ZTU Member Forums</option>
+<option value="40">&nbsp;&nbsp;---- Introduce Yourself </option>
+<option value="43">&nbsp;&nbsp;---- Member Forum </option>
+<option value="63">&nbsp;&nbsp;---- Member of the Month </option>
+<option value="66">&nbsp;&nbsp;---- Around the House </option>
+<option value="67">&nbsp;&nbsp;---- In the Kitchen </option>
+<option value="49">&nbsp;&nbsp;---- Sell, Swap and Trade </option>
+<option value="42">&nbsp;&nbsp;---- Chat </option>
+<option value="78">&nbsp;&nbsp;- ZTU Benefactor Forums</option>
+<option value='-1'>Zoo Tycoon Unlimited</option>
+<option value="8">&nbsp;&nbsp;- Zoo Tycoon Unlimited Updates </option><!--fx:8-->
+<option value="86">&nbsp;&nbsp;---- Birthday Celebration Zoo Building Event </option>
+<option value="14">&nbsp;&nbsp;- Downloads </option><!--fx:14-->
+<option value="92">&nbsp;&nbsp;---- Top Secret&#33; </option>
+<option value="9">&nbsp;&nbsp;- Contests </option><!--fx:9-->
+<option value="48">&nbsp;&nbsp;- Storefront </option><!--fx:48-->
+<option value="10">&nbsp;&nbsp;- Feedback and Suggestions </option><!--fx:10-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form></div>
+
+<br />
+<br clear='all' />
+<br />
+<div align='center'>[ Script Execution time: 1.6997 ] &nbsp; [ 13 queries used ] &nbsp; [ GZIP Enabled ] </div>
+<br /><!-- Copyright Information -->
+
+<div align='center' class='copyright'>Powered by <a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a>(U) v1.3 Final &copy; 2003 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div></body></html>

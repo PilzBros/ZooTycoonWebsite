@@ -1,0 +1,2462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Zootek - Where The Animals Play!</title>
+<META name="Description" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+<meta name="language" content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="rating" content="general">
+<meta name="distribution" content="global">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+}
+
+body
+{
+	background: #7246B9;
+	color: #000;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	text-align: center;
+}
+
+table,
+tr,
+td
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table
+{
+	width: 100%;
+}
+
+td,
+.divpad
+{
+	padding: 5px;
+}
+
+form
+{
+	display: inline;
+}
+
+img
+{
+	vertical-align: middle;
+	border: none;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #000;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 94%;
+	background: transparent;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #551A8B;
+	border: 1px solid #E6E8FA;
+	padding: 1px 3px 1px 3px;
+	background-color: #551A8B;
+	color: #E6E8FA;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #551A8B;
+	background-color: #551A8B;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.pagecurrent
+{
+	background: #314E8C;
+	background-color: #314E8C;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #E6E8FA;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+	color: #E6E8FA;
+	background-color: #551A8B;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+	color: #E6E8FA;
+}
+
+.fauxbutton
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	background-color: #E6E8FA;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #551A8B;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+	background-color: #E6E8FA;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #551A8B;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #551A8B;
+}
+
+.fullimagewrap
+{
+	background: #E6E8FA;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #E6E8FA;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #FFF;
+	border: 0 !important;
+	border-bottom: 1px solid #551A8B !important;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #FFF;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #D9D9F3 !important;
+	border: 0 !important;
+	border-top: 1px solid #551A8B !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #D9D9F3 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrapp p.pin
+{
+	background: #D9D9F3 !important;
+	text-align: center !important;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/purplerain/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	line-height: 150%;
+	background-color: #D9D9F3;
+	color: #000;
+}
+
+#ucpmenu p
+{
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+#ucpcontent p
+{
+	padding: 10px;
+	background-color: #D9D9F3;
+	background: #D9D9F3;
+}
+
+.activeuserstrip
+{
+	background: #E6E8FA;
+	padding: 6px;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.signature
+{
+	background: transparent;
+	color: #551A8B;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+	color: #551A8B;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.post2,
+.bg3
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #F8E0FF;
+	background: #F8E0FF;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8E0FF;
+	color: #000;
+	background: #F8E0FF;
+}
+
+.row1
+{
+	background: #E6E8FA;
+	color: #000;
+	background-color: #E6E8FA;
+}
+
+.row2
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.darkrow1
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	color: #000;
+}
+
+.darkrow3
+{
+	background: #D6CFEF;
+	color: #3A4F6C;
+	background-color: #D6CFEF;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #D6CFEF;
+	border: 1px solid #551A8B;
+	background-color: #D6CFEF;
+	color: #000;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+	background: transparent;
+	border: 1px solid #551A8B;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #040404;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #000;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #E6E8FA;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: transparent;
+	border: transparent;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #FFF;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	background-color: #CCCCFF;
+	background: #CCCCFF;
+}
+
+.calday,
+.calweekday
+{
+	background: #AAAAFF;
+	color: #000;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	text-align: right;
+	background-color: #D6CFEF;
+}
+
+.calweekday
+{
+	border-right: 1px solid #551A8B;
+	color: #551A8B;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #D6CFEF;
+	background: #D6CFEF;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #CCCCFF;
+	height: 100px;
+	vertical-align: top;
+	background-color: #CCCCFF;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #D6CFEF;
+	height: auto;
+	background-color: #D6CFEF;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.celltoday,
+.mcelltoday
+{
+	background-color: #551A8B;
+	background: #551A8B;
+}
+
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+input.button
+{
+	width: auto;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	border: 1px solid #551A8B;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: transparent;
+}
+
+.gobutton
+{
+	background: transparent;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	vertical-align: middle;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+	background-color: #D9D9F3;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.formtable td.formright,
+.pformright
+{
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D6CFEF;
+	border: 1px solid #FFF;
+	font-weight: normal;
+	background-color: #D6CFEF;
+}
+
+.formsubtitle
+{
+	color: #000;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip
+{
+	background: #E6E8FA;
+	border: #551A8B;
+	font-weight: normal;
+	background-color: #E6E8FA;
+}
+
+.quotetop
+{
+	background: #D6CFEF url(style_images/purplerain/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+	background-color: #D6CFEF;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+	background-color: #FAFCFE;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/purplerain/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #000;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+	background-color: #FAFCFE;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #000;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+	background-color: #FAFCFE;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	background-color: #551A8B;
+	color: #FFF;
+}
+
+.borderwrapm
+{
+	margin: 3px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #551A8B;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	text-align: center;
+}
+
+.subtitlediv
+{
+	border: 1px solid #551A8B;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8247B7url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: #8247B7 url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #B4D1D0;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1D0;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #8247B7;
+	border: 1px solid #551A8B;
+	background-color: #8247B7;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background:#8247B7;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: #transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #F9F9F9;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #EEE;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: transparent url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #551A8B;
+	background-color: #F4E7EA;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+
+</style> 
+ 
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zootek.thecrazyturtle.com/forums/index.php?";
+ var ipb_input_f      = "";
+ var ipb_input_t      = "";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zootek.thecrazyturtle.com";
+ var ipb_var_cookie_path   = "";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.thecrazyturtle.com">Zootek</a>&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->	<!--<a href="http://www.in2skinz.invisionzone.com/pd_04_index.htm">Gallery</a>--></a><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade'>Arcade</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=store'>IBStore</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads">Downloads</a>
+<br />
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Search&amp;f=">Search</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members">Members</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=calendar">Calendar</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help'>Help</a ><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+
+		<!--ipb.rightlinks.end--></p>
+	</div><div id="logostrip"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?'><!--ipb.logo.start--><left><img src='style_images/purplerain/logo_left.jpg' alt='' width='100%' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<!--GFMESSAGE-->
+<div id="navstrip">&nbsp;
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules"> <font face="Comic Sans MS Bold" size=4>Forum Rules</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/index.php?act=downloads"><font face="Comic Sans MS Bold" size=4>Downloads</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/index.php?act=Arcade"><font face="Comic Sans MS Bold" size=4>Arcade</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/chat/flashchat.php"><font face="Comic Sans MS Bold" size=4>Live Chat</font></a>
+<br /><br />
+<a href="http://www.zootek.thecrazyturtle.com/index.php" target="_blank"><font face="Comic Sans MS Bold" size=4>ZooTek Nature Encylopedia</font></a>&nbsp;&nbsp;&nbsp;&nbsp;</a>
+</center><br /><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=idx'>Zootek Evolved</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript" src="jscripts/ipb_board.js"></script>
+<table cellspacing="0" class="newslink">
+	<tr>
+		<td><b>Welcome back; your last visit was: <span>Today, 07:09 AM</span></b><!-- IBF.NEWSLINK --></td>
+		<td align="right" valign="middle"><form action="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=01&amp;CookieDate=1" method="post">
+				<input type="text" size="20" name="UserName" onfocus="this.value=''" value="User Name" />
+				<input type="password" size="20" name="PassWord" onfocus="this.value=''" value="ibfrules" />
+				<input class="button" type="image" src="style_images/purplerain/login-button.gif" />
+			</form>		</td>
+	</tr>
+</table>
+<br /><div class="borderwrap" style="display:none" id="fc_3">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(3, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=3">Tek News Desk</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_3">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(3, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=3">Tek News Desk</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=4">Website Discussion</a></b><br /><span class="forumdesc">This is the site news area. A place to find anything that has to do with the site itself, and updates on new site happenings and features.<br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=54">Signature Images</a><br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a></i></span></td>
+			<td align="center" class="row1">28</td>
+			<td align="center" class="row1">296</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1400&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 09:53 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1400&amp;view=getnewpost' title='Go to the first unread post: Arcade issue'>Arcade issue</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=5'>CristiJaberJaws</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=5">Arcade and IBStore Discussion</a></b><br /><span class="forumdesc">This is the Arcade and IBStore news area. A place to find anything that has to do with the Arcade and IBStore.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a></i></span></td>
+			<td align="center" class="row1">4</td>
+			<td align="center" class="row1">65</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=451&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 12:00 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=451&amp;view=getnewpost' title='Go to the first unread post: Arcade'>Arcade</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_6">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(6, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=6">Zoo Tycoon 1 - The First ZT Game</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_6">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(6, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=6">Zoo Tycoon 1 - The First ZT Game</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=7">General Discussion</a></b><br /><span class="forumdesc">Anything related to the first Zoo Tycoon game that doesn't have a place of it's own.<br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=50">ZT1 Wishlist</a><br /><i></i></span></td>
+			<td align="center" class="row1">11</td>
+			<td align="center" class="row1">38</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1394&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 12:27 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1394&amp;view=getnewpost' title='Go to the first unread post: combined dll files for ZT1'>combined dll files for ZT1</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=295'>ageise02</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=8">Screenshots</a></b><br /><span class="forumdesc">Screenshots from ZT1 only.<br /><i></i></span></td>
+			<td align="center" class="row1">17</td>
+			<td align="center" class="row1">250</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1111&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 19 2005, 11:29 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1111&amp;view=getnewpost' title='Go to the first unread post: ZG&#39;s Zoological screenshots'>ZG&#39;s Zoological screens...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=24'>Marlizdu</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=9">Zoo Tycoon 1 Articles</a></b><br /><span class="forumdesc">A place for articles related to ZT1.<br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=65">ZooTek Download Lists</a><br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=12'>Missy</a></i></span></td>
+			<td align="center" class="row1">16</td>
+			<td align="center" class="row1">244</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1342&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 14 2005, 12:56 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1342&amp;view=getnewpost' title='Go to the first unread post: Downloads in Pictures'>Downloads in Pictures</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=17'>Jane</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=10">Game Support</a></b><br /><span class="forumdesc">A ZT1 Help Desk. This is for technical issues only. Any game playing questions should be in the General ares.<br /><i></i></span></td>
+			<td align="center" class="row1">4</td>
+			<td align="center" class="row1">38</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1001&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 10:32 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1001&amp;view=getnewpost' title='Go to the first unread post: Expanding Updates Folder'>Expanding Updates Folder</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=11">APE</a></b><br /><span class="forumdesc">Anything to do with the APE tool goes here.<br /><i></i></span></td>
+			<td align="center" class="row1">13</td>
+			<td align="center" class="row1">46</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1370&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 19 2005, 06:42 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1370&amp;view=getnewpost' title='Go to the first unread post: Fences'>Fences</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=48'>aqua_dragon</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=12">Current Projects</a></b><br /><span class="forumdesc">Tell us what you are working on for ZT1, and see what others are doing.<br /><i></i></span></td>
+			<td align="center" class="row1">8</td>
+			<td align="center" class="row1">228</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=884&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 01:46 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=884&amp;view=getnewpost' title='Go to the first unread post: Genki&#39;s Projects'>Genki&#39;s Projects</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_13">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(13, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=13">Zoo Tycoon 2</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_13">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(13, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=13">Zoo Tycoon 2</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=14">General Discussion</a></b><br /><span class="forumdesc">Anything about ZT2 that doesn't have it's own forum.<br /><i></i></span></td>
+			<td align="center" class="row1">18</td>
+			<td align="center" class="row1">89</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1383&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 06:06 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1383&amp;view=getnewpost' title='Go to the first unread post: Zoo Tycoon 2 Expansion has arrived&#33;'>Zoo Tycoon 2 Expansion has ...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=23'>Menolly</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=15">Screenshots</a></b><br /><span class="forumdesc">Screenshots from ZT2.<br /><i></i></span></td>
+			<td align="center" class="row1">12</td>
+			<td align="center" class="row1">122</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1407&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 10:26 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1407&amp;view=getnewpost' title='Go to the first unread post: Missy&#39;s screenshots'>Missy&#39;s screenshots</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=12'>Missy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=16">Wish Lists</a></b><br /><span class="forumdesc">What would you like to see in the game?<br /><i></i></span></td>
+			<td align="center" class="row1">5</td>
+			<td align="center" class="row1">26</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1328&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 12 2005, 10:06 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1328&amp;view=getnewpost' title='Go to the first unread post: I think...'>I think...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=88'>Amber1983</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=17">Game Support</a></b><br /><span class="forumdesc">A ZT2 Help Desk. This is for technical issues only. Any game playing questions should be in the General ares.<br /><i></i></span></td>
+			<td align="center" class="row1">3</td>
+			<td align="center" class="row1">12</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1164&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 3 2005, 12:24 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1164&amp;view=getnewpost' title='Go to the first unread post: my water is grey'>my water is grey</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=88'>Amber1983</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_18">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(18, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=18">Downloads and Resources</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_18">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(18, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=18">Downloads and Resources</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=19">New Zootek Downloads</a></b><br /><span class="forumdesc">Here is where we will list new downloads offered from Zootek.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=3'>Brandi</a></i></span></td>
+			<td align="center" class="row1">30</td>
+			<td align="center" class="row1">8</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1356&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 14 2005, 12:47 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1356&amp;view=getnewpost' title='Go to the first unread post: [Packs] Lion&#39;s Pride Pack'>[Packs] Lion&#39;s Pride Pack</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=6'>Coeur de lion</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=20">Zootek Downloads discussion</a></b><br /><span class="forumdesc">This is the area to discuss Zootek downloads. Discussion of non-Zootek downloads should be in the general game ares.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=3'>Brandi</a></i></span></td>
+			<td align="center" class="row1">13</td>
+			<td align="center" class="row1">107</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1325&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 23 2005, 09:21 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1325&amp;view=getnewpost' title='Go to the first unread post: Secret Garden Pack'>Secret Garden Pack</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=21">Other Zoo Tycoon fansites</a></b><br /><span class="forumdesc">Here you can find information about other ZT Fansites and what they have to offer.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=13'>fern</a></i></span></td>
+			<td align="center" class="row1">29</td>
+			<td align="center" class="row1">124</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=361&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 04:57 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=361&amp;view=getnewpost' title='Go to the first unread post: Zoo Tycoon Unleashed'>Zoo Tycoon Unleashed</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_22">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(22, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=22">Zootek Clubs &amp; Contests</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_22">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(22, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=22">Zootek Clubs &amp; Contests</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=23">General Club Area</a></b><br /><span class="forumdesc">Find and Join a club. Look here to see what's happening in the clubs. <br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=24">Critter Keepers of the Zootek Ark</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=25">The Dragon Riders</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=26">The Llama Stealing Moose</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=52">The Lion&#39;s Pride</a><br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=2'>Savannahjan</a></i></span></td>
+			<td align="center" class="row1">73</td>
+			<td align="center" class="row1">930</td>
+			<td class="row1" nowrap="nowrap"> <span>Yesterday, 10:25 PM<br /><b>In:</b>&nbsp;<i>Protected Forum</i><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=27'>flying_lioness</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=27">Contests</a></b><br /><span class="forumdesc">Any Zootek related contest can be found here. <br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=2'>Savannahjan</a></i></span></td>
+			<td align="center" class="row1">16</td>
+			<td align="center" class="row1">339</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1145&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 11:03 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1145&amp;view=getnewpost' title='Go to the first unread post: October Individual Contest'>October Individual Contest</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=2'>Savannahjan</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_28">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(28, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=28">Tek Life</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_28">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(28, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=28">Tek Life</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=29">Introductions</a></b><br /><span class="forumdesc">Tell us about yourself. What do you like to do? How did you find us?<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=9'>Jordan</a></i></span></td>
+			<td align="center" class="row1">1</td>
+			<td align="center" class="row1">97</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=12&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 12:24 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=12&amp;view=getnewpost' title='Go to the first unread post: Welcome&#33;'>Welcome!</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=30">Member Chat</a></b><br /><span class="forumdesc">A place to kick back and talk about almost anything - almost. No flaming, and remember that this is a family oriented site. Anything deemed questionable will be removed.<br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=48">Literary Work</a><br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=9'>Jordan</a></i></span></td>
+			<td align="center" class="row1">94</td>
+			<td align="center" class="row1">2,016</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1389&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 02:25 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1389&amp;view=getnewpost' title='Go to the first unread post: LOST character poll'>LOST character poll</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=17'>Jane</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=31">Prof. Paul&#39;s Study</a></b><br /><span class="forumdesc">Prof. Paul is our resident zoologist and creator of the ZTNE. <br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></i></span></td>
+			<td align="center" class="row1">18</td>
+			<td align="center" class="row1">183</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=11&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 02:29 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=11&amp;view=getnewpost' title='Go to the first unread post: The Zoo Tek Nature Encyclopedia'>The Zoo Tek Nature Encyclop...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=32">Posts Gone Wild</a></b><br /><span class="forumdesc">Drop in, play a forum game, read or post a joke. This is the place to get a little nutty. Remember though that this is a family place and questionable material will be removed.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=9'>Jordan</a></i></span></td>
+			<td align="center" class="row1">41</td>
+			<td align="center" class="row1">2,616</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1285&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 12:58 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1285&amp;view=getnewpost' title='Go to the first unread post: First Thought Again'>First Thought Again</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=34'>Carrie</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bc_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=33">Game Tek</a></b><br /><span class="forumdesc">The place to discuss any game that isn't named ZooTycoon.<br /><b>Subforums:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=34">Pc Games</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=35">Game Cube</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=36">PS2</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=37">XBox</a><br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=9'>Jordan</a></i></span></td>
+			<td align="center" class="row1">35</td>
+			<td align="center" class="row1">81</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1391&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 20 2005, 09:38 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1391&amp;view=getnewpost' title='Go to the first unread post: Pokemon XD &amp; Pokemon Colosseum'>Pokemon XD &amp; Pokemon Co...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=302'>Kesenai Tsumi</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=38">The Kitchen Sink</a></b><br /><span class="forumdesc">A place to share your favorite recipes.<br /><i></i></span></td>
+			<td align="center" class="row1">87</td>
+			<td align="center" class="row1">62</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=930&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 20 2005, 10:57 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=930&amp;view=getnewpost' title='Go to the first unread post: Pumpkin Bars'>Pumpkin Bars</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=39">Tek Garden Club</a></b><br /><span class="forumdesc">Exchange tips or even seeds in the Garden Club. <br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></i></span></td>
+			<td align="center" class="row1">17</td>
+			<td align="center" class="row1">49</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=871&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 19 2005, 12:08 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=871&amp;view=getnewpost' title='Go to the first unread post: My Garden'>My Garden</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=88'>Amber1983</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=40">Computers &amp; PC Support</a></b><br /><span class="forumdesc">Computers are fun, until something goes wrong. Here is the place to seek help for all those moments when your PC doesn't seem to like you anymore.<br /><i>Forum Led by:  <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a></i></span></td>
+			<td align="center" class="row1">10</td>
+			<td align="center" class="row1">59</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=971&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 1 2005, 12:51 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=971&amp;view=getnewpost' title='Go to the first unread post: Computer  Question'>Computer  Question</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=1'>Crazy Turtle</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=51">Investigative Reports</a></b><br /><span class="forumdesc">Tis area is for the Clubs to post special reports.<br /><i></i></span></td>
+			<td align="center" class="row1">3</td>
+			<td align="center" class="row1">12</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=856&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Sep 22 2005, 01:45 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=856&amp;view=getnewpost' title='Go to the first unread post: Discover the Galapagos Islands&#33;'>Discover the Galapagos Isla...</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=55">BooTek Oktoberfest</a></b><br /><span class="forumdesc">Welcome to the first annual Tek Oktoberfest activities!<br /><i></i></span></td>
+			<td align="center" class="row1">24</td>
+			<td align="center" class="row1">1,007</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1218&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 09:09 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1218&amp;view=getnewpost' title='Go to the first unread post: Autumn This or That'>Autumn This or That</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=24'>Marlizdu</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=64">ZooTek Art Gallery</a></b><br /><span class="forumdesc">A forum for members to display their artistic talents.<br /><i></i></span></td>
+			<td align="center" class="row1">5</td>
+			<td align="center" class="row1">97</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1366&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 03:53 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1366&amp;view=getnewpost' title='Go to the first unread post: AAAi8J'>AAAi8J</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_56">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(56, 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=56">ZooTek International</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_56">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(56, 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=56">ZooTek International</a></p>
+	</div>
+	<table cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=57">United Kingdom</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">14</td>
+			<td align="center" class="row1">182</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1392&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 21 2005, 05:18 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1392&amp;view=getnewpost' title='Go to the first unread post: A very important day today'>A very important day today</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=6'>Coeur de lion</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=58">Ireland</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">8</td>
+			<td align="center" class="row1">68</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1265&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 06:21 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1265&amp;view=getnewpost' title='Go to the first unread post: A natter'>A natter</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=59">Sweden</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">5</td>
+			<td align="center" class="row1">25</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1397&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 07:48 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1397&amp;view=getnewpost' title='Go to the first unread post: An American In Sweden'>An American In Sweden</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=17'>Jane</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=60">Canada</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">2</td>
+			<td align="center" class="row1">4</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1268&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 10 2005, 05:33 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1268&amp;view=getnewpost' title='Go to the first unread post: I AM Canadian &#33;'>I AM Canadian !</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=88'>Amber1983</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=61">New Zealand</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">0</td>
+			<td align="center" class="row1">0</td>
+			<td class="row1" nowrap="nowrap"> <span>--<br /><b>In:</b>&nbsp;----<br /><b>By:</b> ----</span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=62">The Netherlands</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">9</td>
+			<td align="center" class="row1">24</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1295&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 12 2005, 05:28 AM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1295&amp;view=getnewpost' title='Go to the first unread post: Famous Dutch people'>Famous Dutch people</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=69'>DiZZY</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><img src='style_images/purplerain/bf_nonew.gif' border='0'  alt='No New Posts' /></td>
+			<td class="row2"><b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=63">United States</a></b><br /><span class="forumdesc"><br /><i></i></span></td>
+			<td align="center" class="row1">7</td>
+			<td align="center" class="row1">39</td>
+			<td class="row1" nowrap="nowrap"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1284&amp;view=getlastpost" title="Go to the last post"><img src='style_images/purplerain/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 20 2005, 03:53 PM<br /><b>In:</b>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1284&amp;view=getnewpost' title='Go to the first unread post: Declaration of Independence'>Declaration of Independence</a><br /><b>By:</b> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=242'>DaDieselDude05</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><!-- Board Stats -->
+<div class="toplinks"><span><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=06">Delete cookies set by this board</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=05">Mark all posts as read</a></span></div>
+<div class="borderwrap" style="display:none" id="fc_stat">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory('stat', 0);"><img src='style_images/purplerain/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Board Statistics</p>
+	</div>
+	<div class="subtitlediv"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=search&amp;CODE=getnew&amp;active=1&amp;lastdate=86400">Today's active topics</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Stats&amp;CODE=leaders">The moderating team</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Stats">Today's top 10 posters</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members&amp;max_results=10&amp;sort_key=posts&amp;sort_order=desc">Overall top 10 posters</a></div>
+	<div class="formsubtitle"><p class="members">11,550 posts &#0124; 279 members</p>		<p>5 users online</p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_stat">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory('stat', 1);"><img src='style_images/purplerain/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Board Statistics</p>
+	</div>
+	<table cellspacing="1">
+		<tr>
+			<th align="right" colspan="2"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=search&amp;CODE=getnew&amp;active=1&amp;lastdate=86400">Today's active topics</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Stats&amp;CODE=leaders">The moderating team</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Stats">Today's top 10 posters</a> &middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members&amp;max_results=10&amp;sort_key=posts&amp;sort_order=desc">Overall top 10 posters</a>
+			</th>
+		</tr><tr>
+			<td class="formsubtitle" colspan="2">5 user(s) active in the past 15 minutes</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src='style_images/purplerain/user.gif' border='0'  alt='Active Users' /></td>
+			<td class="row2">
+				<b>3</b> guests, <b>2</b> members <b>0</b> anonymous members
+				<div class="thin">Archive.org, 
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=41' title='07:06 AM'>pepe_starr</a>, 
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=334' title='06:57 AM'>Monpoke</a></div>
+				<b>Show detailed by:</b> <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Online&amp;CODE=listall&amp;sort_key=click">Last Click</a>, <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Online&amp;CODE=listall&amp;sort_key=name&amp;sort_order=asc&amp;show_mem=reg">Member Name</a>
+			</td>
+		</tr>
+		<!--IBF.WHOSCHATTING-->  <tr>
+    <td class='formsubtitle' colspan='2'>Members Online Today: 25</td>
+  </tr>
+  <tr>
+    <td class='row1' width='1%'><img src='style_images/purplerain/user.gif' border='0'  alt='Active Users' /></td>
+    <td class='row2'><b>25</b> Members Online For <b>October 25th, 2005</b>.<br>Most Online In One Day Is <b>86</b> On <b>September 27th, 2005</b>.<br><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=58' title='4:55 AM'>91390ppt</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=86' title='2:45 AM'>african raptor</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=295' title='1:39 AM'>ageise02</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=330' title='5:52 AM'>bdj</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=37' title='4:33 AM'>Bielski</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=3' title='2:16 AM'><span style='color:red'>[Admin]_Brandi</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=34' title='1:45 AM'>Carrie</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=6' title='6:41 AM'><span style='color:blue'>[Sup_Mod]_Coeur de lion</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=80' title='5:02 AM'>dd8vy</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=333' title='3:23 AM'>dragonmad</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=13' title='5:17 AM'><span style='color:#50A6C2''>[Tek PR]_fern</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=27' title='1:28 AM'><span style='color:purple'>[Intern]_flying_lioness</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=71' title='2:25 AM'>Gem del mar</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=17' title='6:41 AM'><span style='color:green'>[Designer]_Jane</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=15' title='2:12 AM'>Jay</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=16' title='12:37 AM'><span style='color:purple'>[Intern]_Jeff</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=236' title='5:31 AM'>katze</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=24' title='12:17 AM'>Marlizdu</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=23' title='5:04 AM'>Menolly</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=334' title='6:52 AM'>Monpoke</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=159' title='2:47 AM'>mrpcle</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=41' title='7:06 AM'>pepe_starr</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=4' title='6:28 AM'><span style='color:#104E8B'>[Professor_Emeritus]_Professor Paul</span></a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=38' title='1:26 AM'>rednotdead</a>, <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&MID=64' title='12:24 AM'>Skid 32</a></div></td>
+  </tr><tr>
+			<td class="formsubtitle" colspan="2">Today's Birthdays</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src= 'style_images/purplerain/birthday.gif' border='0' alt='Birthdays' /></td>
+			<td class="row2"><b></b> No members are celebrating a birthday today<br /></td>
+		</tr><tr>
+			<td class="formsubtitle" colspan="2">Forthcoming Calendar Events within the next 5 days</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src='style_images/purplerain/calen.gif' border='0'  alt='calendar' /></td>
+			<td class="row2">There are no forthcoming calendar events</td>
+		</tr><tr>
+			<td class="formsubtitle" colspan="2">Board Statistics</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src='style_images/purplerain/stats.gif' border='0'  alt='Board Stats' /></td>
+			<td class="row2">Our members have made a total of <b>11,550</b> posts<br />We have <b>279</b> registered members<br />The newest member is <b><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=334'>Monpoke</a></b><br />Most users ever online was <b>41</b> on <b>Oct 22 2005, 07:12 PM</b></td>
+		</tr><tr> 
+			<td class="catend" colspan="2"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<!-- Board Stats --><!-- no content -->
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 25th October 2005 - 07:09 AM</td>
+	</tr>
+</table>
+
+ <div align="center"><font color='#E6E8FA'><b>"ZooTek originally founded by LAwebTek"</b></font></a></div>
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.0.4 &copy; 2005 &nbsp;IPS, Inc.
+        				  <br />Licensed to: thecrazyturtle.com</div></div>
+        				   <!-- / Copyright -->
+</div>
+</body> 
+</html>

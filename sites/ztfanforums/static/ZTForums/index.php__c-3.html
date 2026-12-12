@@ -1,0 +1,532 @@
+<!--TEMPLATE: skin_csite, Template Part: csite_skeleton_template-->
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+	<meta name="generator" content="IPDynamic Lite">
+	<meta http-equiv="Pragma" content="no-cache">
+	<meta http-equiv="no-cache">
+	<meta http-equiv="Cache-Control" content="no-cache">
+	<title>Home</title>
+	<!--TEMPLATE: skin_csite, Template Part: csite_javascript-->
+
+<script type="text/javascript">
+<!--
+function buddy_pop() { window.open('http://zoxaeus.com/ZTForums/index.php?s=&act=buddy','BrowserBuddy','width=200,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop()  { window.open('http://zoxaeus.com/ZTForums/index.php?s=&act=chat&pop=1','Chat','width=,height=,resizable=yes,scrollbars=yes'); }
+//-->
+</script>
+
+	<!--TEMPLATE: skin_csite, Template Part: csite_css_inline-->
+
+<style type='text/css'>
+html { overflow-x: auto; }
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;margin: 0px;padding: 0px;text-align: center;color: #047EAD;background-color: #FFF; }
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif;font-size: 11px;color: #047EAD; }
+#ipbwrapper { text-align: left;width: 95%;margin-left: auto;margin-right: auto; }
+#ipbwrapper img { vertical-align: middle;border: 0px; }
+a:link, a:visited, a:active { text-decoration: underline;color: #05B4E6; }
+a:hover { text-decoration: underline;color: #94BCF9; }
+fieldset.search { padding: 6px;line-height: 150%; }
+label { cursor: pointer; }
+form { display: inline; }
+img.attach { padding: 2px;border: 2px outset #EEF2F7; }
+.googleroot { padding: 6px;line-height: 130%; }
+.googlechild { padding: 6px;margin-left: 30px;line-height: 130%; }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size: 11px;color: #3A4F6C; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size: 14px;font-weight: bold;color: #00D; }
+.googlepagelinks { font-size: 1.1em;letter-spacing: 1px; }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size: 10px;color: #434951; }
+li.helprow { padding: 0px;margin: 0px 0px 10px 0px; }
+ul#help { padding: 0px 0px 0px 15px; }
+option.cat { font-weight: bold; }
+option.sub { font-weight: bold;color: #555; }
+.caldate { text-align: right;font-weight: bold;font-size: 11px;padding: 4px;margin: 0px;color: #085877;background-color: #B2EBF4; }
+.warngood { color: green; }
+.warnbad { color: red; }
+#padandcenter { margin-left: auto;margin-right: auto;text-align: center;padding: 14px 0px 14px 0px; }
+#profilename { font-size: 28px;font-weight: bold; }
+#calendarname { font-size: 22px;font-weight: bold; }
+#photowrap { padding: 6px; }
+#phototitle { font-size: 24px;border-bottom: 1px solid black; }
+#photoimg { text-align: center;margin-top: 15px; }
+#ucpmenu { line-height: 150%;width: 22%;background-color: #FFFFFF;border: 1px solid #047EAD; }
+#ucpmenu p { padding: 2px 5px 6px 9px;margin: 0px; }
+#ucpcontent { line-height: 150%;width: auto;background-color: #FFFFFF;border: 1px solid #047EAD; }
+#ucpcontent p { padding: 10px;margin: 0px; }
+#ipsbanner { position: absolute;top: 1px;right: 5%; }
+#logostrip { padding: 0px;margin: 0px;background-color: #FFFFFF; }
+#submenu { font-size: 10px;margin: 3px 0px 3px 0px;font-weight: bold;color: #0556E6;background-color: #FFFFFF;border: 1px solid #5EE1F5; }
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight: bold;font-size: 10px;text-decoration: none;color: #05B4E6; }
+#userlinks { background-color: #FFFFFF;border: 1px solid #5EE1F5; }
+#navstrip { font-weight: bold;padding: 6px 0px 6px 0px; }
+.activeuserstrip { padding: 6px;color: #047EAD;background-color: #B2EBF4;border: 1px solid #085877; }
+.pformstrip { font-weight: bold;padding: 7px;margin-top: 1px;background-color: #B2EBF4;border: 1px solid #047EAD; }
+.pformleft { padding: 6px;margin-top: 1px;width: 25%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.pformleftw { padding: 6px;margin-top: 1px;width: 40%;border-top: 1px solid #C2CFDF;border-right: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.pformright { padding: 6px;margin-top: 1px;border-top: 1px solid #C2CFDF;background-color: #F5F9FD; }
+.signature { font-size: 10px;line-height: 150%;color: #339; }
+.postdetails { font-size: 10px; }
+.postcolor { font-size: 12px;line-height: 160%; }
+.normalname { font-size: 12px;font-weight: bold;color: #003; }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px; }
+.unreg { font-size: 11px;font-weight: bold;color: #900; }
+.post1 { color: #003;background-color: #FFFFFF;background-image: url(http://zoxaeus.com/ZTForums/style_images/2/bg.gif); }
+.post2 { color: #003;background-color: #FFFFFF;background-image: url(http://zoxaeus.com/ZTForums/style_images/2/bg.gif); }
+.postlinksbar { padding: 7px;margin-top: 1px;font-size: 10px;background-color: #FFFFFF;background-image: url(http://zoxaeus.com/ZTForums/style_images/2/tile_sub.gif); }
+.row1 { background-color: ##5EE1F5; }
+.row2 { background-color: #FFFFFF;border: 1px solid #047EAD; }
+.row3 { color: #085877;background-color: #FFFFFF; }
+.row4 { background-color: #FFFFFF;border: 1px solid #047EAD; }
+.darkrow1 { background-color: #047EAD; }
+.darkrow2 { color: #3A4F6C;background-color: #B2EBF4; }
+.darkrow3 { color: #3A4F6C;background-color: #5EE1F5; }
+.hlight { background-color: #DFE6EF; }
+.dlight { background-color: #EEF2F7; }
+.titlemedium { font-weight: bold;padding: 7px;margin: 0px;color: #3A4F6C;background-image: url(http://zoxaeus.com/ZTForums/style_images/2/tile_sub.gif); }
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active { text-decoration: underline;color: #3A4F6C; }
+.maintitle { vertical-align: middle;font-weight: bold;padding: 8px 0px 8px 5px;color: #FFF;background-image: url(http://zoxaeus.com/ZTForums/style_images/2/tile_back.gif); }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none;color: #FFF; }
+.maintitle a:hover { text-decoration: underline; }
+.plainborder { background-color: #F5F9FD;border: 1px solid #345487; }
+.tableborder { background-color: #FFF;border: 1px solid #345487; }
+.tablefill { padding: 6px;background-color: #FFFFFF;border: 1px solid #345487; }
+.tablepad { padding: 6px;background-color: #FFFFFF; }
+.tablebasic { width: 100%;padding: 0px 0px 0px 0px;margin: 0px;border: 0px; }
+.wrapmini { float: left;line-height: 1.5em;width: 25%; }
+.pagelinks { float: left;line-height: 1.2em;width: 35%; }
+.desc { font-size: 10px;color: #047EAD; }
+.edit { font-size: 9px; }
+.searchlite { font-weight: bold;color: #F00;background-color: #FF0; }
+#QUOTE { white-space: normal;font-family: Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+#CODE { white-space: normal;font-family: Courier, Courier New, Verdana, Arial;font-size: 11px;padding-top: 2px;padding-right: 2px;padding-bottom: 2px;padding-left: 2px;color: #465584;background-color: #FAFCFE;border: 1px solid #000; }
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif;font-size: 9px;line-height: 12px; }
+.codebuttons { font-size: 10px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.forminput, .textinput, .radiobutton, .checkbox { font-size: 11px;font-family: verdana, helvetica, sans-serif;vertical-align: middle; }
+.thin { padding: 6px 0px 6px 0px;line-height: 140%;margin: 2px 0px 2px 0px;border-top: 1px solid #FFF;border-bottom: 1px solid #FFF; }
+.purple { font-weight: bold;color: purple; }
+.red { font-weight: bold;color: red; }
+.green { font-weight: bold;color: green; }
+.blue { font-weight: bold;color: blue; }
+.orange { font-weight: bold;color: #F90; }
+
+</style>
+
+</head>
+<body>
+<div id='ipbwrapper'>
+<!--Header-->
+<div id='logostrip'>
+  <a href='http://zoxaeus.com/ZTForums/index.php?' title='Board Home'><img src='style_images/2/logo4.gif' alt='Powered by Invision Power Board' border="0" /></a>
+</div>
+<table width="100%" cellspacing="6" id="submenu">
+<tr>
+ <td><a href=''>Zoo Tycoon Unlimited Forums</a><!--IBF.RULES--></td>
+ <td align="right">
+   <img src="style_images/2/atb_help.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Help'>Help</a>
+   &nbsp; &nbsp;&nbsp;<img src="style_images/2/atb_search.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f='>Search</a>
+   &nbsp; &nbsp;&nbsp;<img src="style_images/2/atb_members.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=Members'>Members</a>
+   &nbsp; &nbsp;&nbsp;<img src="style_images/2/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=calendar'>Calendar</a>
+   <!--IBF.CHATLINK-->
+ </td>
+</tr>
+</table>
+<!--CS.TEMPLATE.LINKS-->
+<!--End Header-->
+<!--Main Content-->
+<table width="100%" class='tableborder' cellspacing="0" cellpadding="6">
+<tr>
+ <td width="200" class='row3' valign="top">
+   <!-- LEFT -->
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_welcomebox_guest-->
+
+<form action="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=01&amp;CookieDate=1&amp;return=http%3A%2F%2Fzoxaeus.com%2FZTForums%2Findex.php" method="post">
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> Welcome, visitor</div>
+ <div class='tablepad'>
+ 	<span class='desc'>You have to <a href='http://zoxaeus.com/ZTForums/index.php?act=Reg'>register</a> before you can post to our site</span>
+ 	<br /><br />&middot; <strong><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getactive" style='text-decoration:none'>View new posts</a></strong>
+ 	<br /><br /><span class='desc'>Username</span>
+ 	<br /><input type='text' class='textinput' size='15' name='UserName' />
+ 	<br /><span class='desc'>Password</span>
+ 	<br /><input type='password' class='textinput' size='15' name='PassWord' />
+ 	<br /><input type='submit' class='textinput' value='Log in' />
+ </div>
+</div>
+</form>
+
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_search-->
+
+<br />
+<form action='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=01&amp;forums=all' method='post' name='search'>
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> Search Website</div>
+ <div class='tablepad' align='center'>
+  <input type='text' name='keywords' value='' size='10' class='textinput' /><input type='submit' value='Go' />
+  <br /><a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;mode=adv'>Advanced Search</a>
+ </div>
+</div>
+</form>
+
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_sitenav-->
+
+<br />
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> Site Navigation</div>
+ <div class='tablepad'>
+  <!--TEMPLATE: skin_csite, Template Part: tmpl_links_wrap-->
+
+&middot; <a href='http://zoxaeus.com/ZTForums/index.php?act=idx' style='text-decoration:none'>Forums</a><br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_links_wrap-->
+
+&middot; <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getactive' style='text-decoration:none'>Today's Active Topics</a><br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_links_wrap-->
+
+&middot; <a href='http://zoxaeus.com/ZTForums/index.php?act=Stats' style='text-decoration:none'>Today's Top 10 Posters</a><br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_links_wrap-->
+
+&middot; <a href='http://zoxaeus.com/ZTForums/index.php?act=Stats&amp;CODE=leaders' style='text-decoration:none'>Contact Staff</a><br />
+
+ </div>
+</div>
+
+    
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_onlineusers-->
+
+<br />
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> <a href="http://zoxaeus.com/ZTForums/index.php?act=Online">Online Users</a></div>
+ <div class='tablepad'>
+  <span class='desc'>There are <strong>3</strong> online users browsing:<br />3 members and 0 visitors<br /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=163'><span style='color: purple; font-weight: bold; height: 2px;'></font>Silent_Dragon</span></a><!--TEMPLATE: skin_csite, Template Part: csite_sep_char-->
+
+,
+ 
+<a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'><span style='color: black; font-weight: bold; height: 2px;'></font>Zoxaeus</span></a><!--TEMPLATE: skin_csite, Template Part: csite_sep_char-->
+
+,
+ 
+<a href='http://zoxaeus.com/ZTForums/index.php?showuser=141'>bengaltigerkeeper</a><!--TEMPLATE: skin_csite, Template Part: csite_sep_char-->
+
+,</span>
+ </div>
+</div>
+
+    
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_latestposts-->
+
+<br />
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> Latest Discussions</div>
+ <!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1201' style='text-decoration:none;font-size:10px'>Million Dollar Pie</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=477' style='text-decoration:none'>miznix</a> &#064; 07-15-04 16:01
+ <br />Read: 9 &nbsp; Comments: 1
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1200' style='text-decoration:none;font-size:10px'>What are your favorite anim...</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=477' style='text-decoration:none'>miznix</a> &#064; 07-15-04 15:53
+ <br />Read: 7 &nbsp; Comments: 1
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1199' style='text-decoration:none;font-size:10px'>ape</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=477' style='text-decoration:none'>miznix</a> &#064; 07-15-04 15:41
+ <br />Read: 8 &nbsp; Comments: 1
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1198' style='text-decoration:none;font-size:10px'>only so much content?</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=477' style='text-decoration:none'>miznix</a> &#064; 07-15-04 15:33
+ <br />Read: 7 &nbsp; Comments: 2
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1197' style='text-decoration:none;font-size:10px'>Gallery</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=56' style='text-decoration:none'>genkicoll</a> &#064; 07-15-04 12:31
+ <br />Read: 11 &nbsp; Comments: 1
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1195' style='text-decoration:none;font-size:10px'>Where are the recipes??</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=56' style='text-decoration:none'>genkicoll</a> &#064; 07-14-04 22:05
+ <br />Read: 20 &nbsp; Comments: 2
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1194' style='text-decoration:none;font-size:10px'>Sorry to have been away</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33' style='text-decoration:none'>PsychicZookeeper</a> &#064; 07-14-04 20:38
+ <br />Read: 48 &nbsp; Comments: 5
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1193' style='text-decoration:none;font-size:10px'>Great site but...</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=497' style='text-decoration:none'>megszoo</a> &#064; 07-14-04 18:59
+ <br />Read: 26 &nbsp; Comments: 3
+</div>
+
+</div>
+
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_recentarticles-->
+
+<br />
+<div class='tableborder'>
+ <div class='maintitle'><img src='http://zoxaeus.com/ZTForums/style_images/2/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /> Recent Articles</div>
+ <!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1049' style='text-decoration:none;font-size:10px'>Gallery</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1' style='text-decoration:none'>Zoxaeus</a> &#064; 06-24-04 14:36
+ <br />Read: 163 &nbsp; Comments: 8
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1011' style='text-decoration:none;font-size:10px'>New Donation Button</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1' style='text-decoration:none'>Zoxaeus</a> &#064; 06-17-04 15:11
+ <br />Read: 68 &nbsp; Comments: 6
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1010' style='text-decoration:none;font-size:10px'>Check your email address</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1' style='text-decoration:none'>Zoxaeus</a> &#064; 06-17-04 14:08
+ <br />Read: 35 &nbsp; Comments: 0
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=821' style='text-decoration:none;font-size:10px'>Trainee Designers Wanted</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1' style='text-decoration:none'>Zoxaeus</a> &#064; 05-26-04 13:41
+ <br />Read: 178 &nbsp; Comments: 15
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=779' style='text-decoration:none;font-size:10px'>All Awards</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=163' style='text-decoration:none'>Silent_Dragon</a> &#064; 05-22-04 14:53
+ <br />Read: 126 &nbsp; Comments: 1
+</div>
+<!--TEMPLATE: skin_csite, Template Part: tmpl_topic_row-->
+
+<div class='row2' style='padding:3px'><strong><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1179' style='text-decoration:none;font-size:10px'>...freeform unlock...</a></strong></div>
+<div class='desc' style='padding:3px'>
+ <a href='http://zoxaeus.com/ZTForums/index.php?showuser=347' style='text-decoration:none'>Skipper</a> &#064; 07-12-04 14:17
+ <br />Read: 62 &nbsp; Comments: 7
+</div>
+
+</div>
+
+    
+   <!--END LEFT-->
+   <br /><img src='style_images/2/spacer.gif' alt='' width='200' height='1' />
+ </td>
+ <!--SPACER-->
+ <td width="5" class='row3'>&nbsp;</td>
+ <td width="90%" class='row3' valign="top">
+   <!--MAIN-->
+    
+    <!--TEMPLATE: skin_csite, Template Part: tmpl_articles-->
+
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1159">New Downloads&#33;&#33;&#33;</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a> - 07-8-04 23:56 - 0 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-1.gif' border='0' width='68' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> Our designer Brandi has made a brand new download pack for us. It is called the &#39;ZTU Staff pack&#39; and includes a staff lounge building, blue palm tree, flamingo pond, dolphin statue and loudspeakers. Below is a screenshot. If you would like to download this pack you will need to be a member and have at least 10 posts.  </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 165 times - make a <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1159&amp;view=getlastpost">comment</a>
+
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=1&amp;t=1159"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=1&amp;t=1159"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1121">Official ZTU Chat Session</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a> - 07-4-04 14:15 - 29 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-1.gif' border='0' width='68' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> As some of you will know, we held our first scheduled ZTU Chat yesterday. I&#39;m sure that most who turned up will agree that it was a success and a lot of fun to talk &#39;real-time&#39; to other members. <br /><br />As such it was suggested that we make it an official chat every saturday. So we have.  <!--emo&:D--><img src='http://zoxaeus.com/ZTForums/html/emoticons/biggrin.gif' border='0' style='vertical-align:middle' alt='biggrin.gif' /><!--endemo--> The chat will start at the same time it did yesterday (4pm US time) unless everyone would like it to start 1 hour earlier.  I will post the time it starts in each time zone a little bit later.   </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 182 times - last <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1121&amp;view=getlastpost">comment</a>
+ by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=163'>Silent_Dragon</a>
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=54&amp;t=1121"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=54&amp;t=1121"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1115">Benefactors Forums</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a> - 07-3-04 21:42 - 0 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-1.gif' border='0' width='68' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> The Benefactors forums including downloads has been made viewable to only those in the benefactors group and staff. If you would like to gain access to these forums please see the topic &#39;Benefactors, Donation Button and Downloads&#39; in the Admin Annoucements Forum.   </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 26 times - make a <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1115&amp;view=getlastpost">comment</a>
+
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=54&amp;t=1115"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=54&amp;t=1115"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1096">ZTU Forums Newest Staff Member</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a> - 07-1-04 23:13 - 4 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-1.gif' border='0' width='68' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> We have a new member of staff with a Zoology background who will be posting in a brand new forum called &#39;Zoologically Speaking&#39;. In the forum you will find write ups on real life animals, foliage, zoos etc. You will be able to ask questions and read all the fantastic new information that will be available. <br /><br />I hope you will all join me in congratulating <span style='color:blue'><span style='font-size:14pt;line-height:100%'><span style='font-family:Optima'><b>Atlantean Queen </b></span></span></span>on becoming ZTU Forums first Zoologist&#33;  <!--emo&:clap:--><img src='http://zoxaeus.com/ZTForums/html/emoticons/clap.gif' border='0' style='vertical-align:middle' alt='clap.gif' /><!--endemo-->  <!--emo&:clap:--><img src='http://zoxaeus.com/ZTForums/html/emoticons/clap.gif' border='0' style='vertical-align:middle' alt='clap.gif' /><!--endemo-->  <!--emo&:clap:--><img src='http://zoxaeus.com/ZTForums/html/emoticons/clap.gif' border='0' style='vertical-align:middle' alt='clap.gif' /><!--endemo--> <br /><br />Myself and the rest of the Staff hope you will be as excited about this new feature as we are and wish AQ the best of luck in her new role&#33;  <!--emo&:beer:--><img src='http://zoxaeus.com/ZTForums/html/emoticons/cheers.gif' border='0' style='vertical-align:middle' alt='cheers.gif' /><!--endemo-->   </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 49 times - last <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1096&amp;view=getlastpost">comment</a>
+ by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a>
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=54&amp;t=1096"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=54&amp;t=1096"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1074">Zoo Tycoon Design Expo</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2'>zootycoonunlimited</a> - 06-28-04 21:08 - 0 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-2.jpg' border='0' width='100' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> Calling all designers - beginners or experts&#33;<br /><br />We are holding a competition for all designers. If you have created, edited or recolored an animal or object you are welcome to enter... It doesn&#39;t matter how much experience you have, everyone is welcome&#33;<br /><br />Your object/animal must be submitted for consideration by the end of August. Submissions should be sent to <a href='mailto:Admin@zootycoonunlimited.com'>Admin@zootycoonunlimited.com</a> and should include:<ul><li>The actual item/animal file</li><li>A short description</li><li>At least one screenshot of item/animal in the game</li></ul>The winner(s) will not only be offered a position at Zoo Tycoon Unlimited/ZT Forums, but will be presented with a prize package. This pack includes:<br /><br /><b>FIRST PLACE:</b> A copy of ZT2, ZT T-Shirt, ZT water bottle and a ZTU Journal<br /><b>(3)RUNNERS UP:</b> &#036;10 Gift Certificate, ZT T-Shirt and ZTU Journal<br /><br />We will also be showcasing the winning designs as part of our Zoo Tycoon 2 release party celebration. We look forward to seeing your designs&#33;  </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 47 times - make a <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1074&amp;view=getlastpost">comment</a>
+
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=1&amp;t=1074"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=1&amp;t=1074"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+<!--TEMPLATE: skin_csite, Template Part: tmpl_articles_row-->
+
+<table cellspacing="0" width="100%" class='tableborder'>
+<tr>
+ <td class='maintitle' colspan="2"><img src="style_images/2/cs_page.gif" alt="" border="0" />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1055">Benefactors, Donation Button &amp; Downloads</a></td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px'>Posted by <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a> - 06-25-04 18:18 - 0 comments</td>
+</tr>
+<tr>
+ <td class="post1" width="5%" valign="top" style="padding:5px"><!--TEMPLATE: skin_csite, Template Part: tmpl_wrap_avatar-->
+
+<img src='http://zoxaeus.com/ZTForums/uploads/av-1.gif' border='0' width='68' height='100' alt='' />
+</td>
+ <td class="post1" width="95%" valign="top" style="padding:5px"> Hi Everyone, <br /><br />We recently added a new donation button. This was to get ready for some changes to ZTU Forums. We have added a new member group called &#39;Benefactors&#39; for all members who donate to the forums. Benefactors will get quite a few extras on the board and exclusive downloads etc that won&#39;t be available to normal members. For now the benefactors forums are open for all to see, but shortly only Staff and Benefactors will be able to view the benefactor forums. <br /><br />Another change we have made to the board is to only allow members to download from the board. On top of this we have decided that for a member to download they must have at least 10 posts. <br /><br />We have decided to make these changes as we are trying to encourage members to be more involved and take part in the board. Your opinions, experience and suggestions are greatly valued here and we would like you to share them with us. <br /><br />Thank you for your time. <br /><br /> - ZTF Staff   </td>
+</tr>
+<tr>
+ <td class='row2' colspan="2" style='padding:5px' align='right'>
+   Read 65 times - make a <!--TEMPLATE: skin_csite, Template Part: tmpl_comment_link-->
+
+<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1055&amp;view=getlastpost">comment</a>
+
+   &nbsp;&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=1&amp;t=1055"><img src="style_images/2/cs_print.gif" alt="Print" border="0" /></a>
+   <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=1&amp;t=1055"><img src="style_images/2/cs_email.gif" alt="email" border="0" /></a>
+ </td>
+</tr>
+</table>
+<br />
+
+
+   
+   <!--END MAIN-->
+ </td>
+</tr>
+<!--End Main Content-->
+<tr>
+ <td colspan='3'  class='row3' align='center'>
+ 
+
+<div align='center' class='copyright'>Powered by <a href="http://www.invisionboard.com" target='_blank'>IPDynamic Lite</a>(U) v1.3 Final &copy; 2003 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div>
+ <!--TEMPLATE: skin_csite, Template Part: tmpl_debug-->
+
+  <div class='desc'>[ DB Queries: 11 ] [ Execution Time: 0.4703 ]</div>
+
+ </td>
+</tr>
+</table>
+<div class='titlemedium'>&nbsp;</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,2603 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>Path Tutorial - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+	background-color: #540604;
+}
+
+body
+{
+	background: #540604;
+	color: #c59e35;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background-color: #540604;
+}
+
+.ipbtable
+{
+	width: 100%;
+	color: #c59e35;
+	background-color: #7d0b08;
+}
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad
+{
+	padding: 5px;
+}
+
+td.nopad
+{
+	padding: 0;
+}
+
+th
+{
+	text-align: left;
+}
+
+form
+{
+	display: inline;
+	margin: 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+img
+{
+	border: 0;
+	vertical-align: middle;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #34498B;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #DFE6EF;
+}
+
+.pagecurrent
+{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+}
+
+.fauxbutton
+{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #7d0b08;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #808080 url(style_images/Unleashed_images/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap
+{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin
+{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/Unleashed_images/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+	padding: 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+	background-color: #7d0b08;
+}
+
+#ucpmenu p
+{
+	margin: 0;
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #7d0b08;
+}
+
+#ucpcontent p
+{
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip
+{
+	background: #BCD0ED;
+	padding: 6px;
+	color: #c59e35;
+	background-color: #540604;
+}
+
+.signature
+{
+	background: transparent;
+	color: #339;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #F5F9FD;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.post2,
+.bg3
+{
+	background: #EEF2F7;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #C59E35;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8F1DE;
+}
+
+.row1
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.row2
+{
+	background: #E4EAF2;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.rowhighlight
+{
+	background-color: #FFF9BA;
+}
+
+.darkrow1
+{
+	background: #BCD0ED;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.darkrow3
+{
+	background: #D1DCEB;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #F5F9FD;
+	border: 1px solid #C59E35;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #7D0B08;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #434951;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calday,
+.calweekday
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+	background-color: #C59E35;
+}
+
+.calweekday
+{
+	border-right: 1px solid #AAA;
+	color: #7D0B08;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #C59E35;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #F8F1DE;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #7D0B08;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #C59E35;
+	color: #7D0B08;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday
+{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding: 4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding: 4px;
+}
+
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	margin: 0px;
+}
+
+.input-checkbox
+{
+	border: none;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+.input-text
+{
+	color: #900;
+}
+
+input.button
+{
+	margin: 0;
+	width: auto;
+	cursor: pointer;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: #DFE6EF;
+}
+
+.gobutton
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	border: 0;
+	vertical-align: middle;
+	background: transparent;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright
+{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4;
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle
+{
+	border: 0;
+	color: #D59E35;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #7D0B08;
+}
+
+.formtable td.formstrip
+{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.quotetop
+{
+	background: #E4EAF2 url(style_images/Unleashed_images/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 2px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 0 auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/Unleashed_images/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #465584;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	padding: 0px;
+	margin: 0px;
+}
+
+.borderwrapm
+{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: url(style_images/Unleashed_images/tile_cat.gif);
+	border: 1px solid #C59E35;
+	border-bottom: 1px solid #C59E35;
+	color: #F8F1DE;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+	background-color: #C59E35;
+}
+
+.maintitle td
+{
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #FFF;
+	color: #F8F1DE;
+	background-color: #C59E35;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	color: #F8F1DE;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+	color: #F8F1DE;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #F8F1DE;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+.subtitlediv
+{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #7D0B08 !important;
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow
+{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #7D0B08;
+	border: 1px solid #C59E35;
+}
+
+.barc
+{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8394B2;
+	color: #7D0B08;
+	font-size: 1px;
+	height: 5px;
+	background-color: #C59E35;
+}
+
+.newslink
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 0;
+	width: 100%;
+	color: #C59E35;
+}
+
+.newslink td
+{
+	color: #C59E35;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+	background-color: #7D0B08;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #C59E35;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+.errorwrap h4
+{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p
+{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+.ruleswrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap
+{
+	background: #540604;
+	border: 1px solid #C59E35;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#redirectwrap h4
+{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C59E35;
+	color: #540604;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+	background-color: #C59E35;
+}
+
+#redirectwrap p
+{
+	margin: 0;
+	padding: 5px;
+	color: #540604;
+	background-color: #7D0B08;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#gfooter
+{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+	background-color: #540604;
+	color: #C59E35;
+}
+
+#gfooter td
+{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #FFF;
+}
+
+#logostrip
+{
+	background: #540604;
+	border: 0px solid #C59E35;
+	height: 250px;
+	width: 850px	margin;
+	padding: 0;
+	text-align: center;
+	background-color: #540604;
+}
+
+#logographic
+{
+	background: transparent url(style_images/Unleashed_images/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu
+{
+	background: #7D0B08;
+	border: 2px solid #C59E35;
+	border-top: 0;
+	color: #C59E35;
+	margin: 0;
+	height: 29px;
+	text-align: right;
+	background-color: #7D0B08;
+}
+
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub-lite.gif);
+	float: right;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 0.5px;
+	margin: 0px;
+	padding: 7px 0 7px 0;
+	width: auto;
+	border-left: 1px solid #dce3ee;
+	color: #C59E35;
+}
+
+.ipb-top-left-link
+{
+	float: left;
+	border-left: 0px;
+	border-right: 1px solid #dce3ee;
+}
+
+.ipb-top-left-link a:link, 
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link, 
+.ipb-top-right-link a:visited
+{
+	background: transparent;
+	color: #C59E35;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+.ipb-top-left-link a:hover, 
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover, 
+.ipb-top-right-link a:active
+{
+	background: transparent;
+	color: #5176B5;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+	background-color: #7D0B08;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #986265;
+	background-color: #7D0B08;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: normal;
+	letter-spacing: 0;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #C59E45;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #C59E35;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #C59E35;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+	background-color: #540604;
+}
+
+.toplinks span
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+	background-color: #540604;
+}
+
+.copyright
+{
+	background: #EEE;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	background-color: #540604;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+.dny-edit-title
+{
+	border: 0px;
+	padding: 3px;
+	margin: 0px;
+	background: #D1DCEB;
+	color: #3A4F6C;
+}
+
+.tabon
+{
+	border-top: 1px solid #999;
+	border-left: 1px solid #999;
+	border-right: 1px solid #999;
+	background-color: #FFF;
+	padding: 8px;
+	padding-bottom: 9px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration: none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration: none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin: 1px;
+	padding: 1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding: 8px;
+	margin: 1px;
+	border: 1px solid #777;
+}
+
+.mya-content-tbl
+{
+	background: #F0F5FA;
+	border: 1px solid #777;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	margin: 1px;
+}
+
+.mya-fieldwrap
+{
+	background: transparent;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	padding: 4px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.iframeshim
+{
+	position: absolute;
+	display: none;
+	background: #FFF;
+	filter: alpha(opacity=0);
+	border: 0px;
+	width: auto;
+	height: auto;
+}
+
+.popupmenu,
+.popupmenu-new
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	white-space: nowrap;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popmenubutton-new,
+.popmenubutton
+{
+	width: 120px;
+	white-space: nowrap;
+	background-color: #540604;
+	border: 1px solid #C59E35;
+	color: #C59E35;
+	font-weight: bold;
+	float: right;
+	height: 18px;
+	text-align: center;
+	margin: 0px;
+	font-size: 11px;
+	padding: 3px;
+}
+
+.popmenubutton-new
+{
+	float: none;
+	width: auto;
+	text-align: left;
+	height: auto;
+	padding: 3px;
+	font-weight: normal;
+	background-color: #540604;
+	background-image: url(style_images/Unleashed_images/menu_action_down-padded.gif);
+	background-repeat: no-repeat;
+	background-position: right;
+}
+
+.popmenubutton-new-out
+{
+	padding: 4px;
+}
+
+.popupmenu-new
+{
+	background-color: #DFE6EF;
+}
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popmenubutton-new a:link, 
+.popmenubutton-new a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popupmenu-category
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+#loading-layer-inner
+{
+	width: 220px;
+	height: 28px;
+	padding: 18px 10px 10px 10px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #CCC #666 #666 #CCC;
+	background-color: #FCF8C7;
+}
+
+#ipd-msg-wrapper
+{
+	display: none;
+	width: 220px;
+}
+
+#ipd-msg-inner
+{
+	width: 100%;
+	height: 45px;
+	padding: 6px 4px 4px 4px;
+	margin: 0px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #ccc #666 #666 #ccc;
+	background-color: #FCF8C7;
+	filter: alpha(opacity=75);
+	opacity: .75;
+}
+
+#ipd-msg-title
+{
+	width: 100%;
+	height: 20px;
+	margin: 0px;
+	padding: 6px 4px 4px 4px;
+	background: transparent url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #3A4F6C;
+	border-bottom: 0px;
+	color: #FFF;
+}
+
+.linked-image
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+}
+
+.resized-linked-image
+{
+	margin: 1px 0px 0px 0px;
+	padding: 0px;
+	background-color: #000;
+	border: 0px;
+	color: #FFF;
+	font-size: 10px;
+	width: auto;
+	-moz-border-radius-topleft: 7px;
+	-moz-border-radius-topright: 7px;
+}
+
+.resized-linked-image-zoom
+{
+	width: 200px;
+	height: 30px;
+	filter: alpha(opacity=85);
+	opacity: .85;
+	background-color: #FFF;
+	padding-top: 6px;
+	padding-left: 5px;
+	top: 0px;
+	left: 0px;
+	position: absolute;
+	display: none;
+}
+
+.post-edit-reason
+{
+	background: #E7EAEF;
+	margin-top: 9px;
+	margin-bottom: 0px;
+	padding: 4px;
+	color: #333;
+	font-size: 10px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.pp-name
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0px;
+	padding: 10px;
+}
+
+.pp-name h3
+{
+	margin: 0px;
+	padding: 0px 0px 5px 0px;
+	font-size: 24px;
+}
+
+.pp-header
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	color: #3A4F6C;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0px 0px 1px 0px;
+	padding: 5px;
+}
+
+.pp-title
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-datebox
+{
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin: 0px;
+	font-size: 18px;
+	font-weight: bold;
+	line-height: 100%;
+	letter-spacing: -1px;
+	float: right;
+	width: auto;
+}
+
+.pp-datebox em
+{
+	color: #AAA;
+	font-weight: normal;
+	font-style: normal;
+}
+
+.pp-contentbox-back
+{
+	background-image: url(style_images/Unleashed_images/folder_profile_portal/pp-css-contentblock.gif);
+	background-repeat: repeat-x;
+	background-color: #ACBFD9;
+	padding: 6px;
+}
+
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #EEF2F7;
+	border: 1px solid #888888;
+	line-height: 140%;
+	padding: 8px;
+	margin-bottom: 6px;
+	height: 200px;
+	overflow: auto;
+	overflow-x: auto;
+}
+
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #FCECCD;
+}
+
+.pp-contentbox-entry-noheight-mod
+{
+	background-color: #FDF1DA;
+}
+
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	height: auto;
+	margin-bottom: 1px;
+}
+
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 52px;
+	height: 52px;
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 27px;
+	height: 27px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+	float: right;
+}
+
+.pp-tiny-text
+{
+	color: gray;
+	font-size: 10px;
+}
+
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #F5F9FD;
+	padding: 6px;
+	border-bottom: 1px dotted #555555;
+	clear: both;
+	width: auto;
+	height: 60px;
+}
+
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #E3DFE7;
+}
+
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	height: auto;
+}
+
+.pp-tabclear,
+.pp-maintitle
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-tabclear
+{
+	border: 0px;
+	border-right: 1px solid #072A66;
+	border-left: 1px solid #072A66;
+}
+
+.pp-tabon
+{
+	border-top: 1px solid #3363A1;
+	border-left: 1px solid #072A66;
+	border-right: 1px solid #072A66;
+	background-color: #6696D6;
+	color: #FFFFFF;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_on.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-taboff,
+.pp-tabshaded
+{
+	border-top: 1px solid #759BC7;
+	border-left: 1px solid #759BC7;
+	border-right: 1px solid #759BC7;
+	background-color: #3363A1;
+	color: #3363A1;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_off.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-tabshaded
+{
+	background-image: url(style_images/Unleashed_images/css_pp_tab_shaded.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	color: #516795;
+	border-top: 1px solid #7f9BBC;
+	border-left: 1px solid #7f9BBC;
+	border-right: 1px solid #7f9BBC;
+}
+
+.pp-tabon a:link, 
+.pp-tabon a:visited, 
+.pp-tabon a:active
+{
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.pp-taboff a:link, 
+.pp-taboff a:visited, 
+.pp-taboff a:active,
+.pp-tabshaded a:link, 
+.pp-tabshaded a:visited, 
+.pp-tabshaded a:active
+{
+	text-decoration: none;
+	color: #3363A1;
+}
+
+.pp-tabwrap
+{
+	height: 34px;
+	margin: 0px;
+	padding: 0px;
+}
+
+
+</style> 
+<style type='text/css'>
+@import url( "http://zoxaeus.com/ZTForums/style_images/Unleashed_images/folder_editor_images/css_rte.css" );
+</style> 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/Unleashed_images";
+ var ipb_input_f           = "95";
+ var ipb_input_t           = "6472";
+ var ipb_input_p           = "0";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset           = "iso-8859-1";
+ var ipb_myass_chars_lang  = "Not enough characters";
+ var ajax_load_msg		   = "Loading Content...";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ips_ipsclass.js'></script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/Unleashed_images/folder_js_skin/ips_menu_html.js'></script>
+<script type="text/javascript" src='cache/lang_cache/en/lang_javascript.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+var ipsclass = new ipsclass();
+ipsclass.init();
+ipsclass.settings['do_linked_resize'] = parseInt( "1" );
+ipsclass.settings['resize_percent']   = parseInt( "50" );
+//]]>
+</script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/20_ztu_banner.jpg' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<!--ipb.leftlinks.start-->
+		
+				
+		
+	<div class='ipb-top-left-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a></div>
+
+		<!--ipb.leftlinks.end-->
+		<!--ipb.rightlinks.start-->
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a></div>
+		<div class='ipb-top-right-link' id="ipb-tl-search"><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=95">Search</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a></div>
+		
+			<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=munjpets">Munjpets</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=downloads">Downloads</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=arcade">Arcade</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=gallery">Gallery</a></div>
+		
+		<div class='popupmenu-new' id='ipb-tl-search_menu' style='display:none;width:210px'>
+			<form action="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=01" method="post">
+				<input type='hidden' name='forums' id='gbl-search-forums' value='all' /> 
+				<input type="text" size="20" name="keywords" id='ipb-tl-search-box' />
+				<input class="button" type="image" style='border:0px' src="style_images/Unleashed_images/login-button.gif" />
+				
+					<br /><input type='checkbox' id='gbl-search-checkbox' value='1' onclick='gbl_check_search_box()' checked='checked' /> Search this forum only?
+				
+			</form>
+			<div style='padding:4px'>
+				<a href='http://zoxaeus.com/ZTForums/index.php?act=Search'>More Search Options</a>
+			</div>
+		</div>
+		<script type="text/javascript">
+			ipsmenu.register( "ipb-tl-search", 'document.getElementById("ipb-tl-search-box").focus();' );
+			gbl_check_search_box();
+		</script>
+		<!--ipb.rightlinks.end-->
+	</div>
+</div>
+
+<!-- / End board header -->
+
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )
+
+
+
+
+
+
+
+	</p>
+</div>
+<div id="navstrip"><img src='style_images/Unleashed_images/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=212'>The Lab</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=45'>ZT1 Lab</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=95'>Designers ZT1 Workshop</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/Unleashed_images/p_mq_add.gif";
+var removequotebutton  = "style_images/Unleashed_images/p_mq_remove.gif";
+var unselectedbutton = "style_images/Unleashed_images/topic_unselected.gif";
+var selectedbutton   = "style_images/Unleashed_images/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+var js_no_empty_post = "You cannot submit an empty post";
+//-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<script type="text/javascript" src="jscripts/ips_text_editor_lite.js"></script>
+<script type='text/javascript'>
+//<![CDATA[
+topic_rate = new topic_rate();
+//]]>
+</script>
+<a name="top"></a>
+
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=95&amp;t=6472"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=95" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+
+<div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;'><div><img src='style_images/Unleashed_images/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Path Tutorial</b>, with pictures</div></td>
+	 
+	 <td width='1%' align='right' nowrap='nowrap'>
+		
+		
+			
+		
+		
+     </td>
+	 <td width='1%' align='right' nowrap='nowrap'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/Unleashed_images/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>
+	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+<!--
+menu_build_menu(
+"topicmenu-options",
+new Array(   img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=6472'>Track this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=95&amp;t=6472'>Email this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=95&amp;t=6472'>Print this topic</a>",
+             img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=95&amp;t=6472'>Download this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=95'>Subscribe to this forum</a>",
+ 			 "~~NODIV~~<div class='popupmenu-category' align='center'>Display Modes</div>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=threaded'>Switch to: Outline</a>",
+ 			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=linear'>Standard</a></em></strong>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=linearplus'>Switch to: Linear+</a>"
+	    ) );
+topic_rate.settings['allow_rating']       = parseInt("0");
+topic_rate.settings['default_rating']     = parseInt("0");
+topic_rate.settings['img_base_url']       = ipb_var_image_url + '/folder_topic_view';
+topic_rate.settings['div_rating_wrapper'] = 'topic-rating-wrapper';
+topic_rate.settings['text_rating_image']  = 'topic-rating-img-';
+topic_rate.languages['img_alt_rate']      = "Rate this topic, click on desired star to send rating";
+topic_rate.languages['rate_me']           = "Rate Topic:";
+topic_rate.init_rating_images();
+-->
+</script><!--Begin Msg Number 81876-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry81876"></a>
+			
+				<div id="post-member-81876" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=56'>genkicoll</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-81876_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	<img src='style_images/Unleashed_images/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-56' alt='' border='0' />
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=56">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=56'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-81876", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jul 8 2006, 07:04 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(81876); return false;">#1</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+        			<br /><br />
+				
+        		Genkimama<br />
+        		<img src="style_images/4/folder_team_icons/designer.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: maroon; font-weight: bold; height: 2px;'>Designer<i> [Designer]</i></span><br />
+        		Posts: 3364<br />
+                        
+        		Joined: 11-March 04<br />
+                        <br />
+        		From: The Great Northwest (Oregon)<br />
+        		Member No.: 56<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-81876'>
+			<!-- THE POST 81876 -->
+			<div class="postcolor" id='post-81876'>
+				Below is the path tutorial, but first let me tell you a few things.  In each path there are 20 images. <br />You have your base image and place edges on it to make your other 19 images.  I&#39;ve included path edge templates which will make it easier.  The edges are &quot;floating&quot; so you can just copy and paste them onto your base image.  Make sure that they are placed on the right part of the image, then merge it.  Then you save it as whatever number corresponds with the path edge.  BE CAREFUL with edges 12 and 18&#33;  When you paste #18, it will be on the top left of the image, but it belongs on the lower right.  It should match the edge of your path, and if you look closely, it won&#39;t match properly when it is on the top left - that will help you remember (#12 is the edge that actually belongs on the top left).<br />These #&#39;s are the corners: 8, 11, 14 and 17.  8a (etc) are the rounded corners and 8b (etc) are the squared corners.  Take your pick for what you&#39;re wanting.  For instance, if you want rounded<br />corners, only use 8a, 11a, 14a and 17a, and ignore 8b, 11b, 14b, 17b.<br />On the rounded corners, once you have the path edges placed, you will need to paint over the<br />overlapping path with your background color to &quot;delete&quot; the area that&#39;s not supposed to be there.<br /><br />- Colleen (aka genkicoll)<br /><br />Intro:<br />------------------------------------------------------------------------<br /><br />This tutorial explains how to make paths for the game Zoo Tycoon. These paths are programmed in such a way that they do not require a &quot;.dll&quot; file in order to work. I would like to thank LAwebTek for putting together the original path tutorial, which is how I learned to make paths.  I would also like to thank Mark Bell for his contributions to the Zoo Tycoon community, for without his hard work, ZT would be a lot less fun (IMG:<a href='http://zoxaeus.com/ZTForums/style_emoticons/default/wink.gif' target='_blank'>http://zoxaeus.com/ZTForums/style_emoticons/default/wink.gif</a>) <br /><br />Required for this tutorial:<br />------------------------------------------------------------------------<br /><br />- APE and basic knowledge of how to make new objects with it.<br /><br />- WinZip, WinRar or any other zipping/unzipping program.  I will be using WinRar in the examples<br /><br />- WinHex (www.winhex.com)<br /><br />- Path Edges and other templates<br /><br />- Windows 2000, NT, ME or XP.<br /><br />- PowerDesk,  Windows Explorer or equivalent program - I will be using PowerDesk for my<br />explanations, but Windows Explorer works the same way.<br /><br />Tutorial:  Part I - Getting Started<br />------------------------------------------------------------------------<br /><br />- Right click on a .ztd&quot;file, select &quot;open with&quot; and choose WinRar from the dropdown menu, making<br />sure to check &quot;always use this program to open these file types&quot; before pressing &quot;OK&quot;. Now you can unzip a .ztd file without renaming it first.<br /><br />- Inside PowerDesk, enter the area of the drive where you would like to work.  For this tutorial, we&#39;ll call it C:&#092;Paths.  To create a new folder, click on &quot;File&quot; in the top left corner, and in the dropdown box, go to &quot;New&quot; and then click on &quot;Folder&quot;.<br /><br />- Move a COPY of the New Path folder from the templates zip into the C:&#092;Paths folder.  You will use<br />the New Path folder for every path that you make, so I recommend keeping a copy elsewhere on<br />your drive so that you don&#39;t overwrite it.<br /><br />Tutorial: Part II - Images<br />------------------------------------------------------------------------<br /><br />Time to use the path template.  Open template in any graphics program - I use PhotoImpact, though most people use PhotoShop, and some even use MS paint.  The path template SHOULD be floating, and you only need to change it until you&#39;ve got it the way you want it (different color, pattern, etc.) When you&#39;re happy with it, save to your Paths folder as 20.png (be SURE to save it as a png and NOT as a .psd).<br /><br />I&#39;ve included a small screenshot of the zoo map so that you can make copies of your modified path piece, and place your path pieces on the zoo graph to get an idea of what your path will look like in-game. <br /><br />You need to have 15 copies of 20.png to put your path edges on.  In PhotoImpact you can hit &lt;ctrl&gt; d (for duplicate) until you have copies 5 through 20.  Path pieces are 1 through 4, and different shapes, which is why you only need 15 copies.  If you can&#39;t use this easy method, go into PowerDesk and right-click on the 20.png that you just made.  In the dropdown box, click on &quot;copy&quot;. <br />Now right-click on the empty area in the folder and in the dropdown box choose &quot;paste&quot;.  You will<br />now have a file called &quot;copy of 20.png&quot;.  Repeat until you have your 15 copies.<br /><br />Use the floating path edges included in the zip.  You simply need to either drag and drop the edges, or copy and paste them onto each of your duplicate images, then save each image to match the name of the path edge you just used - for instance, path edge 5.psd, once placed on your path image would be saved as 5.png (different file type - be SURE that it&#39;s saved as a .png).   I suggest zooming in at least 500% to 800% in order to see the accurate placement of pixels for the border(s). <br />As mentioned at the beginning of this tutorial, be SURE to place the borders on the correct edge of<br />the path piece&#33;&#33;<br /><br />I&#39;ve included both floating stair sets and individual stair pieces so that  you can recolor all at once (4 on the image) or individually.  At this point you simply need to recolor them to match your path<br />pieces.  You may not need to use the path edges on these stairs, but that is up to you.  Path pieces 1-4 are as follows:<br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8226" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8226" title="Download attachment" target="_blank">PathStairs1_4.jpg</a> ( 5.35K )
+<span class="desc">Number of downloads: 16</span><br /> <a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8225" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8225" title="Download attachment" target="_blank">PathStairNumber1.jpg</a> ( 38.31K )
+<span class="desc">Number of downloads: 12</span><br /><br /><br />When you are done, you should have 20 image files in your Paths directory. <br /><br />Tutorial: Part III - Building the Temporary APE files<br />------------------------------------------------------------------------<br />Open APE and start a new project. Use the yellow flowerbed for your starting object. It&#39;s a waste of time to adjust guest asthetics, so go straight to the &quot;Icons_images&quot; button.  For the icons (top row), use image &quot;20.png&quot; in all four slots.<br />Now use image &quot;1.png&quot; for NE, &quot;2.png&quot; for SE, &quot;3.png&quot; for SW and &quot;4.png&quot; for NW.  In short, you will be putting the images into APE in numerical order 1-20, from left to right.<br />Save the file to  C:&#092;Paths as &quot;path1.ztd&quot;<br />Close the current project in APE.<br />Start a new project and select the red flowerbed to work from.  Add image &quot;5.png&quot; for NE, &quot;6.png&quot; for SE, &quot;7.png&quot; for SW and &quot;8.png&quot; for NW. Save the file to C:&#092;Paths as &quot;path2.ztd&quot;<br />Close the current project.<br />Start a new project from the last large flowerbed object and add image &quot;9.png&quot; for NE, &quot;10.png&quot; for SE, &quot;11.png&quot; for SW and &quot;12.png&quot; for NW.  Save this one as path3.ztd<br /><br />In APE there won&#39;t be any large flowerbeds left, so you have to close APE and restart it. Now all 3 large flowerbeds are back. Choose one and add image &quot;13.png&quot; for NE, &quot;14.png&quot; for SE, &quot;15.png&quot; for SW and &quot;16.png&quot; for NW. Save as path4.ztd<br />Close the current project.<br />Start a new project from one of the remaining 2 large flowerbeds. Add image &quot;17.png&quot; for NE, &quot;18.png&quot; for SE, &quot;19.png&quot; for SW and &quot;20.png&quot; for NW. Save as path5.ztd <br /><br />Tutorial: Part IV - Extracting the Temporary APE files<br />------------------------------------------------------------------------<br /><br />Before proceeding, the ztd&#39;s must be rotated.  These rotations must be pixel-perfect, or there could be gaps between the path pieces once you finish putting the path together - fixing rotations with Winhex is a PAIN, so I highly recommend being a perfectionist on this.  The stair pieces have to be rotated differently than you would think they should be.  Whether you are using MAKHOR or ZOOT, each piece should be moved DOWN 8 pixels from where you think they should be.  Example in ZOOT:<br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8227" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8227" title="Download attachment" target="_blank">Rotating_Stairs_in_ZOOT.jpg</a> ( 36.94K )
+<span class="desc">Number of downloads: 35</span><br /><br /><br />You can check your rotations by rezipping paths 2-5 (separately, of course), changing back to ztds and opening in your game.  They will be under the &quot;foliage&quot; tab.  Place pieces from each path, then turn on the grid to be sure they&#39;re sitting properly.  Turn the map 3 times, checking each time to be sure the pieces are correct.  Once the rotations are right, continue on to the next paragraph.<br /><br />Open your Stone Path folder and extract each ztd to its own folder - you&#39;ll now have 5 new folders, path1 to path5.  (If you used ZOOT to rotate, you&#39;ve already got the paths unzipped, so just skip to the info below)<br />Open path1 and inside there will be 2 folders, objects and scenery.<br />Open the objects folder. Inside will be a folder with an 8-digit alpha-numeric ID number. For this tutorial, we&#39;ll call this folder 12345678. <br /><br />Before you do anything else, open the NE folder and move the &quot;N&quot; and &quot;N.pal&quot; files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;icon.  This will set the in-game icons for your path, and only needs to be done with path1.<br />Now, for this ztd and the remaining ztds, the only folder we care about is the Idle folder. Open that and delete &quot;idle.ani&quot;, as you will not need it.   Rename &quot;NE&quot; to &quot;1&quot;, &quot;SE&quot; to &quot;2&quot;, &quot;SW&quot; to &quot;3&quot; and &quot;NW&quot; to &quot;4&quot;. Now rename &quot;NE.pal&quot; to &quot;0001.pal&quot;, &quot;SE.pal&quot; to &quot;0002.pal&quot;, &quot;SW.pal&quot; to &quot;0003.pal&quot; and &quot;NW.pal&quot; to &quot;0004.pal&quot;<br />Move all 8 of these files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle<br /><br />Open path2 in the same manner, and again, delete the &quot;.ani&quot; file. You don&#39;t have to, but it will prevent you from unintentionaly moving it with the rest of them. Rename &quot;NE&quot; to &quot;5&quot;, &quot;SE&quot; to &quot;6&quot;, &quot;SW&quot; to &quot;7&quot; and &quot;NW&quot; to &quot;8&quot;. Rename &quot;NE.pal&quot; to &quot;0005.pal&quot;, &quot;SE.pal&quot; to &quot;0006.pal&quot;, &quot;SW.pal&quot; to &quot;0007.pal&quot; and &quot;NW.pal&quot; to &quot;0008.pal&quot;.<br />Move all 8 of these files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle<br /><br />Open path3 and delete the &quot;.ani&quot; file. Rename &quot;NE&quot; to &quot;9&quot;, &quot;SE&quot; to &quot;10&quot;, &quot;SW&quot; to &quot;11&quot; and &quot;NW&quot; to &quot;12&quot;. Rename &quot;NE.pal&quot; to &quot;0009.pal&quot;, &quot;SE.pal&quot; to &quot;0010.pal&quot;, &quot;SW.pal&quot; to &quot;0011.pal&quot; and &quot;NW.pal&quot; to &quot;0012.pal&quot;.<br />Move all 8 of these files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle<br /><br />Open path4 and delete the &quot;.ani&quot; file. Rename &quot;NE&quot; to &quot;13&quot;, &quot;SE&quot; to &quot;14&quot;, &quot;SW&quot; to &quot;15&quot; and &quot;NW&quot; to &quot;16&quot;. Rename &quot;NE.pal&quot; to &quot;0013.pal&quot;, &quot;SE.pal&quot; to &quot;0014.pal&quot;, &quot;SW.pal&quot; to &quot;0015.pal&quot; and &quot;NW.pal&quot; to &quot;0016.pal&quot;.<br />Move all 8 of these files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle<br /><br />Open path5 and delete the &quot;.ani&quot; file.  Rename &quot;NE&quot; to &quot;17&quot;, &quot;SE&quot; to &quot;18&quot;, &quot;SW&quot; to &quot;19&quot; and &quot;NW&quot; to &quot;20&quot;. Rename  &quot;NE.pal&quot; to &quot;0017.pal&quot;, &quot;SE.pal&quot; to &quot;0018.pal&quot;, &quot;SW.pal&quot; to &quot;0019.pal&quot; and &quot;NW.pal&quot; to &quot;0020.pal&quot;.<br />Move all 8 of these files to C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle<br /><br />Tutorial: Part V - Building the final ZTD<br />------------------------------------------------------------------------<br />We&#39;re gettin&#39; close&#33;  Only the programming left to do&#33;<br /><br />Choose a unique name for programming purposes.  This name MUST be 8 letters long, and I recommend ending this with &quot;path&quot; or &quot;pth&quot; to avoid accidentally overwriting any random files.  Fern at ZooKeeper&#39;s Lounge has been keeping a list of used names.  I HIGHLY recommend going here: <a href="http://www.lunamanar.com/zklounge/index.php?showtopic=1784" target="_blank">http://www.lunamanar.com/zklounge/index.php?showtopic=1784</a> to review the list before making your final decision.<br /><b>For ALL of the programming to come, be sure to replace &quot;yourpath&quot; with the unique name that you&#39;ve chosen.</b><br /><br />Open WinHex.<br />Use WinHex to open C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;icon.ani and N.pal<br />For the icon.ani file, on the right side of the screen, look for the line &quot;dir1=yourpath&quot;. Change the &quot;yourpath&quot; to the 8 letter, unique name that you chose to use for programming.  Also, make sure that you type directly over the letters that spell &quot;yourpath&quot;. If you type over anything else, the file will not work. Save icon.ani and close the file.<br /><br />For the N.pal file, find the text on the right that says &quot;objects/12345678/NE/N.pal&quot;<br />Change this by typing over the top of it with &quot;paths/yourpath/icon/N.pal&quot; (Place your cursor over the letter &quot;o&quot; in &quot;objects&quot;, then start typing).  Save the file and close it<br /><br />Open C:&#092;Paths&#092;New Path&#092;Paths&#092;yourpath&#092;idle.ani<br />As you did with the icon.ani file,  look for &quot;dir1 = yourpath&quot; and change &quot;yourpath&quot; to the unique<br />name you came up with.  Save the file and close it.<br /><br />Inside of this same folder you will now have to edit each of the files &quot;1&quot; through &quot;20&quot;. In these files you will only be changing the text portion.  As above, place your cursor on the &quot;o&quot; in &quot;objects&quot; then start typing the following text on each:<br /><br />&quot;1&quot; - paths/yourpath/idle/0001.pal<br /><br />&quot;2&quot; - paths/yourpath/idle/0002.pal<br /><br />&quot;3&quot; - paths/yourpath/idle/0003.pal<br /><br />&quot;4&quot; - paths/yourpath/idle/0004.pal<br /><br />&quot;5&quot; - paths/yourpath/idle/0005.pal<br /><br />Continue replacing the text portion in the same manner until you get to <br />&quot;20&quot; - paths/yourpath/idle/0020.pal<br /><br />Close WinHex<br /><br />Tutorial: Part VI - The Final Touches<br />------------------------------------------------------------------------<br />We&#39;re almost done&#33;  Just need to rename &quot;yourpath&quot; in a few more places, and we&#39;ll be finished&#33; <br /><br />In the New Path folder, there is the &quot;Paths&quot; folder and a .cfg.  Change &quot;yourpath.cfg&quot; to your unique 8-digit name that you used for programming.  For instance, if you chose &quot;clorpath&quot; for programming, rename it to &quot;clorpath.cfg&quot;.  Next, open the .cfg file with Notepad, and change the 2 places that say &quot;yourpath&quot; to the your unique name, then save and exit.<br /><br />Now open the &quot;Paths&quot; folder and change yourpath.ai to the new name you chose.  Open the .ai file with Notepad.  At the top you&#39;ll see &quot;Icon=paths/yourpath/icon/icon&quot; change the &quot;yourpath&quot;, then scroll all the way down to the bottom.  You&#39;ll see 2 more &quot;yourpath&quot; instances that need to be changed.  Do so, then find:<br />&quot;cLongHelp = Purchase a Your Named Path.  Put your path description here.<br /><br />cName = Your Named Path<br />cTheString = the Your Named Path&quot;<br /><br />Change to the above suit your path, then save and exit the file.<br /><br />Now, go back to the &quot;New Path&quot; folder.  Left-click on the Paths folder, then hold down the &lt;ctrl&gt; button and click on the .cfg so that both are highlighted.   Zip the files up and change the extension from .zip to .ztd.  <br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8228" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8228" title="Download attachment" target="_blank">FinishingUp.jpg</a> ( 29.58K )
+<span class="desc">Number of downloads: 12</span><br /><br /><br />Tutorial: Part VII - Testing<br />------------------------------------------------------------------------<br />Move (or copy) your new .ztd to your Updates (or dlupdates if you have the Complete Collection)<br />folder in your Zoo Tycoon directory, then start the game.  Start a new zoo (or a saved zoo - I have a zoo that I use just for testing), then click on the construction tool, then paths.  Find your path and click on it.  If your game immediately crashes (or if the icon is blank), you&#39;ve probably missed changing the idle.ani, icon.ani or N file.  If it DOESN&#39;T crash right away, you did it right (hehe).<br /><br />Now comes the testing part.  Using the terrain type tool, change to all snow - this will allow you to see anything that is not lining up correctly with your path, as white will shine right through.  Make a path at least 3 tiles wide, then go back to your terrain height tool and using the smallest tool (one tile), raise the terrain to make the stairs.  You will be able to see clearly if the stairs are rotated correctly.  If everything looks OK, then congratulations&#33;  You&#39;ve just made a path&#33;  If not, just send me a PM and I&#39;ll help you get those pesky stairs fixed. (IMG:<a href='http://zoxaeus.com/ZTForums/style_emoticons/default/smile.gif' target='_blank'>http://zoxaeus.com/ZTForums/style_emoticons/default/smile.gif</a>) <br /><br /><b>STOP&#33;&#33;  You&#39;ve finished making your first path&#33;&#33;  Below are directions for:</b><br />MAKING STEPPING STONE PATHS THAT FACE 2 DIRECTIONS:<br />------------------------------------------------------------------------<br />Now that you know the basics, you&#39;re ready for something a little easier<br />A &quot;stepping stone&quot; path is one that has no edges.  <br /><br />You will only need 2 ztds for this kind of path.  path1 will be your stairs, as always.  When you make path 2, you will only need 2 images:  One that faces NE (towards the top right), and one that faces NW (towards the top left).  In the first 2 image slots of APE, put in the NE image, and in the last to slots, put the NW image.<br /><br />Once your ztds have been rotated, treat path1 as you always do:  Move the N and N.pal to the icon folder, rename 1-4 and 0001.pal-0004.pal and move to idle folder.<br /><br />Path 2 is going to be different than usual.  Rename NE to 5, as usual, and NE.pal to 0005.pal.  Here&#39;s where it gets different.  Rename SW to 19, and SW.pal to 0019.pal and move the 4 files you&#39;ve renamed to your idle folder.<br /><br />SO, to review, in your idle folder you should now have 12 renamed files plus your idle.ani. 1-5, 0001-0005.pal, 19 and 0019.pal.<br /><br />Next, open WinHex and program as usual.  Don&#39;t forget the items in the icon folder (IMG:<a href='http://zoxaeus.com/ZTForums/style_emoticons/default/wink.gif' target='_blank'>http://zoxaeus.com/ZTForums/style_emoticons/default/wink.gif</a>)   You can now close WinHex, as you won&#39;t need it until the next path&#33;<br /><br />Next, open your idle folder and right-click on 5. <br />Select copy.  Next, right-click on the idle folder and paste.  Now there should be a file called &quot;Copy of 5&quot;.  Repeat pasting until you have 8 copies of 5. Rename these files to: 6, 9, 10, 11, 12, 14, 18 and 20.<br /><br />Now right-click on 19, then copy and paste this file until there are 6 copies of 19.  These copies should be renamed to: 7, 8, 13, 15, 16 and 17.<br /><br />To review, you should now have files 1-20, 0001-0005.pal, 0019.pal and idle.ani in your folder. <br />That&#39;s it&#33; You&#39;re finished programming&#33;  Go zip up and change to ztd as usual and test in-game&#33;
+				
+				
+				<br />
+<div>
+	<strong><span class="edit">Attached File(s)</span></strong>
+	<div>
+		<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8224" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/zip.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=8224" title="Download attachment" target="_blank">Path_Tutorial_Templates.zip</a> ( 133.09K )
+<span class="desc">Number of downloads: 40</span><br /> 
+	</div>
+</div>
+<div>&nbsp;</div>
+			</div>
+			
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(81876); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_81876" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=95&amp;t=6472&amp;qpid=81876" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!-- END TABLE -->
+
+<!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=95" style='font-weight: bold;text-decoration:none'>Designers ZT1 Workshop</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="95" />
+			<input type="hidden" name="topic" value="6472" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br />
+<!--IBF.MOD_FULL_WRAPPER-->
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=95&amp;t=6472"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=95" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+<div class="borderwrap" style='padding-bottom:1px;'>
+	<div class="formsubtitle" style="padding: 4px;">2 User(s) are reading this topic (2 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTUF Member Area</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="223">&nbsp;&nbsp;&#0124;---- 5th Annual ZTUF Around the World</option>
+<option value="220">&nbsp;&nbsp;&#0124;---- Party Palooza 2007-2008</option>
+<option value="207">&nbsp;&nbsp;&#0124;---- 4th Annual ZTUF Around the World</option>
+<option value="208">&nbsp;&nbsp;&#0124;------ ATW4 Fun &amp; Games</option>
+<option value="209">&nbsp;&nbsp;&#0124;------ ATW4 Fan Site Awards</option>
+<option value="206">&nbsp;&nbsp;&#0124;---- Birthday Bash 2006-7</option>
+<option value="188">&nbsp;&nbsp;&#0124;---- 3rd Annual ZTUF Around the World</option>
+<option value="192">&nbsp;&nbsp;&#0124;------ ATW3 Fan Site Awards</option>
+<option value="194">&nbsp;&nbsp;&#0124;------ ATW 3 Fun &amp; Games</option>
+<option value="185">&nbsp;&nbsp;&#0124;---- Unleashed Party</option>
+<option value="168">&nbsp;&nbsp;&#0124;---- 2nd Annual ZTU Around the World</option>
+<option value="173">&nbsp;&nbsp;&#0124;------ ATW2 Contests</option>
+<option value="174">&nbsp;&nbsp;&#0124;------ ATW2 Fun and Games</option>
+<option value="175">&nbsp;&nbsp;&#0124;------ ATW2 Polls</option>
+<option value="172">&nbsp;&nbsp;&#0124;---- 1st Annual ZTU Around the World</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="204">&nbsp;&nbsp;&#0124;---- Welcome to Zoologically Speaking</option>
+<option value="177">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- Unleashed Benefactor Forums</option>
+<option value="205">&nbsp;&nbsp;&#0124;---- Become a Benefactor -- Forum Open to the Public</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="195">Unleashed Contest Center</option>
+<option value="196">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="125">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Building Workshops</option>
+<option value="197">&nbsp;&nbsp;&#0124;---- Previous ZT1 ZOTM Contests</option>
+<option value="198">&nbsp;&nbsp;&#0124;---- Previous ZT1 Screenshot Contests</option>
+<option value="199">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Suitability Workshops</option>
+<option value="200">&nbsp;&nbsp;&#0124;---- Previous ZT1 Special Contests</option>
+<option value="201">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="202">&nbsp;&nbsp;&#0124;---- Previous ZT2 ZOTM Contests</option>
+<option value="203">&nbsp;&nbsp;&#0124;---- Previous ZT2 Screenshot Contests</option>
+<option value="218">&nbsp;&nbsp;&#0124;---- Previous ZT2 Special Contests</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="19">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Animals</option>
+<option value="20">&nbsp;&nbsp;&#0124;---- Dino Digs Animals</option>
+<option value="21">&nbsp;&nbsp;&#0124;---- Marine Mania Animals</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- Gallery</option>
+<option value="60">&nbsp;&nbsp;&#0124;---- ZT Gallery</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="189">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="155">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;---- ZT2 Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="219">&nbsp;&nbsp;&#0124;---- ZT2 Story/Pictorial Area</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="190">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="191">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="212">The Lab</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- ZT1 Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for ZT1 UCI/Designers</option>
+<option value="95" selected="selected">&nbsp;&nbsp;&#0124;---- Designers ZT1 Workshop</option>
+<option value="213">&nbsp;&nbsp;&#0124;-- ZT2 Lab</option>
+<option value="216">&nbsp;&nbsp;&#0124;---- Wishlist for ZT2 UCI/Designers</option>
+<option value="217">&nbsp;&nbsp;&#0124;---- Designers ZT2 Workshop</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- Unleash the Designers Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Designer Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- ZT1 Designers Club</option>
+<option value="83">&nbsp;&nbsp;&#0124;---- ZT2 Designers Club</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="221">&nbsp;&nbsp;&#0124;-- Creative Corner</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=linear'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=linearplus'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=6472&amp;mode=threaded'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=6472'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=95&amp;t=6472'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=95&amp;t=6472'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=95'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br />
+
+</div>
+<script type='text/javascript'>
+//<![CDATA[
+document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+// Scroll to PID?
+topic_scroll_to_post( parseInt("0") );
+//]]>
+</script>
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t6472.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 24th June 2008 - 03:55 AM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();
+show_inline_messages();
+// Uncomment this to fix IE png images
+// causes page slowdown, and some missing images occasionally
+// if ( is_ie )
+// {
+//	 ie_fix_png();
+// }
+
+//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	Powered By <a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>IP.Board</a>
+        				  	2.3.4 &copy; 2008 &nbsp;<a href='http://www.invisionpower.com' style='text-decoration:none' target='_blank'>IPS, Inc</a>.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

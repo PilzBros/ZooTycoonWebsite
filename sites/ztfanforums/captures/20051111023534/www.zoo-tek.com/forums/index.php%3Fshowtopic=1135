@@ -1,0 +1,3289 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Zootek - Where The Animals Play!</title>
+<META name="Description" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+<meta name="language" content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="rating" content="general">
+<meta name="distribution" content="global">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+}
+
+body
+{
+	background: #7246B9;
+	color: #000;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	text-align: center;
+}
+
+table,
+tr,
+td
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table
+{
+	width: 100%;
+}
+
+td,
+.divpad
+{
+	padding: 5px;
+}
+
+form
+{
+	display: inline;
+}
+
+img
+{
+	vertical-align: middle;
+	border: none;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #000;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 94%;
+	background: transparent;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #551A8B;
+	border: 1px solid #E6E8FA;
+	padding: 1px 3px 1px 3px;
+	background-color: #551A8B;
+	color: #E6E8FA;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #551A8B;
+	background-color: #551A8B;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.pagecurrent
+{
+	background: #314E8C;
+	background-color: #314E8C;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #E6E8FA;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+	color: #E6E8FA;
+	background-color: #551A8B;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+	color: #E6E8FA;
+}
+
+.fauxbutton
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	background-color: #E6E8FA;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #551A8B;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+	background-color: #E6E8FA;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #551A8B;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #551A8B;
+}
+
+.fullimagewrap
+{
+	background: #E6E8FA;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #E6E8FA;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #FFF;
+	border: 0 !important;
+	border-bottom: 1px solid #551A8B !important;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #FFF;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #D9D9F3 !important;
+	border: 0 !important;
+	border-top: 1px solid #551A8B !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #D9D9F3 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrapp p.pin
+{
+	background: #D9D9F3 !important;
+	text-align: center !important;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/purplerain/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	line-height: 150%;
+	background-color: #D9D9F3;
+	color: #000;
+}
+
+#ucpmenu p
+{
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+#ucpcontent p
+{
+	padding: 10px;
+	background-color: #D9D9F3;
+	background: #D9D9F3;
+}
+
+.activeuserstrip
+{
+	background: #E6E8FA;
+	padding: 6px;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.signature
+{
+	background: transparent;
+	color: #551A8B;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+	color: #551A8B;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.post2,
+.bg3
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #F8E0FF;
+	background: #F8E0FF;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8E0FF;
+	color: #000;
+	background: #F8E0FF;
+}
+
+.row1
+{
+	background: #E6E8FA;
+	color: #000;
+	background-color: #E6E8FA;
+}
+
+.row2
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.darkrow1
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	color: #000;
+}
+
+.darkrow3
+{
+	background: #D6CFEF;
+	color: #3A4F6C;
+	background-color: #D6CFEF;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #D6CFEF;
+	border: 1px solid #551A8B;
+	background-color: #D6CFEF;
+	color: #000;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+	background: transparent;
+	border: 1px solid #551A8B;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #040404;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #000;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #E6E8FA;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: transparent;
+	border: transparent;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #FFF;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	background-color: #CCCCFF;
+	background: #CCCCFF;
+}
+
+.calday,
+.calweekday
+{
+	background: #AAAAFF;
+	color: #000;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	text-align: right;
+	background-color: #D6CFEF;
+}
+
+.calweekday
+{
+	border-right: 1px solid #551A8B;
+	color: #551A8B;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #D6CFEF;
+	background: #D6CFEF;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #CCCCFF;
+	height: 100px;
+	vertical-align: top;
+	background-color: #CCCCFF;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #D6CFEF;
+	height: auto;
+	background-color: #D6CFEF;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.celltoday,
+.mcelltoday
+{
+	background-color: #551A8B;
+	background: #551A8B;
+}
+
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+input.button
+{
+	width: auto;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	border: 1px solid #551A8B;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: transparent;
+}
+
+.gobutton
+{
+	background: transparent;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	vertical-align: middle;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+	background-color: #D9D9F3;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.formtable td.formright,
+.pformright
+{
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D6CFEF;
+	border: 1px solid #FFF;
+	font-weight: normal;
+	background-color: #D6CFEF;
+}
+
+.formsubtitle
+{
+	color: #000;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip
+{
+	background: #E6E8FA;
+	border: #551A8B;
+	font-weight: normal;
+	background-color: #E6E8FA;
+}
+
+.quotetop
+{
+	background: #D6CFEF url(style_images/purplerain/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+	background-color: #D6CFEF;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+	background-color: #FAFCFE;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/purplerain/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #000;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+	background-color: #FAFCFE;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #000;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+	background-color: #FAFCFE;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	background-color: #551A8B;
+	color: #FFF;
+}
+
+.borderwrapm
+{
+	margin: 3px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #551A8B;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	text-align: center;
+}
+
+.subtitlediv
+{
+	border: 1px solid #551A8B;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8247B7url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: #8247B7 url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #B4D1D0;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1D0;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #8247B7;
+	border: 1px solid #551A8B;
+	background-color: #8247B7;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background:#8247B7;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: #transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #F9F9F9;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #EEE;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: transparent url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #551A8B;
+	background-color: #F4E7EA;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+
+</style> 
+ 
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zootek.thecrazyturtle.com/forums/index.php?";
+ var ipb_input_f      = "55";
+ var ipb_input_t      = "1135";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zootek.thecrazyturtle.com";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.thecrazyturtle.com">Zootek</a>&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->	<!--<a href="http://www.in2skinz.invisionzone.com/pd_04_index.htm">Gallery</a>--></a><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade'>Arcade</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=store'>IBStore</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads">Downloads</a>
+<br />
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Search&amp;f=55">Search</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members">Members</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=calendar">Calendar</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help'>Help</a ><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+
+		<!--ipb.rightlinks.end--></p>
+	</div><div id="logostrip"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?'><!--ipb.logo.start--><left><img src='style_images/purplerain/logo_left.jpg' alt='' width='100%' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<!--GFMESSAGE-->
+<div id="navstrip">&nbsp;
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules"> <font face="Comic Sans MS Bold" size=4>Forum Rules</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads"><font face="Comic Sans MS Bold" size=4>Downloads</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade"><font face="Comic Sans MS Bold" size=4>Arcade</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/chat/flashchat.php"><font face="Comic Sans MS Bold" size=4>Live Chat</font></a>
+<br /><br />
+<a href="http://www.zootek.thecrazyturtle.com/index.php" target="_blank"><font face="Comic Sans MS Bold" size=4>ZooTek Nature Encylopedia</font></a>&nbsp;&nbsp;&nbsp;&nbsp;</a>
+</center><br /><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=idx'>Zootek Evolved</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=28'>Tek Life</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=55'>BooTek Oktoberfest</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/purplerain/p_mq_add.gif";
+var removequotebutton  = "style_images/purplerain/p_mq_remove.gif";
+var unselectedbutton = "style_images/purplerain/topic_unselected.gif";
+var selectedbutton   = "style_images/purplerain/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=55" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=55"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1135&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1135&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1135&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Pumpkin recipes</b></p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1135">Track this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Forward&amp;f=55&amp;t=1135">Email this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=printer&amp;f=55&amp;t=1135">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 7092-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7092"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 1 2005, 10:14 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7092); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 7092 -->
+			<div class="postcolor">PRALINE PUMPKIN DESSERT<br /> <br />1 can (15 ounces) pumpkin (not pumpkin pie mix) <br />1 can (12 ounces) evaporated milk <br />3 eggs <br />1 cup sugar <br />4 teaspoons pumpkin pie spice <br />1 package Betty Crocker® SuperMoist® golden vanilla cake mix <br />1 1/2 cups chopped pecans or walnuts <br />3/4 cup butter or margarine, melted <br />Whipped cream, if desired <br />Additional pumpkin pie spice, if desired<br /> <br />Heat oven to 350°F. Grease bottom and sides of rectangular pan, 13x9x2<br />inches, with shortening. Beat pumpkin, milk, eggs, sugar and 4 teaspoons<br />pumpkin pie spice in medium bowl with wire whisk until smooth. Pour into<br />pan.Sprinkle dry cake mix over pumpkin mixture. Sprinkle with pecans.<br />Pour melted butter evenly over top of dessert.Bake 50 to 60 mins or<br />until knife inserted in center comes out clean. Cool slightly.To serve,<br />cut dessert into 4 rows by 3 rows. Serve warm or chilled with dollop of<br />whipped cream sprinkled with pumpkin pie spice. Store covered in<br />refrigerator.<br /> <br />High Altitude (3500-6500 ft) Heat oven to 375º.<br /> <br />1 Serving: Cals 510 (Cal from Fat 260); Total Fat 28g (Sat Fat 10g;<br />Trans Fat 1 1/2g); Chol 90mg; Sod 400mg; Total Carb 60g (Dietary Fiber<br />3g; Sugars 41g); Protein 6g% Daily Value: Vitamin A 120%; Vitamin C 0%;<br />Calcium 20%; Iron 10%<br /> <br />Exchanges: 2 Starch; 5 1/2 Fat Carb Choices: Carb Choice 4<br /> :110103_pumpkin_prv: <!--IBF.ATTACHMENT_7092--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7092); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7092" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7092" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7097-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7097"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=11'>Zoogrammy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 1 2005, 10:23 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7097); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<img src='arcade/images/hexxagon2.gif' border='0' alt='' /> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade&do=stats&gameid=7'>Hexxagon Champion!</a><br /><br /><br />
+        		Guru<br />
+        		<img src="style_images/1/folder_team_icons/gardpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Garden Moderator<br />
+        		Posts: 1,450<br />
+      Monkey Biscuits: 7,250<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 6-September 05<br />
+        		From: Oklahoma, USA<br />
+        		Member No.: 11<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 7097 -->
+			<div class="postcolor">Sounds delicious&#33;   I&#39;ll just have to send a piece to CDL&#33; <!--IBF.ATTACHMENT_7097--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=11','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=11"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=11"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7097); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7097" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7097" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7118-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7118"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=27'>flying_lioness</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 1 2005, 11:09 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7118); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Ulimate-Tek<br />
+        		<img src="style_images/1/folder_team_icons/intpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Intern<br />
+        		Posts: 528<br />
+      Monkey Biscuits: 2,640<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 9-September 05<br />
+        		From: Worcester, Massachusetts/East Dixfield, Maine, United States<br />
+        		Member No.: 27<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 7118 -->
+			<div class="postcolor">He&#39;d probably send it back untouched, Ziggy&#33;&#33;   :110103_pumpkin_prv: <br /><br /><br /> :N114:  :Lion: <!--IBF.ATTACHMENT_7118--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=27','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=27"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=27"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7118); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7118" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7118" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7148-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7148"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=22'>mocals</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 1 2005, 01:12 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7148); return false;">#4</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Zoo Operation Manager<br />
+        		<img src="style_images/1/folder_team_icons/keeppaw.png" alt="Group Icon" /><br /><br />
+        		Group: Critter Keepers<br />
+        		Posts: 140<br />
+      Monkey Biscuits: 725<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 7-September 05<br />
+        		From: The Peach State<br />
+        		Member No.: 22<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 7148 -->
+			<div class="postcolor">PUMPKIN PANACHE<br /><br />6 cups cauliflower florets<br />2 tablespoons grated Parmesan cheese, divided<br />1/2 teaspoon salt, divided<br />1/4 teaspoon pepper, divided<br />cooking spray<br />2 cups cubed cooked fresh pumpkin or 1 1/2 cups canned unsweetened pumpkin<br />1/4 cup fat free sour cream<br />1/3 cups fresh breadcrumbs<br />1 tablespoon minced fresh parsley<br /><br />Preheat oven to 350 degrees. Steam cauliflower, covered, 4 minutes and drain. Combine cauliflower, 1 tablespoon Parmesan, 1/4 tsp salt and 1/8 tsp pepper in a 2 quart casserole coated with cooking spray, and toss gently. Place pumpkin in a food processor, and process til smooth. Add 1/4 tsp salt, 1/8 tsp pepper, sour cream and pulse til smooth. Spoon the pumkin mixture over the cauliflower. Combine 1 Tbsp Parmesan, breadcrumbs and parsley then sprinkle over pumpkin mixture. Bake at 350 degrees for 15 minutes.<br /><br />It almost makes vegetables like a dessert. <!--IBF.ATTACHMENT_7148--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=22','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=22"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7148); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7148" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7148" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7248-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7248"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=10'>genkicoll</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 1 2005, 04:28 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7248); return false;">#5</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<img src='arcade/images/tetris2.gif' border='0' alt='' /> <a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade&do=stats&gameid=4'>Tetris Champion!</a><br /><br /><br />
+        		Guru<br />
+        		<img src="style_images/1/folder_team_icons/despaw.png" alt="Group Icon" /><br /><br />
+        		Group: Tek Staff<br />
+        		Posts: 1,305<br />
+      Monkey Biscuits: 6,525<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 6-September 05<br />
+        		From: The Pacific Northwest<br />
+        		Member No.: 10<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 7248 -->
+			<div class="postcolor">It&#39;s not a pumpkin recipe, but it&#39;s close :110103_pumpkin_prv: <br /><br />SIMPLE CANDIED YAMS:<br /><br />1 large can (29 oz) cut sweet potatos or yams, <i>mostly</i> drained<br />Brown Sugar<br />Cinnamon<br />Marshmallows<br /><br />Empty yams into 9x9 baking pan<br />Cover generously with brown sugar, top with cinnamon to taste<br /><br />Heat in 350 degree oven until hot<br /><br />Remove from oven, top with marshmallows, then return to oven until marshmallows have browned.  Yummy~&#33;<br /><br />Now here&#39;s a secret :110103_wishbone_prv: <br /><br />Once this is done, I take it out of the oven, remove the browned marshmallow, add fresh marshmallows and put it back in the oven - and eat the first batch of marshmallows :P I just like toasted marshmallows :smiley-jester: <!--IBF.ATTACHMENT_7248--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=10','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=10"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7248); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7248" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7248" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7404-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7404"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 2 2005, 10:19 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7404); return false;">#6</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 7404 -->
+			<div class="postcolor">Pumpkin Butter<br /><br />Recipe By     :Ernestina Parziale<br />Serving Size  : 0     Preparation Time :0:00<br />Categories    : Canning                         Condiments<br />                Crockpot<br /><br />  Amount  Measure       Ingredient -- Preparation Method<br />--------  ------------  --------------------------------<br />  12              cups  cubed fresh pumpkin<br />  3               cups  sugar<br />  1                cup  brown sugar - (packed)<br />  1           teaspoon  cinnamon<br />     1/2      teaspoon  ground ginger<br />     1/4      teaspoon  nutmeg<br />  1              pinch  ground cloves<br />  3        tablespoons  cider vinegar<br /><br />Place pumpkin in food processor and process to the smallest bits possible.  Place processed pumpkin in crockpot with sugars and cover.  Cook on HIGH setting for 4 hours.<br /><br />Remove cover and add spices.  Cook 4 hours more, uncovered.  Add 3 tablespoons cider vinegar and continue to cook for 4 hours more, uncovered.<br /><br />Allow butter to cool a bit and then pour into food processor.  Process until pureed.  Keep some out for immediate use and freeze the rest.<br /><br />Spoon into sterile 1/2-pint wide-mouthed freezer jars; cap.  Or, if not freezing, process in hot water bath 10 minutes for 1/2 pints and 15 minutes for pints.<br /><br />This recipe yields 5 pints.<br /><br />Comments:  It is not necessary to pre-cook the pumpkin with this recipe.  Fruit butters make excellent gifts.  Crockpot cover is used only during the first 4 hours<br /> <!--IBF.ATTACHMENT_7404--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7404); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7404" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7404" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7690-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7690"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 3 2005, 10:17 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7690); return false;">#7</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 7690 -->
+			<div class="postcolor">Pumpkin Pie<br /><br />INGREDIENTS:<br />Pastry for a single crust 9-inch pie<br />1 (15 ounce) can pumpkin<br />1 (12 fluid ounce) can evaporated fat-free milk<br />3 eggs<br />3/4 cup Equal&reg; Spoonful*<br />1 teaspoon vanilla<br />1 teaspoon ground cinnamon<br />1/4 teaspoon ground ginger<br />1/4 teaspoon ground nutmeg<br />1/4 teaspoon salt<br /><br />DIRECTIONS:<br />Roll pastry on floured surface into circle 1 inch larger than inverted<br />9-inch pie pan. Ease pastry into pie pan; trim and flute edge.<br />Beat pumpkin, evaporated milk and eggs in medium bowl; beat in<br />remaining ingredients. Pour into pastry shell. Bake in preheated 400<br />degrees F oven 35 to 40 minutes or until knife inserted into center<br />comes out clean.<br />Cool on wire rack.<br /> <!--IBF.ATTACHMENT_7690--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7690); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7690" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7690" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 7698-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry7698"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=2'>Savannahjan</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 3 2005, 10:46 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(7698); return false;">#8</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Incorrigible Wench<br />
+        		<img src="style_images/1/folder_team_icons/admnpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Admin<br />
+        		Posts: 538<br />
+      Monkey Biscuits: 2,640<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: Birmingham, Alabama<br />
+        		Member No.: 2<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 7698 -->
+			<div class="postcolor">Mic, thanks so much for posting the pumpkin butter recipe.  We love it, but cannot find any really sweet spicy butter around here.  We buy several jars when we go to the Smokies, but now I will try making my own.  Thanks again&#33;<br /><br />Ladies, those other recipes sound delicious.  :110103_pumpkin_prv:  I may just try them all&#33; <!--IBF.ATTACHMENT_7698--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=2','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=2"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=2"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(7698); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_7698" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=7698" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 8010-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry8010"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 4 2005, 01:01 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(8010); return false;">#9</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 8010 -->
+			<div class="postcolor">Your welcome. I got recipes for apple butter and one for pear butter. This recipe includes a recipe for orange-honey butter.  :110103_crazy_turk2_prv: <br /><br />Pumpkin Biscuits With Orange-Honey Butter<br />Serve at breakfast or dinner with baked ham or pork chops.<br /><br />1/4 cup Orange-Honey Butter (recipe follows)<br />2 cups all-purpose flour<br />3 tbsp sugar<br />2 tsp baking powder<br />1 tsp ground cinnamon<br />1/2 tsp baking soda<br />1/2 tsp salt<br />1/4 tsp ground nutmeg<br />1/4 cup chilled butter, cut into small pieces<br />3/4 cup fat-free buttermilk<br />1/2 cup canned pumpkin<br />Cooking spray<br /><br />Prepare Orange-Honey Butter; reserve 1/4 cup and refrigerate remainder for<br />another use.<br /><br />Preheat oven to 450 degrees.<br /><br />Lightly spoon flour into dry measuring cups and level with a knife. In a<br />large bowl, combine flour, sugar, baking powder, cinnamon, baking soda, salt<br />and nutmeg; cut in chilled butter with a pastry blender or 2 knives until<br />mixture resembles coarse meal.<br /><br />Combine buttermilk and pumpkin in a bowl; add to flour mixture, stirring<br />just until moist. Turn dough out onto a lightly floured surface; knead<br />lightly 5 times. Roll dough to about a 1/2-inch thickness. Cut into 12<br />biscuits with a 2 1/2-inch biscuit cutter. Place on a baking sheet coated<br />with cooking spray. Bake 11 minutes or until golden. Serve warm with<br />Orange-Honey Butter.<br /><br />Makes 12 servings, each (with Orange-Honey Butter) 153 Calories, 6g Fat, 3g <br />Protein, 23g Carb, 1g Fiber, 15mg Chol, 311mg Sodium<br /><br />Orange-Honey Butter<br /><br />1/2 cup butter, softened<br />1/2 cup honey<br />1/2 tsp grated orange rind<br /><br />Combine butter, honey and orange rind in a medium bowl and beat with a mixer<br />at medium speed until well-blended.<br /><br />Can be refrigerated 2 weeks.<br /> <!--IBF.ATTACHMENT_8010--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(8010); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_8010" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=8010" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 8174-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry8174"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=22'>mocals</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 4 2005, 10:13 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(8174); return false;">#10</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Zoo Operation Manager<br />
+        		<img src="style_images/1/folder_team_icons/keeppaw.png" alt="Group Icon" /><br /><br />
+        		Group: Critter Keepers<br />
+        		Posts: 140<br />
+      Monkey Biscuits: 725<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 7-September 05<br />
+        		From: The Peach State<br />
+        		Member No.: 22<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 8174 -->
+			<div class="postcolor">SCALLOPED PUMPKIN and SPINACH<br /><br />6 cups cubed, peeled fresh pumpkin (about 2 cups)<br />cooking spray<br />1 1/2 cups thinly sliced onion<br />1/4 cup all purpose flour<br />2 cups low salt chicken broth<br />1/2 teaspoon salt<br />1/4 teaspoon ground nutmeg<br />1/4 teaspoon pepper<br />3/4 cup shredded Swiss cheese, divided<br />1 (10 oz) package frozen chopped spinach, thawed, drained and squeezed dry<br /><br />Preheat oven to 375 degrees. <br />Cook pumpkin in boiling water 8 minutes or til tender.<br />Drain, set aside. Place a large nonstick skillet coated with cooking spray over medium heat; add onion and saute 7 minutes or til golden brown.<br />Remove onion from skillet and set aside.<br /><br />Add flour to skillet. Gradually add broth, stirring with a whisk until blended.<br />Cook over medium heattil thick and bubbly, stirring constantly.<br />Remove from heat, sitr in salt, nutmeg, and pepper. <br />Combine pumpkin, onion, 1/4 cup cheese and spinach in a bowl. <br />Spoon pumpkin mixture into a 6 cup gratin dish coated with cooking spray.<br />Pour sauce over pumpkin mixture. Sprinkle 1/2 cup cheese over gratin.<br /><br />Bake at 375 for 30 minutes or til bubbly. Broil 3 minutes or til cheese is golden brown.<br />Let stand 5 minutes before serving.<br /><br />Goes great with ham. <!--IBF.ATTACHMENT_8174--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=22','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=22"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(8174); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_8174" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=8174" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 8296-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry8296"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 5 2005, 12:30 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(8296); return false;">#11</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 8296 -->
+			<div class="postcolor">Pumpkin Dump Cake<br /> <br />1 large can Pumpkin Pie Mix<br />1 Yellow Cake Mix<br />½ cup margarine<br /> <br />Add ½ to 2/3 package dry yellow cake mix<br />to whole can of pumpkin mix.<br />Pour into 9x13 or 11x13 pan.<br />Sprinkle tip of mixture with remaining dry cake mix<br />Sprinkle top of that with melted margarine.<br />Bake at 450° for 15 min then at 350° for 50 to 60 minutes<br />until done.<br /> <!--IBF.ATTACHMENT_8296--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(8296); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_8296" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=8296" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 8687-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry8687"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 6 2005, 01:45 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(8687); return false;">#12</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 8687 -->
+			<div class="postcolor">Crock Pot Pumpkin Chocolate Marble Cheesecake<br />Crust:<br />1 C. gingersnap cookie crumbs<br />3 T. packed brown sugar<br />1/2 t. ground ginger<br />3 T. melted butter<br />Cheesecake:<br />2 pkg. (8 oz. each) cream cheese, softened<br />3/4 C. granulated sugar<br />3 eggs<br />1 t. vanilla<br />1/4 t. each ground cinnamon, ground cloves, ground nutmeg<br />1/2 C. pumpkin puree (not pie filling)<br />1/2 C. whipping cream<br />4 oz. semisweet or bittersweet chocolate, melted<br />Chocolate curls<br />Crust: In a bowl, mix together gingersnap crumbs, brown sugar and<br />ginger. Add butter and mix to blend. Press mixture into the bottom of<br />a 7-inch springform pan coated with nonstick spray. Or use a 7-inch 6-<br />cup souffle pan, lined with greased heavy-duty foil. Place in freezer<br />until ready to use. Cheesecake: In a food processor (or use a bowl<br />with electric mixer), combine cream cheese with sugar and process<br />until smooth. Add eggs, vanilla and spices and process until<br />incorporated. Add pumpkin and whipping cream and process until<br />smooth. Pour mixture over crust. Pour chocolate over mixture, then<br />using a knife, swirl to marbleize. Cover dish tightly and completely<br />with foil to prevent leakage.<br />Place pan in a large (minimum 5-quart) slow cooker stoneware and pour<br />in enough boiling water to come 1 inch up the sides. Cover and cook<br />on High for 3 to 4 hours or until edges are set and center is<br />slightly jiggly. Remove from slow cooker and chill thoroughly,<br />preferable overnight, before serving. Garnish with chocolate curls.<br />Serves 8 to 10.<br />Source: Delicious &amp; Dependable Slow Cooker Recipes by Judith Finlays<br />  :110103_pumpkin_prv: <!--IBF.ATTACHMENT_8687--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(8687); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_8687" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=8687" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 8972-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry8972"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 12:50 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(8972); return false;">#13</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 8972 -->
+			<div class="postcolor"><br />&gt; Pumpkin Streusel Cheesecake<br />&gt;<br />&gt; CRUST<br />&gt; 18 gingersnap cookies,ground into crumbs<br />&gt; (may substitute graham cracker crumbs)<br />&gt; 1/4 cup Splenda Granular<br />&gt; 1 tbsp light margarine or butter, melted<br />&gt;<br />&gt; FILLING<br />&gt; 1 cup low-fat cottage cheese<br />&gt; 8 oz tub-style light cream cheese<br />&gt; 8 oz non-fat cream cheese, room temperature<br />&gt; 1-1/4 cups Splenda Granular<br />&gt; 1 (15 oz) can solid pack pumpkin<br />&gt; 2 tbsp cornstarch<br />&gt; 1 tbsp all-purpose flour<br />&gt; 1 tsp cinnamon<br />&gt; 1/2 tsp ground ginger<br />&gt; 4 large egg whites<br />&gt; 1/2 cup light sour cream<br />&gt;<br />&gt; STREUSEL<br />&gt; 1/4 cup all-purpose flour<br />&gt; 1 tbsp brown sugar<br />&gt; 1 tbsp light butter, cold<br />&gt;<br />&gt; Spray  9-inch springform pan with cooking spray.<br />&gt; In a small bowl combine the cookie crumbs with the Splenda. Add the butter<br />&gt; and stir to mix. Reserve 1/3 cup of the crumbs and press crumbs onto the<br />&gt; bottom of prepared pan. Bake for 5 minutes. Set aside.<br />&gt;<br />&gt; Place cottage cheese into a food processor or blender. Puree until<br />completely<br />&gt; Smooth. Spoon into a large mixing bowl and add nonfat and<br />&gt; light cream cheeses. On medium speed with an electric mixer,  beat until<br />&gt; creamy. Add the pumpkin, Splenda, flour, cornstarch, spices, and vanilla.<br />&gt; Beat on low speed until smooth. Add whole eggs and then egg whites,<br />beating<br />&gt; briefly after each addition to incorporate. Stir sour cream with a large<br />&gt; spoon. Pour into the prepared crust smooth top. Bake for 75 minutes or<br />until<br />&gt; the sides are firm and the center jiggles slightly.<br />&gt;<br />&gt; While baking, prepare streusel: Add flour and brown sugar reserved cookie<br />&gt; crumbs. Cut in butter until a loose crumb forms. After<br />&gt; baking cheesecake, open oven and sprinkle crumbs over entire cake<br />(covering<br />&gt; any cracks). Place back in oven for an additional 15 minutes. Turn off<br />heat,<br />&gt; open door, and let cheesecake cool in oven for 30 minutes. Remove from<br />oven<br />&gt; and place on rack to cool. Refrigerate at least 6 hours before serving.<br />Best<br />&gt; if made a day or two in advance.<br />&gt;<br />&gt; Serves 12<br />&gt; Calories 200;Fat 7g;Carbs 21g;Fiber 2g;Protein 11g;Sodium 370mg<br />&gt; Exchanges: 1-1/2 carb, 1-1/2 med. fat meat<br />&gt;<br />&gt; Unbelievable Desserts with Splenda by Merlene Koch<br /> :ghost: <!--IBF.ATTACHMENT_8972--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(8972); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_8972" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=8972" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 11939-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry11939"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=6'>Coeur de lion</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 20 2005, 05:58 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(11939); return false;">#14</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Moderatly Purrfect. Purrfectly Moderating<br />
+        		<img src="style_images/1/folder_team_icons/supmodpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Super Mod<br />
+        		Posts: 877<br />
+      Monkey Biscuits: 4,480<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 3-September 05<br />
+        		From: The Heart of the Pridelands<br />
+        		Member No.: 6<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 11939 -->
+			<div class="postcolor">Please stop using registered trademarks, some products won&#39;t be available in other countries and then we have to decipher what they are. <!--IBF.ATTACHMENT_11939--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=6','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=6"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(11939); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_11939" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=11939" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 12238-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry12238"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=3'>Brandi</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 23 2005, 12:11 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(12238); return false;">#15</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Fanged Diva<br />
+        		<img src="style_images/1/folder_team_icons/admnpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Admin<br />
+        		Posts: 1,425<br />
+      Monkey Biscuits: 6,920<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: Clyde Park Montana<br />
+        		Member No.: 3<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 12238 -->
+			<div class="postcolor">Splenda n Equal = fake sugar(sugar subs)<br /><br />Betty Crocker Golden Vanilla Cake mix = pretty self explanatory, find whatever cake mix is available where you are and find vanilla.... those were the only ones that jumped out at me. <!--IBF.ATTACHMENT_12238--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=3"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(12238); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_12238" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=12238" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 12943-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry12943"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=302'>Kesenai Tsumi</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 27 2005, 01:13 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(12943); return false;">#16</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Apprentice<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 8<br />
+      Monkey Biscuits: 50<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 20-October 05<br />
+        		
+        		Member No.: 302<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 12943 -->
+			<div class="postcolor">Simple to make and a better alternitive to feeding the pumpkin guts to the cat XD<br /><br />BAKED PUMPKIN SEEDS<br />What you need...<br />-Salt<br />-Foil<br />-Pumpkin Seeds (The ones you pull out from the pumpkin after carving)<br />-An oven<br />-Cookie Sheet<br /><br />1. Wash off the pumpkin seeds (I use a pasta strainer)<br />2. Spread some foil on the cookie sheet and spread out the pumpkin seeds  on the cookie sheet (Make sure they&#39;re not touching each other)<br />3. Bake in the oven for however long you want depending on how you want them. I like them a nice golden brown so that takes less than burnt to a crisp like my dad likes.<br />4. Take them out, salt them, let them cool off for a few minutes and enjoy&#33; <!--IBF.ATTACHMENT_12943--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=302','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=302"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(12943); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_12943" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=12943" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 13064-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry13064"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=12'>Missy</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 27 2005, 11:04 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(13064); return false;">#17</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Supreme-Tek<br />
+        		<img src="style_images/1/folder_team_icons/despaw.png" alt="Group Icon" /><br /><br />
+        		Group: Tek Staff<br />
+        		Posts: 288<br />
+      Monkey Biscuits: 1,440<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 6-September 05<br />
+        		From: Helena, Oklahoma<br />
+        		Member No.: 12<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 13064 -->
+			<div class="postcolor">This is very easy and yummy.   :110103_pumpkin_prv: <br /><br /><br />Pumpkin Dip<br />4 c. powdered sugar, sifted<br />2 - 8 oz. pkg cream cheese, softened<br />1 can (30 oz) pumpkin pie filling mix<br />2 tsp. ground cinnamon<br />1 teas. ground ginger<br /><br /><br /><br />In a large mixing bowl, combine sugar and cream cheese, beating until well<br />blended. Beat in reamaining ingredients.<br />Store in airtight container in refrigerator. Serve with gingersnap cookies.It can also be served with cinnamon graham crackers.<br /><br /> :happyhalloween: <br /><br /> <!--IBF.ATTACHMENT_13064--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=12','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=12"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=12"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(13064); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_13064" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=13064" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 13114-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry13114"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=105'>micandra_c</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 28 2005, 10:21 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(13114); return false;">#18</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		High-Tek<br />
+        		<img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><img src='style_images/purplerain/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Members<br />
+        		Posts: 82<br />
+      Monkey Biscuits: 410<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 13-September 05<br />
+        		
+        		Member No.: 105<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 13114 -->
+			<div class="postcolor">Crustless Pumpkin Pie<br />1 POINT<br />per serving<br /><br />Ingredients: <br /><br />1 can pumpkin (15 oz)<br />1 can evaporated skim milk (12 oz)<br />3/4 cup egg substitute (or 3 egg whites)<br />1/2 tsp salt<br />3 tsp pumpkin pie spice<br />1 tsp vanilla<br />2/3 C. granulated sweetener  (or sugar) or to taste <br /><br /><br />Instructions:<br /><br />Combine all ingredients and beat until smooth.<br /><br />Pour into a 9&quot; sprayed pie pan<br /><br />Bake at 400 for 15 minutes, and then at 325 for 45 minutes or until a <br />knife<br />inserted in center comes out clean.<br /><br />Serves 8<br />Whole Pie: 8 points (or ONE pt. for 1/8 pie)<br /><br />TIP&#33;<br />Top this pie with a little fat free Cool-Whip for even more of a treat&#33;<br />Counts as a vegetable serving and high in fiber&#33;<br /> :110103_pumpkin_prv: <!--IBF.ATTACHMENT_13114--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=105','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=105"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=105"><img src='style_images/purplerain/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(13114); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_13114" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135&amp;qpid=13114" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1135&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=55" style='font-weight: bold;text-decoration:none'>BooTek Oktoberfest</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1135&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://www.zootek.thecrazyturtle.com/forums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="55" />
+			<input type="hidden" name="topic" value="1135" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=55&amp;t=1135"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/purplerain/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=55" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=55"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a>--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=55&amp;t=1135">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=55&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=choose&amp;f=55&amp;t=1135">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zootek.thecrazyturtle.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="3">Tek News Desk</option>
+<option value="4">&nbsp;&nbsp;&#0124;-- Website Discussion</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Signature Images</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- Arcade and IBStore Discussion</option>
+<option value="6">Zoo Tycoon 1 - The First ZT Game</option>
+<option value="7">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="50">&nbsp;&nbsp;&#0124;---- ZT1 Wishlist</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- Zoo Tycoon 1 Articles</option>
+<option value="65">&nbsp;&nbsp;&#0124;---- ZooTek Download Lists</option>
+<option value="10">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="11">&nbsp;&nbsp;&#0124;-- APE</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Current Projects</option>
+<option value="13">Zoo Tycoon 2</option>
+<option value="14">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="15">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="16">&nbsp;&nbsp;&#0124;-- Wish Lists</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="18">Downloads and Resources</option>
+<option value="19">&nbsp;&nbsp;&#0124;-- New Zootek Downloads</option>
+<option value="20">&nbsp;&nbsp;&#0124;-- Zootek Downloads discussion</option>
+<option value="21">&nbsp;&nbsp;&#0124;-- Other Zoo Tycoon fansites</option>
+<option value="22">Zootek Clubs &amp; Contests</option>
+<option value="23">&nbsp;&nbsp;&#0124;-- General Club Area</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Critter Keepers of the Zootek Ark</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- The Dragon Riders</option>
+<option value="26">&nbsp;&nbsp;&#0124;---- The Llama Stealing Moose</option>
+<option value="52">&nbsp;&nbsp;&#0124;---- The Lion&#39;s Pride</option>
+<option value="27">&nbsp;&nbsp;&#0124;-- Contests</option>
+<option value="28">Tek Life</option>
+<option value="29">&nbsp;&nbsp;&#0124;-- Introductions</option>
+<option value="30">&nbsp;&nbsp;&#0124;-- Member Chat</option>
+<option value="48">&nbsp;&nbsp;&#0124;---- Literary Work</option>
+<option value="31">&nbsp;&nbsp;&#0124;-- Prof. Paul&#39;s Study</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- Posts Gone Wild</option>
+<option value="33">&nbsp;&nbsp;&#0124;-- Game Tek</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- Pc Games</option>
+<option value="35">&nbsp;&nbsp;&#0124;---- Game Cube</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- PS2</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- XBox</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- The Kitchen Sink</option>
+<option value="39">&nbsp;&nbsp;&#0124;-- Tek Garden Club</option>
+<option value="40">&nbsp;&nbsp;&#0124;-- Computers &amp; PC Support</option>
+<option value="51">&nbsp;&nbsp;&#0124;-- Investigative Reports</option>
+<option value="55" selected="selected">&nbsp;&nbsp;&#0124;-- BooTek Oktoberfest</option>
+<option value="64">&nbsp;&nbsp;&#0124;-- ZooTek Art Gallery</option>
+<option value="56">ZooTek International</option>
+<option value="57">&nbsp;&nbsp;&#0124;-- United Kingdom</option>
+<option value="58">&nbsp;&nbsp;&#0124;-- Ireland</option>
+<option value="59">&nbsp;&nbsp;&#0124;-- Sweden</option>
+<option value="60">&nbsp;&nbsp;&#0124;-- Canada</option>
+<option value="61">&nbsp;&nbsp;&#0124;-- New Zealand</option>
+<option value="62">&nbsp;&nbsp;&#0124;-- The Netherlands</option>
+<option value="63">&nbsp;&nbsp;&#0124;-- United States</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t1135.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 10th November 2005 - 09:35 PM</td>
+	</tr>
+</table>
+
+ <div align="center"><font color='#E6E8FA'><b>"ZooTek originally founded by LAwebTek"</b></font></a></div>
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.0.4 &copy; 2005 &nbsp;IPS, Inc.
+        				  <br />Licensed to: thecrazyturtle.com</div></div>
+        				   <!-- / Copyright -->
+</div>
+</body> 
+</html>

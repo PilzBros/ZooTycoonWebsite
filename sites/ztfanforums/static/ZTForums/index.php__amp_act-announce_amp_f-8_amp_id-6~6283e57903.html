@@ -1,0 +1,2073 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>Zoo Tycoon Unleashed Forums (Powered by Invision Power Board)</title>
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.1.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2005 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+body{ 
+	background: #FFF;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+}
+
+/* 
+ * ========================================
+ * Set up IPB table
+ * ========================================
+ */
+ 
+.ipbtable { width:100% }
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+.post1,
+.bg1{ 
+	background: #F5F9FD;
+}
+
+.post2,
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #DFE6EF; 
+}
+
+.row2{ 
+	background: #E4EAF2; 
+}
+
+.darkrow1{ 
+	background: #BCD0ED;
+	color: #3A4F6C; 
+}
+
+.darkrow3{ 
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7; 
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #E3DFE7;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding:4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding:4px;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+.input-warn,
+.input-green,
+input,
+textarea,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+
+.input-text
+{
+	color: #900;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0px; 
+	margin: 0px; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+	background: url(style_images/1/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0px;
+	padding: 8px;
+}
+
+.maintitle td {
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold;
+}
+
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #FFF;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+	background: #8394B2;
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap {
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+
+.errorwrap h4 {
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p {
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/1/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#logographic{
+	background: transparent url(style_images/1/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks,
+#userlinksguest{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+}
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+#navstrip{ 
+	background: transparent;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+/* ============================================================== */
+/* RTE STYLES
+/* ============================================================== */
+
+.rteimage {
+	/*background: #D3D3D3;*/
+	/*border: 1px outset transparent*/;
+	cursor: pointer;
+	cursor: hand;
+	padding:1px;
+}
+
+.rteImageRaised {
+	/*background: #D3D3D3;*/
+	border: 1px outset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteImageLowered {
+	/*background: #D3D3D3;*/
+	border: 1px inset;
+	cursor: pointer;
+	cursor: hand;
+	padding:0px;
+}
+
+.rteimage:hover {
+	background: #EBEBEB;
+	cursor: pointer;
+	cursor: hand;
+}
+
+.rteVertSep {
+	margin: 0 4px 0 4px;
+}
+
+.rteBack {
+	background: #D3D3D3;
+	border: 1px outset;
+	letter-spacing: 0;
+	padding: 2px;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombutton
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #EBEBEB;
+}
+
+/* used in ips_rte.js - do not remove */
+.rtebottombuttonon
+{
+	font-size:10px;
+	border:1px solid #777;
+	border-top:0px;
+	padding:3px;
+	margin:0px;
+	background-color: #D3D3D3;
+}
+
+.rtebuttonbar1 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-bottom:0px;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar2 {
+	/*background: #D3D3D3;*/
+	background-image: url(style_images/1/folder_rte_images/rte_tile.gif);
+	border: 1px solid gray;
+	border-top:1px solid gray;
+	letter-spacing: 0;
+	padding: 2px;
+	height:26px;
+}
+
+.rtebuttonbar1 tbody tr td,
+.rtebuttonbar1 tr td,
+.rtebuttonbar2 tbody tr td,
+.rtebuttonbar2 tr td,
+.rteBack tbody tr td,
+.rteBack tr td
+{
+	/*background: #D3D3D3;*/
+	padding: 0;
+}
+
+.rteDiv {
+	display: block;
+	position: relative;
+	padding:0px;
+	margin:0px;
+}
+
+.rteiframe
+{
+	border:1px solid #777;
+	background-color:#FFF;
+}
+
+.rteselectbox
+{
+	font-size:11px;
+}
+
+
+.dny-edit-title
+{
+	border:0px;
+	padding:3px;
+	margin:0px;
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+
+/* ======================================== */
+/* TABS
+/* ======================================== */
+
+.tabon
+{
+	border-top:1px solid #999;
+	border-left:1px solid #999;
+	border-right:1px solid #999;
+	background-color:#FFF;
+	padding:8px;
+	padding-bottom:9px;
+	font-size:10px;
+	float:left;
+	width:auto;
+	margin-top:3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size:10px;
+	float: left;
+	width: auto;
+	margin-top:3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration:none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration:none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin:1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding:8px;
+	margin:1px;
+	border: 1px solid #777;
+}
+
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+
+.iframeshim
+{
+	position:absolute;
+	display:none;
+	background: #FFF;
+	filter:alpha(opacity=0);
+	border:0px;
+	width:auto;
+	height:auto;
+}
+
+
+
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+
+.popupmenu
+{
+   background: #F0F5FA;
+   border: 1px solid #3A4F6C;
+   text-align:left;
+   font-size:10px;
+   white-space:nowrap;
+   /*padding:3px 5px 3px 3px;*/
+   /*width:300px;*/
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	/*margin-top:4px;*/
+	white-space: nowrap;
+}
+
+.popmenubutton
+{
+	width:120px;
+	white-space:nowrap;
+	background-color: #C2CFDF;
+	border:1px solid #3A4F6C;
+	color: #3A4F6C;
+	font-weight:bold;
+	float:right;
+	height:18px;
+	text-align:center;
+	margin:0px;
+	font-size:11px;
+	padding:3px;
+}
+
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{ 
+	color: #3A4F6C; 
+	text-decoration: none;
+}
+
+.popmenubutton a:hover, 
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{ 
+	color: #5176B5; 
+	text-decoration: none;
+}
+
+.popupmenu-category
+{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+</style> 
+ 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/1";
+ var ipb_input_f           = "";
+ var ipb_input_t           = "";
+ var ipb_input_p           = "";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset       = "iso-8859-1";
+var ipb_myass_chars_lang = "Not enough characters";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/1/folder_js_skin/ips_menu_html.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/1/logo4.gif' style='vertical-align:top' alt='IPB' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="">Zoo Tycoon Unleashed Forums</a>&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start--><a href="http://zoxaeus.com/ZTForums/index.php?act=module&module=gallery">Gallery</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Arcade">Arcade</a><a href="http://zoxaeus.com/ZTForums/index.php?act=downloads">Downloads</a>	<a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=">Search</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a>
+		<!--ipb.rightlinks.end--></p>
+	</div>
+</div><!-- / End board header -->
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+//<![CDATA[
+// Set up img vars
+var img_markers = {
+	'bc_new.gif' : 'bc_nonew.gif',
+	'bf_new.gif' : 'bf_nonew.gif',
+	'br_new.gif' : 'br_nonew.gif'
+};
+var regex_markers = 'bc_new.gif|bf_new.gif|br_new.gif';
+//]]>
+</script>
+<script type="text/javascript" src="jscripts/ipb_board.js"></script>
+<table cellspacing="0" class="newslink">
+	<tr>
+		<td><b>Welcome back; your last visit was: <span>Today, 08:43 PM</span></b><br /><b>Zoo Tycoon Unleashed Forums latest news: </b> <i><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5045">Holiday Gift to Members</a></i></td>
+		<td align="right" valign="middle"><form action="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=01&amp;CookieDate=1" method="post">
+				<input type="text" size="20" name="UserName" onfocus="this.value=''" value="User Name" />
+				<input type="password" size="20" name="PassWord" onfocus="this.value=''" value="ibfrules" />
+				<input class="button" type="image" src="style_images/1/login-button.gif" />
+			</form>		</td>
+	</tr>
+</table>
+<br /><div class="borderwrap" style="display:none" id="fc_107">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(107, 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=107">News</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_107">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(107, 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=107">News</a></p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-1' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=1&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=1">Admin Announcements</a></b><br /><span class="forumdesc">Please take the time to read all Staff Announcements<br /><i></i></span></td>
+			<td align="center" class="row1">12</td>
+			<td align="center" class="row1">5</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5045&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 7 2006, 09:05 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5045&amp;view=getnewpost' title='Go to the first unread post: Holiday Gift to Members'>Holiday Gift to Members</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-146' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=146&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=146">Forum News</a></b><br /><span class="forumdesc">Find out the latest on what's going on with the forums...<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=47">Forum FAQs</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=54">Board Updates</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=25">Staff Vacancies</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=157">Newsletters</a><br /><i></i></span></td>
+			<td align="center" class="row1">72</td>
+			<td align="center" class="row1">615</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5151&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 12:44 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5151&amp;view=getnewpost' title='Go to the first unread post: Downloads Database finally arrived&#33;'>Downloads Database finally ...</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2949'>Stormy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-13' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=13&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=13">Bugs &amp; Suggestions</a></b><br /><span class="forumdesc">Have you found a problem with the board? Not sure on how to use a feature? Or do you have a suggestion on how to improve the board?<br /><i></i></span></td>
+			<td align="center" class="row1">163</td>
+			<td align="center" class="row1">1481</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5086&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Dec 28 2005, 01:59 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5086&amp;view=getnewpost' title='Go to the first unread post: Computer locks out when starting game'>Computer locks out when sta...</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_113">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(113, 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=113">Zoo Tycoon Unleashed Member Area</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_113">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(113, 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=113">Zoo Tycoon Unleashed Member Area</a></p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-115' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=115&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=115">ZTU Member Forums</a></b><br /><span class="forumdesc">Get to know more about your fellow members....<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=63">Member of the Month</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=43">Member Introductions</a><br /><i></i></span></td>
+			<td align="center" class="row1">211</td>
+			<td align="center" class="row1">2198</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5154&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 11 2006, 05:59 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5154&amp;view=getnewpost' title='Go to the first unread post: hello all'>hello all</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=3170'>taysha</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-53' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=53&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=53">Special Events</a></b><br /><span class="forumdesc">Check this forum to see when our special events are!<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=185">Unleashed Party</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=168">2nd Annual ZTU Around the World</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=172">1st Annual ZTU Around the World</a><br /><i></i></span></td>
+			<td align="center" class="row1">109</td>
+			<td align="center" class="row1">1638</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4977&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 8 2006, 02:51 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4977&amp;view=getnewpost' title='Go to the first unread post: Logo Competition Winner&#33;'>Logo Competition Winner!</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1'>Zoxaeus</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-75' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=75&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=75">Zoologically Speaking</a></b><br /><span class="forumdesc">Ever wondered how bad tempered Snow Leopards really are? This is the forum to find out! You will find information on real life animals and foliage inside. <br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=103">Welcome to Atlantia</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=177">ZT Animals: Real Life Articles</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=178">Wild Kingdom: Animals from Our Everyday World</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=106">The Lost Empire</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=77">Foliage Frenzy</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=104">Zoo Survivors</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=34">A Day at the Zoo</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=93">Mother Nature&#39;s Zoo</a><br /><i>Forum Led by:  <a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a>, <a href='http://zoxaeus.com/ZTForums/index.php?showuser=536'>JimB</a></i></span></td>
+			<td align="center" class="row1">142</td>
+			<td align="center" class="row1">806</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3593&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 05:33 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3593&amp;view=getnewpost' title='Go to the first unread post: Adelaide Zoo'>Adelaide Zoo</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-114' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=114&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=114">ZTU Clubs</a></b><br /><span class="forumdesc">Join one of our clubs and participate in special club-only activities...<br /><i></i></span></td>
+			<td align="center" class="row1">30</td>
+			<td align="center" class="row1">305</td>
+			<td class="row1" nowrap="nowrap"> <span>Sep 26 2005, 01:12 AM<br /><b>In:</b>&nbsp;<i>Protected Forum</i><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2919'>Marinebio93</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-65' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=65&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=65">The Buzz....</a></b><br /><span class="forumdesc">Microsoft listens to what you have to say - tell them what you are thinking!<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=90">Wishlist for Blue Fang/Microsoft</a><br /><i></i></span></td>
+			<td align="center" class="row1">47</td>
+			<td align="center" class="row1">381</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5111&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 6 2006, 01:07 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5111&amp;view=getnewpost' title='Go to the first unread post: realistic babies'>realistic babies</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-100' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=100&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=100">Site Advertisements</a></b><br /><span class="forumdesc">Tell us about your Zoo Tycoon site here.....<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=171">Non Zoo Tycoon Sites</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=170">Zoo Tycoon Sites</a><br /><i></i></span></td>
+			<td align="center" class="row1">59</td>
+			<td align="center" class="row1">608</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3760&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 11 2006, 08:37 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3760&amp;view=getnewpost' title='Go to the first unread post: Zoo Tycoon Gold'>Zoo Tycoon Gold</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2518'>pepe_starr</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_108">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(108, 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=108">Zoo Tycoon 1</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_108">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(108, 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=108">Zoo Tycoon 1</a></p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-32' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=32&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=32">ZT1 Zoo Entrance</a></b><br /><span class="forumdesc"><b>Main Area:</b><br />Find general Zoo Tycoon information here<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=143">ZT1 Press</a><br /><i></i></span></td>
+			<td align="center" class="row1">174</td>
+			<td align="center" class="row1">1594</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3488&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 6 2006, 03:41 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3488&amp;view=getnewpost' title='Go to the first unread post: Golden Brick Paths'>Golden Brick Paths</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-35' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=35&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=35">ZT1 Information Booth</a></b><br /><span class="forumdesc"><b>Help Section:</b><br />Do you need help with your game? FAQs and Tech Support can be found in here<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=36">FAQs</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=68">Game Info</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=37">Tech Support</a><br /><i></i></span></td>
+			<td align="center" class="row1">299</td>
+			<td align="center" class="row1">2054</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3098&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 04:48 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=3098&amp;view=getnewpost' title='Go to the first unread post: Guest &amp; Animal Happiness'>Guest &#38; Animal Happiness</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=3169'>Guitarzan</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-38' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=38&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=38">ZT1 Tour Guides</a></b><br /><span class="forumdesc"><b>Knowledge Section:</b><br />Find scenario walkthroughs, guides and articles here...<br /><br /><marquee>Exhibit Building Workshop #15 Posted!</marquee><br /><br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=39">Scenario Walkthroughs</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=62">Building Workshops</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=176">Speed Design Workshops</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=46">Guides &amp; Articles</a><br /><i></i></span></td>
+			<td align="center" class="row1">142</td>
+			<td align="center" class="row1">1273</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4847&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 10:02 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4847&amp;view=getnewpost' title='Go to the first unread post: Exhibit Building Workshop # 15'>Exhibit Building Workshop # 15</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=26'>soopermum62</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-17' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=17&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=17">ZT1 Zookeepers Area</a></b><br /><span class="forumdesc"><b>Animal Section:</b><br />Animal suitability guides sorted by expansion pack. Not complete yet...more animals added weekly!<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=19">Zoo Tycoon Animals</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=20">Dino Digs Animals</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=21">Marine Mania Animals</a><br /><i></i></span></td>
+			<td align="center" class="row1">192</td>
+			<td align="center" class="row1">852</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5175&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 11 2006, 09:26 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5175&amp;view=getnewpost' title='Go to the first unread post: Free fences?'>Free fences?</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=56'>genkicoll</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-5' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=5&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=5">ZT1 Photo Booth</a></b><br /><span class="forumdesc"><b>Gallery:</b><br />Show off your ZT1 zoos/screenshots to the community<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=61">Gallery</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=60">ZT Gallery</a><br /><i></i></span></td>
+			<td align="center" class="row1">88</td>
+			<td align="center" class="row1">1294</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4211&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 7 2006, 07:33 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4211&amp;view=getnewpost' title='Go to the first unread post: Ratbag&#39;s PSP pics'>Ratbag&#39;s PSP pics</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-9' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=9&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=9">ZT1 Contests</a></b><br /><span class="forumdesc">Find out about our contests and how to enter<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=127">Previous Zoo Contests</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=128">Previous Zoo Contest Winners</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=182">ZT1 Screenshot Contests</a><br /><i></i></span></td>
+			<td align="center" class="row1">91</td>
+			<td align="center" class="row1">1648</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5119&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 11:43 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5119&amp;view=getnewpost' title='Go to the first unread post: Jan ZT1 Screenshot Contest'>Jan ZT1 Screenshot Contest</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1551'>marlizdu</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-144' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=144&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=144">ZT1 Enhancements</a></b><br /><span class="forumdesc"><b>Downloads:</b><br />Find plenty of downloads to enhance ZT1!<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=158">Zoo Kingdom Downloads</a><br /><i>Forum Led by:  <a href='http://zoxaeus.com/ZTForums/index.php?showuser=817'>TigerKitty</a></i></span></td>
+			<td align="center" class="row1">77</td>
+			<td align="center" class="row1">374</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2727&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 11 2006, 06:11 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2727&amp;view=getnewpost' title='Go to the first unread post: ZK Scenery Pack #1'>ZK Scenery Pack #1</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=817'>TigerKitty</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-45' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=45&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=45">Lab</a></b><br /><span class="forumdesc"><b>APE section:</b><br />Find how to guides and more about APE<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=91">Wishlist for UCI/Designers</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=95">Designers Workshop</a><br /><i></i></span></td>
+			<td align="center" class="row1">97</td>
+			<td align="center" class="row1">660</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5047&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Dec 21 2005, 11:28 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5047&amp;view=getnewpost' title='Go to the first unread post: cartoons'>cartoons</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1177'>Tim Oz</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_111">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(111, 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=111">Zoo Tycoon 2</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_111">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(111, 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=111">Zoo Tycoon 2</a></p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-129' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=129&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=129">ZT2 Entrance</a></b><br /><span class="forumdesc"><b>Main Area:</b><br />Find general ZT2 info and topics here....<br /><br /><marquee>Endangered Species Developer Diary #5 posted!</marquee><br /><br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=130">ZT2 News</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=132">ZT2 Press</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=183">ZT2 Developer Diaries</a><br /><i></i></span></td>
+			<td align="center" class="row1">137</td>
+			<td align="center" class="row1">961</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5195&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 05:59 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5195&amp;view=getnewpost' title='Go to the first unread post: uummm how do you'>uummm how do you</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2075'>anyajoy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-133' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=133&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=133">ZT2 Information Booth</a></b><br /><span class="forumdesc"><b>Help:</b><br />Do you need help with Zoo Tycoon 2? FAQs & Tech Support can be found here...<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=135">ZT2 Tech Support</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=134">ZT2 FAQs</a><br /><i></i></span></td>
+			<td align="center" class="row1">144</td>
+			<td align="center" class="row1">705</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5210&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 05:31 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5210&amp;view=getnewpost' title='Go to the first unread post: Unable to download'>Unable to download</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2949'>Stormy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-136' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=136&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=136">ZT2 Tour Guides</a></b><br /><span class="forumdesc"><b>Knowledge:</b><br />Find ZT2 walkthroughs, guides and articles here....<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=137">ZT2 Walkthroughs</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=138">ZT2 Campaigns &amp; Challenges</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=139">ZT2 Guides &amp; Articles</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=140">What&#39;s Your Strategy?</a><br /><i></i></span></td>
+			<td align="center" class="row1">96</td>
+			<td align="center" class="row1">298</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2634&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 08:36 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2634&amp;view=getnewpost' title='Go to the first unread post: Scientific Journal: PHOTO'>Scientific Journal: PHOTO</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2075'>anyajoy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-141' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=141&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=141">ZT2 Zookeepers Area</a></b><br /><span class="forumdesc"><b>Animals:</b><br />Animal specific information can be found here...<br /><i></i></span></td>
+			<td align="center" class="row1">32</td>
+			<td align="center" class="row1">32</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2484&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Oct 29 2005, 12:37 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=2484&amp;view=getnewpost' title='Go to the first unread post: Species that DO NOT use shelters'>Species that DO NOT use she...</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2681'>grim reeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-142' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=142&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=142">ZT2 Photo Booth</a></b><br /><span class="forumdesc"><b>Gallery:</b><br />Share your ZT2 screenshots here...<br /><i></i></span></td>
+			<td align="center" class="row1">29</td>
+			<td align="center" class="row1">260</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4377&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 05:19 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4377&amp;view=getnewpost' title='Go to the first unread post: My funny animal pics'>My funny animal pics</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-145' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=145&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=145">ZT2 Contests</a></b><br /><span class="forumdesc">Find out about our contests and how to enter...<br /><i></i></span></td>
+			<td align="center" class="row1">32</td>
+			<td align="center" class="row1">453</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5144&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Jan 8 2006, 10:16 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5144&amp;view=getnewpost' title='Go to the first unread post: December Photo Contest Winner&#33;'>December Photo Contest Winner!</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-117' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=117&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=117">ZT2 Enhancements</a></b><br /><span class="forumdesc"><b>Downloads:</b><br />Find all kinds of Zoo Tycoon 2 downloads here...<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=118">Zoos</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=119">Objects</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=120">Hacks</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=121">Other</a><br /><i></i></span></td>
+			<td align="center" class="row1">24</td>
+			<td align="center" class="row1">93</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4226&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Yesterday, 07:27 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4226&amp;view=getnewpost' title='Go to the first unread post: Square and Diagonal Exhibits'>Square and Diagonal Exhibits</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=33'>PsychicZookeeper</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-28' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=28&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=28">ZT2 Theater</a></b><br /><span class="forumdesc"><b>Multimedia:</b><br />Find official videos and screenshots here....<br /><i></i></span></td>
+			<td align="center" class="row1">9</td>
+			<td align="center" class="row1">53</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=1491&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Nov 27 2005, 04:25 AM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=1491&amp;view=getnewpost' title='Go to the first unread post: More screens...'>More screens...</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=3066'>X-Animal-Chick-X</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><div class="borderwrap" style="display:none" id="fc_112">
+	<div class="maintitlecollapse">
+		<p class="expand"><a href="javascript:togglecategory(112, 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=112">Odds &amp; Ends</a></p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_112">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory(112, 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?showforum=112">Odds &amp; Ends</a></p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr> 
+			<th colspan="2" width="66%">Forum</th>
+			<th align="center" width="7%">Topics</th>
+			<th align="center" width="7%">Replies</th>
+			<th width="35%">Last Post Info</th>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-96' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=96&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=96">Chat</a></b><br /><span class="forumdesc">A place to talk about anything not related to Zoo Tycoon<br /><br /><i></i></span></td>
+			<td align="center" class="row1">500</td>
+			<td align="center" class="row1">7518</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5209&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 04:20 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5209&amp;view=getnewpost' title='Go to the first unread post: Attention All Dog Owners'>Attention All Dog Owners</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2949'>Stormy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-179' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=179&amp;fromforum=&amp;i=1" title="Mark forum as read?"><img src='style_images/1/bf_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=179">Animal News and Chat</a></b><br /><span class="forumdesc">Post topics about real life animal happenings here!<br /><i></i></span></td>
+			<td align="center" class="row1">70</td>
+			<td align="center" class="row1">926</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5141&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 06:04 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5141&amp;view=getnewpost' title='Go to the first unread post: Experiences working in a pet store and as a vet tech...'>Experiences working in a pe...</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2949'>Stormy</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-98' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=98&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=98">Around the House</a></b><br /><span class="forumdesc">here is where you can find tips for around your house, and other general home stuff ...<br /><br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=97">In the Kitchen</a><br /><i></i></span></td>
+			<td align="center" class="row1">91</td>
+			<td align="center" class="row1">670</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4344&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 03:49 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4344&amp;view=getnewpost' title='Go to the first unread post: Diabetic Recipes'>Diabetic Recipes</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=1461'>Micandra</a></span></td>
+		</tr><tr> 
+			<td align="center" class="row2" width="1%"><a id='f-101' href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=04&amp;f=101&amp;fromforum=&amp;i=1" title="Mark all subforums as read?"><img src='style_images/1/bc_new.gif' border='0'  alt='New Posts' /></a></td>
+			<td class="row2"><b><a href="http://zoxaeus.com/ZTForums/index.php?showforum=101">Fun &amp; Games</a></b><br /><span class="forumdesc">Find news, reviewws and previews of other popular games - or ask for help with a game other then Zoo Tycoon...<br /><b>Subforums:</b> <a href="http://zoxaeus.com/ZTForums/index.php?showforum=147">PC Games</a>, <a href="http://zoxaeus.com/ZTForums/index.php?showforum=148">Console Games</a><br /><i></i></span></td>
+			<td align="center" class="row1">76</td>
+			<td align="center" class="row1">5294</td>
+			<td class="row1" nowrap="nowrap"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=4514&amp;view=getlastpost" title="Go to the last post"><img src='style_images/1/lastpost.gif' border='0'  alt='Last Post' /></a> <span>Today, 08:28 PM<br /><b>In:</b>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showtopic=4514&amp;view=getnewpost' title='Go to the first unread post: Hangman IV'>Hangman IV</a><br /><b>By:</b> <a href='http://zoxaeus.com/ZTForums/index.php?showuser=2990'>Honorarius</a></span></td>
+		</tr><tr> 
+			<td class="catend" colspan="5"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<br /><!-- Board Stats -->
+<div class="toplinks"><span><a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=06">Delete cookies set by this board</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=05">Mark all posts as read</a></span></div>
+<div class="borderwrap" style="display:none" id="fc_stat">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory('stat', 0);"><img src='style_images/1/exp_plus.gif' border='0'  alt='Expand' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Board Statistics</p>
+	</div>
+	<div class="subtitlediv"><a href="http://zoxaeus.com/ZTForums/index.php?act=search&amp;CODE=getnew&amp;active=1&amp;lastdate=86400">Today's active topics</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Stats&amp;CODE=leaders">The moderating team</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Stats">Today's top 10 posters</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Members&amp;max_results=10&amp;sort_key=posts&amp;sort_order=desc">Overall top 10 posters</a></div>
+	<div class="formsubtitle"><p class="members">49061 posts &#0124; 2789 members</p>		<p>5 users online</p>
+	</div>
+</div>
+<div class="borderwrap" style="display:show" id="fo_stat">
+	<div class="maintitle">
+		<p class="expand"><a href="javascript:togglecategory('stat', 1);"><img src='style_images/1/exp_minus.gif' border='0'  alt='Collapse' /></a></p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Board Statistics</p>
+	</div>
+	<table class='ipbtable' cellspacing="1">
+		<tr>
+			<th align="right" colspan="2"><a href="http://zoxaeus.com/ZTForums/index.php?act=search&amp;CODE=getnew&amp;active=1&amp;lastdate=86400">Today's active topics</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Stats&amp;CODE=leaders">The moderating team</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Stats">Today's top 10 posters</a> &middot; <a href="http://zoxaeus.com/ZTForums/index.php?act=Members&amp;max_results=10&amp;sort_key=posts&amp;sort_order=desc">Overall top 10 posters</a>
+			</th>
+		</tr><tr>
+			<td class="formsubtitle" colspan="2">5 user(s) active in the past 10 minutes</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src='style_images/1/user.gif' border='0'  alt='Active Users' /></td>
+			<td class="row2">
+				<b>3</b> guests, <b>2</b> members <b>0</b> anonymous members
+				<div class="thin"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=2990' title='08:42 PM'>Honorarius</a>, 
+Archive.org, 
+<a href='http://zoxaeus.com/ZTForums/index.php?showuser=2075' title='08:39 PM'><span style='color: purple; font-weight: bold; height: 2px;'></font>anyajoy<i> [Mod]</i></span></a></div>
+				<b>Show detailed by:</b> <a href="http://zoxaeus.com/ZTForums/index.php?act=Online&amp;CODE=listall&amp;sort_key=click">Last Click</a>, <a href="http://zoxaeus.com/ZTForums/index.php?act=Online&amp;CODE=listall&amp;sort_key=name&amp;sort_order=asc&amp;show_mem=reg">Member Name</a>
+			</td>
+		</tr>
+		<!--IBF.WHOSCHATTING--><tr>
+			<td class="formsubtitle" colspan="2">Board Statistics</td>
+		</tr>
+		<tr>
+			<td class="row1" width="1%"><img src='style_images/1/stats.gif' border='0'  alt='Board Stats' /></td>
+			<td class="row2">Our members have made a total of <b>49061</b> posts<br />We have <b>2789</b> registered members<br />The newest member is <b><a href='http://zoxaeus.com/ZTForums/index.php?showuser=3196'>wardlowe</a></b><br />Most users ever online was <b>195</b> on <b>Oct 6 2004, 07:12 AM</b></td>
+		</tr><tr> 
+			<td class="catend" colspan="2"><!-- no content --></td>
+		</tr>
+	</table>
+</div>
+<!-- Board Stats --><!-- no content --><!--TASK--><img src='http://zoxaeus.com/ZTForums/index.php?act=task' border='0' height='1' width='1' alt='' /><!--ETASK-->
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 13th January 2006 - 08:43 PM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.1.3 &copy; 2006 &nbsp;IPS, Inc.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

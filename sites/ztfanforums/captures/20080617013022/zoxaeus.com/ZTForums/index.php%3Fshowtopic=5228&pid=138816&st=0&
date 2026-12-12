@@ -1,0 +1,2827 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>African Wild Dog - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+	background-color: #540604;
+}
+
+body
+{
+	background: #540604;
+	color: #c59e35;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background-color: #540604;
+}
+
+.ipbtable
+{
+	width: 100%;
+	color: #c59e35;
+	background-color: #7d0b08;
+}
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad
+{
+	padding: 5px;
+}
+
+td.nopad
+{
+	padding: 0;
+}
+
+th
+{
+	text-align: left;
+}
+
+form
+{
+	display: inline;
+	margin: 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+img
+{
+	border: 0;
+	vertical-align: middle;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #34498B;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #DFE6EF;
+}
+
+.pagecurrent
+{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+}
+
+.fauxbutton
+{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #7d0b08;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #808080 url(style_images/Unleashed_images/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap
+{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin
+{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/Unleashed_images/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+	padding: 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+	background-color: #7d0b08;
+}
+
+#ucpmenu p
+{
+	margin: 0;
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #7d0b08;
+}
+
+#ucpcontent p
+{
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip
+{
+	background: #BCD0ED;
+	padding: 6px;
+	color: #c59e35;
+	background-color: #540604;
+}
+
+.signature
+{
+	background: transparent;
+	color: #339;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #F5F9FD;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.post2,
+.bg3
+{
+	background: #EEF2F7;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #C59E35;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8F1DE;
+}
+
+.row1
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.row2
+{
+	background: #E4EAF2;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.rowhighlight
+{
+	background-color: #FFF9BA;
+}
+
+.darkrow1
+{
+	background: #BCD0ED;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.darkrow3
+{
+	background: #D1DCEB;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #F5F9FD;
+	border: 1px solid #C59E35;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #7D0B08;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #434951;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calday,
+.calweekday
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+	background-color: #C59E35;
+}
+
+.calweekday
+{
+	border-right: 1px solid #AAA;
+	color: #7D0B08;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #C59E35;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #F8F1DE;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #7D0B08;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #C59E35;
+	color: #7D0B08;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday
+{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding: 4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding: 4px;
+}
+
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	margin: 0px;
+}
+
+.input-checkbox
+{
+	border: none;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+.input-text
+{
+	color: #900;
+}
+
+input.button
+{
+	margin: 0;
+	width: auto;
+	cursor: pointer;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: #DFE6EF;
+}
+
+.gobutton
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	border: 0;
+	vertical-align: middle;
+	background: transparent;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright
+{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4;
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle
+{
+	border: 0;
+	color: #D59E35;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #7D0B08;
+}
+
+.formtable td.formstrip
+{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.quotetop
+{
+	background: #E4EAF2 url(style_images/Unleashed_images/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 2px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 0 auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/Unleashed_images/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #465584;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	padding: 0px;
+	margin: 0px;
+}
+
+.borderwrapm
+{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: url(style_images/Unleashed_images/tile_cat.gif);
+	border: 1px solid #C59E35;
+	border-bottom: 1px solid #C59E35;
+	color: #F8F1DE;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+	background-color: #C59E35;
+}
+
+.maintitle td
+{
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #FFF;
+	color: #F8F1DE;
+	background-color: #C59E35;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	color: #F8F1DE;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+	color: #F8F1DE;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #F8F1DE;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+.subtitlediv
+{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #7D0B08 !important;
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow
+{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #7D0B08;
+	border: 1px solid #C59E35;
+}
+
+.barc
+{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8394B2;
+	color: #7D0B08;
+	font-size: 1px;
+	height: 5px;
+	background-color: #C59E35;
+}
+
+.newslink
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 0;
+	width: 100%;
+	color: #C59E35;
+}
+
+.newslink td
+{
+	color: #C59E35;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+	background-color: #7D0B08;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #C59E35;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+.errorwrap h4
+{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p
+{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+.ruleswrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap
+{
+	background: #540604;
+	border: 1px solid #C59E35;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#redirectwrap h4
+{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C59E35;
+	color: #540604;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+	background-color: #C59E35;
+}
+
+#redirectwrap p
+{
+	margin: 0;
+	padding: 5px;
+	color: #540604;
+	background-color: #7D0B08;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#gfooter
+{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+	background-color: #540604;
+	color: #C59E35;
+}
+
+#gfooter td
+{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #FFF;
+}
+
+#logostrip
+{
+	background: #540604;
+	border: 0px solid #C59E35;
+	height: 250px;
+	width: 850px	margin;
+	padding: 0;
+	text-align: center;
+	background-color: #540604;
+}
+
+#logographic
+{
+	background: transparent url(style_images/Unleashed_images/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu
+{
+	background: #7D0B08;
+	border: 2px solid #C59E35;
+	border-top: 0;
+	color: #C59E35;
+	margin: 0;
+	height: 29px;
+	text-align: right;
+	background-color: #7D0B08;
+}
+
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub-lite.gif);
+	float: right;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 0.5px;
+	margin: 0px;
+	padding: 7px 0 7px 0;
+	width: auto;
+	border-left: 1px solid #dce3ee;
+	color: #C59E35;
+}
+
+.ipb-top-left-link
+{
+	float: left;
+	border-left: 0px;
+	border-right: 1px solid #dce3ee;
+}
+
+.ipb-top-left-link a:link, 
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link, 
+.ipb-top-right-link a:visited
+{
+	background: transparent;
+	color: #C59E35;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+.ipb-top-left-link a:hover, 
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover, 
+.ipb-top-right-link a:active
+{
+	background: transparent;
+	color: #5176B5;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+	background-color: #7D0B08;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #986265;
+	background-color: #7D0B08;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: normal;
+	letter-spacing: 0;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #C59E45;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #C59E35;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #C59E35;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+	background-color: #540604;
+}
+
+.toplinks span
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+	background-color: #540604;
+}
+
+.copyright
+{
+	background: #EEE;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	background-color: #540604;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+.dny-edit-title
+{
+	border: 0px;
+	padding: 3px;
+	margin: 0px;
+	background: #D1DCEB;
+	color: #3A4F6C;
+}
+
+.tabon
+{
+	border-top: 1px solid #999;
+	border-left: 1px solid #999;
+	border-right: 1px solid #999;
+	background-color: #FFF;
+	padding: 8px;
+	padding-bottom: 9px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration: none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration: none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin: 1px;
+	padding: 1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding: 8px;
+	margin: 1px;
+	border: 1px solid #777;
+}
+
+.mya-content-tbl
+{
+	background: #F0F5FA;
+	border: 1px solid #777;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	margin: 1px;
+}
+
+.mya-fieldwrap
+{
+	background: transparent;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	padding: 4px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.iframeshim
+{
+	position: absolute;
+	display: none;
+	background: #FFF;
+	filter: alpha(opacity=0);
+	border: 0px;
+	width: auto;
+	height: auto;
+}
+
+.popupmenu,
+.popupmenu-new
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	white-space: nowrap;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popmenubutton-new,
+.popmenubutton
+{
+	width: 120px;
+	white-space: nowrap;
+	background-color: #540604;
+	border: 1px solid #C59E35;
+	color: #C59E35;
+	font-weight: bold;
+	float: right;
+	height: 18px;
+	text-align: center;
+	margin: 0px;
+	font-size: 11px;
+	padding: 3px;
+}
+
+.popmenubutton-new
+{
+	float: none;
+	width: auto;
+	text-align: left;
+	height: auto;
+	padding: 3px;
+	font-weight: normal;
+	background-color: #540604;
+	background-image: url(style_images/Unleashed_images/menu_action_down-padded.gif);
+	background-repeat: no-repeat;
+	background-position: right;
+}
+
+.popmenubutton-new-out
+{
+	padding: 4px;
+}
+
+.popupmenu-new
+{
+	background-color: #DFE6EF;
+}
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popmenubutton-new a:link, 
+.popmenubutton-new a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popupmenu-category
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+#loading-layer-inner
+{
+	width: 220px;
+	height: 28px;
+	padding: 18px 10px 10px 10px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #CCC #666 #666 #CCC;
+	background-color: #FCF8C7;
+}
+
+#ipd-msg-wrapper
+{
+	display: none;
+	width: 220px;
+}
+
+#ipd-msg-inner
+{
+	width: 100%;
+	height: 45px;
+	padding: 6px 4px 4px 4px;
+	margin: 0px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #ccc #666 #666 #ccc;
+	background-color: #FCF8C7;
+	filter: alpha(opacity=75);
+	opacity: .75;
+}
+
+#ipd-msg-title
+{
+	width: 100%;
+	height: 20px;
+	margin: 0px;
+	padding: 6px 4px 4px 4px;
+	background: transparent url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #3A4F6C;
+	border-bottom: 0px;
+	color: #FFF;
+}
+
+.linked-image
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+}
+
+.resized-linked-image
+{
+	margin: 1px 0px 0px 0px;
+	padding: 0px;
+	background-color: #000;
+	border: 0px;
+	color: #FFF;
+	font-size: 10px;
+	width: auto;
+	-moz-border-radius-topleft: 7px;
+	-moz-border-radius-topright: 7px;
+}
+
+.resized-linked-image-zoom
+{
+	width: 200px;
+	height: 30px;
+	filter: alpha(opacity=85);
+	opacity: .85;
+	background-color: #FFF;
+	padding-top: 6px;
+	padding-left: 5px;
+	top: 0px;
+	left: 0px;
+	position: absolute;
+	display: none;
+}
+
+.post-edit-reason
+{
+	background: #E7EAEF;
+	margin-top: 9px;
+	margin-bottom: 0px;
+	padding: 4px;
+	color: #333;
+	font-size: 10px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.pp-name
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0px;
+	padding: 10px;
+}
+
+.pp-name h3
+{
+	margin: 0px;
+	padding: 0px 0px 5px 0px;
+	font-size: 24px;
+}
+
+.pp-header
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	color: #3A4F6C;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0px 0px 1px 0px;
+	padding: 5px;
+}
+
+.pp-title
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-datebox
+{
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin: 0px;
+	font-size: 18px;
+	font-weight: bold;
+	line-height: 100%;
+	letter-spacing: -1px;
+	float: right;
+	width: auto;
+}
+
+.pp-datebox em
+{
+	color: #AAA;
+	font-weight: normal;
+	font-style: normal;
+}
+
+.pp-contentbox-back
+{
+	background-image: url(style_images/Unleashed_images/folder_profile_portal/pp-css-contentblock.gif);
+	background-repeat: repeat-x;
+	background-color: #ACBFD9;
+	padding: 6px;
+}
+
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #EEF2F7;
+	border: 1px solid #888888;
+	line-height: 140%;
+	padding: 8px;
+	margin-bottom: 6px;
+	height: 200px;
+	overflow: auto;
+	overflow-x: auto;
+}
+
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #FCECCD;
+}
+
+.pp-contentbox-entry-noheight-mod
+{
+	background-color: #FDF1DA;
+}
+
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	height: auto;
+	margin-bottom: 1px;
+}
+
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 52px;
+	height: 52px;
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 27px;
+	height: 27px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+	float: right;
+}
+
+.pp-tiny-text
+{
+	color: gray;
+	font-size: 10px;
+}
+
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #F5F9FD;
+	padding: 6px;
+	border-bottom: 1px dotted #555555;
+	clear: both;
+	width: auto;
+	height: 60px;
+}
+
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #E3DFE7;
+}
+
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	height: auto;
+}
+
+.pp-tabclear,
+.pp-maintitle
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-tabclear
+{
+	border: 0px;
+	border-right: 1px solid #072A66;
+	border-left: 1px solid #072A66;
+}
+
+.pp-tabon
+{
+	border-top: 1px solid #3363A1;
+	border-left: 1px solid #072A66;
+	border-right: 1px solid #072A66;
+	background-color: #6696D6;
+	color: #FFFFFF;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_on.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-taboff,
+.pp-tabshaded
+{
+	border-top: 1px solid #759BC7;
+	border-left: 1px solid #759BC7;
+	border-right: 1px solid #759BC7;
+	background-color: #3363A1;
+	color: #3363A1;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_off.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-tabshaded
+{
+	background-image: url(style_images/Unleashed_images/css_pp_tab_shaded.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	color: #516795;
+	border-top: 1px solid #7f9BBC;
+	border-left: 1px solid #7f9BBC;
+	border-right: 1px solid #7f9BBC;
+}
+
+.pp-tabon a:link, 
+.pp-tabon a:visited, 
+.pp-tabon a:active
+{
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.pp-taboff a:link, 
+.pp-taboff a:visited, 
+.pp-taboff a:active,
+.pp-tabshaded a:link, 
+.pp-tabshaded a:visited, 
+.pp-tabshaded a:active
+{
+	text-decoration: none;
+	color: #3363A1;
+}
+
+.pp-tabwrap
+{
+	height: 34px;
+	margin: 0px;
+	padding: 0px;
+}
+
+
+</style> 
+<style type='text/css'>
+@import url( "http://zoxaeus.com/ZTForums/style_images/Unleashed_images/folder_editor_images/css_rte.css" );
+</style> 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/Unleashed_images";
+ var ipb_input_f           = "177";
+ var ipb_input_t           = "5228";
+ var ipb_input_p           = "0";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset           = "iso-8859-1";
+ var ipb_myass_chars_lang  = "Not enough characters";
+ var ajax_load_msg		   = "Loading Content...";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ips_ipsclass.js'></script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/Unleashed_images/folder_js_skin/ips_menu_html.js'></script>
+<script type="text/javascript" src='cache/lang_cache/en/lang_javascript.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+var ipsclass = new ipsclass();
+ipsclass.init();
+ipsclass.settings['do_linked_resize'] = parseInt( "1" );
+ipsclass.settings['resize_percent']   = parseInt( "50" );
+//]]>
+</script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/20_ztu_banner.jpg' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<!--ipb.leftlinks.start-->
+		
+				
+		
+	<div class='ipb-top-left-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a></div>
+
+		<!--ipb.leftlinks.end-->
+		<!--ipb.rightlinks.start-->
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a></div>
+		<div class='ipb-top-right-link' id="ipb-tl-search"><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=177">Search</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a></div>
+		
+			<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=munjpets">Munjpets</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=downloads">Downloads</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=arcade">Arcade</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=gallery">Gallery</a></div>
+		
+		<div class='popupmenu-new' id='ipb-tl-search_menu' style='display:none;width:210px'>
+			<form action="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=01" method="post">
+				<input type='hidden' name='forums' id='gbl-search-forums' value='all' /> 
+				<input type="text" size="20" name="keywords" id='ipb-tl-search-box' />
+				<input class="button" type="image" style='border:0px' src="style_images/Unleashed_images/login-button.gif" />
+				
+					<br /><input type='checkbox' id='gbl-search-checkbox' value='1' onclick='gbl_check_search_box()' checked='checked' /> Search this forum only?
+				
+			</form>
+			<div style='padding:4px'>
+				<a href='http://zoxaeus.com/ZTForums/index.php?act=Search'>More Search Options</a>
+			</div>
+		</div>
+		<script type="text/javascript">
+			ipsmenu.register( "ipb-tl-search", 'document.getElementById("ipb-tl-search-box").focus();' );
+			gbl_check_search_box();
+		</script>
+		<!--ipb.rightlinks.end-->
+	</div>
+</div>
+
+<!-- / End board header -->
+
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )
+
+
+
+
+
+
+
+	</p>
+</div>
+<div id="navstrip"><img src='style_images/Unleashed_images/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=113'>Zoo Tycoon Unleashed Member Area</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=75'>Zoologically Speaking</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=177'>ZT Animals: Real Life Articles</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/Unleashed_images/p_mq_add.gif";
+var removequotebutton  = "style_images/Unleashed_images/p_mq_remove.gif";
+var unselectedbutton = "style_images/Unleashed_images/topic_unselected.gif";
+var selectedbutton   = "style_images/Unleashed_images/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+var js_no_empty_post = "You cannot submit an empty post";
+//-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<script type="text/javascript" src="jscripts/ips_text_editor_lite.js"></script>
+<script type='text/javascript'>
+//<![CDATA[
+topic_rate = new topic_rate();
+//]]>
+</script>
+<a name="top"></a>
+
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=177&amp;t=5228"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=177" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+
+<div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;'><div><img src='style_images/Unleashed_images/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>African Wild Dog</b>, ZT1/ZT2 ES, Endangered, by JimB</div></td>
+	 
+	 <td width='1%' align='right' nowrap='nowrap'>
+		
+		
+			
+		
+		
+     </td>
+	 <td width='1%' align='right' nowrap='nowrap'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/Unleashed_images/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>
+	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+<!--
+menu_build_menu(
+"topicmenu-options",
+new Array(   img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=5228'>Track this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=177&amp;t=5228'>Email this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=177&amp;t=5228'>Print this topic</a>",
+             img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=177&amp;t=5228'>Download this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=177'>Subscribe to this forum</a>",
+ 			 "~~NODIV~~<div class='popupmenu-category' align='center'>Display Modes</div>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=threaded&amp;pid=138816'>Switch to: Outline</a>",
+ 			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=linear&amp;view=findpost&amp;p=138816'>Standard</a></em></strong>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=linearplus&amp;view=findpost&amp;p=138816'>Switch to: Linear+</a>"
+	    ) );
+topic_rate.settings['allow_rating']       = parseInt("0");
+topic_rate.settings['default_rating']     = parseInt("0");
+topic_rate.settings['img_base_url']       = ipb_var_image_url + '/folder_topic_view';
+topic_rate.settings['div_rating_wrapper'] = 'topic-rating-wrapper';
+topic_rate.settings['text_rating_image']  = 'topic-rating-img-';
+topic_rate.languages['img_alt_rate']      = "Rate this topic, click on desired star to send rating";
+topic_rate.languages['rate_me']           = "Rate Topic:";
+topic_rate.init_rating_images();
+-->
+</script><!--Begin Msg Number 61511-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry61511"></a>
+			
+				<div id="post-member-61511" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=536'>JimB</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-61511_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	<img src='style_images/Unleashed_images/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-536' alt='' border='0' />
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=536">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=536'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-61511", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jan 16 2006, 06:28 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(61511); return false;">#1</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+        			<br /><br />
+				
+        		aka Grandpa<br />
+        		<img src="style_images/4/folder_team_icons/articlewriter1.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: red; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Writer</span><br />
+        		Posts: 245<br />
+                        
+        		Joined: 19-July 04<br />
+                        <br />
+        		From: Texas U.S.A.<br />
+        		Member No.: 536<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-61511'>
+			<!-- THE POST 61511 -->
+			<div class="postcolor" id='post-61511'>
+				<b><!--sizeo:3--><span style="font-size:12pt;line-height:100%"><!--/sizeo-->AFRICAN WILD DOG<!--sizec--></span><!--/sizec--></b><br /><br /><b>Order</b>:		<i>Carnivora</i> (carnivorous mammals)<br /><b>Family</b>: 	<i>Canidae</i> (includes foxes, wolves, dogs, jackals, and coyotes)<br /><b>Genus</b>: 	<i>Lycaon</i><br /><b>Species</b>:	<i>Lycaon pictus</i> (Greek; literally, &quot;painted&quot; or &quot;ornate&quot; wolf-like animal)<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5590" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5590" title="Download attachment" target="_blank">AfricanWildDog_AZA_sm.jpg</a> ( 51.87K )
+<span class="desc">Number of downloads: 97</span><br /><br />The African wild dog. Free photo from The Animal Photo Archive at:<br /><a href="http://animals.timduru.org/view/dog,AfricanWildDog_AZA_sm.jpg" target="_blank">http://animals.timduru.org/view/dog,Africa...dDog_AZA_sm.jpg</a><br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->HISTORY &amp; POPULATION<!--sizec--></span><!--/sizec--></b><br /><br />African wild dogs (also called painted dogs or African, Cape, or painted hunting dogs, painted wolves, or tri-colored dogs) once numbered hundreds of thousands throughout Africa, excluding only true rain forest and desert. Today, they are Africa&#39;s second most endangered predator (second only to the Ethiopian wolf). African wild dogs have disappeared from two thirds of their original range (25 of the 39 countries where they once existed), and persist only in a few areas where human population density remains low.<br /><br />The Canid Specialist Group (CSG) of the World Conservation Union (IUCN) estimates that they are between 3,000 and 5,000 African wild dogs (fewer than there are cheetahs or black rhinos) remaining in the wild, mostly in game reserves or national parks.<br /><br />More than half of the African wild dogs are in the South, where the only two populations of 400 of more dogs each occupy northern Botswana and Zimbabwe. There are two smaller populations (of 100 or more dogs each) in the Kruger National Park (South Africa) and the Kafue National Park and Luangwa Valley (Zambia). The only wild dog populations in East Africa are in the Selous Game Reserve and Mikumi National Park (Tanzania). A far smaller number exists in southern Ethiopia and northern Kenya. In West Africa, there is only one potentially viable population in the Nikolo-Koba National Park (Senegal).<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5602" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5602" title="Download attachment" target="_blank">PB_conservation.jpg</a> ( 171.81K )
+<span class="desc">Number of downloads: 85</span><br /><br />The drastically shrinking distribution areas of African wild dogs. <br />Map courtesy of the Painted Dog Conservation Project at the <br />Hwange National Park, Zimbabwe, at:  <a href="http://www.painteddog.org/" target="_blank">http://www.painteddog.org/</a> <br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->PHYSICAL CHARACTERISTICS<!--sizec--></span><!--/sizec--></b><br /><br />The African wild dog is similar in size and shape to a medium domestic dog, but they are only distantly related. It is the only species in its genus (Lycaon). Their mottled coloring and large, erect rounded ears make them unmistakable.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5592" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5592" title="Download attachment" target="_blank">wild_dog.jpg</a> ( 21.61K )
+<span class="desc">Number of downloads: 23</span><br /><br />Profile of the African wild dog. Photo courtesy <br />of Free Picture Graphic at:<br /><a href="http://www.free-picture-graphic.org.uk/african-wild-dog.htm" target="_blank">http://www.free-picture-graphic.org.uk/african-wild-dog.htm</a><br /><br />The African wild dog&#39;s fur is short, with little or no under-fur, over blackish skin that is sometimes visible where fur is sparse. Their fur appears to be abstractly painted with brown, red, black, yellow, gray and white blotches. Typically their muzzles are black and their foreheads have a black line in the middle. Their bushy tails end with a white plume at the tip – which may serve as flags to keep the pack in contact while hunting. The pattern of colors is different for each animal, much like the stripes of zebras, but close relatives have recognizably similar coloration. These African wild dogs&#39; markings have long intrigued scientists – one theory is that it allows them to blend in with their surroundings, which helps protect their pups and weak members; another theory is that it allows the wild dogs to blend in with the rest of the pack, keeping a prey animal from knowing how many wild dogs are pursuing it.<br /><br />African wild dogs have massive jaws and large shearing teeth. Their bodies are thin and strongly muscled with long, thin legs, and four toes on each foot, but no dewclaws (all other species in the Canidae family have five toes on the forefeet and four toes on the hind feet).<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5593" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5593" title="Download attachment" target="_blank">180px_Lightmatter_African_painted_dog.jpg</a> ( 14.75K )
+<span class="desc">Number of downloads: 22</span><br /><br />An African wild dog gnawing on a bone. <br />Photo courtesy of Wikipedia, the free <br />encyclopedia, at:  <a href="http://en.wikipedia.org/wiki/African_Hunting_Dog" target="_blank">http://en.wikipedia.org/wiki/African_Hunting_Dog</a><br /><br />The African wild dog stands 24 to 31 in. (61 to 78 cm) high at the shoulder. Its body length is 30 to 44 in. (76 to 112 cm) and its tail is 12 to 16 in. (31 to 41 cm) long. Its weight ranges from 37 to 79 lbs. (17 to 36 kg). Males are slightly larger than females, and wild dogs from southern Africa are slightly larger than their northern relatives.<br /><br />African wild dogs communicate with each other by voice, body posture, licking, and odor. Their strong, musky odor may help them find individuals that become separated from the pack. They use a wide range of vocalizations including a short bark of alarm, a rallying howl, a bell-like contact call (called a &quot;hoo call&quot;) that can be heard over long distances, and an affectionate chirping or squeaking sound, similar to that of a bird.<br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->HABITAT<!--sizec--></span><!--/sizec--></b><br /><br />Historical data indicate that wild dogs were formerly found throughout sub-Saharan Africa, from desert margins to mountain summits – some up to 2 mi. (3 km) high – plus wetlands and moderately dense bush. They were probably absent only from lowland jungles and the driest deserts. Currently, African wild dogs are found in semi-deserts, short-grass plains, brushy savannahs, and woodlands.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5594" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5594" title="Download attachment" target="_blank">01300827.jpg</a> ( 11.92K )
+<span class="desc">Number of downloads: 23</span><br /><br />An African wild dog on the lookout at the Lion and <br />Rhino Park in Gauteng, South Africa. Photo by <br />Heinrich van den Berg, courtesy of the South African <br />Tourism Image Library at:  <a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->SOCIAL STRUCTURE &amp; BEHAVIOR<!--sizec--></span><!--/sizec--></b><br /><br />African wild dogs are rarely seen, even where they are relatively common. These elusive, nomadic animals are highly intelligent and intensely social, spending almost all of their time in close association with other members of their pack. Historically, packs of up to 100 animals were observed during spring migrations, but today packs as small as 2 or as many as 43 adults and yearlings have been reported. The average pack has between 8 and 11 members. The larger the pack, the better its chances of successful hunts and defense against lions or hyenas. But a pack cannot grow in size indefinitely.<br /><br />The pack has a dominant male and female, called the &quot;alpha pair&quot; (see BIRTHS &amp; MATURITY below). Typically, a pack has more males than females. The pack increases in size fastest in the first three years, but sharing food among more and more dogs eventually becomes impossible. Older offspring start forming small subgroups to hunt independently. About half of the males leave their birth pack as a group to start a new pack of their own. The rest of the males remain in the birth pack to help their parents and siblings raise more offspring, and perhaps to inherit the birth pack&#39;s home range. Almost all females, usually between 14 and 30 months old, also leave their birth pack in groups to join an unrelated pack without adult females.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5595" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5595" title="Download attachment" target="_blank">01300049.jpg</a> ( 36.31K )
+<span class="desc">Number of downloads: 23</span><br /><br />Members of an African wild dog pack at the Lion and <br />Rhino Park in Gauteng, South Africa. Photo courtesy <br />of the South African Tourism Image Library at:  <br /><a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br />Eventually, even the most successful pack dies out. A pack remains intact until all of the individual founders from either sex have died or left. Remaining members of the pack typically separate into single-sex groups to seek suitable opposite-sex groups and begin new packs. No pack has been known to survive longer than six years. Most do not last more than two years. <br /><br />Within a pack, the African wild dogs have unique social structures and concerns. Pack members beg attention from the alpha female by licking at her mouth and they groom each other by licking faces and fur. They also lick to clean the wounds of injured pack members. At dawn and before hunting, they greet each other with grunts, squeals, mouth licking, tail-wagging, and leaping. These unique ceremonies help bond the pack for a common purpose and get the wild dogs excited and ready to hunt. <br /><br />African wild dogs hunt in an organized, cooperative manner, led by the alpha male. They hunt at least once a day, usually twice. They use sight and hearing, not smell to find prey, so they normally hunt in the morning and early evening, but will hunt at night if there is a bright moon. The daytime is spent sleeping, usually in the shade of trees or near water, with members of the pack lying very close together.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5596" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5596" title="Download attachment" target="_blank">01301334.jpg</a> ( 17.75K )
+<span class="desc">Number of downloads: 23</span><br /><br />African wild dogs resting at mid-day at the Lion and <br />Rhino Park in Gauteng, South Africa. Photo by Colin <br />Mead, courtesy of the South African Tourism Image <br />Library at:  <a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br />They tend to hunt animals that are about twice their weight, such as Thompson&#39;s gazelle (<i>Gazella thomsoni</i>), impala (<i>Aepyceros melampus</i>), bush duiker (<i>Sylvicapra grimmia</i>), or common reedbuck (<i>Redunca arundinum</i>) – depending upon which prey species is abundant in their area. At times they will hunt larger animals (especially if young or infirm), such as wildebeest (genus <i>Connochaetes</i>), but rarely zebra (genus <i>Equus</i>). Individually, they will also hunt smaller animals, such as rats, hares, and birds. Occasionally wild dogs will raid domestic livestock, but since they seldom stay in one place for long, their damage is not extensive.<br /><br />African wild dogs are known for their stamina and for being clever hunters. They have the highest hunting success rate of all Africa&#39;s super-predators. Overall, their observed averages are 50 percent and can get as high as 80 percent in good hunting grounds. (By comparison, lions average only a paltry 25 percent and while cheetahs average almost 50 percent, their best success rate is only 70 percent hunting gazelles.)<br /><br />African wild dogs, hunting with great teamwork, often block potential escape routes for their prey. In order to get as close to their prey as possible, they pay attention to wind direction, use cover when approaching their prey in thickets, and a lowered head position when in the open. Consequently, prey is usually captured minutes after the chase has started and not, as often believed, until it&#39;s exhausted. <br /><br />The wild dogs are swift, tireless runners and, although they have been known to chase prey for an hour, covering 3 mi. (4.8 km) or more at up to 35 mi/hr. (56 km/hr), such distances are rarely practical in thick bush areas where they average 0.6 mi/hr. (1 km/hr). When hunting, the pack moves as one, racing through brush and over ridges after their prey. Chased prey often zigzag to try to escape, but the pack quickly and agilely adjusts its course to gain the advantage. Few prey animals can outmaneuver or outlast the entire pack, so the wild dogs usually run them down. When the wild dogs are close enough, the lead and often most-experienced dog will secure a hold by the flank or nose, while the other dogs disembowel even the largest animal in less than 60 seconds. One myth, perpetuated by those intent on persecuting the species, was that they bit at their prey and disemboweled it while it was still running. A campaign of persecution by governments, hunters, and farmers nearly succeeded in providing image that took the species close to extinction.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5597" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5597" title="Download attachment" target="_blank">01301335.jpg</a> ( 26.25K )
+<span class="desc">Number of downloads: 29</span><br /><br />African wild dogs killing small prey at the Lion and <br />Rhino Park in Gauteng, South Africa. Photo by Colin <br />Mead, courtesy of the South African Tourism Image <br />Library at:  <a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br />Like most predators, the African wild dogs&#39; hunting plays an important role in eliminating sick and weak prey animals, thereby helping to maintain a natural balance and ultimately improving the prey species. The false stereotype of the African wild dog as a cruel butcher is slowly being replaced by a less harsh image.<br /><br />Occasionally, after a large kill, African wild dogs will cache some of the food, but they often never return to reclaim it. They will tolerate scavengers at their kills (except hyenas, which they drive off, sometimes injuring or killing them).<br /><br />African wild dogs will almost never scavenge food, no matter how fresh the kill. They do not eat insects or plants, except for small amounts of grass. They drink little water because they receive adequate amounts from the blood of prey. In captivity, such as a zoo, they eat dried dog food and bones.<br /><br />After a successful hunt, each pack member is allowed to eat, beginning with any youngsters present at the kill. The feeding scene is a peaceful one rather than a savage frenzy (unlike other large carnivores, such as lions, that often fight over a carcass). When the hunting members of the pack return to the den, they feed regurgitated food to the pups, injured, or sick, and adults that stayed behind to guard the others during the hunt. Field studies show that an adult African wild dog consumes from 4.4 to 10.3 lbs. (2 to 4.7 kg) of meat per day, depending upon the particular ecosystem.<br /><br />Perhaps the most unique behavior of the African wild dog pack is the general lack of aggression between members (with the exception of occasional fights between a dominant female and subordinate females over breeding rights). Pack members have a ritualized midday greeting ceremony of squeaking and affectionate face licking. They cooperate in caring for the young, as well as injured or sick members, with males shouldering much of the responsibility.<br /><br />African wild dogs are not territorial animals. This is reflected in their lack of territorial urine marking (except occasionally by the alpha male and female, but not for territorial purposes). For most of the year, wild dog packs roam over a very large range, usually not staying in the same place for more than a day – probably to avoid lions, which prey on both adults and pups, and compete for the same prey species. When prey is scarce, a wild dog pack may cover up to 31 mi. (50 km) per day. <br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5598" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5598" title="Download attachment" target="_blank">01301780.jpg</a> ( 14.37K )
+<span class="desc">Number of downloads: 23</span><br /><br />African wild dog pack on the move at the Lion and <br />Rhino Park in Gauteng, South Africa. Photo by Heinrich <br />van den Berg, courtesy of the South African Tourism <br />Image Library at:  <a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br />The size of an African wild dog pack&#39;s home range varies considerably, covering from 163 to more than 770 sq. mi. (422 to 1994 sq. km) for 9 months of the year. Once a year, for about 3 months after a litter is born, the pack limits its hunting and traveling range to 19 to 100 sq. mi. (49 to 259 sq. km) near the den. The largest home range ever reported was that of a wild dog pack in South Africa that used about 1,500 sq. mi. (3900 sq. km).<br /><br />In captivity, African wild dogs tend to be elusive and, unlike most other members of the dog family, have never been tamed.<br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->BIRTHS &amp; MATURITY<!--sizec--></span><!--/sizec--></b><br /><br />A pack of African wild dogs has a dominant breeding pair. They are normally the only pack members to mate and they tend to remain monogamous for life. Typically, the dominant female prevents subordinates from breeding, often by aggressive interactions. Occasionally a subordinate female is allowed to mate with one of the other males and rear young. Packs with fewer than six members rarely breed.<br /><br />African wild dogs reach sexual maturity at about 12 to 18 months, although they usually do not mate until much later. The youngest female known to give birth was 22 months old. Time of mating varies considerably; in the Serengeti, it occurs from November to April, but in Kruger National Park, it occurs in April and May. Pregnant females prepare a birthing den underground, often in an abandoned aardvark hole. After a gestation period of 69 to 73 days, they give birth to litters ranging from 2 to 20 pups, mostly males (59 percent males in one study). Unfortunately, very few pups survive. <br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5599" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5599" title="Download attachment" target="_blank">2003_062.jpg</a> ( 13.62K )
+<span class="desc">Number of downloads: 23</span><br /><br />Four week old African wild dog pups at their den. <br />Photo by Lex Hes, courtesy of the South African <br />Tourism Image Library at:  <a href="http://www.southafrica.net/image" target="_blank">http://www.southafrica.net/image</a><br /><br />The pups remain in the den with their mother for three to four weeks. During the rainy season, dens are often flooded. Other pups die from exposure or disease. The interval between litters is normally 12 to 14 months, but can be as short as six months if all the pups die. <br /><br />Once the pups are brought out of the den, they become the responsibility of the whole pack. Pups nurse from other lactating females as well as from their mother. Weaning can occur as early as three weeks, as pups take their first solid food at two weeks. The den is abandoned after three months and youngsters begin to run with the pack. At six months they sometimes join in on hunts, but they are not proficient until about 15 to 20 months, when they are old enough to fend for themselves.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5600" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5600" title="Download attachment" target="_blank">wilddogs.jpg</a> ( 24.25K )
+<span class="desc">Number of downloads: 23</span><br /><br />Two of seven wild dog pups recently born in the <br />Soetdoring Nature Reserve, South Africa. Photo <br />courtesy of Free Picture Graphic at:<br /><a href="http://ref.org.za/traveltimes/christoffbotha/travel/wilddogs.html" target="_blank">http://ref.org.za/traveltimes/christoffbot...l/wilddogs.html</a><br /><br />African wild dogs rarely live beyond 9 or 10 years in the wild.<br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->THREATS<!--sizec--></span><!--/sizec--></b><br /><br />Despite their small physique, African wild dogs have few natural enemies except lions and hyenas. Throughout most of their home ranges, African wild dogs must compete with lions and hyenas for water, den sites, and food. It is not uncommon for lions and hyenas to steal the wild dogs&#39; catch. Lions also kill adults and pups; they are responsible for about 40 percent of the African wild dogs&#39; deaths not caused by man.<br /><br />Historically, the African wild dogs&#39; greatest threat has come from growing human populations that have fragmented the wild dogs&#39; natural habitat and diminished their available prey. African wild dogs have been mercilessly persecuted by farmers and hunters because of an undeserved reputation as voracious and indiscriminate killers of game and livestock. Their need for a large territory also makes conservation of African wild dogs difficult. Half of the wild dogs found dead in reserves have been shot, snared, poisoned, or killed by road traffic.<br /><br />Another severe threat has arisen more recently as African wild dog packs have been forced into increased contact with domestic dogs and the diseases they carry. Diseases such as canine distemper, rabies, and parvovirus are having devastating effects on the remaining African wild dog (and lion) populations. Unfortunately, the close social bonds among wild dogs (especially their mutual licking) promote the spread of diseases.<br /><br />Of additional concern is inbreeding. Because many of the African wild dogs live in small isolated packs, the mating alpha pairs are sometimes fairly closely related. This has led to genetically distinct groups of African wild dogs in the southern and eastern regions of their current range. <br /><br />Even those African wild dogs protected in parks and reserves have declined to the point that many packs are no longer viable. In some areas they are close to extinction.<br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->WHAT&#39;S BEING DONE TO HELP<!--sizec--></span><!--/sizec--></b><br /><br />African wild dogs are considered &quot;Endangered&quot; in the IUCN&#39;s Red List of Threatened Species and by the U.S. Endangered Species Act. The Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), an international treaty with more than 144 member countries, includes African wild dogs in its Appendix I list of species that cannot be traded commercially. (Appendix II lists species that can be traded commercially only if it does not harm their survival.)<br /><br />Wild dogs have not received the same attention given to other endangered species in Africa. Now things are beginning to change.<br /><br />Some conservation programs designed to help other species have secondarily benefited the African wild dogs because of the large areas needed to support their packs. For instance, wildlife specialists are trying to control the use of snares and limit the number of roads in and around national parks and game reserves. Now some organizations are trying to educate farmers to minimize their persecution of the African wild dogs and prevent their contact with domestic dogs.<br /><br />Field researchers are using technology such as global positioning systems (GPS) and DNA analysis to track and learn more about the African wild dogs&#39; biology and behavior. Information gained through such research is valuable in developing conservation strategies for these endangered animals. <br /><br />In Zimbabwe, intensive protection plus community outreach and conservation has resulted in the African wild dog population doubling in the last 15 years, making Zimbabwe the holder of one of the largest populations in Africa.<br /><br />Other scientists are trying to improve the African wild dogs&#39; reproductive success and maintain the genetic viability of breeding populations. In North America, 18 zoos housing about 80 African wild dogs are working on captive breeding projects to help maintain this species.<br /><br />After an absence of about 50 years, 22 African wild dogs were reintroduced into the Hluhluwe-iMfolozi Park (South Africa) in 1980 and 1981. This release was successful, but their numbers declined after 1993. Following recommendations by biologists and wildlife specialists, more wild dogs were released into the park in 1997. These releases represent the most successful attempt so far to reinstate a free-ranging African wild dog population. So far, the population has increased from six wild dogs in 1997 to about 80 at present. Nevertheless, their long-term existence depends on intensive park management, maintenance of genetic viability, and disease control.<br /><br />According to the IUCN&#39;s Canid Specialist Group, African wild dogs held in captivity are useful to the conservation of the species since they provide subjects for crucial research and may contribute to public education and fund-raising. However, captive-bred wild dogs lack skills needed to survive in the wild. Nevertheless, experience in South Africa indicates that wild dogs can survive release if at least some of the pack members are wild-caught. It should, therefore, be technically possible to reintroduce African wild dogs to reestablish their populations if they can be protected from persecution and disease after their release.<br /><br />In practice, however, successful reintroduction will be very difficult where it is most needed – in West and Central Africa. African wild dogs of the appropriate local genetic makeup are not available for release, since there are none in captivity and no wild populations large enough to provide a source. Furthermore, there are no known suitable release sites in these areas. In West and Central Africa, then, protecting the few remaining populations remains a much higher priority for African wild dog conservation than any attempt to establish additional populations.<br /><br />Elsewhere in Africa, reintroduction of wild dogs is also hampered by the availability of suitable release sites. There are very few reserves large enough to sustain viable wild dog populations. One proposed idea is to establish a network of small sub-populations containing just one or two packs in fenced reserves and private land in southern Africa. While such sub-populations would not be viable alone, they could be if managed as part of a meta-population. Such intensive management would be expensive, but it could increase the number of African wild dogs in highly fragmented habitats.<br /><br />&quot;Wild dogs, more than any other species in Africa, show the difficulty of doing conservation in fragmented landscapes. Unless we are able to insure the integrity of Africa&#39;s protected areas, wild dogs will disappear from the continent. With the growing human needs of many African countries, balancing conservation of African wild dogs – and other wildlife – with development will be a real challenge,&quot; said Joshua Ginsberg of the Wildlife Conservation Society (WCS), headquartered at the Bronx Zoo (US).<br /><br />Whether called its nature tourism or ecotourism, travel based on natural attractions is another promising means of advancing social, economic, and environmental objectives in Africa. Growing numbers of ecotourists are flocking to many of Africa&#39;s national parks. <br /><br />Ecotourists bring money with them to spend, which creates jobs and incomes for communities in and around the national parks and other protected areas. Ecotourism enterprises such as tour agencies and guide services, lodges, and private reserves, as well as craft industries and transportation and food services, also generate revenues and foreign exchange. As long as the money does not stay in the hands of private tour operators, national parks and governments can use this income in operating and protecting natural habitats. Making ecotourism a positive economic and environmental tool, however, requires policies that foster responsible nature tourism development, broad-based and active local participation in its benefits, and conservation of the developing countries&#39; biological heritage.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5601" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/gif.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=5601" title="Download attachment" target="_blank">01303078.jpg</a> ( 21.67K )
+<span class="desc">Number of downloads: 22</span><br /><br />African wild dogs being watched on a game drive <br />around the Kruger Park, South Africa. Photo by <br />Roger De la Harpe, courtesy of the South African <br />Tourism Image Library at:  <a href="http://www.southafrica.net/image/" target="_blank">http://www.southafrica.net/image/</a><br /><br /><b><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo-->FOR MORE INFORMATION<!--sizec--></span><!--/sizec--></b><br /><br />For firsthand information and photos of African wild dogs, be sure to read KrystalKat&#39;s and Ratbag Oz&#39;s messages about these animals at two Australian zoos. Here are links to their postings in the Zoo Tycoon Unleashed Forums:<br /><br />•	Monarto Zoological Park, South Australia<br /><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2788" target="_blank">http://zoxaeus.com/ZTForums/index.php?showtopic=2788</a><br /><br />•	Perth Zoo, Western Australia<br /><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=3380" target="_blank">http://zoxaeus.com/ZTForums/index.php?showtopic=3380</a><br /><br />For more information about how to help this species, community-based conservation, and hands-on protection, plus a video and sounds of African wild dogs, visit the Painted Dog Conservation website at: <a href="http://www.painteddog.org/" target="_blank">http://www.painteddog.org/</a><br /><br /><b>NOTE</b>: Greg Rasmussen, the founder and director of the Painted Dog Conservation project, kindly provided the distribution map and edited a draft of this article, adding invaluable first-hand information. For more about Greg and his project, also visit – in addition to the Painted Dog Conservation website noted above – the Wildlife Conservation Network (WCN) &quot;Conservation Partners&quot; website at:  <a href="http://www.wildnet.org/wild_dog.htm" target="_blank">http://www.wildnet.org/wild_dog.htm</a><br /><br />For more photos and a video of African wild dogs, visit the &quot;BBC&#39;s Science &amp; Nature: Animals&quot; website at:  <a href="http://www.bbc.co.uk/nature/wildfacts/factfiles/157.shtml" target="_blank">http://www.bbc.co.uk/nature/wildfacts/factfiles/157.shtml</a>.<br /><br />For sound clips of African wild dog vocalizations, visit the &quot;African Wild Dog Conservancy&#39;s Natural History&quot; website at:  <a href="http://www.awdconservancy.org/natural%20history.html" target="_blank">http://www.awdconservancy.org/natural%20history.html</a>.<br /><br />For more information about ecotourism (and in appreciation for the photos of African wild dogs), visit the official South African Tourism website at: <a href="http://www.southafrica.net/index.cfm?SitePageID=8470" target="_blank">http://www.southafrica.net/index.cfm?SitePageID=8470</a>.<br /><br />###
+				
+				
+				<!--IBF.ATTACHMENT_61511-->
+			</div>
+			
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(61511); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_61511" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=177&amp;t=5228&amp;qpid=61511" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 66238-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry66238"></a>
+			
+				<div id="post-member-66238" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=139'>Atlantean_Queen</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-66238_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/photo-thumb-139.jpg' width='41' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-139' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=139">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=139'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-66238", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Feb 19 2006, 10:03 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(66238); return false;">#2</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+        			<br /><br />
+				
+        		Atlantic Avenger<br />
+        		<img src="style_images/4/folder_team_icons/zoologist.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: blue; height: 2px;'></font>Zoologist<i> [Zoologist] </i> </span><br />
+        		Posts: 10640<br />
+                        
+        		Joined: 14-May 04<br />
+                        <br />
+        		From: Somewhere.....under the sea.......<br />
+        		Member No.: 139<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-66238'>
+			<!-- THE POST 66238 -->
+			<div class="postcolor" id='post-66238'>
+				What a great article and photos Jim&#33;&#33;&#33;  (IMG:<a href='http://zoxaeus.com/ZTForums/style_emoticons/default/colorful bounce.gif' target='_blank'>http://zoxaeus.com/ZTForums/style_emoticons/default/colorful bounce.gif</a>) 
+				
+				
+				<!--IBF.ATTACHMENT_66238-->
+			</div>
+			
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(66238); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_66238" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=177&amp;t=5228&amp;qpid=66238" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 138816-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry138816"></a>
+			
+				<div id="post-member-138816" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9464'>TigerGirl</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-138816_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='style_images/Unleashed_images/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	<img src='style_images/Unleashed_images/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-9464' alt='' border='0' />
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9464">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9464'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-138816", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"><img src="style_images/Unleashed_images/folder_post_icons/icon10.gif" alt="" /> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Jun 28 2007, 11:53 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(138816); return false;">#3</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+        			<br /><br />
+				
+        		Gray Wolf<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Maintenance Worker<br />
+        		Posts: 24<br />
+                        
+        		Joined: 29-May 07<br />
+                        <br />
+        		From: Somewhere...<br />
+        		Member No.: 9464<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-138816'>
+			<!-- THE POST 138816 -->
+			<div class="postcolor" id='post-138816'>
+				(IMG:<a href='http://zoxaeus.com/ZTForums/style_emoticons/default/kewlpics.gif' target='_blank'>http://zoxaeus.com/ZTForums/style_emoticons/default/kewlpics.gif</a>)  <br />Thats FANTASTIC&#33; I love African Wild Dogs, they look interstaring&#33; And how they only have 4 toes not five, thanks Jim&#33;
+				
+				
+				<!--IBF.ATTACHMENT_138816-->
+			</div>
+			
+			
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(138816); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_138816" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=177&amp;t=5228&amp;qpid=138816" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!-- END TABLE -->
+
+<!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=177" style='font-weight: bold;text-decoration:none'>ZT Animals: Real Life Articles</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="177" />
+			<input type="hidden" name="topic" value="5228" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br />
+<!--IBF.MOD_FULL_WRAPPER-->
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=reply_post&amp;f=177&amp;t=5228"><img src='style_images/Unleashed_images/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=177" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+<div class="borderwrap" style='padding-bottom:1px;'>
+	<div class="formsubtitle" style="padding: 4px;">2 User(s) are reading this topic (2 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTUF Member Area</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="223">&nbsp;&nbsp;&#0124;---- 5th Annual ZTUF Around the World</option>
+<option value="220">&nbsp;&nbsp;&#0124;---- Party Palooza 2007-2008</option>
+<option value="207">&nbsp;&nbsp;&#0124;---- 4th Annual ZTUF Around the World</option>
+<option value="208">&nbsp;&nbsp;&#0124;------ ATW4 Fun &amp; Games</option>
+<option value="209">&nbsp;&nbsp;&#0124;------ ATW4 Fan Site Awards</option>
+<option value="206">&nbsp;&nbsp;&#0124;---- Birthday Bash 2006-7</option>
+<option value="188">&nbsp;&nbsp;&#0124;---- 3rd Annual ZTUF Around the World</option>
+<option value="192">&nbsp;&nbsp;&#0124;------ ATW3 Fan Site Awards</option>
+<option value="194">&nbsp;&nbsp;&#0124;------ ATW 3 Fun &amp; Games</option>
+<option value="185">&nbsp;&nbsp;&#0124;---- Unleashed Party</option>
+<option value="168">&nbsp;&nbsp;&#0124;---- 2nd Annual ZTU Around the World</option>
+<option value="173">&nbsp;&nbsp;&#0124;------ ATW2 Contests</option>
+<option value="174">&nbsp;&nbsp;&#0124;------ ATW2 Fun and Games</option>
+<option value="175">&nbsp;&nbsp;&#0124;------ ATW2 Polls</option>
+<option value="172">&nbsp;&nbsp;&#0124;---- 1st Annual ZTU Around the World</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="204">&nbsp;&nbsp;&#0124;---- Welcome to Zoologically Speaking</option>
+<option value="177" selected="selected">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- Unleashed Benefactor Forums</option>
+<option value="205">&nbsp;&nbsp;&#0124;---- Become a Benefactor -- Forum Open to the Public</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="195">Unleashed Contest Center</option>
+<option value="196">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="125">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Building Workshops</option>
+<option value="197">&nbsp;&nbsp;&#0124;---- Previous ZT1 ZOTM Contests</option>
+<option value="198">&nbsp;&nbsp;&#0124;---- Previous ZT1 Screenshot Contests</option>
+<option value="199">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Suitability Workshops</option>
+<option value="200">&nbsp;&nbsp;&#0124;---- Previous ZT1 Special Contests</option>
+<option value="201">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="202">&nbsp;&nbsp;&#0124;---- Previous ZT2 ZOTM Contests</option>
+<option value="203">&nbsp;&nbsp;&#0124;---- Previous ZT2 Screenshot Contests</option>
+<option value="218">&nbsp;&nbsp;&#0124;---- Previous ZT2 Special Contests</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="19">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Animals</option>
+<option value="20">&nbsp;&nbsp;&#0124;---- Dino Digs Animals</option>
+<option value="21">&nbsp;&nbsp;&#0124;---- Marine Mania Animals</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- Gallery</option>
+<option value="60">&nbsp;&nbsp;&#0124;---- ZT Gallery</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="189">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="155">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;---- ZT2 Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="219">&nbsp;&nbsp;&#0124;---- ZT2 Story/Pictorial Area</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="190">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="191">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="212">The Lab</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- ZT1 Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for ZT1 UCI/Designers</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers ZT1 Workshop</option>
+<option value="213">&nbsp;&nbsp;&#0124;-- ZT2 Lab</option>
+<option value="216">&nbsp;&nbsp;&#0124;---- Wishlist for ZT2 UCI/Designers</option>
+<option value="217">&nbsp;&nbsp;&#0124;---- Designers ZT2 Workshop</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- Unleash the Designers Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Designer Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- ZT1 Designers Club</option>
+<option value="83">&nbsp;&nbsp;&#0124;---- ZT2 Designers Club</option>
+<option value="222">&nbsp;&nbsp;&#0124;---- Graphics Club</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="221">&nbsp;&nbsp;&#0124;-- Creative Corner</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=linear&amp;view=findpost&amp;p=138816'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=linearplus&amp;view=findpost&amp;p=138816'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=5228&amp;mode=threaded&amp;pid=138816'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=5228'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=177&amp;t=5228'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=177&amp;t=5228'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=177'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br />
+
+</div>
+<script type='text/javascript'>
+//<![CDATA[
+document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+// Scroll to PID?
+topic_scroll_to_post( parseInt("0") );
+//]]>
+</script>
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t5228.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 17th June 2008 - 01:30 AM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();
+show_inline_messages();
+// Uncomment this to fix IE png images
+// causes page slowdown, and some missing images occasionally
+// if ( is_ie )
+// {
+//	 ie_fix_png();
+// }
+
+//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	Powered By <a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>IP.Board</a>
+        				  	2.3.4 &copy; 2008 &nbsp;<a href='http://www.invisionpower.com' style='text-decoration:none' target='_blank'>IPS, Inc</a>.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

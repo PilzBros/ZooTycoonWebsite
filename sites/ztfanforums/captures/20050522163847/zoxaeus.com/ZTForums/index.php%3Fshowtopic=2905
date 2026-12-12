@@ -1,0 +1,1702 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head> 
+<title>Zoo Tycoon Unlimited Forums -> Lions</title>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.0.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2004 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+body{ 
+	background: #FFF;
+	color: #222;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0;
+	padding: 0; /* required for Opera to have 0 margin */
+	text-align: center; /* centers board in MSIE */
+}
+
+table,
+tr,
+td{ /* required for text in tables, because tables do not inherit from body */
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table{ /* makes all tables 100% wide */
+	width: 100%;
+}
+
+td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+	text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+	/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter{ 
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename{ 
+	font-size: 28px; 
+	font-weight: bold; 
+}
+
+#photowrap{ 
+	padding: 6px; 
+}
+
+#phototitle{ 
+	border-bottom: 1px solid #000; 
+	font-size: 24px; 
+}
+
+#photoimg{ 
+	margin: 15px 0 0 0;
+	text-align: center; 
+} 
+
+#ucpmenu,
+#ucpcontent{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+}
+
+#ucpmenu p{ 
+	margin: 0; 
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+#ucpcontent{ 
+	width: auto;
+}
+
+#ucpcontent p{ 
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip{ 
+	background: #BCD0ED;
+	padding: 6px;
+}
+
+/* Topic View elements */
+.signature{  
+	background: transparent;
+	color: #339; 
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails{ 
+	font-size: 10px;
+	line-height:140%;
+}
+
+.postcolor{ 
+	font-size: 12px; 
+	line-height: 160%;
+}
+
+.normalname{ 
+	color: #003;
+	font-size: 12px; 
+	font-weight: bold; 
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active{ 
+	font-size: 12px;
+}
+
+.post1,
+.bg1{ 
+	background: #F5F9FD;
+}
+
+.post2,
+.bg3{ 
+	background: #EEF2F7;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #DFE6EF; 
+}
+
+.row2{ 
+	background: #E4EAF2; 
+}
+
+.darkrow1{ 
+	background: #BCD0ED;
+	color: #3A4F6C; 
+}
+
+.darkrow3{ 
+	background: #D1DCEB; 
+	color: #3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{ 
+	background: #F5F9FD;
+	border: 1px solid #345487;
+}
+
+.tablefill,
+.tablepad{ 
+	padding: 6px;  
+}
+
+.tablepad{ 
+	border: 0 !important;
+}
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+input,
+textarea,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+	background:#F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+	border-right: 0;
+	font-weight: normal;
+	width: auto;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0; 
+	margin: 0; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+	background: transparent url(style_images/1/tile_cat.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 8px;
+}
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	background: transparent;
+	color: #FFF;
+	text-decoration: none; 
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+	background: #8394B2;
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap,
+#pmnotewrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+#pmnotewrap{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p,
+#pmnotewrap p{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot{
+	background: #E3C0C0;
+	border-top: 1px solid #992A2A;
+	text-align: right;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited{ 
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active{
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: none;
+}
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+	background: #3860BB url(style_images/1/tile_back.gif);
+	border: 1px solid #FFF;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border: 1px solid #FFF;
+	border-top: 0;
+	color: #3A4F6C; 
+	margin: 0; 
+}
+
+#userlinks,
+#userlinksguest{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+}
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+#navstrip{ 
+	background: transparent;
+	color: #999;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px; 
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+</style> 
+ 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://zoxaeus.com/ZTForums/index.php?";
+ var ipb_input_f      = "94";
+ var ipb_input_t      = "2905";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/logo41.gif' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="">Zoo Tycoon Unlimited Forums</a>&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start--><a href="http://zoxaeus.com/ZTForums/index.php?act=module&module=gallery">Gallery</a>	<a href='http://zoxaeus.com/ZTForums/index.php?act=Munjpets'>MunjPets</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=94">Search</a><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+		<!--ipb.rightlinks.end--></p>
+	</div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<CENTER><P><img src="http://zoxaeus.com/ZTForums/uploads/post-2-1097627125.jpg" width="500" height="150" border="1" alt="Happy 3rd Birthday Zoo Tycoon Unlimited - Banner by LadyDeathLace
+"></center></P>
+<CENTER><form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----MIIHLwYJKoZIhvcNAQcEoIIHIDCCBxwCAQExggEwMIIBLAIBADCBlDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJKoZIhvcNAQEBBQAEgYAWO896F84dNSMGPo6MZlQkdMliyPLyaKpMFX5bZRV+zpp/pjzbDRVvP67sh7ezw28r0MfpjiFrpGYdejAumjABS43WSD7KjY0ogZ8shyRpnQB854JlQ4GcnTL/HB/2B2Y3HETDdwOVPXZIsYfYwPrDGlyd8JxzJ/HkqtQUhZ7TFDELMAkGBSsOAwIaBQAwgawGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIZEB87Frs1+eAgYijAviSmt8PDpqVX6tzzVzjoMvsvNex89h3S5+i76iJAlToncAxEhPdA/rWs+lxl2e1GKHxQq6VlAFo3xIbbconXIPBnQecWy5ySvuakuoBQ26Y7V6Yorq3IeSRhhCVjjIg/P9ZD2qPvJe3VSJhMLi196Si19/iFQnKhZMwCHFKAyvWEaaDkrDmoIIDhzCCA4MwggLsoAMCAQICAQAwDQYJKoZIhvcNAQEFBQAwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tMB4XDTA0MDIxMzEwMTMxNVoXDTM1MDIxMzEwMTMxNVowgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDBR07d/ETMS1ycjtkpkvjXZe9k+6CieLuLsPumsJ7QC1odNz3sJiCbs2wC0nLE0uLGaEtXynIgRqIddYCHx88pb5HTXv4SZeuv0Rqq4+axW9PLAAATU8w04qqjaSXgbGLP3NmohqM6bV9kZZwZLR/klDaQGo1u9uDb9lr4Yn+rBQIDAQABo4HuMIHrMB0GA1UdDgQWBBSWn3y7xm8XvVk/UtcKG+wQ1mSUazCBuwYDVR0jBIGzMIGwgBSWn3y7xm8XvVk/UtcKG+wQ1mSUa6GBlKSBkTCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb22CAQAwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOBgQCBXzpWmoBa5e9fo6ujionW1hUhPkOBakTr3YCDjbYfvJEiv/2P+IobhOGJr85+XHhN0v4gUkEDI8r2/rNk1m0GA8HKddvTjyGw/XqXa+LSTlDYkqI8OwR8GEYj4efEtcRpRYBxV8KxAW93YDWzFGvruKnnLbDAF6VR5w/cCMn5hzGCAZowggGWAgEBMIGUMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbQIBADAJBgUrDgMCGgUAoF0wGAYJKoZIhvcNAQkDMQsGCSqGSIb3DQEHATAcBgkqhkiG9w0BCQUxDxcNMDQwNjE3MTM1NDE1WjAjBgkqhkiG9w0BCQQxFgQUfvr+06dGV/X8yamO2N9n7l76Ri0wDQYJKoZIhvcNAQEBBQAEgYCa0gWVgcrSipKooEkgKwogvcTVWi2/hzR6LfkVPSicYC/bMWe2LePV5Mk5A9VHMPVbmgJ1xLxQXNL3KhMqbm//yAiOazxl1myzMzWkxnUjiyg5dehJ9RKGWH2x329M7x7PX7qntN2XpxiuHl2EIhSuLDgln3HJWAy0HRIphzcc7A==-----END PKCS7-----
+">
+</form></center>
+<p></p>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unlimited Forums</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=109'>Zoo Tycoon Unlimited</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=75'>Zoologically Speaking</a>&nbsp;-&gt;&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=94'>The Vanishing Wild</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=94&amp;t=2905"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=94" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=10&amp;f=94"><img src='style_images/1/t_poll.gif' border='0'  alt='Start Poll' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2905&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2905&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2905&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Lions</b>, By JimB</p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=2905">Track this topic</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=94&amp;t=2905">Email this topic</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=94&amp;t=2905">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 27345-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry27345"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=536'>JimB</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 2 2005, 09:00 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(27345); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		aka Grandpa<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Staff Assistant<br />
+        		Posts: 135<br />
+        		Joined: 19-July 04<br />
+        		From: Texas U.S.A.<br />
+        		Member No.: 536<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 27345 -->
+			<div class="postcolor"><b>LION</b><br /><br />Order:            Carnivora (carnivores)<br />Family:	          Felidae (cats)<br />Subfamily:	Felinae (&quot;true&quot; cats with conical canine teeth)<br />Tribe:		   Felini<br />Genus:		 Panthera <br />Species:	 Panthera leo<br />Subspecies:    *African:	<i>P. leo</i><br />		     Asiatic:	        <i>P. l.  persica</i> <br /><br />     *The African lion is often considered a single subspecies, despite obvious <br />     differences in size and coloration between lions in different parts of their total <br />     range. For example, lions in Senegal, west Africa, tend to have small, light <br />     colored manes and a lighter overall coat color. Whereas, lions in Tanzania tend to <br />     be a little more slender, with darker manes that often extend partially along the <br />     back and underside of the body. Also, their legs and abdomens are more spotted <br />     than other lions. Such physical differences lead some scientists to believe there <br />     are six subspecies of African lions:<br /><br />     •	<i>P. l. azandica</i> (Northeast Congo lions)<br />     •	<i>P. l. bleyenberghi</i> (Katanga, Angolan, or South Congo lions)<br />     •	<i>P. l. krugeri</i> (South African, Transvaal, or Kalahari lions)<br />     •	<i>P. l. nubica</i> (East African lions)<br />     •	<i>P. l. massaieus</i> (Masai lions)<br />     •	<i>P. l. senegalensis</i> (West African or Senegal lions)<br /><br />     Other scientists looked at the genes of the different lion populations that now exist <br />     in the wild and have concluded that all the African lions are genetically so similar <br />     that they should be considered one subspecies. Those scientists say there are <br />     only two distinct lion subspecies: African (<i>P. leo</i>) and Asiatic (<i>P. l. persica</i>).<br /><br />     The Asiatic lion subspecies split from African lions perhaps 100,000 years ago. <br />     Genetically, the difference is not large; in fact it&#39;s smaller than the genetic <br />     distance between human racial groups.<br /><br />Lions have captured our imaginations for centuries. The Swahili word for lion, &quot;samba,&quot; also means &quot;king,&quot; &quot;strong,&quot; and &quot;aggressive.&quot; The word lion has similar meaning in our vocabulary. If you call someone &quot;lionhearted,&quot; you are describing a courageous and brave person. If you &quot;lionize&quot; someone, you treat that person with great interest or importance. <br /><br />Old French &quot;<i>lion</i>&quot; is the source of the English word &quot;lion,&quot; and the Old French word comes from Latin &quot;<i>leo</i>, <i>leonis</i>.&quot; Before that the etymology is less clear. Somehow the Latin word is related to Greek &quot;<i>leon</i>, <i>leontos</i>&quot; (earlier &quot;<i>lewon</i>, <i>lewontos</i>&quot;), which appears in the name of a Spartan king, Leonidas, or &quot;Lion&#39;s son,&quot; who perished in 480 B.C. The Greek word is somehow related to Coptic &quot;<i>labai</i>, <i>laboi</i>,&quot; which n turn is borrowed from a Semitic source related to Hebrew &quot;<i>labi</i>&quot; and Akkadian &quot;<i>labbu</i>.&quot; Since lions were native to Africa, Asia, and Europe in ancient times (Aristotle and Herodotus wrote that lions were found in the Balkans in the middle of the first millennium B.C.), we have no way of knowing who borrowed which word from whom.<br /><br />To most people, lions are the epitome of wild cats. The male’s impressive size, luxurious mane, and magnificent roar have been admired by man since time immemorial. Lions have long enjoyed a pre-eminent reputation in the symbolism, folklore, and religion of cultures throughout the world. <br /><br />In Western cultures, people call lions &quot;king of beasts&quot; and &quot;king of the jungle,&quot; and we tell our children stories about lions, such as the mouse that pulls the thorn from the lion&#39;s paw, and thus becomes his friend. We even see a lion over our heads at night--in the constellation &quot;Leo.&quot; The English made a crowned lion their royal emblem and later the symbol of the once far-flung British empire.<br /><br />History bears witness to the fact that Asiatic lions are just as deeply etched into Eastern cultures. In India, Asiatic lions once spread across Rajasthan, Gujarat, Haryana, Punjab, Uttar and Madhya states. King Ashoka depicted them on numerous rock pillars around 300 B.C. Today India’s national emblem is based on the Asiatic lions featured on Ashokan pillars.<br /><br />Although lions cannot possibly live up to the mythical reputation built up around them, in reality they are still very unique and fascinating felines.<br /><br /><b>HABITATS, DISTRIBUTION, &amp; POPULATION</b><br /><br />Lions were once found from southeastern Europe, throughout Africa and the Middle East to northern India, as well as in North, Central, and South America as far south as Peru. They are now extinct in the Americas, Europe, and northern Africa. In the last 150 years, lions have disappeared from the Middle East and from all but two small locations in India.<br /><br />Today, lions are scattered across most of sub-Saharan Africa, except in desert and rainforest habitats, with strongholds in the national parks and wildlife reserves, mostly in east Africa. African lions prefer living on grassy plains, savannah, open woodlands and scrub forest, where sufficient cover is available for hunting and hiding their young. African lions can tolerate a wide variety of other habitats (from semi-deserts to forests). They have been seen from sea level to an altitude of 16,400 ft. (5000 m) in the mountains of Kenya.<br /><br />African lions&#39; habitat has greatly declined over the past two decades, while the human population, land cultivation, and numbers of livestock have steadily increased. In 1975, the Union for Conservation of Nature and Natural Resources (IUCN) estimated the total African lion range to be 2 million sq. miles (5.2 million sq. km); about half of what it was in the 1950s. In 2002, a detailed range calculation estimated the lions&#39; total range at approximately 1.2 million sq. miles (3 million sq. km), with about half having some form of protection, from national parks to hunting reserves. Overall, habitat for 18 percent of African lion populations is described as currently declining. The highest rate is in west Africa (39 percent), with lower rates for central (18 percent), southern (16 percent), and east Africa (9 percent).<br /><br />There have been few efforts in the past to estimate the number of lions in Africa. In 1975, the IUCN reported, &quot;Since 1950, (the African lion&#39;s) numbers may well have been cut in half, perhaps to as low as 200,000 in all or even less.&quot; In the early 1990s, IUCN members made educated &quot;guesstimates&quot; of 30,000 to 100,000 for the African lion population. This led the IUCN to classify the overall African lion population as &quot;vulnerable.&quot; <br /><br />A survey in 2002 estimated the African lion population at between 29,000 and 47,000. A second survey in 2004 found the total figure is smaller: between 16,500 and 30,000. In 2004, the IUCN reported that &quot;in east and southern Africa, many large lion populations have been stable over the last three decades… In west and central Africa, lion populations are generally small and isolated; they are declining in some protected areas and have virtually disappeared from non-protected areas.&quot;<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=1243" title="ald_2002PDF_lionmap.jpg - Size: 40.56k, Downloads: 1" target="_blank"><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109795158_thumb.jpg" width="443" height="400" class="attach" alt="Attached Image" /></a><br />African lion distribution map courtesy of the International Conservation Union (IUCN), 2002.<br /><br />Descendents of the lions that once lived throughout much of the Middle East and southwest Asia today live only in India&#39;s Gir Forest in the Gujarat state and the Palpur-Kuno Wildlife Sanctuary in the Madhya state. <br /><br />At the turn of the century, the Gir Forest covered about 1,000 sq. miles (2600 sq. km), but has since shrunk to less than half this size. In 1965 the Indian government created the Gir National Park and Lion Sanctuary (known collectively as the Gir Protected Area) in what used to be royal hunting grounds. The sanctuary covers about 386 sq. miles (1000 sq. km), made up of dry scrubland with hills, rivers, and dry deciduous forest dominated by teak trees. Teak is predominant because the Gujarat State Forest Department permits logging and replants clear-cut areas with teak. More than 500 miles away from the Gir Forest is the Palpur-Kuno Wildlife Sanctuary, which covers about 133 sq. miles (345 sq. km) of northern highlands in India&#39;s Madhya state. There, semi-arid hills covered with dry deciduous forests are interspersed with grassy meadows and dissected by the Kuno River.<br /><br />The wild Asiatic lion population currently stands at about 250 to 300 mature breeding individuals, which are classified as &quot;critically endangered&quot; by the IUCN. Since the Asiatic lions now range beyond the boundaries of their sanctuaries, their numbers are expected to decrease because of increasing conflict with people. <br /><br />There are also 350 Asiatic lions in India&#39;s zoos, plus less than 25 others in zoos worldwide. Late in 2004, India&#39;s zoo authorities announced that the entire population of captive Asiatic lions is facing the prospect of death after a reproductive program in the mid-1980s went awry, creating cross-breeds that are not immune to diseases. According to news reports, Asiatic lions were allowed to mate with their African cousins. Their faulty union and subsequent inbreeding has weakened the Asiatic lion&#39;s bloodline and devastated their gene pool. Over the next decade, India&#39;s zoo authorities plan to replace defective captive lions with pure Asiatic lions from the Gir Protected Area.<br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=1244" title="ScreenShot001.jpg - Size: 32.12k, Downloads: 0" target="_blank"><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109795260_thumb.jpg" width="367" height="400" class="attach" alt="Attached Image" /></a><br />Asiatic lion territory map by JimB, based on National Geographic Society information.<br /><br /><b>PHYSICAL CHARACTERISTICS</b><br /><br /><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109795433.jpg" alt="Attached Image" /><br /><br /><b><i>The Cats with Dimorphic Coats</i></b><br /><br />Lions are the only cat species in which males and females look distinctly different. Mature males have a noticeable mane, or ruff of long hair around the neck and on the shoulders. The mane hair is stiff and wiry, like stiff horsehair. The mane&#39;s color often varies from the rest of the lion&#39;s coat, ranging from blond through reddish-brown to black. Manes tend to get darker as the lion ages. The extent and color of the mane varies among lion populations. Manes are fuller on lions living in open habitats, especially in extreme northern and southern Africa. However, manes on lions living in hotter habitats tend to be lighter and shorter. Some male lions do not have manes, which is seen most often in east Africa.<br /><br />Why male lions have manes is something researchers are uncertain about. One theory is that it identifies sex and adult status to other lions, as well as giving clues to the health and vigor of the male. It may even assist in individual recognition. Another theory is that it is used to attract a female, much the same way peacocks flaunt their tail feathers. Observations suggest that the darker and bigger the mane, the more attractive he appears to the female. The original theory--that the mane protects them from attacks--has all but been found to be false.<br /><br />Besides the male&#39;s mane, the bodies of both sexes are covered with short-haired coats. They are usually a uniform tawny color, but can vary from silvery gray to yellowish red and dark ochre brown. They have tail tufts of black fur, which helps them communicate with other lions in their pride. They also have black ears, lips, and nose pads, with white on their faces, abdomens, and the inner sides of their legs. White lions occur occasionally, especially in South Africa&#39;s Timbavati region, and more often among captive lion populations, but they are not true &quot;<i>albinos</i>.&quot; Lions with very dark brown coats have been observed quite rarely, but there are no published records of &quot;<i>melanism</i>&quot;(black fur) in lions.<br /><br />A lion cub&#39;s coat is fuzzy with a rosette-like pattern of gray spots. That helps camouflage the cub from predators. The spotted pattern usually fades away as the lion matures, but spots may remain on the abdomen and legs of some adults.<br /><br />There are repeated reports of a spotted adult lion, the &quot;marozi&quot; (P. l. maculates), living in the mountainous forests of east Africa. They were first observed by Westerners in 1903. In 1931, two were killed in Kenya and their skins are still preserved in London. They are the only physical proof of the existence of these elusive felines. Very little is known of this rare subspecies. Their coats are a darker color with rosette-like markings. Their size is smaller than a typical lion, but larger than a leopard. Males seem to lack a substantial mane. They appear to travel in small groups and were reportedly seen most often in pairs. They were found at a much higher elevation than normal lions. No live specimens have ever been captured and no more sightings have been reported since the 1940s.<br /><br /><b><i>Other Physical Characteristics</i></b><br /><br />The lion is a typical cat in its overall physical structure. The body is very muscular, with less bone mass than other animals of comparable size. This allows for more graceful movement, which is a characteristic shared with most other cat species. <br /><br />Lions have extra thick skulls. The face is broad and the muzzle is relatively long. Their ears are short and rounded. Adult lions have powerful jaws and 30 sharp teeth that are perfect for killing and eating their prey. Their great canine teeth are spaced ideally to slip between the cervical vertebrae and sever the spinal cord of their favorite-sized prey. Their back teeth, called &quot;carnassals&quot; instead of molars, are shaped to work like a pair of scissors for cutting pieces of meat. The rest of the teeth are conical, designed for gripping and tearing. A lion&#39;s jaw is not capable of moving side-to-side like ours. This helps keep the carnassal teeth in alignment for cutting. It is also the reason why lions use only one side of their mouth at a time. Like all cats, lions do not chew their food, but swallow it in chunks. The tongue is covered with rough spines, called &quot;<i>papialle</i>,&quot; which helps the lion scrape meat off of bones and acts like a comb for grooming.<br /><br />Because it eats only meat, which is easily digested, the lion has a simple digestive system compared to that of its herbivore prey, which need elaborate digestive systems for breaking down plant cellulous. Lions, like all cats in general, have the shortest digestive tracts of all animals.<br /><br />The lion&#39;s forelimbs are powerfully built, with bones twisted in such a way as to give a great range of motion, while the hind limbs are designed for pouncing. This enables the lion to grab and knock down prey with such force that one blow from a forepaw can break a zebra&#39;s back. Each paw is equipped with soft pads, allowing the lion to move quietly and protecting its feet from the rough terrain. Each paw has sharp hooked claws that the lion can retract or extend at will. A claw on a large lion can be 1.5 in. (38 mm) or more from base to tip along the curve.<br /><br />Lions have very quick reflexes, which allow them to keep up with the agile antelopes. Lions can run as fast as 37 miles/hr. (60 km/hr) for over 50 yards (46 m). They can jump vertically about 12 ft. (3.7 m) or horizontally about 36 ft. (10.8 m).<br /><br />The lion&#39;s tail is relatively long, with a dark tuft of fur at the end. There is often a hard, keratinous growth or spur concealed in the hair tuft. What function this spur serves, if any, is unknown. The tail is very important for overall balance. Females raise their tails as a &quot;follow me&quot; signal for their cubs, or to signal other lions during a group hunt.<br /><br />Asiatic lions do not look significantly different from the African lions, although they are smaller and both sexes have a long fold of skin on their undersides that most lions in Africa do not have. They also have thicker elbow and tail tuffs, and shorter, scruffier manes. However, the manes of Asiatic lions in captivity often grow to the same size as those of African lions--although their ears show, which does not occur often in African lions. Perhaps the most interesting anatomical difference between the Asiatic and African lions lies within their skulls. The skull of the Asiatic lion has two small holes on each side that allow the passage of nerves and blood vessels to the eyes. The skulls of African lions have only one hole on each side.<br /><br />Fortunately, individual lions can be dependably identified in an unobtrusive manner. Lion whisker spots are similar to our finger prints. Every individual lion has a unique whisker spot pattern. More specifically, the number and relative position of whisker spots on the upper row are used to identify individuals.<br /><br />Because lions do most of their hunting at night, they have excellent hearing and eyesight. Their hearing is so good they can hear prey that is more than a mile away. Their ears can be swiveled over a wide angle, allowing the lion to hear distant sounds and know what direction they are coming from.<br /><br />Lions&#39; eyes are larger than any other carnivore&#39;s. The irises of their eyes are yellow to amber in color and the pupils are round. Lions&#39; eyes are especially well-adapted for sight in very low light, having a special coating that reflects even starlight and ensures every possible photon of light makes it to the eyes&#39; retinas. A spot of white fur below the lion&#39;s eyes also helps reflect light into its eyes to further improve night vision. Lions&#39; eyes each have a membrane that cleans the eye when they blink, and also protects the eye to some extent. Like most cats, lions have limited ability to move their eyes side-to-side and must turn their heads to look in a different direction.<br /><br />Vision and hearing are more important for hunting than the sense of smell. However, a good sense of smell helps lions find kills made by other predators, which they often scavenge after driving off other predators. Sense of smell is also important to lions for communication (keeping the pride together, establishing territory, and finding mates). Like many other cat species, lions greet each other by rubbing their heads together, with their tails looped in the air, while making moaning sounds. This rubbing can be quite vigorous, with males sometimes knocking each other over. Rubbing deposits scent from glands on the corners of the lion&#39;s mouth, which is a relished means they use to mark their pride bonding. Lions also mark their territories by spraying urine and making scent deposits. Smell is also used to detect the lions&#39; reproductive status. Lions and all other cats possess a special olfactory organ on the roof of the mouth called a Jacobson&#39;s organ. Sometimes a lion appears to grimace when smelling something. This grimacing, called &quot;<i>flehmen</i>,&quot; opens the lips to draw air over the sensitive Jacobson&#39;s organ, allowing the lion to detect chemical pheromones released by the females.<br /><br />Only four cats can roar: the lion, tiger, leopard, and jaguar. Roaring is made possibly by the cartilage in the throat having ossified into a special two-piece bone (referred to as the &quot;<i>hyoid</i>&quot; structure). All non-roaring cats have a one-piece hyoid bone. Of these big cats, the lion roars the most. Male lions start to roar at one year of age and females start shortly after this. The male&#39;s roar is both louder and deeper than the female&#39;s. Roaring serves to advertise territories, to communicate with other pride members, and to warn off intruders. Lions also roar in chorus, which may be a form of social bonding. Lions can roar at any time, but they typically do so at dusk and early night. Lions stand or crouch while roaring and can do so with enough force to raise a cloud of dust. A lion&#39;s roar can be heard up to 5 miles (8 km) away. Besides roaring, the lion can make nine distinct sounds, plus it can purr.<br /><br /><b>BIRTHS &amp; MATURITY</b><br /><br />Female lions are sexually mature at three or four years of age, while males take five to six years. A lioness typically gives birth to her first litter at about 6.5 years old.<br /><br />Males within the same pride do not compete for mating rights. Instead, they seem to have an agreement that the first male to encounter a female in heat is given a dominant status over the other males.<br /><br />Lionesses can breed several times a year. Pride lionesses frequently enter breeding season together and later give birth at the time, which allows them to share nursing and other maternal duties. How this phenomenon occurs is not well understood. <br /><br />Cubs are born 100 to 119 days after mating. When a lioness is ready to give birth she will leave the pride to find a secluded place to deliver her cubs. The place chosen must be dry, shaded, safe from predators, and close to water. Typically she delivers a litter of two to four cubs--although litters of up to nine cubs have been reported, chances are low that more than four will survive, because that is the most a mother lion can nurse at a time. Since the gestation period is so short, newborns are very small, weighing around 2.6 lbs. (1200 g) at birth. The young lion&#39;s coat is quite woolly and marked with ochre rosette-like spots, mainly on the belly and legs. <br /><br />The mother lion will hide the cubs for the first six to eight weeks, but this is the most dangerous time for the weak and defenseless cubs. Their eyes open by 11 to 14 days, but are not fully functional for about another week. Milk teeth appear about three weeks after birth and the cubs are ready for their first solid food about a week later. Teething is painful and weakens the cubs, so they remain dependent on their mother&#39;s milk for three or four months. Many cubs die while teething.<br /><br />The mother lion carries young cubs around by the scruff of their necks when it becomes necessary to move them. Cubs can walk by 15 days old and are able to run by about one month old. At about two months, the cubs are strong enough to follow their mother back to the pride. Cubs continue to suckle until about six months not only from their own mother, but also from other lactating females. This helps bond the cubs to the adults and promotes their survival. <br /><br />By six or seven months, the cubs&#39; coats have lost their spots and woolliness and they are typically weaned at this age. Cubs are often left alone for more than one full day by this age, which leaves them particularly vulnerable to attack by leopards (<i>Panthera pardus</i>) and spotted hyenas (<i>Crocuta crocuta</i>). As many as 80 percent of cubs die before two years of age, depending on the availability of prey and the ability of the females to care for them.<br /><br />Young cubs spend much of their waking time playing and practicing survival skills they will need as adults. At about a year old, cubs will join their mother in the hunt. Before the cubs are two years old, they can bring down prey as large as a gazelle by themselves. <br /><br />A lioness will produce her next litter when her cubs are about two years old. Young males are driven out of the pride between 18 and 24 months of age. Young males, called &quot;nomads,&quot; live on their own for many years. Frequently, two or more males (often brothers) will form an association and hunt together, typically for the rest of their lives. These increasingly powerful males will often take on game that females tend to leave alone. For example, attacks of giraffes by male groups are fairly common.<br /><br />The males may one day return to the pride to challenge the leader in what is usually a bloody battle, often leading to severe injury or death of the losing lions. If the challenger wins, he drives off or kills the young of the previous leader. Females vigorously defend their cubs during a takeover and are sometimes killed also. A nursing lioness that loses her cubs will come back into heat within two to three weeks. The normal time between births is two years, which is also the typical time dominant males rule a pride. Therefore, by killing all cubs at the time of pride takeover, new males can ensure that they have some opportunity to father offspring of females who would otherwise not be available during their tenure.<br /><br />Surviving male losers usually become nomads, fending for themselves. They tend to lose weight and scavenge more than they hunt as they grow older. Interestingly, it is not unknown for another lion to share its food with one of these old nomads. Most elderly males starve or are killed by other predators, especially hyenas.<br /><br />Studies of wild lion populations show that females substantially outnumber males, even though their birth ratios are about 50/50 percent male and female. Female lions typically live longer than males. Males reach their prime between five and nine years, but few survive past 10 years of age. Some males have survived until 16 in the wild. Females normally live until 15 or 16 years. In the Serengeti, females live up to 18 years. In captivity, lions typically live about 13 years. The oldest known captive lion was 30 years old.<br /><br /><b>SOCIAL STRUCTURE &amp; BEHAVIOR</b><br /><br />Lions are the most social of the cats, with related females remaining together in groups called &quot;prides&quot; and related and unrelated males forming coalitions that compete for dominance over prides. Pride lionesses do not compete or fight with each other and do not display the kinds of dominant behavior observed in many matriarchal societies. In contrast, males are very aggressive with other pride members, especially when feeding.<br /><br />The average African lion pride is made up of one dominant male and maybe a few other males, plus four to six related adult females and their offspring. Sometimes prides are as large as 40 lions. The size of the pride usually depends on habitat type and prey availability, with the largest prides occurring on the east African plains where food is abundant. <br /><br />Asiatic lions, on the other hand, exhibit a slightly different social structure than African lions. Prides are smaller, typically with only two or three adult females (the largest pride recorded had five lionesses). This may be due to the smaller sized prey available in India, which takes less lions to hunt. Male Asiatic lions are less social than African males. They only associate with females to mate or to join in on a large kill. Coalitions of male Asiatic lions are temporary, but they do defend common territories, within which several groups of lionesses and their young may be found.<br /><br />Pride territory sizes depend on the availability of food, water, and closeness to other prides. The area held by a pride of African lions varies between 8 and 154 sq. miles (20 and 400 sq. km) and may have boundaries overlapping those of neighboring prides. Within these territories there are smaller, defendable areas known as &quot;home ranges.&quot; Based on radio-telemetry studies, pride territories of Asiatic lions vary between 39 and 58 sq. miles (100 and 150 sq. km), while home ranges for males average 43 sq. miles (110 sq. km) and for females, 19 sq. miles (50 sq, km).<br /><br />On the warm, dry grasslands, lions spend a lot of time lying in the shade cooling off and relaxing--up to 20 hours a day. Researchers have often noticed lions lying around in crazy poses, on their backs with their feet in the air, or legs spread wide open. Lions are good climbers and often rest in trees, perhaps to catch a cool breeze or to get away from flies.<br /><br />Lions also spend hours playing and grooming. Like other felines, lions remain playful throughout their lives and grown-ups often romp with their youngsters. This activity helps cubs to develop coordination and basic survival skills. Most of the grooming is done by lionesses. They groom each other as well as cubs and males. This behavior is hygienic and reinforces social bonds. Adult males seldom groom other members of the pride.<br /><br />Researchers have noticed that some activities are “contagious” in prides. One lion will yawn, or groom itself, or roar, setting off a wave of yawning, grooming, or roaring.<br /><br /><b>HUNTING &amp; EATING</b><br /><br />Prides generally break into smaller groups when hunting. By hunting together, lions can go after bigger game, providing enough food for the whole pride. In marginal habitats, however, lions have been observed hunting alone. Being smaller and lighter than males, lionesses are more agile and faster. Therefore, lionesses do most of the hunting, but the males occasionally participate in group hunts.<br /><br />Researchers recently found small lion populations with markedly different pride structure than that of most lions. These lions inhabit very desolate country along the upper Nile River in Sudan. In these prides, the hunting roles of males and females are reversed. Males do most of the hunting, primarily for cape buffalo (<i>Syncerus caffer</i>). The females mainly stay with their cubs, often living in a cave. This discovery is theorized to be more typical of lions that once lived in Biblical lands, which may explain some of the untypical traits mentioned in ancient texts. More research is being done in this area.<br /><br />A hungry lion pride feeds on many animals that pass through or share its home range. Carnivores that hunt alone are often limited to weak, old, or very young prey; lions, however, because they are so big and powerful and hunt in groups, are able to feed upon large, healthy prey. African lions regularly take the largest prey species of any cat, including wildebeest (<i>Connochaetes taurinus</i>), cape buffalo (<i>Syncerus caffer</i>), zebra (<i>Equus burchellii</i>), and even the young of hippos (<i>Hippopotamus amphibious</i>), elephants (<i>Loxodonta africana</i>), and giraffes (<i>Giraffa camelopardalis</i>).<br /><br />Prey animals are generally smaller in India&#39;s national parks and sanctuaries than they are in Africa and Asiatic lion hunting groups tend to be smaller. Asiatic lions regularly take blue bull antelopes (<i>Boselaphus tragocamelus</i>), black bucks (<i>Antelope cervicapra</i>), sambar deer (<i>Cervus unicolor</i>), and chital or spotted deer (<i>Axis axis</i>).<br /><br />Normally lions hunt in open country at night or in heavier vegetation during the day. They will sneak up to their prey as close as they can as a group. When they are within about 100 ft. (30.5 m), younger members in the group will charge at the prey animals, while the more experienced hunters wait in ambush, cutting off the prey&#39;s escape.<br /><br />Often hunting lions do not get close enough, so they have to run down their prey. A lion can run as fast as 37 miles/hour (60 km/hour) for short distances. Although they are the largest predators, lions are by no means the best hunters (cheetahs are probably the best). Unlike solitary predators, which tend to do simple things such as keeping downwind of their prey, lions survive because there is so much food available around them. Their success rate in hunting is only about 30 percent. Per capita, adult lions kill 15 to 20 large herbivores a year. At that rate, only one in 15 of any of the lions&#39; favorite prey animals will become their meal in a given year. That is not even enough to significantly control population growth.<br /><br />Lions use a variety of techniques to kill different prey animals. Killing is generally done in two steps: first, bringing the animal down and then actually killing it. In most cases, the process starts with a lion getting close enough to slap or grab the animal with its massive paws. This often immobilizes or knocks the prey down. A lion will then bite the victim&#39;s throat to crush its windpipe. When killing large prey, one lion in the group will clamp its mouth over the victim&#39;s muzzle while the other lions hold it down. It is not unusual for the other lions to open the prey&#39;s abdomen and begin eating, which kills the animal faster than suffocation. A more spectacular killing method is a lion leaping on the prey&#39;s back and working its way towards the neck. Then the lion bites, its big canine teeth slipping between the vertebrae, breaking the spinal cord. Death is immediate.<br /><br />Many animals are successful in escaping being killed, but later die from the severe lacerations inflicted by the lion&#39;s needle-sharp claws. The opposite is also true; lions are occasionally killed by prey animals including gemsboks, buffalos, and giraffes, or severely wounded by zebra, porcupine, aardvark, and crocodiles.<br /><br />After making a kill, a lion will drag even the heaviest carcass into thickets of brush to keep other animals from getting it. Even so, other predators (especially hyenas) will frequently pester a lion to the point where it will abandon a kill to them. Smaller predators, although not as successful, often grab scraps when the lion isn&#39;t looking. This works in reverse, too. One or more lions will often scare other predators (such as cheetahs) off their kill, or will kill the other predators to get it. Lions are opportunistic and many older males, unable to run down live game, must rely almost totally on scavenging.<br /><br />Lions have poor table manners and will often fight over their food. But, when it&#39;s all over, they will lick each others&#39; wounds. The strongest eat the most and dominant males always eat first, lionesses next, and cubs scramble for scraps and leftovers. Cubs can easily starve if there is not enough food left over. Interestingly, male lions will often let cubs share their food, while the females make the cubs wait their turn.<br /><br />In the wild, lions may eat as much as a quarter of their body weight at one time, but may eat only one day a week. In zoos, male lions are fed about 15 lbs. (6.8 kg) of meat a day, and lionesses about 11 lbs. (5 kg)--usually for five days, then they fast for two days. <br /><br />Although lions drink regularly when water is available, they are capable of obtaining their moisture requirements from prey and even plants (such as the <i>tsama melon</i> in the Kalahari Desert in Southern Africa) and, thus, can survive in very arid environments. Occasionally, thirsty mothers will abandon weak cubs that cannot keep up with the pride trekking to water holes.<br /><br />The lion can be crucial to other animal&#39;s survival. When a lion makes a kill and is done eating, there are usually leftovers, or scraps, which scavengers come and eat, and thus are helped to survive, too. Common scavengers in Africa include white-backed vultures (<i>Gyps africanus</i>) and spotted hyena (<i>Crocuta crocuta</i>). In India&#39;s Gir Forest, the common scavengers include jackals (<i>Canis aureas</i>), spotted hyenas (<i>Hyaena hyaena</i>), and marsh crocodiles (<i>Crocodylus palustris</i>).<br /><br /><b>THREATS &amp; REASONS FOR DECLINE</b><br /><br /><b><i>Loss of Habitat</i></b><br /><br />Africa, to a greater extent than any other continent, is afflicted by war. Africa has been marred by more than 20 major civil wars since 1960. Six countries are currently suffering serious armed conflict. Needless to say, people in these areas have suffered many depredations and many still face famine. Not surprisingly, once flourishing wildlife in these areas has declined sharply, and many once promising conservation programs have collapsed.<br /><br />Another great threat to the lions&#39; existence is habitat loss. Africa&#39;s open savannahs, so favored by lions, are also favored by people wanting to farm or graze their cattle. With over half a billion people already looking for places to live and food to eat in Africa, preserving vast expanses of intact grassland is a daunting if not impossible task for future generations of African peoples.<br /><br />Fortunately, many African nations have created national parks and set aside reserves for their wildlife. This, of course, includes lions. Today, there is no space for lions to live in Africa outside of these parks and reserves. Reduction of their prey populations and direct persecution by humans, even in areas where suitable habitat exists, makes such unprotected areas unsuitable.<br /><br />Unfortunately, if connecting corridors are not created between Africa&#39;s national parks and wildlife reserves, genetic viability will likely become a major problem. Scientists say that in order to avoid inbreeding, which can lead to damaging genetic weaknesses, each lion population should contain at least 500 animals. However, the largest populations in west and central Africa have around 200 lions, and most have only about 50. <br /><br />Already some very small lion populations require genetic management in order to survive. For example, Natal&#39;s Hluhluwe-Umfolozi Park has a population of 120 lions produced from only three lions that were introduced into the park in the 1960s. In 2001, researchers tried artificial insemination techniques to rejuvenate the genetic pool of these South African lions. This process is very difficult and energy intensive. Inbred populations could also potentially be rejuvenated by introducing adult females and whole prides into an area (risking increased conflict between existing lions and introduced lions).<br /><br /><b><i>Lion &amp; Human Conflicts</i></b><br /><br />The relationship between humans and lions has not always been a good one. Humans are fearful of being attacked or their livestock being killed by lions. In most cases, this has not been a large problem. In east Africa, lions have historically coexisted with the Masai people and their cattle. When their prey base is plentiful, lions do not typically attack domestic stock.<br /><br />When lion populations outgrow the boundaries of parks and sanctuaries, or when their normal hunting is made difficult, lions attacking livestock can be a serious problem. The economic impact of stock raiding can be significant; for example, it is estimated that each lion costs ranchers living alongside Kenya&#39;s Tsavo East National Park about &#036;290 (US) per year in livestock losses.<br /><br />Lions&#39; reputation as man-eaters has not helped their survival. Man-eating has been reported wherever lions are found. Notable cases include a pair of male lions in Kenya&#39;s Tsavo East National Park area that killed about 140 railroad construction workers in 1898. In the 1920s, a single male lion killed 84 people in Ankole, Uganda.<br /><br />If a lion sees a human on foot, it will typically run in the opposite direction. Experts say lions regard humans as competing predators rather than prey, except when their prey is diminished or their habitat is stressed. During severe droughts, for example, lions enter villages to find food and attacks on people become more common. At the other extreme, in Tanzania more people are killed in the rainy season, probably because of flooding and the abundance of extra-tall grass makes hunting more difficult. Often the culprits are females with cubs to feed, or old or disabled lions that are unable to catch more normal prey.<br /><br />Little information exists on the number of lions killed as problem animals by local people, even though this is considered the primary threat to the lions&#39; survival outside protected areas. Certain areas are hotspots for conflict, such as the area surrounding Kenya&#39;s Nairobi National Park, where an estimated 40 lions were killed over the last four years by farmers seeking revenge for livestock attacks. Because lions are scavengers, they are particularly vulnerable to intentionally poisoned carcasses.<br /><br />Implementation of appropriate livestock management measures, coupled with problem animal control measures, and mechanisms for compensating livestock losses are the conservation priorities for managing wild lion populations. Rehabilitation of the larger prey species is also necessary to conserve lions outside protected areas.<br /><br />In India, Asiatic lions confined to the Gir Protected Area and the Palpur-Kuno Wildlife Sanctuary are fully protected by India&#39;s laws. However, the pressures of not enough habitat area are being felt by both local people and the lions. Even though these are preservation areas, farmers still graze their cattle and goats within the boundaries and people regularly enter these sanctuaries to gather firewood. Also, the lion populations have outgrown the boundaries of their protected areas and regularly prey on domestic livestock in the area. This means the lions are regularly coming into conflict with local villagers and being killed.<br /><br />When Asiatic lions lived only in the Gir Protected Area, they were vulnerable to extinction from unpredictable events, such as an epidemic or a large forest fire. Therefore, establishment of at least one other wild population was necessary for the lion population&#39;s safety, maximizing genetic diversity, and re-establishing the lion as part of the ecology in its former range.<br /><br />In 1994, the Indian government made plans to move a small group of the Gir lions to the Palpur-Kuno Wildlife Sanctuary, more than 500 miles away in north-central India. Relocating wild lion populations is an especially difficult task in a heavily populated country. Prior to the initiation of this project, there were 24 villages inside the sanctuary, with a total population of over 5000 people. By 2001, 16 of the villages were relocated to new sites on the northeast periphery of the sanctuary. This process is still ongoing. The state government of Madhya has persuaded hundreds of families to leave the sanctuary, but many people are reluctant to leave. Today, more than 2,000 people still live within the sanctuary and their livestock make up a third of the lions’ diet. Great care is being taken to make the resettlement participatory and to attempt to satisfy local needs rather than engender hostility toward lion conservation.<br /><br /><b><i>Poaching</i></b><br /><br />Besides lions being killed to protect people and livestock, commercial poaching is a serious problem. Snaring is an indiscriminate form of poaching and results in the death of many non-targeted species such as lions, leopards, hyenas, and elephants. <br /><br />Researchers have estimated that poachers are responsible for approximately 20,000 African lion deaths per year. Rangers and conservationists conduct anti-poaching patrols, destroying poachers&#39; camps and rechecking them frequently to ensure that the poachers do not return. In 2004, field patrols in Tanzania&#39;s Serengeti-Mara ecosystem, for example, confiscated hundreds of pounds of dried bush meat, skins of 117 animals (including 12 lions), 395 snares, spears, and arrows, and arrested 10 poachers.<br /><br />In India, authorities have found new signs of organized commercial poaching--for lion bones and claws. Lion bones can substitute for tiger bones in traditional Chinese medicine as they are indistinguishable. At least 14 Asiatic lions have been poached this year in and around the Gir Protected Area, primarily for their claws, as the carcasses found had the paws cut off. Claws are made into good-luck pendants. Villagers found wearing such pendants said they paid 500 Rupees (about &#036;15 US) for them. A number of arrests have been made.<br /><br /><b><i>Trophy Hunting</i></b><br /><br />For many hunters, the lion is the ultimate kill. This is one reason for the significant level of trophy hunting of lions in Africa. In four countries (Botswana, Zimbabwe, South Africa and Tanzania) over 1,000 lion trophies were exported each year during the 1990s. Namibia and Zambia exported several hundred each, and 12 other countries exported fewer than 100 each (Cameroon, Mozambique, Ethiopia, Burkina Faso, Central African Republic, Benin, Kenya, Malawi, Senegal, Sudan, Democratic Republic of Congo, and Chad). <br /><br />Many countries attempt to use the revenues derived from lion trophy hunting to support lion conservation. This has also been a valuable tool for conservation dealing with dangerous problem animals. Lions are generally perceived by Africans as having a negative value, but trophy hunting is a management tool that can provide positive economic value to local people. Researchers in some of the main trophy hunting countries have raised the alarm that lion hunting has reached unsustainable levels in some places. In 2000, Botswana put a lion hunting moratorium in place and researchers in Zimbabwe’s Hwange National Park persuaded government managers to significantly reduce their annual lion hunting quota. Scientists recommend that hunters and guides use nose color as a selection tool to remove only older male lions and therefore not harm the population’s rate of reproduction.<br /><br /><b><i>Disease</i></b><br /><br />New dangers are posing the greatest threat for the lion populations&#39; future. Canine distemper, bovine tuberculosis, and feline immunodeficiency diseases are now widespread.<br /><br />In 1994, an epidemic caused by &quot;<i>morbillivirus</i>&quot; (closely related to canine distemper) abruptly emerged among lions in Tanzania&#39;s Serengeti National Park. This fatal neurological disease was characterized by seizures, followed by encephalitis, and pneumonia. A third of the park&#39;s lion population died, and the epidemic spread north to lions in Kenya&#39;s Maasai Mara National Reserve. Uncounted hyenas, bat-eared foxes, and leopards were also affected. The virus appears to have been transmitted from domestic dogs living adjacent to the park. To reduce transmission of the disease to lions, scientists began vaccinating dogs every six months in the areas ringing the park.<br /><br />Studies in 1996 found that 91 percent of the lions tested in Tanzania&#39;s Serengeti National Park were infected with the &quot;<i>feline immunodeficiency virus</i>&quot; (FIV). Later studies found similar results among lions in Tanzania&#39;s Ngorongoro Conservation Area (93 percent infected) and in South Africa&#39;s Kruger National Park (91 percent infected). In west Africa, however, no lions tested were positive for FIV in Namibia&#39;s Etosha National Park. FIV infects several species of cats and is very similar to HIV in humans. FIV attacks a cat&#39;s immune system. It is contagious and can be transmitted from one cat to another. There is no cure for FIV. Unlike domestic cats, in which the effects of FIV are very similar to the effects of HIV in humans, lions infected with FIV do not directly suffer significant negative effects to their health, but with compromised immune systems the lions may have higher death rates from other diseases.<br /><br />In late1998, studies found that more than 90 percent of the lions in the South Africa&#39;s Kruger National Park were sick with &quot;<i>bovine-tuberculosis</i>&quot; (TB). Emaciated lions were first noted in 1995. Since then many more have become infected and died. All of these lions are expected to die within the next ten years. TB was passed from cattle outside the park to buffalo inside the park, one of the lions’ main food sources. TB has also hit lions in most of the private game parks adjoining the Kruger Park and in game parks outside South Africa, including at least one in Uganda.<br /><br />These lions were susceptible to TB because they were suffering from FIV. There is no vaccine for either TB or FIV. Scientists believe it will take at least ten years to develop a vaccine for FIV, by which time all of the lions are expected to be dead from TB. Leopards and cheetah are also susceptible TB and FIV. No one knows why FIV appeared in southern Africa&#39;s wildlife parks. It is feared that outbreaks of FIV have occurred in parks in other countries in Africa, where the disease may have gone undetected. Conservationists are calling for radical action to combat these diseases; otherwise the entire lion population of at least southern Africa could be wiped out within five to ten years.<br /><br /><b>CONSERVATION STATUS</b><br /><br />The African lion is listed by the International Conservation Union (IUCN) as &quot;vulnerable&quot; and the Asiatic subspecies is listed as &quot;critically endangered.&quot; <br /><br />The Convention on International Trade in Endangered Species (CITES), an international treaty among more than 144 countries, lists African lions as a species that may be traded commercially, but only if the export will not be detrimental to the survival of the species. Asiatic lions are listed by CITES as a species that cannot be traded commercially, with only strictly regulated exports or imports for non-commercial purposes.<br /><br /><b>WHAT IS BEING DONE TO HELP LIONS?</b><br /><br />Many people want to save lions from extinction. Here are examples of some successful efforts: <br /><br />     •	Lions are one of the most popular animals on the must-see lists of tourists and <br />        visitors to Africa. Most countries in eastern and southern Africa have an <br />        infrastructure that supports wildlife tourism. In this way, lions generate <br />        significant cash revenue for park management and local communities and <br />        provide a strong incentive for wildlife conservation.<br /><br />     •	In South Africa, many private wildlife reserves of 50,000 acres (20200 <br />        hectares) or more have been set up all over the country, as well as many <br />        smaller ones. Some of these private reserves run lion conservation breeding <br />        programs and seek to strengthen the bloodlines of captive lions. Other private <br />        reserves turn loose unneeded animals for trophy hunting (not to be confused <br />        with so-called &quot;canned hunting&quot;). Supporters of private hunting reserves point <br />        out that such lions are given a fair chance, typically living up to two years in the <br />        &quot;wild&quot; before being successfully hunted. They say hunters pay a large price for <br />        the privilege of a challenge identical to hunting a truly wild lion. Meanwhile, <br />        since the greater lion population is controlled by other means, this kind of <br />        hunting does not cause the kind of pride-destroying problems that hunting wild <br />        lions does. The proceeds from the hunting are then funneled back into the <br />        breeding program and it becomes self-sustaining. In fact, these South African <br />        programs are now so successful that there are more lions in private reserves <br />        than are living in the wild.<br /><br />     •	Zoos are more and more becoming safe havens for predators. Far from the <br />        caged showcases they used to be, modern zoos seek to preserve and <br />        strengthen the bloodlines of the animals they care for. Many zoos try to keep <br />        their animals on tracts of land that resemble their natural habitats. Some efforts <br />        are underway to rebuild natural lion populations from zoo animals. For example, <br />        land has already been obtained for a place to bring back the Barbary lion (<i>P. l. <br />        leo</i>), considered extinct since 1920. Researchers suspect some may still exist in <br />        captivity in America and Africa. The Barbary Lion Reintroduction Program has <br />        been studying lion genetics for some years, but they have yet to find a genetic <br />        marker for the Barbary lion. In the end, it may be that Barbary lions (and other <br />        lion subspecies) may be identified only by their &quot;phenotypic traits&quot; (specific <br />        characteristics, such as stature or blood type, based on genetic and <br />        environmental influences).<br /><br /><b>VIDEO &amp; AUDIO</b><br /><br />To hear lion sounds and view interesting photos and videos, go to the following websites:<br /><br />NATIONALGEOGRAPHIC.com Kids Creature Feature, &quot;Lions,&quot; at:<br /><a href='http://www.nationalgeographic.com/kids/creature_feature/0109/lions.html' target='_blank'>http://www.nationalgeographic.com/kids/cre...0109/lions.html</a><br /><br />National Geographic Magazine Online Feature, &quot;Asia&#39;s Last Lions,&quot; at:<br /><a href='http://www.nationalgeographic.com/ngm/0106/feature3/index.html' target='_blank'>http://www.nationalgeographic.com/ngm/0106...ure3/index.html</a><br /><br />ANIMALPLANET.com Corwin&#39;s Carnival of Creatures, &quot;Lion,&quot; at:<br /><a href='http://animal.discovery.com/fansites/jeffcorwin/carnival/feline/lion.html#' target='_blank'>http://animal.discovery.com/fansites/jeffc...line/lion.html#</a><br /><br /><b>PHOTOS</b><br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=1246" title="MorguefilePicture_190.jpg - Size: 59.13k, Downloads: 0" target="_blank"><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109797131_thumb.jpg" width="534" height="400" class="attach" alt="Attached Image" /></a><br />African lion pair by Derek Nutley, 16 Sep. 2004; free photo from MorgueFile.<br /><a href='http://www.morguefile.com/archive/?display=1096371211424' target='_blank'>http://www.morguefile.com/archive/?display=1096371211424</a><br /><br /><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109797188.jpg" alt="Attached Image" /><br />Lioness and cubs by Chris Turner; free photo from stock.xchng.<br /><a href='http://www.sxc.hu/browse.phtml?f=view&id=138392' target='_blank'>http://www.sxc.hu/browse.phtml?f=view&id=138392</a><br /><br /><a href="http://zoxaeus.com/ZTForums/index.php?act=Attach&amp;type=post&amp;id=1248" title="BornFree_wildlions.jpg - Size: 105.38k, Downloads: 0" target="_blank"><img src="http://zoxaeus.com/ZTForums/uploads/post-536-1109797277_thumb.jpg" width="600" height="389" class="attach" alt="Attached Image" /></a><br />Lions feeding; free photo from Born Free Foundation.<br /><a href='http://www.bornfree.org.uk/photo.shtm' target='_blank'>http://www.bornfree.org.uk/photo.shtm</a><br /><br /><span class='edit'>This post has been edited by <b>Atlantean_Queen</b>: Mar 3 2005, 05:49 PM</span> <!--IBF.ATTACHMENT_27345--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=536','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=536"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=536"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(27345); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_27345" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=94&amp;t=2905&amp;qpid=27345" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 27369-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry27369"></a><span class="normalname"><a href='http://zoxaeus.com/ZTForums/index.php?showuser=1139'>KrystalKat</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Mar 3 2005, 07:52 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(27369); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Orca<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Tour Guide<br />
+        		Posts: 302<br />
+        		Joined: 6-November 04<br />
+        		From: Oz: Down Under :zO<br />
+        		Member No.: 1139<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 27369 -->
+			<div class="postcolor">They are so beautiful. <!--IBF.ATTACHMENT_27369--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_offline.gif' border='0'  alt='User is offline' /><a href="javascript:PopUp('http://zoxaeus.com/ZTForums/index.php?act=Profile&amp;CODE=showcard&amp;MID=1139','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Msg&amp;CODE=04&amp;MID=1139"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Mail&amp;CODE=00&amp;MID=1139"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(27369); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_27369" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=94&amp;t=2905&amp;qpid=27369" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2905&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=94" style='font-weight: bold;text-decoration:none'>The Vanishing Wild</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=2905&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="94" />
+			<input type="hidden" name="topic" value="2905" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=94&amp;t=2905"><img src='style_images/1/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/1/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=00&amp;f=94" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!--<a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=10&amp;f=94"><img src='style_images/1/t_poll.gif' border='0'  alt='Start Poll' /></a>--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://zoxaeus.com/ZTForums/index.php?act=Track&amp;f=94&amp;t=2905">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://zoxaeus.com/ZTForums/index.php?act=Track&amp;f=94&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=94&amp;t=2905">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="47">&nbsp;&nbsp;&#0124;---- Forum FAQs</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">ZTU Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTU Member Forums</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="116">&nbsp;&nbsp;&#0124;------ Staff Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- ZTU Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- Bengal Tiger Club</option>
+<option value="87">&nbsp;&nbsp;&#0124;---- Aqua Artists Club</option>
+<option value="84">&nbsp;&nbsp;&#0124;---- Club Leader Forum</option>
+<option value="109">Zoo Tycoon Unlimited</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Zoo Tycoon Unlimited Updates</option>
+<option value="53">&nbsp;&nbsp;&#0124;---- Special Events</option>
+<option value="168">&nbsp;&nbsp;&#0124;------ 2nd Annual ZTU Around the World</option>
+<option value="174">&nbsp;&nbsp;&#0124;-------- ATW Fun and Games</option>
+<option value="173">&nbsp;&nbsp;&#0124;-------- ATW Contests</option>
+<option value="175">&nbsp;&nbsp;&#0124;-------- ATW Polls</option>
+<option value="172">&nbsp;&nbsp;&#0124;------ 1st Annual ZTU Around the World</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="103">&nbsp;&nbsp;&#0124;---- Welcome to Atlantia</option>
+<option value="94" selected="selected">&nbsp;&nbsp;&#0124;---- The Vanishing Wild</option>
+<option value="76">&nbsp;&nbsp;&#0124;---- Animal Enlightenment</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="104">&nbsp;&nbsp;&#0124;---- Zoo Survivors</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="105">&nbsp;&nbsp;&#0124;---- Zoo 101</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="10">&nbsp;&nbsp;&#0124;-- Feedback and Suggestions</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="62">&nbsp;&nbsp;&#0124;---- Building Workshops</option>
+<option value="125">&nbsp;&nbsp;&#0124;------ Previous Exhibit Workshops</option>
+<option value="126">&nbsp;&nbsp;&#0124;------ Previous Workshop Winners</option>
+<option value="164">&nbsp;&nbsp;&#0124;------ Design Workshops</option>
+<option value="57">&nbsp;&nbsp;&#0124;---- Guides</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Articles</option>
+<option value="152">&nbsp;&nbsp;&#0124;------ Technical Articles</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Mixed Exhibits</option>
+<option value="19">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Animals</option>
+<option value="20">&nbsp;&nbsp;&#0124;---- Dino Digs Animals</option>
+<option value="21">&nbsp;&nbsp;&#0124;---- Marine Mania Animals</option>
+<option value="22">&nbsp;&nbsp;&#0124;---- Microsoft Download Animals</option>
+<option value="23">&nbsp;&nbsp;&#0124;---- Unlocked Animals</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="61">&nbsp;&nbsp;&#0124;---- Gallery</option>
+<option value="60">&nbsp;&nbsp;&#0124;---- ZT Gallery</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="127">&nbsp;&nbsp;&#0124;---- Previous Zoo Contests</option>
+<option value="128">&nbsp;&nbsp;&#0124;---- Previous Zoo Contest Winners</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="169">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="159">&nbsp;&nbsp;&#0124;------ ZK Original Animals</option>
+<option value="160">&nbsp;&nbsp;&#0124;------ ZK Dino Digs Animals</option>
+<option value="161">&nbsp;&nbsp;&#0124;------ ZK Marine Mania Animals</option>
+<option value="162">&nbsp;&nbsp;&#0124;------ ZK Objects</option>
+<option value="163">&nbsp;&nbsp;&#0124;------ ZK Companion</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers Workshop</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="131">&nbsp;&nbsp;&#0124;---- ZT2 Info</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="132">&nbsp;&nbsp;&#0124;---- ZT2 Press</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="137">&nbsp;&nbsp;&#0124;---- ZT2 Walkthroughs</option>
+<option value="138">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns &amp; Challenges</option>
+<option value="155">&nbsp;&nbsp;&#0124;------ Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;------ Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="145">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="118">&nbsp;&nbsp;&#0124;---- Zoos</option>
+<option value="119">&nbsp;&nbsp;&#0124;---- Objects</option>
+<option value="120">&nbsp;&nbsp;&#0124;---- Hacks</option>
+<option value="121">&nbsp;&nbsp;&#0124;---- Other</option>
+<option value="28">&nbsp;&nbsp;&#0124;-- ZT2 Theater</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t2905.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 22nd May 2005 - 04:38 PM</td>
+	</tr>
+</table>
+ 
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'><a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a> v2.0.4 &copy; 2005 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: zoxaeus.com</div>
+</div>
+</body> 
+</html>

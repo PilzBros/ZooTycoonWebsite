@@ -1,0 +1,1716 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head> 
+<title>Zoo Tek Forums -> Angloforce Welcomes Family and Friends</title>
+<META name="keywords" content="Zoo Tycoon, Zoo Tycoon 2, Zoo Tycoon Complete Collection, Dinosaur Digs, Marine Mania, Zoo Tek, forums, pc games, games for windows, family, animals, zoo, encyclopedia, nature"> 
+<META name="description" content="A great forum site for the whole family!  Originally created for fans of Zoo Tycoon and Zoo Tycoon 2, ZooTek has grown to include recipes, literature, nature encyclopedia, text games, an arcade, product/service reviews, IPB mods, and much more.">
+<META name="category" content="news; overview/introduction; features; downloads; multimedia; screenshots, videos, help, cheat codes, chat, arcade, encyclopedia"> 
+<META name="robots" content="all">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type="text/css">
+	/* 
+ * Cascading Style Sheet(CSS 467), for Invision Power Board 2.0.0
+ * Author: James A. Mathias, admin@leihu.com, http://www.1lotus.com 
+ * Copyright: 2004 Invision Power Services, all rights reserved 
+ *
+ * All style attributes in alpha-numeric order starting from 0
+ *
+ */
+
+/* 
+ * ========================================
+ * global element styles 
+ * ========================================
+ */
+
+html{
+	overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #254751; margin:0px 0px 0px 0px;background:#FFF url(style_images/1/bg.gif);}
+
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; }
+
+a:link, a:visited, a:active { text-decoration: underline; color: #3B6976 }
+a:hover { color: #000; text-decoration:underline }
+
+table{ /* makes all tables 100% wide */
+	width: 100%;
+}
+
+td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+	padding: 5px;
+}
+
+td.nopad{ /* allows some tables to have no padding on the td */
+	padding: 0;
+}
+
+form{
+	display: inline;
+	margin: 0; /* removes mystery form tag gapping */
+	padding: 0; /* removes mystery form tag gapping */
+}
+
+img{
+	border: 0; /* makes sure linked images do not have a border */
+	vertical-align: middle;
+}
+
+/* 
+ * ========================================
+ * global hyperlink styles 
+ * ========================================
+ */
+
+a:link,
+a:visited,
+a:active{
+	background: transparent;
+	color: #222;
+	text-decoration: underline;
+}
+
+a:hover{
+	background: transparent;
+	color: #34498B;
+}
+
+/* 
+ * ========================================
+ * Main wrapper, this controls the overall width of the board in you browser view window. 
+ * ========================================
+ */
+
+#ipbwrapper{ 
+	text-align: left;
+	/* width: 98%; */
+             width: 780px;
+             border-left:1px solid #072A66;
+             border-right:1px solid #072A66;
+             background: #FFF;
+             padding: 8px;
+             align: center;
+}
+
+/* 
+ * ========================================
+ * styles for pagination links 
+ * ========================================
+ */
+ 
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast{
+	background: #DFE6EF;
+}
+
+
+.pagecurrent{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+	text-decoration: none;
+}
+
+/* fake button effect for some links */
+.fauxbutton{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{ 
+	background: transparent;
+	font-size: 10px; 
+	color: #666;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+.searchlite {
+	background-color:yellow;
+	font-weight:bold;
+	color: red;
+}
+
+.activeusers{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style:italic;
+	text-decoration: none;
+	border-bottom:1px dotted black;
+}
+
+fieldset.search{ 
+	line-height: 150%;
+	padding: 6px; 
+}
+
+label{ 
+	cursor: pointer; 
+}
+
+img.attach{ 
+	background: #808080 url(style_images/1/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4{	
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+	
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+	background: #FFF url(style_images/1/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow{ 
+	margin: 0 0 10px 0;
+	padding: 0; 
+}
+
+ul#help{ 
+	padding: 0 0 0 15px; 
+}
+
+.warngood,
+.warnbad{ 
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad{ 
+	color: #DD0000;
+}
+
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+
+#profilename { font-size:28px; font-weight:bold; }
+#calendarname { font-size:22px; font-weight:bold; }
+
+#photowrap { padding:6px; }
+#phototitle { font-size:24px; border-bottom:1px solid black }
+#photoimg   { text-align:center; margin-top:15px } 
+
+#ucpmenu    { line-height:150%; border:1px solid #345487;background-color: #FFF }
+#ucpmenu p  { padding:2px 5px 6px 9px;margin:0px; }
+#ucpcontent { background-color: #FFF; border:1px solid #345487;line-height:150%; width:auto }
+#ucpcontent p  { padding:10px;margin:0px; }
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited{ 
+	text-decoration: none; 
+}
+
+.activeuserstrip { background-color:#51859B; color:#FFF; padding:6px }
+
+/* Topic View elements */
+.signature   { font-size: 10px; color: #339; line-height: 160% }
+
+.postdetails { font-size: 10px }
+.postcolor   { font-size: 12px; line-height: 160% }
+
+.normalname { font-size: 12px; font-weight: bold; color: #003 }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+
+.post1,
+.bg1{ 
+	background-color: #F9FDFF;
+}
+
+.post2,
+.bg3{ 
+	background-color: #F5F9FD;
+}
+
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+
+.row1{ 
+	background: #FFF; 
+}
+
+.row2{ 
+	background: #FFF; 
+}
+
+.row3{ 
+	background: #F8F8FF; 
+}
+
+.row4{ 
+	background: #F8F8FF; 
+}
+
+.darkrow1{ 
+	background-color: #D6E9F0; color:#4C77B6; 
+}
+
+.darkrow3{ 
+	background-color: #E9F6FC; color:#3A4F6C; 
+}
+
+/* tableborders gives the white column / row lines effect */
+.plainborder { border:1px solid #E8F7FE;background-color:#F5F9FD }
+.tablefill   { border:1px solid #345487;background-color:#F5F9FD;padding:6px;  }
+.tablepad    { background-color:#F5F9FD;padding:6px }
+
+.wrapmini{ 
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc{ 
+	font-size: 11px; 
+	color: #434951;
+}
+
+.lastaction
+{
+	font-size: 10px; 
+	color: #434951;
+}
+
+.edit{ 
+	font-size: 9px;
+}
+
+.thin{ 
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+
+/* 
+ * ========================================
+ * calendar styles 
+ * ========================================
+ */
+	
+.calmonths{ 
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px; 
+	font-weight: bold; 
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+}
+
+.weekday{
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.calmonths a{
+	text-decoration: none;
+}
+
+.calday,
+.calweekday{ 
+	background: #DFE6EF;
+	color: #666;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+}
+
+.calweekday{
+	border-right: 1px solid #AAA;
+	color: #222;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	background: #EEF2F7;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank{
+	background: #C2CFDF;
+}
+
+.celltoday,
+.mcelltoday{
+	border: 2px solid #8B0000;
+}
+
+/* 
+ * ========================================
+ * form styles 
+ * ========================================
+ */
+
+input,
+select{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+textarea{
+background: #FFF url(http://zoo-tek.com/forums/style_images/1/frybg.jpg) no-repeat;
+border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select{
+	border: 0;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+}
+
+input.button{
+	margin: 0;
+	width: auto;
+}
+
+optgroup option{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons{ 
+	font-family: Verdana, Helvetica, Sans-Serif; 
+	font-size: 10px; 
+	vertical-align: middle;
+	margin:2px;
+}
+
+.searchinput,
+.button,
+.gobutton{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.textarea{
+background:#FFF url(http://zoo-tek.com/forums/style_images/1/frybg.jpg) no-repeat;
+border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+	
+.button{
+	background: #DFE6EF;
+}
+
+.gobutton{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox { 
+	border: 0;
+	vertical-align: middle;
+}
+
+/* 
+ * class.formtable 
+ *
+ * used for tabled forms 
+ * technically tables should not be used for form display 
+ * but, in the case of IPB a table is easier to work with
+ * for the average webmaster, who has little to no CSS knowledge.
+ *
+ */
+
+.formtable{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+background-color: #F5F9FD; padding:6px; margin-top:1px;width:40%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; 
+} 
+
+.formtable td.wider,
+.pformleftw,
+.pformright{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright{
+background-color: #F5F9FD; padding:6px; margin-top:1px;border-top:1px solid #C2CFDF;
+} 
+
+.formtable td.formtitle,
+.formsubtitle{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4; 
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle{ 
+	border: 0;
+	color: #3A4F6C;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+/* 
+ * ========================================
+ * new style quote and code wrappers MATT's DESIGN 
+ * ========================================
+ */
+
+.quotetop{
+	background: #E4EAF2 url(style_images/1/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop{
+	background: #FDDBCC url(style_images/1/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+}
+
+/* 
+ * ========================================
+ * old school quote and code styles - backwards compatibility 
+ * ========================================
+ */
+
+#QUOTE,
+#CODE{  
+	background: #FAFCFE; 
+	border: 1px solid #000; 
+	color: #465584; 
+	font-family: Verdana, Arial; 
+	font-size: 11px; 
+	padding: 2px; 
+	white-space: normal;
+}
+
+#CODE{ 
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+/* 
+ * ========================================
+ * All New Styles 
+ * ========================================
+ */
+.cleared{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+	background: #FFF; 
+	border: 1px solid #072A66;
+	padding: 0; 
+	margin: 0; 
+}
+
+.borderwrapm{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+vertical-align:middle;font-weight:bold; color:#000; letter-spacing:1px; padding: 0px 1% 3px 5% !important; background: #FFF url(style_images/1/tile_back.gif)
+}
+
+.maintitlecollapse{
+	border: 1px solid #FFF;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0px !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+	float: right;
+	width: auto !important;
+             margin: 0 !important;
+	padding: 0px !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited{ 
+	text-decoration: none; color: #000;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active{ 
+text-decoration: underline;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar,
+.titlemedium{ 
+	background: transparent url(style_images/1/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #3A4F6C; 
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0; 
+	padding: 5px; 
+}
+
+.subtitlediv{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{ 
+	background: transparent;
+	color: #3A4F6C;
+	text-decoration: none; 
+}
+
+.borderwrap h4{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #5176B5; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+	background: #D1DCEB !important; 
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc{
+	background: #DFE6EF;
+	border: 1px solid #FFF;
+}
+
+.barc{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+	position: relative;
+	top: 5px;
+}
+
+.catend{
+background: #FFF url(style_images/1/tile_sub_bottom.gif);
+	color: #000;
+	font-size: 1px;
+	height: 5px;
+}
+
+.newslink{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0;
+	width: 100%;
+}
+
+.newslink td{
+	color: #222;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span{
+	background: transparent;
+	color: #072A66;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap,
+#pmnotewrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+#pmnotewrap{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A; 
+	font-size: 12px;
+	font-weight: bold; 
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p,
+#pmnotewrap p{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot{
+	background: #E3C0C0;
+	border-top: 1px solid #992A2A;
+	text-align: right;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited{ 
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active{
+	background: transparent; 
+	color: #992A2A; 
+	text-decoration: none;
+}
+
+.ruleswrap{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A; 
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+}
+
+#redirectwrap h4{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C2CFDF;
+	color: #3A4F6C;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p{
+	margin: 0;
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+}
+
+
+#gfooter{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+}
+
+#gfooter td{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited{
+	color: #FFF;
+}
+
+#logostrip{ 
+border:1px solid #E8F7FE;background-color: #3860BB;background-image:url(style_images/1/banner_back.gif);padding:0px;margin:0px;
+}
+
+#submenu{ 
+border:1px solid #BCD0ED;background-color: #DFE6EF;font-size:10px;margin:3px 0px 3px 0px;color:#3A4F6C;font-weight:bold;
+}
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #3A4F6C; }
+
+#userlinks,
+#userlinksguest{ 
+border:1px solid #E8F7FE;
+}
+#userlinks a:link, #userlinks  a:visited, #userlinks a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #000; }
+#userlinksguest a:link, #userlinksguest  a:visited, #userlinksguest a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #000; }
+
+#userlinksguest{ 
+	background: #F4E7EA;
+	border: 1px solid #986265;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold; 
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0; 
+	text-align: right;
+}
+
+#userlinks p,
+#userlinksguest p{
+	font-weight: normal;
+	letter-spacing: 0;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+	float: left;
+}
+
+#userlinksguest p.pcen{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited{ 
+	background: transparent; 
+	color: #3A4F6C; 
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+#navstrip{ 
+ font-weight:bold;padding:6px 0px 6px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited{ 
+	background: transparent; 
+	color: #222; 
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active{
+	background: transparent; 
+	color: #5176B5; 
+}
+
+.toplinks{
+	background: transparent;
+	color: #000;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #000;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright{ 
+	background: #EEE;
+	font-size: 11px; 
+	margin: 0 0 5px 0;
+	padding: 8px;
+}
+
+/* 
+ * ========================================
+ * print page styles 
+ * ========================================
+ */
+
+#print{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+</style> 
+
+<script type="text/javascript" src='../javaAMP/js/popFunc.js'></script>
+<script type='text/javascript'>
+var jchamp = 0;
+
+function doPopChamps(javaChamps) {
+popCmsg=window.open('','','width=300,height=300,toolbar=1,scrollbars=1,resizable=1');
+popCmsg.document.write("<HTML><HEAD><TITLE>High Scores</TITLE><style type=text/css media=all>@import url(style_images/css_2.css); </style></HEAD><BODY><div id=ipbwrapper style=margin:0px;><div class=borderwrap><table cellpadding=4 width=300 height=300 valign=top><tr height=11><th align=center valign=top>High Scores</th></tr><tr height=100% valign=top><td class=row2><table width=300 cellpadding=10><tr><td>"+javaChamps+"</td></tr> </table></td></tr></table></div></div></BODY></HTML>");
+}
+
+var jApop = new PopupWindow();
+jApop.offsetX=150;
+jApop.offsetY=20;
+jApop.setSize(560,510);
+jApop.setUrl("../javaAMP/javaAMP.php");
+</script>
+</head> 
+<body>
+<center>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zoo-tek.com/forums/index.php?";
+ var ipb_input_f      = "38";
+ var ipb_input_t      = "1099";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zoo-tek.com";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+
+<table>
+<tr><td class="nopad" valign="top" align="left">
+<div class="borderwrap">
+<!--ipb.logo.start-->
+<a href='http://www.zoo-tek.com/forums/index.php?' ID='jA4' NAME='jA4'><img src='style_images/1/logo4.jpg' style='vertical-align:top' alt='ZooTek Forums' border='0' /></a>
+<!--ipb.logo.end-->
+</div>
+</td></tr>
+
+<tr><td class="nopad" align="center"><a href="http://www.zoo-tek.com/forums/index.php?act=home">Portal</a> &nbsp; &nbsp; &nbsp; &nbsp;<a href="http://www.zoo-tek.com/forums/index.php?act=boardrules">Forum Rules</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/index.php?act=Help">Help</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/index.php?act=Search&amp;f=38">Search</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/index.php?act=Members">Members</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/index.php?act=calendar">Calendar</a> &nbsp; &nbsp; <A HREF="#" onClick="jApop.showPopup('jA4');return false;">javaAMP</A></td></tr>
+
+<tr><td class="nopad" align="center"><!--<a href="http://www.zoo-tek.com/forums/index.php?act=module&module=gallery">Gallery</a> --><a href="http://www.zoo-tek.com/forums/works/browse.php?opt=browse&catid=3" target="_blank">ZooTek Nature Encylopedia</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/works/browse.php?opt=browse&catid=7" target="_blank">ZooTek Fantasy Encyclopedia</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/works/browse.php?opt=browse&catid=2" target="_blank">Zoo Tycoon Brains Trust</a> &nbsp; &nbsp; <a href="http://www.zoo-tek.com/forums/index.php?act=downloads">Downloads</a> &nbsp; &nbsp; <a href='http://www.zoo-tek.com/forums/index.php?act=Arcade'>Arcade</a><!--IBF.CHATLINK--><!--IBF.TSLLINK--></td></tr>
+</table>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src='style_images/1/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>Zoo Tek Forums</a>&nbsp;>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=68'>Tek Life</a>&nbsp;>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=36'>Literary works</a>&nbsp;>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showforum=38'>Fiction</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><img src='style_images/1/t_closed.gif' border='0'  alt='Closed Topic' /><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=38" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://www.zoo-tek.com/forums/index.php?showtopic=1099&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://www.zoo-tek.com/forums/index.php?showtopic=1099&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://www.zoo-tek.com/forums/index.php?showtopic=1099&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>Angloforce</b>, Not my work</p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://www.zoo-tek.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1099">Track this topic</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Forward&amp;f=38&amp;t=1099">Email this topic</a> | <a href="http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=printer&amp;f=38&amp;t=1099">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 16886-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry16886"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12, 2003, 08:30 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(16886); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 3,845<br />
+
+
+        		Joined: 26-July 03<br />
+                          Awards: <a href="JavaScript:PopUp('sources/awards.php?mid=79', 'Awards', '650', '300','0','1','1','0','0')">2</a><br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1640(){"
+						+ "var jChampDat1640 = \"\";"
+						+ "doPopChamps(jChampDat1640);}"
+						+ "function getNum1640(){"
+						+ "var Cdat1640 = new Array();"
+						+ "Cdat1640 = \"\";"
+						+ "var cDatAry1640 = Cdat1640.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1640.length;"
+						+ "document.write(\"<a href=javascript:getChamps1640(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1640();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 16886 -->
+			<div class="postcolor">These are the first three chapters of a story my brother Julian is working on.I think they are wirth sharing&#33;<br /><br />Ill post more when written<br /><br />ANGLO-FORCE - The Formation Of Anglo-Force<br />Chapter 1 <br />The year was 1999, the last year of the twentieth century. In the last decade, things had changed quite dramatically. Ever since the Eugenics War, seven years previously, relations between some countries had weakened, while some had strengthened.<br /><br />Another war of sorts was taking place in London, the capital city of Great Britain. This was not a war between two countries. This was a war between two bands of criminals, and the law enforcement authorities seemed powerless to stop it. It was not a war over drugs. The street value of drugs had slipped considerably over the past five years. This was a war over a mineral, mineral of great and unusual power, a mineral known as cavourite.<br /><br />The two sides in the war were the Mafia and a group of super-powered beings known as the Black Squadron.<br /><br />A small convoy of lorries was heading towards the recently opened Docklands Power Station in London. The station had only been open for a couple of years. It was not nuclear powered, it was powered by cavorite, which was much safer. The power station had been built after all business had moved away years ago.<br /><br />The lorries soon arrived at the power station. The station not only provided power for all of London, but nearly all of the south-east of England.<br /><br />They were let through the entrance gate after several security checks. Security was tight here after many incidents. Both the Mafia and the Black Squadron had tried to take over the power station. Cavourite could not only be used as a source of power, but as a mutagent, a mutating agent.<br /><br />The lorries pulled into a large building. Four technicians walked over to the lead lorry. As one of them walked over to the door, it suddenly spring open, and hit the man, sending him flying. The others did not know what was going on. They soon found out though as two men brandishing rifles jumped out of the lorry&#39;s cab.<br />     &quot;Against the wall&quot;, they shouted. The men did what they were told.<br /><br />The door of the second lorry opened, and out stepped a rather fat man wearing a designer Italian suit. This man was the &quot;Godfather&quot; of the London Mafia, Giacomo Orsine. He took out his gun from his shoulder holster, and pointed it at the frightened man against the wall.<br />     &quot;You will tell me the security code.&quot;, he said. &quot;If you wish to continue to use your lungs.&quot;<br />     &quot;Seven-alpha-serti-nine-three.&quot;, sputtered one of them.<br />     &quot;Thankyou.&quot;, said Orsine.<br />He then pointed his gun at the man, and shot him in the forehead. One of his men then walked over to the security panel, and punched in the code. The massive door then swung open. As they did, about twenty men came out of the other two lorries, and followed Orsine into the main section of the power station.<br /><br />While all this was going on, they did not notice that they were being watched by two members of the Black Squadron, the master of fire and ice, Celsius, and the telepath and second in command, Doctor Armand Theophilus.<br />     &quot;They never change.&quot;, said Theophilus. &quot;They always use the same tactic to get into some heavily guarded building. This is almost too easy&#33;&quot;<br />     &quot;The plan is as always?&quot;, queried Celsius. &quot;We let them steal the cavourite, then take them out?&quot;<br />     &quot;Yes.&quot;, said Theophilus. But this time with a couple of variations. This time, we leave a message. Orsine&#39;s corpse, delivered on his doorstep&#33;&quot;<br /><br />As Theophilus and Celsius stood on top of one of the buildings, they heard a familiar noise in the distance, the noise of police sirens. A silent alarm had been tripped by Orsine and his men. Minutes later, five police cars entered the grounds of the power station. They stopped, and several officers got out of the cars. All were heavily armed. Such were the changes over the past few years, the thought of the British Bobby being armed was thought of as ridiculous ten years ago.<br /><br />The policemen all took up positions outside the entrance, all save one. This one was not dressed in uniform, but dressed entirely in black. The one, the man in charge of the operation, grabbed a megaphone.<br />     &quot;Orsine&#33;&quot;, he boomed. &quot;Get your bloody arse out here now, or you&#39;ll find yourself looking like a Swiss cheese&#33;&quot;<br />Inside the plant, Orsine cursed.<br />     &quot;It&#39;s that #@*&#33; Inspector Solo&#33;&quot;, he snorted. &quot;How the hell did he find out?&quot;<br />     &quot;Do we carry on?&quot;, asked one of his henchmen.<br />      &quot;Of course we do you pencil-necked geek&#33;&quot;, Orsine snapped. &quot;We&#39;ve got a deadline to meet&#33;&quot;<br /><br />Solo signalled to his men to move in closer, and to try to get inside the power station. On the nearby roof, Celsius and Theophilus continued to watch with great interest.<br />     &quot;We may be saved a job.&quot;, said Theophilus. &quot;Solo may kill Orsine for us&#33;&quot;<br />Solo and his men slowly moved closer to the entrance. Just as they did, some of Orsine&#39;s men opened fire.<br />     &quot;Take cover&#33;&quot;, Solo cried. &quot;Return fire&#33;&quot;<br /><br />A gun battle ensued. Neither side gave any quarter. While half of Orsine&#39;s men engaged in the battle, the other half continued on their mission. On the roof, Theophilus and Celsius took great interest in the battle.<br />     &quot;Curses&#33;&quot;, snapped Theophilus. &quot;No one is winning&#33; We&#39;ll have to attack anyway&#33;&quot;<br />The two of them skirted across the rooftops of the power station. They soon came to the roof of the main generator. Celsius pointed his hands to the roof, and blasted a hole in it using his heat powers. Theophilus, followed by Celsius, jumped through the hole, and landed not far from the cavourite store. Just as they landed on the ground, about half a dozen of Orsine&#39;s henchmen entered the store. Celsius quickly turned round, and blasted them all with a fire burst. Where they stood, only ashes remained.<br /><br />News of the death of his henchmen soon reached Orsine.<br />     &quot;We are fighting a losing battle&#33;&quot;, he cried. &quot;Move out&#33;&quot;<br /><br />What was left of Orsine&#39;s party boarded one of the lorries, and they quickly drove out of the power station. Two of the police cares were rammed by the lorry. Some of the officers narrowly missed injury.<br />     &quot;Into the station&#33;&quot;, cried Solo. &quot;That burning smell can only mean one thing. Celsius is here&#33;&quot;<br /><br />They soon found the main cavourite store. They quickly hid when they saw Theophilus and Celsius unloading some of the cavourite. Solo signalled to the others to enter the store. Just as they were about to enter, a huge gust of wind blew past them into the store. Celsius and Theophilus also felt this gust, but it suddenly stopped, and in front of the two criminals stood a man clad in red, wearing a mask that covered his entire face.<br />     &quot;The Jet&#33;&quot;, cried Theophilus. &quot;Kill him&#33;&quot;<br />Celsius raised his hands in the direction of Jet, and fired another fire blast, but Jet was too quick for him. Celsius continued to do this. All he succeeded in doing was setting the storeroom on fire.<br />     &quot;We&#39;ve got to do something, Inspector&#33;&quot;, cried one of the policemen.<br />     &quot;We can&#39;t&#33;&quot;, cried Solo.<br /><br />Celsius was having no luck against Jet. Jet suddenly stopped in front of him, and delivered a quick blow to his midsection. Another blow to his jaw, and Celsius was sprawled out on the floor. Theophilus turned his attention away from the cavourite. He placed his hands on his head and turned toward Jet. He was about to unleash a psychic blast when a bullet ripped through his shoulder. It came from Solo&#39;s pistol<br /><br />Just as Jet was about to go after Theophilus, a strange, dark mist began to appear in the storeroom. A dark figure stepped out of the mist. He spoke.<br />     &quot;You have been ordered to return.&quot;<br />     &quot;#@*&#33; that woman&#33;&quot;, cried Theophilus. &quot;We almost succeeded&#33;&quot;<br />But his protest fell on deaf ears. The mist covered the two villains, then, the mist, and the villains, were gone.<br /><br />Jet quickly put out the fire, and then he walked over to the cavourite store. Solo walked over as well.<br />     &quot;Thanks.&quot;, he said. <br />     &quot;You were stupid to get involved.&quot;, said Jet. &quot;Theophilus is one of the most dangerous men in the world. He could have easily killed you if the Grim Reaper had not arrived&#33;&quot;<br />And with that, Jet flew away at high speed. Outside, a large crowd had been gathering. Extra police had arrived, and they were just managing to contain them when Solo arrived.<br />     &quot;Get this mob out of here&#33;&quot;, he snapped. &quot;When are these idiots going to learn?&quot;<br /><br />A few minutes later, more police arrived. The crowd were soon moved away. A few reporters stayed, hoping to get a good cover story, but they were soon moved on. One man, however, stayed near the power station, gazing up at it while stroking his white moustache. Solo walked over to him.<br />     &quot;You shouldn&#39;t be here, old man.&quot;, he snapped. &quot;This is no place for an old man.&quot;<br />The old man ignored him.<br />     &quot;Are you deaf as well as old?&quot;, snapped Solo.<br />     &quot;He did well.&quot;, mused the old man. &quot;If only I had had more time to teach him. If only he wasn&#39;t hell bent on revenge.&quot;<br />     &quot;What the hell are you mumbling about?&quot;, snapped Solo, grabbing the old man&#39;s arm. &quot;Now come on, get out of here&#33;&quot;<br />The old man shot him an icy stare.<br />     &quot;Never do that again, young man&#33;&quot;<br />The old man snatched his arm away, and began to walk on. As he did, he lighted his pipe. But Solo could not believe his eyes. It was as if the pipe had come out of nowhere. He put this down to the pressures of work. After all, it had been a long day.<br /><br />Two days later, a special meeting was called. Present were the Prime Minister, Simon Harkes, the Home Secretary, Sir Angus Campbell-Bannerman, the leader of the special task force that had been set up, Chief Inspector Charles Jeavons, and his second, Inspector Solo.<br />     &quot;I&#39;m very disturbed by these recent events, gentlemen.&quot;, said Harkes. &quot;The Docklands Power Station has been hit three times in the past four months. That, coupled with the other skirmishes in this so-called war. Something has to be gentlemen, I&#39;m willing to listen to your ideas.&quot;<br />     &quot;I&#39;m at a complete loss.&quot;, said Jeavons. &quot;Both the Mob and the Black Squadron both want the same thing, cavourite. The Mafia to sell to the highest bidder, and the Squadron for I don&#39;t know what&#33; Nothing we can do can stop them&#33;&quot;<br />     &quot;Are you saying there is nothing we can do?&quot;, said Campbell-Bannerman.<br />     &quot;There is something we may be able to do, sir.&quot;, said Solo.<br />     &quot;Go ahead.&quot;, said Harkes.<br />    &quot;We are losing men because they can&#39;t cope with both the Mob and the Squadron.&quot;, said Solo. &quot;Our men just don&#39;t have the skills to cope. But there are some men who do have the skills. At the moment they are scattered all over the place, but if we were to bring them together, get them to join forces, we may be able to stop this thing.&quot;<br />     &quot;I hope you&#39;re not suggesting what I think you are.&quot;, said Jeavons. &quot;Are you saying that we hand everything over to these blasted super-heroes?&quot;<br />     &quot;Yes.&quot;, said Solo. &quot;Over the past month or so, six super-powered men have stopped blood baths in London and the home counties. I&#39;ve prepared files on these six men, and when they were last seen.&quot;<br />Solo handed copies of his files to the other three.<br />     &quot;Such a project has never only ever been undertaken in this country once before.&quot;, said Solo. &quot;It has worked in other countries before. The last instance it was tried over here was in the 1950&#39;s, with a group known as Anglo-Force.&quot;<br />     &quot;Are you saying we should re-form this group?&quot;, said Harked. &quot;Surely they would all be in their sixties now, and if I remember correctly, their leader vanished over forty years ago&#33;&quot;<br />     &quot;I&#39;m saying we should re-form Anglo-Force, but with all new members.&quot;, said Solo. I&#39;ve been making contacts for a few days now. I think I can make contact with all of those men.&quot;<br />Harkes sat in thought for a few moments.<br />      &quot;You&#39;ll need headquarters, of course.&quot;, he said. <br />      &quot;We can&#39;t operate out of a phone box.&quot;, said Solo.<br />      &quot;You have my full backing.&quot;, said Harkes. &quot;But I suggest we keep this a secret for a while. This conversation, and all it&#39;s details, must go no further than this room. Meeting adjourned.&quot;<br />The four men left their seats. Jeavons pulled Solo up outside.<br />     &quot;Don&#39;t you ever go over my head like that again, Solo.&quot;, he snapped. &quot;We don&#39;t need any help from these nuts&#33;&quot;<br />     &quot;With all due respect, sir.&quot;, said Solo. &quot;We are losing this thing. We need help, and I can get us this help&#33;&quot;<br /><br />Two nights later, in London&#39;s exclusive Mayfair district, a burglar ran across the rooftops, until he came to the flat he was looking for. Slowly, he lowered a rope down the side of the building. He secured the rope to his belt, and started to abseil down the side of the building. He came to a window, and stopped. He peered in, and then took a small glass-cutter from his pocket. But before he could start cutting the glass, a shadow appeared behind him.<br />     &quot;Isn&#39;t it a bit late to be doing a bit of window shopping?&quot;<br />The startled burglar turned around to see a figure clad in white hanging behind him on a rope. The burglar could tell who it was by the large letter on his chest.<br />     &quot;Mr. X&#33;&quot;, he cried.<br />The burglar was scared out of his skin. He abseiled down the build as fast as he could. He knew that if Mr. X was around, Axe Kid wouldn&#39;t be far behind.<br /><br />He ran down the street as fast as he could. Then he ducked into an alley. He continued to run, but he came to a dead end. He knew that there were no other means of escape. He was trapped. He could hear Mr. X&#39;s footsteps. The sound was getting louder and louder. They, they stopped. He breathed a sigh of relief because he thought he was safe. He was wrong. Before he knew it, he was floating in mid-air, halfway up the wall. Then, a strange figure flew down from above, and hovered in front of him. The face was that of an old man.<br />     &quot;I know Mr. X would not need any help in apprehending you.&quot;, said the old man. &quot;But this is the only way I could think of making contact with him.&quot;<br />The old man placed his hand over the burglar&#39;s eyes, and a second later, he was asleep. They hovered back to the ground, and the man placed his hand on the burglar&#39;s chest for a split second. When he removed it, there was a small piece of paper there, with some writing on it. The man looked around, and when he saw there was no one approaching, he flew back up into the sky.<br /><br />A minute later, Mr. X and Axe Kid came charging into the alley. They were surprised to see the burglar laying against the wall. They walked over to him.<br />     &quot;Is he dead?&quot;, asked Axe Kid. <br />Mr. X checked his pulse.<br />     &quot;He&#39;s alive.&quot;<br />He then noticed the piece of paper on the burglar&#39;s chest. He picked it up, and read it aloud.<br />     &quot;Meet me at the old nuclear bunker in west London, tomorrow night. P.M.&quot;<br />     &quot;P.M.?&quot;, said Axe Kid. &quot;Prime Minister, perhaps?&quot;<br />     &quot;It&#39;s possible.&quot;, said Mr. X. &quot;But it could also be a trap by either the Mob or the Black Squadron. We&#39;ll go, but we&#39;ll have to be on our toes.&quot;<br /><br />At the same time, Inspector Solo stood on the banks of the river Thames. He stood near Tower Bridge, as if he was waiting for someone or something. While he waited, he started to smoke a cigarette. He gazed into the night sky. He noticed two flashes of light dart across the sky. When he saw this, he threw his cigarette to the ground, trod on it, and walked further on up the river. The two flashes began to get nearer and nearer to the ground. Then, as Solo stopped in his tracks, the two flashes turned into the shape of two men. The two men landed in front of Solo. The Inspector smiled.<br />      &quot;You got my message then.&quot;, he said. <br />     &quot;I sure did. Star Man and Lightning Kid reporting for duty.&quot;<br />Star Man began to remove his mask.<br />     &quot;It&#39;s good to see you again, little brother&#33;&quot;, said Solo.<br />     &quot;It&#39;s been a while.&quot;, Star Man replied, his mask now completely removed. &quot;But with this Black Squadron thing going on, Jimbo and I have been rushed off our feet. We are getting nowhere&#33;&quot;<br />     &quot;I know the feeling.&quot;, said Solo. &quot;That&#39;s why I called you here tonight.&quot;<br />     &quot;This Anglo-Force thing?&quot;, queried Lightning Kid.<br />     &quot;Yeah.&quot;, said Solo. &quot;So far, you two have been the only one&#39;s I&#39;ve been able to contact.&quot;<br />     &quot;There&#39;s a rumour going around that some old man is getting in touch with some of the others.&quot;, said Star Man. &quot;I haven&#39;t seen anything myself, but they say that one minute he is there, and the next, he&#39;s gone.&quot;<br />     &quot;I&#39;ve seen something like that, too.&quot;, said Solo. &quot;At the last few incidents, some old coot has been hanging around after everyone else has left. When I see him, it just gives me the creeps. It could be he&#39;s involved in this thing somehow. But he can&#39;t worry us at the moment. Are you...?&quot;<br />     &quot;In?&quot;, asked Star Man, extending his hand. &quot;You&#39;re #@*&#33; right I am. Both of us are.&quot;<br /><br />The next night, Harkes and Campbell-Bannerman sat in the old government nuclear bunker in west London. Soon after, Solo arrived.<br />     &quot;How many are coming tonight?&quot;, asked Harkes.<br />     &quot;Only two tonight, I&#39;m afraid.&quot;, Solo replied.<br />Star Man and Lightning Kid arrived a couple of minutes later.<br />     &quot;This is all of it?&quot;, asked Harkes.<br />     &quot;I&#39;ve been unable to contact the others.&quot;, said Solo. &quot;They just seem to have vanished&#33;&quot;<br />     &quot;Then the meeting will have to begin without them.&quot;, said Harkes.<br />The five of them sat down at the table. Just as Harkes began to speak, they heard a knocking sound. A minute later, Mr. X and Axe Kid arrived in the bunker.<br />     &quot;How did you find out about this meeting?&quot;, asked Harkes.<br />     &quot;You invited us, sir&#33;&quot;, said Mr. X.<br />Just as Harkes was going to deny this, there was a gust of wind in the chamber as Jet arrived. A few seconds later, another super-powered being, the Chameleon, arrived.<br />     &quot;We have a security breach here.&quot;, said Campbell-Bannerman.<br />     &quot;How did you two know of this meeting?&quot;, shouted Harkes. &quot;This is supposed to be top secret. Inspector Solo said he couldn&#39;t find you&#33;&quot;<br />      &quot;All I know is that some old git stopped me and said be here tonight at midnight.&quot;, said Jet.<br />      &quot;Same story here.&quot;, said Chameleon. &quot;An old man stopped me after I stopped a bank raid in Piccadilly, and told me of this meting.&quot;<br />     &quot;What did he look like?&quot;, asked Solo.<br />     &quot;Short, with a white moustache, wearing an old looking suit and a homberg hat.&quot;<br />     &quot;Sounds like the one I&#39;ve seen a few times.&quot;, said Solo.<br />     &quot;That&#39;s not the point of this meeting.&quot;, said Harkes. &quot;You are all here now, so we&#39;ll begin. You all know about this situation, in and around London. We need a team of super-powered beings to try and stop this thing&#33;&quot;<br />Jet got to his feet, and walked towards the exit.<br />     &quot;Where are you going?&quot;, asked Solo.<br />     &quot;I&#39;m not a team player.&quot;, said Jet. &quot;I haven&#39;t been for over a year. If you want them, do it yourself. I&#39;m only after the Black Squadron.&quot;<br />Star Man grabbed Jet&#39;s arm.<br />     &quot;We all want to put a stop to this thing.&quot;, he said. &quot;It&#39;s been going on too long. The only way we can stop it is if we all work together. We need all the help we can get to stop the Mob and the Black Squadron.&quot;<br />     &quot;Why are you so bent on getting the Black Squadron anyway?&quot;, asked Mr. X. &quot;We all dislike them, but you seem to hate them with a passion.&quot;<br />Jet removed his mask, revealing his horribly disfigured face.<br />     &quot;I was involved in an air crash, about eighteen months ago. I was bringing a load of cavourite over from Voltania. The Black Squadron attacked us. My head was nearly blown clean off. The rest of my crew were killed. I don&#39;t know how, but somebody saved me. Since then I&#39;ve had these powers, and since then, I&#39;ve been doing anything to get my hands on them.&quot;<br />     &quot;We can help you.&quot;, said Solo. &quot;If this thing is going to work, we need all the help we can get. All we need is your help to stop this war. After that, you can do whatever you want.&quot;<br />     &quot;He knows what he&#39;s talking about.&quot;, said Star Man.<br />      &quot;Okay.&quot;, snorted Jet. &quot;I&#39;m in, but only for this. After that, I&#39;m off.&quot;<br />     &quot;Then we are all agreed.&quot;, said Harkes. &quot;From tomorrow, we make our plans. Gentleman, Anglo-Force lives again&#33;&quot; <!--IBF.ATTACHMENT_16886--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(16886); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_16886" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=38&amp;t=1099&amp;qpid=16886" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 16887-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry16887"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12, 2003, 08:31 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(16887); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 3,845<br />
+
+
+        		Joined: 26-July 03<br />
+                          Awards: <a href="JavaScript:PopUp('sources/awards.php?mid=79', 'Awards', '650', '300','0','1','1','0','0')">2</a><br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps743(){"
+						+ "var jChampDat743 = \"\";"
+						+ "doPopChamps(jChampDat743);}"
+						+ "function getNum743(){"
+						+ "var Cdat743 = new Array();"
+						+ "Cdat743 = \"\";"
+						+ "var cDatAry743 = Cdat743.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry743.length;"
+						+ "document.write(\"<a href=javascript:getChamps743(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum743();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 16887 -->
+			<div class="postcolor">THE FORMATION OF ANGLO-FORCE<br />Chapter Two <br />In a strange castle, on a small island north of the Scottish coast, the old man that had been seen often around London recently sat in a massive library. It looked as if there were millions of books lining the walls. He sat at his huge desk in ponderous silence.<br />     &quot;The pieces are starting to fall into place.&quot;, he mused. &quot;Inspector Solo, with my help, has gathered the forces he needs. Now all I can do is wait for a suitable time to make my entrance, to return to the world.&quot;<br /><br />A day and a half later, the first official meeting took place. All were present. Solo presented his plan.<br />     &quot;Gentlemen.&quot;, he said. &quot;After our first little meeting, I came up with an idea. It involves you, Jet. Apart from the Black Squadron, have you had any other dealings with organised crime?&quot;<br />     &quot;No.&quot;, said Jet. &quot;Orsine is scum, but he&#39;s not the one I&#39;ve been after for over a year.&quot;<br />     &quot;And that is our trump card.&quot;, said Solo. &quot;Orsine has only seen you battle the Black Squadron, you haven&#39;t battled his cronies. How would you like to do a bit of undercover work?&quot;<br /><br />It was a beautiful day in the Hertfordshire countryside. It was on this day that Jet flew high above the trees and the fields, until he came to the place he was looking for. It was a large manor house, situated about ten miles from the nearest town. He landed nearby.<br />Inside the house sat Giacomo Orsine. He sat in front of five television screens. These screens were placed behind his large and rather expensive looking desk. Each screen carried a different image, images from the grounds of his country manor. On one of these monitors he had seen Jet landing.<br />     &quot;Vinnie&#33;&quot;, he shouted. &quot;We have an unwanted visitor. Send out the security teams and the dogs&#33;&quot;<br />First, the vicious rottweiler dogs were let out into the outer grounds of the estate. Jet soon saw them, so he quickly took to the air, and landed on the nearby roof. Four men with rifles soon saw him, aimed, and fired at him. Jet was way too fast for the bullets. He ran across the roof at a speed in excess of mach one until he came to the wing of the house he was looking for. He flew down to the window he sought and smashed through into the office of Giacomo Orsine.<br />     &quot;Guards&#33;&quot;, Orsine cried.<br />Five henchmen wielding guns ran into the office. One grabbed Jet from behind, while the other hit him in the stomach with the rifle-butt. But these blows meant nothing to Jet. He quickly kicked one in the stomach and flipped the other over his shoulder. A swift blow to the jaw put another out of action. Another grabbed his arm, only to find himself flying through the already smashed window. The final guard aimed his pistol at Jet, but he had already moved. The bullet just missed Orsine&#39;s head.<br />     &quot;Call them off, Orsine.&quot;, cried Jet. &quot;I&#39;m here to talk, not to fight&#33;&quot;<br />Orsine did as he was asked.<br />     &quot;I know you&#33;&quot;, he said. &quot;You&#39;re the one who&#39;s been going after the Black Squadron. Get out of here now. I&#39;ve no time for super-heroes. If you leave now you may live&#33;&quot;<br />     &quot;Just because I want to kill the Black Squadron does not mean I uphold the law&#33;&quot;, said Jet. &quot;The Black Squadron is our common enemy. You want to get rid of them almost as much as I do. If we help each other, we might just get the job done.&quot;<br />     &quot;I can get the job done without you&#33;&quot;, said Orsine.<br />     &quot;You haven&#39;t so far.&quot;, said Jet. &quot;Mother Nature and her creeps are no match for you. With me by your side, you have a better, a fighting chance.&quot;<br />Orsine sat for a few moments in thought. He knew that Jet was speaking the truth. He was losing this war. He needed Jet&#39;s help.<br />He walked over to his cocktail cabinet, and poured himself a large scotch. <br />     &quot;We have a deal.&quot;, he smiled. &quot;Until I have control of the entire cavourite supply, you will be in my employ. If you cross me, your life will end&#33;&quot;<br />Although Orsine had computerised detectors planted all over his manor house, they did not pick up the small transmitting device which Jet carried in his costume. It was sending signals back to the bunker in London.<br />     &quot;He&#39;s in&#33;&quot;, said Solo. &quot;And with Chameleon watching him, we&#39;ll soon know every movement that the Mob makes&#33;&quot;<br />     &quot;So now we just sit and wait, do we?&quot;, asked Mr. X.<br />     &quot;We won&#39;t be sitting around for long.&quot;, said Solo. &quot;If my hunch is correct, we&#39;ll see some action in the next twenty four hours&#33;&quot;<br /><br />Orsine took Jet on a guided tour of his manor house-come headquarters. He took him to a large building at the rear of his property. Inside, there was a lot of activity. It was from this building that the whole of Orsine&#39;s operations were being directed.<br />     &quot;Here is where my fortune is made.&quot;, smirked Orsine.<br />     &quot;What fortune?&quot;, asked Jet. &quot;The last six cavourite shipments were ripped off by the Black Squadron.&quot;<br />     &quot;Just a small setback.&quot;, said Orsine. &quot;Soon, within a matter of months, the country&#39;s entire cavourite supply will be in my hands. Then, I will sell to the highest bidder, including the Black Squadron. I have even had interest from Sylvania.&quot;<br />     &quot;Sylvania?&quot;, said Jet. &quot;Never heard of the place.&quot;<br />     &quot;You will, soon.&quot;, said Orsine. &quot;Cavourite can not only generate great amounts of electrical power, it can also be used to create weapons more deadly than a nuclear warhead. My friend, soon the entire underworld shall toast the name of Giacomo Orsine&#33;&quot;<br /><br />Orsine could be sure that the Black Squadron would not be toasting his name. The Black Squadron had made their headquarters in an old disused factory in the east end of London. They had installed the best technology that stolen money could buy, and in the lab, Dr. Theophilus was hard at work, putting the final touches to his first &quot;neo-mutant&quot;. His leader, Mother Nature, walked in.<br />     &quot;Is all ready, Doctor?&quot;, she asked.<br />     &quot;All of my machinery is ready and in complete working order.&quot;, replied Theophilus. &quot;But this specimen you brought me may ruin the whole thing&#33;&quot;<br />Theophilus pointed to a puny looking man, who was strapped down to the table in the centre of the room.<br />     &quot;Just look at him&#33;&quot;, he said. &quot;He&#39;s puny&#33; I would have thought that you could at least have gotten me an athlete, or someone who was physically fit&#33;&quot;<br />     &quot;You should be thankful for the specimen you have&#33;&quot;, said Nature. &quot;Now stop bickering and start the process&#33;&quot;<br />Theophilus grunted, and walked over to a large machine. He switched it on, and a whirring noise began to fill the room. He then turned round to see a glow enveloping the table. The glow gradually got brighter and brighter, but the noise remained constant. Then, after a few minutes, the noise began to die down. The glow subsided. Theophilus switched off his machine. He walked over to the table. Instead of the weakling that had laid there minutes earlier, there now lay a mighty looking warrior, standing nearly seven foot in height. Muscles rippled all over his body.<br />     &quot;Is he alive?&quot;, asked Nature.<br />     &quot;Very much so&#33;&quot;, Theophilus smiled. &quot;My scanning equipment reveals that his strength has increased a thousand-fold. He can turn his skin into adamantium, the strongest known metal alloy. This man could lift an oil tanker with his pinky&#33;&quot;<br />     &quot;Excellent&#33;&quot;, said Nature. &quot;Trull is born&#33; Now you must use your powers to bring him round to our way of thinking. Then, you must start work on the ultimate neo-mutant&#33;&quot;<br />     &quot;Impossible&#33;&quot;, snapped Theophilus. &quot;We need more cavourite, at least five times the amount we used for Trull.&quot;<br />     &quot;Then you shall have more.&quot;, said Nature. &quot;I know of a large amount of cavourite which is currently stored in the Hertfordshire countryside. We should be able to kill two birds with one stone&#33;&quot;<br /><br />The time had come, the Black Squadron made it&#39;s way to Orsine&#39;s house. They were not unexpected. Orsine summoned Jet.<br />     &quot;The Black Squadron are on their way here. It&#39;s time for you to prove yourself.&quot;<br />Closely followed by some of Orsine&#39;s henchmen, Jet left for the attack. As they moved outside the house, Trull picked up a huge stone lion and hurled it at them. It missed by smashed a hole in the wall. One of Orsine&#39;s men aimed at Theophilus, only to have his head explode as the mind master ruptured his brain. Jet followed the Grim Reaper, who moved into the house. Sensing his presence, the Reaper turned and fired a blast at Jet. In his haste to dodge, he crashed into a wall knocking himself unconscious. The Reaper stood over him, his scythe poised to end Jet&#39;s life. Then, the ever present old man appeared.<br />     &quot;You will take no life today.&quot;, he smiled. The Reaper found himself cast out of the house by some unknown source.<br />Mother Nature had been more successful. She had gained access to the strong room of the house. Together with Trull, she had taken all of Orsine&#39;s cavourite. As the Grim Reaper recovered to join them, a strange grey mist encased them, and then they were gone. Celsius flew high above the house and blasted it with fire. Then he left along with the rest of the Squadron.<br />Jet sent out a signal from his transmitter. Soon Solo and the fledgling Anglo-Force were on their way to the Hertfordshire countryside. As they drew nearer to their destination a car appeared below them. Then, as they watched in horror, it exploded. Solo called up the vehicle&#39;s details on his portable computer.<br />     &quot;That car belonged to Orsine.&quot;<br />He landed the helicopter. As he climbed out he noticed the old man again.<br />     &quot;Quick, grab him&#33;&quot;, he ordered. &quot;He must know something about this.&quot;<br />Lightning Kid lunged forward, but the old man had gone, and was nowhere to be seen. They moved on to Orsine&#39;s house. It was a scene of total devastation. The house was burning out of control. Battered and charred bodies lay everywhere. Chameleon moved over to where Jet stood, still in a dazed state.<br />     &quot;We were told that Orsine had a cavourite store.&quot;, said Mr. X. &quot;But my detector can&#39;t find any trace of it.&quot;<br />     &quot;Then it looks like the Black Squadron has won.&quot;, mused Star Man. &quot;And how does that old man fit into all of this?&quot;<br />     &quot;Any way I choose to, young man.&quot;, said a voice. <br />They whirled to see the old man behind them.<br />     &quot;You have taken the name of Anglo-Force. A noble name, dragged through the dirt by the government you now serve. The esteemed Mr. Harkes was a mere parliamentary under secretary forty years ago when he signed the order disbanding us.&quot;<br />     &quot;What do you mean, us?&quot;, asked Chameleon. &quot;I&#39;ve studied the old files, you don&#39;t look like any of the old members. Beastmaster is on Skull Island, studying the giant apes there. Stingray is now running an electronics firm and the Highlander and Dr. Magus have not been seen for years&#33;&quot;<br />At the mention of the last name, the old man smiled.<br />     &quot;I&#39;ve no time to mess around.&quot;, snarled Solo. &quot;Who are you?&quot;<br />     &quot;I will put it this way, young man. You all received notes recently initialled P.M., but the Prime Minister is not the only thing P.M. Stands for.&quot;<br />Chameleon&#39;s jaw dropped.<br />     &quot;Phineas Magus?&quot;, he cried.<br />The old man bowed low, and then straightened up. The old suit was gone, replaced by the elegant black tailcoat of the master wizard. In his hand he held the cavourite topped cane which was the source of his power.<br />     &quot;How do we know you are who you say you are?&quot;, asked Solo, still suspicious.<br />     &quot;Paul, how can you?&quot;, asked Chameleon.<br />     &quot;The emergency services will deal with things here.&quot;, said Magus. &quot;I must depart as I have other things to attend to.&quot;<br />He smiled at Chameleon.<br />     &quot;I am touched that you remember me. I have been gone a long time.&quot;<br />With that, he vanished.<br />     &quot;I still don&#39;t trust that guy.&quot;, said Solo. <!--IBF.ATTACHMENT_16887--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(16887); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_16887" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=38&amp;t=1099&amp;qpid=16887" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 16888-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry16888"></a><span class="normalname"><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'>professorpaul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/1/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Nov 12, 2003, 08:33 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(16888); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Tek&#39;s Zoological Genius&#33;<br />
+        		<img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><img src='style_images/1/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 3,845<br />
+
+
+        		Joined: 26-July 03<br />
+                          Awards: <a href="JavaScript:PopUp('sources/awards.php?mid=79', 'Awards', '650', '300','0','1','1','0','0')">2</a><br />
+        		From: United Kingdom<br />
+                          High Scores: <script type='text/javascript'>
+						document.write("<scr"+"ipt type=text/javascript>"
+						+ "function getChamps1640(){"
+						+ "var jChampDat1640 = \"\";"
+						+ "doPopChamps(jChampDat1640);}"
+						+ "function getNum1640(){"
+						+ "var Cdat1640 = new Array();"
+						+ "Cdat1640 = \"\";"
+						+ "var cDatAry1640 = Cdat1640.split(\"<br /><br />\");"
+						+ "var cDatNum = cDatAry1640.length;"
+						+ "document.write(\"<a href=javascript:getChamps1640(); style=text-decoration:underline;>\"+(cDatNum - 1)+\"</a>\" ); }"
+						+ "getNum1640();"
+						+ "</scr"+"ipt>");
+						</script>
+        		<br />
+ 
+        	</span><br />
+        	<img src="style_images/1/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 16888 -->
+			<div class="postcolor">THE FORMATION OF ANGLO-FORCE Chapter Three <br />The cloaked figure of Dr. Magus stood atop a mountain in Scotland, staring into the sky. He seemed to be looking at nothing, but everything. Slowly, he vanished.<br /><br />A cargo plane stood on the runway at N&#39;dobe Airport, in the small Asian country of Voltania. The crown prince of Voltania, Prince T&#39;Chuka, stood alongside Captain James Watt, watching the cavourite being loaded aboard the aircraft.<br />   &quot;Such a large quantity of cavourite has never been exported from my land before.&quot;, said T&#39;Chuka.<br />   &quot;We fly directly to Heathrow under the guise of a civilian flight.&quot;, said Watt.<br />The plane left Voltania within the hour. Magus followed it&#39;s flight, seeing all from his mountain fortress. Then, disaster struck.<br />   &quot;Left engine out, Jim&#33;&quot;, cried Tom Smith, the co-pilot.<br />Watt turned to his co-pilot, to see the Grim Reaper sucking the life from his partner. Watt threw the plane into a dive but to no avail. Two heat blasts from Celsius sheared the wings off. The plane crashed into the Alps, ploughing deep into the snow. Watt tried to escape but a brain blast from Theophilus knocked him out.<br />   &quot;Is he dead?&quot;, asked Mother Nature.<br />   &quot;I used enough power to kill him.&quot;, replied Theophilus.<br />They set to work unloading the cavourite. When they had finished.....<br />   &quot;Hide the wreck, Celsius.&quot;, commanded Mother Nature. &quot;Freeze it into the snow&#33;&quot;<br />As cavourite dust swirled around inside the plane Celsius covered it with ice blasts from his hands. The Black Squadron left. The mysterious cloaked figure that was Dr. Magus appeared and removed Jim Watt from the ice.<br /><br />Watt awoke what seemed like moments later. He was lying in a four poster bed in an oak panelled room. Dr. Magus sat beside the bed.<br />   &quot;Where am I?&quot;, asked Watt. &quot;How long have I been here?&quot;<br />Magus smiled.<br />   &quot;Two months.&quot;, he said. &quot;I watched the attack on your craft and brought you here.&quot;<br />   &quot;I&#39;ve been here for two months?&quot;, cried Watt.<br />   &quot;Don&#39;t be surprised, my dear boy.&quot;, soothed Magus. &quot;You are now quite well again, possibly better than before.&quot;<br />   &quot;Who are you?&quot;, asked Watt.<br />   &quot;I am Dr. Phineas Magus.&quot;, he said, bowing low. &quot;Keeper of the Secrets, alchemist, sorcerer, doctor of medicine&#33;&quot;<br />   &quot;Sorcerer&#33;&quot;, cried Watt. &quot;There are no such things&#33;&quot;<br />Ice blue eyes twinkled behind the old man&#39;s spectacles.<br />   &quot;You live in a world where men fly without the aid of any machine, and you doubt the existence of magic&#33;&quot;, said Magus.<br />   &quot;Very well then.&quot;, said Watt. &quot;What are you?&quot;<br />   &quot;I told you.&quot;, said Magus. &quot;I am a sorcerer. I do not hold the title of sorcerer supreme, no. That belongs to the American, Steven Strange, but the good doctor has only had one lifetime to study his oriental magic. I have had countless lifetimes to perfect mine&#33;&quot;<br />   &quot;You&#39;re immortal?&quot;, asked Watt.<br />   &quot;That is so.&quot;, replied Magus. &quot;I was already old when the world as you know it was young. I am of the Mair. We are a group of beings created before all other races. Some of us choose to live as water spirits, some remained outside the realms of man. Others, myself included, chose to study magic. I am as skilled in the practice of voodoo as I am in Celtic magic. Give me the right ingredients and I can move mountains. Without such ingredients, I can still work magic, but I am afraid it is limited by the amount of energy I can channel. But enough of me my friend, come, arise&#33;&quot;<br />Magus led Watt to the window. They stepped out onto the balcony and gazed out onto the Scottish countryside. Then, as Watt looked down, the balcony was gone. Watt plunged earthwards.<br />   &quot;Think, Watt&#33; Will yourself to fly&#33;&quot;, cried Magus.<br />Watt closed his eyes, waiting for the impact. It never came. He soared upwards, then once he had mustered the skill he landed next to Magus.<br />   &quot;What happened to me?&quot;, he asked.<br />   &quot;The cavourite you were exposed to, and the ice of Celsius have combined, along with a cure of my own to grant you incredible strength and the power of flight. I have only used the cure once before, but last time my patient sought revenge on his attackers before it was complete. You shall remain here until we face your attackers together&#33;&quot;<br /><br />In the two months since the crash, the Mafia&#39;s operations in England had all but come to a stand still. Most of their key members had been killed in the attack on Orsine&#39;s country estate. The Black Squadron had also been very quiet. Never the less, Inspector Solo and his group continued to stay in the underground bunker.<br />   &quot;What the bloody hell is happening?&quot;, shouted Jet. &quot;Two months since the Black Squadron were last seen in Switzerland&#33; Not a bloody dicky-bird from them&#33;&quot;<br />Solo sat in front of a computer screen.<br />   &quot;I don&#39;t like it either&#33;&quot;, he said. &quot;Our main aim was to stop this war without any bloodshed. The Black Squadron wiped out Orsine&#39;s gang in one afternoon. Now they have twice the amount of cavourite they had before.&quot;<br />   &quot;Enough to created a whole army of neo-mutants.&quot;, said Star Man. &quot;Or one whopping great big one&#33;&quot;<br />   &quot;Yeah.&quot;, said Solo. &quot;And that old factory in the east end was left yonks ago&#33;&quot;<br />   &quot;So what do we do now?&quot;, asked Lightning Kid. &quot;We can&#39;t just sit around and do nothing.&quot;<br />   &quot;There&#39;s nothing else we can do.&quot;, said Solo. &quot;For now, we just sit and wait.&quot;<br /><br />The Black Squadron had not been sitting around and waiting, They had relocated their headquarters in the white cliffs of Dover, in the old WWII caverns reserved for Winston Churchill and his government. But one of their number, Celsius, was not happy.<br />   &quot;#@*&#33; you, Theophilus.&quot;, he shouted. &quot;For weeks we&#39;ve done absolutely nothing&#33; When is this &#39;ultimate mutant&#39; going to be ready?&quot;<br />   &quot;Patience, my hot-headed comrade.&quot;, said Theophilus. &quot;Creating the ultimate power on this planet takes time, and a lot of effort&#33;&quot;<br />   &quot;Celsius is right.&quot;, said Mother Nature. &quot;You have had too much time. We must strike soon, and Supremus must be by our side if we are to take over this country, and the rest of Europe&#33;&quot;<br />   &quot;So be it&#33;&quot;, sneered Theophilus. &quot;But this may cost us&#33; Just one slight error and the whole thing will blow up in our faces. Follow me.&quot;<br />Theophilus led the others into his lab. They walked over to the table in the centre of the room.<br />   &quot;Under this cover is another creation of mine.&quot;, said Theophilus. &quot;Proto-plasm, dead tissue.&quot;<br />   &quot;Why couldn&#39;t you use a man, like you did with Trull?&quot;, asked Vampira.<br />   &quot;No one man fitted the bill.&quot;, replied Theophilus. &quot;No one man met the requirements needed to become Supremus. Apart from proto-plasm, the procedure is the same.&quot;<br />   &quot;Enough of this talking.&quot;, said Mother Nature. &quot;We must strike now&#33;&quot;<br />   &quot;Very well then.&quot;, said Theophilus.<br />Theophilus walked over to a large machine, and pressed a button. There was a hum as the machine warmed itself up. He then walked over to another machine and adjusted it. He walked over to the table, and removed the cover. Then he walked over to the main control panel, and then all was complete. The process had started. A glow began to cover the table. It gradually got brighter and brighter. The humming noise continued. The shapeless proto-plasm began to take form. The form began to grow until it was at least ten feet in length. Muscles began to form. Hands, feet, arms, legs and hair followed. Then, the glow subsided. The process was complete. Theophilus walked over to the table and placed his hand on the giant man&#39;s head. His hand only remained there for a few seconds. An energy blast sent Theophilus flying across the room. Celsius ran over to his fallen comrade.<br />   &quot;His mind is powerful&#33;&quot;, said Theophilus. &quot;Too much for my powers&#33;&quot;<br />Mother Nature laughed.<br />   &quot;You have indeed created a mighty lackey for me&#33;&quot;, she said. &quot;Arise, Supremus, arise&#33;&quot;<br />The mighty form on the table began to move. Then, it sat up.<br />   &quot;I am Supremus. To whom do I answer to?&quot;<br />   &quot;You answer to me, Mother Nature&#33; I am your mistress&#33; You answer only to me&#33;&quot;<br />   &quot;I have ultimate power&#33;&quot;, said Supremus. &quot;I am here to serve you&#33;&quot;<br />   &quot;Now my plans are complete&#33;&quot;, said Mother Nature. &quot;Within forty-eight hours this country will be at my feet&#33;&quot;<br />   &quot;What is our target?&quot;, asked the Grim Reaper.<br />   &quot;Westminster&#33;&quot;<br /><br />Two days later, Solo and Mr. X were again making their routine helicopter patrols above London. The followed the River Thames, towards the House of Commons.<br />   &quot;How much longer do you think this will go on?&quot;, asked Mr. X.<br />But before Solo could reply, he saw a streak of fire across the sky, headed towards Westminster.<br />   &quot;Look&#33;&quot;, cried Solo. &quot;Celsius&#33; Call back to the bunker. Looks like we&#39;re going to see the action you wanted&#33;&quot;<br />Mr. X called back to the bunker, while Solo followed Celsius. When Celsius was bout fifty feet away from the House of Commons, he fired two heat blasts, which missed the House by mere inches. As the helicopter got nearer the House, Mr. X leapt out, and ran after Celsius, who had now landed. He began to aim an ice blast at the house, but Mr. X charged him.<br />House of Commons security men ran out, to see the two battling each other. Security had been stepped up on this day, because the House was in session, and a special visitor was to speak, the crown prince of Voltania, T&#39;Chuka.<br />Solo had landed the helicopter, and rain to join the battle. Suddenly, searing pain ripped into his skull. He fell to the ground, only to see Dr. Theophilus standing over him.<br />   &quot;You are a powerless fool&#33;&quot;, he sneered. &quot;You are no match for anybody&#33;&quot;<br />Then, a huge axe when flying past him, it&#39;s handle catching him on the shoulder.<br />   &quot;How about an even battle then, Doc?&quot;, queried Axe Kid.<br />   &quot;No one is a match for Armand Theophilus&#33;&quot;, he sneered.<br />But before he could do anything, Axe Kid ran towards him, somersaulted, and booted him in the face.<br />   &quot;Brute force works sometimes&#33;&quot;, Axe Kid smiled.<br />Mr. X continued to battle Celsius. Mr. X tried to draw him away from the House of Commons. They battled in the streets, stopping all the traffic. Axe Kid was about to join the battle when he noticed Vampira flying towards him. Once icy glare from her, the Axe Kid seemed to go into a trance. He froze. Vampira landed in from of him, and placed her hands on his shoulders. She opened her mouth, revealing long, canine-like fangs, and started to move towards Axe Kid&#39;s neck. But before she could do any damage, Axe Kid was whisked away at high speed, the speed of a Jet&#33;<br />As soon as he was way from Vampira, Axe Kid regained his senses. He had no clue what had been going on, and Jet set him down on the roof of the House.<br />The House of Commons security men entered the main chamber just as Prince T&#39;Chuka was about to speak. Quickly, the members were evacuated, but as in such situations, there was panic.<br />Meanwhile, outside, Trull had arrived on the scene. Jet went to battle him, but his strength was no match for the steel-like giant. Trull picked him up like he was a rag doll, and tossed him to the ground. He was about to go for the kill when a nova blast hit him in the back, knocking him to the ground. Star Man had arrived, and Lightning Kid was not far behind.<br />Then, the battle scene was complete. A mist began to form not far away, and the Grim Reaper and Mother Nature were not on the scene. But she could not believe her eyes.<br />   &quot;Mr. X&#33; Ace Kid&#33; Star Man and Lightning Kid&#33;&quot;, she shouted. &quot;What the bloody hell are they doing here?&quot;<br />What she did not notice was that behind her, a form began to appear. It was as if a part of the House was &#39;phasing&#39;. In fact, it was a man making himself seen. It was the Chameleon. Mother Nature turned around, and was even more shocked.<br />   &quot;I don&#39;t condone violence against women.&quot;, said Chameleon. &quot;That&#39;s why I&#39;m going to do this.&quot;<br />Chameleon clenched his fist, and slugged the Grim Reaper. This had some effect as he was floored.<br />Mother Nature had not counted on this. Her Black Squadron were being soundly defeated, and she knew what she had to do.<br />She pressed a small button on her bracelet, and soon, in the sky above, the huge form of Supremus appeared. As he appeared Mother Nature notice the car of Simon Harkes, the Prime Minister, speeding away.<br />   &quot;Supremus&#33;&quot;, ordered Mother Nature. &quot;There is your target&#33; Bring Harkes to me&#33;&quot;<br />Supremus carried out his orders. He landed on the road, and Harkes&#39; driver could do nothing but stop the car. He then picked it up as if it was a Dinky toy, pulled the driver out, and threw him to the ground. He was killed as soon as he hit the ground. He then pulled Harkes out of the car.<br />Supremus did not notice that there had been another car behind Harkes&#39;. It was a diplomatic car from the Voltanian embassy. It was carrying Prince T&#39;Chuka. Instead of ordering his driver to carry on, the car stopped, and T&#39;Chuka got out. He then began to transform himself. Fur began to grow on his body. His face began to change. He started to look like a cat. Claws began to grown out of the back of his hands. His ears became pointed. Whiskers began to grown out of his face. The fur became stripped. Where once Prince T&#39;Chuka stood, now stood the Tiger&#33;<br />The Tiger went onto the roof of the car, and leapt towards Supremus. His claws bared, he attacked the giant, clawing the arm and hand that was holding Harkes. This attacked would have felled any normal man, but Supremus was no normal man. He paid no attention to Tiger, and began to walk away. Mother Nature saw him.<br />   &quot;Supremus&#33;&quot;, she shouted. &quot;Bring Harkes to me&#33;&quot;<br />Supremus just stared at her.<br />   &quot;Supremus&#33;&quot;, she shouted again. &quot;I order you&#33; Bring Harkes to me&#33;&quot;<br />   &quot;No&#33;&quot;, boomed Supremus. &quot;Nobody gives orders to me&#33;&quot;<br />   &quot;I give the orders to you&#33;&quot;, shouted Mother Nature. &quot;I created you&#33; You will do my bidding&#33;&quot;<br />Supremus pointed his finger at Mother Nature, and fired an energy blast at her, sending her flying. When he fellow Black Squadron members saw Supremus&#39; attack on her, they broke off their attack on the super-heroes.<br />   &quot;Supremus&#33;&quot;, cried Theophilus. &quot;You are a member of the Black Squadron. You are my creation&#33;&quot;<br />   &quot;I am Supremus&#33; I am ultimate power&#33; No one stands in my way&#33;&quot;<br />He pointed his finger at Theophilus, and an energy blast sent him flying. After this attack, Trull, Celsius and Vampira ran towards Supremus. Trull went to attack his leg while Celsius fired a heat blast at his chest. Neither of these attacks had any effect. Then, the Grim Reaper walked over. He was carrying the fallen Mother Nature and Dr. Theophilus.<br />   &quot;We can not win here.&quot;, he said. &quot;We must retreat.&quot;<br />   &quot;Never&#33;&quot;, cried Celsius. &quot;He is a traitor&#33; He must pay&#33;&quot;<br />But before Celsius could launch another attack, the mist appeared again, and the Black Squadron were gone, soundly defeated by their own creation.<br />The others went to see what was going on. They stopped not far from the giant.<br />   &quot;Fear me, mortals&#33; I am Supremus&#33; I have ultimate power&#33; I am a god, and you all mean nothing to me&#33; You will all be my slaves&#33;&quot;<br />Supremus was still holding Harkes in one hand. He raised that hand in the air, and threw the Prime Minister across the sky.<br />   &quot;Jet&#33;&quot;, cried Chameleon.<br />   &quot;On my way&#33;&quot;, said Jet.<br />But before Jet could even start, a massive gust of wind blew past Tiger and Mr. X. Just as Harkes was about to hit the ground, he was saved. A barely conscious Harkes found himself in the arms of another costumed man.<br />   &quot;Where am I?&quot;, he asked. &quot;Who are you?&quot;<br />   &quot;Captain James Watt at your service sir. But these days, I prefer to be called just &#39;Captain&#39;&#33;&quot;<br />Watt returned Harkes to the ground, and joined the others. Jet, Mr. X, Axe Kid, Star Man, Lightning Kid, Chameleon, Solo, Tiger and Watt stood in front of Supremus.<br />   &quot;We must attack him at once.&quot;, said Watt. &quot;Until reinforcements arrive&#33;&quot;<br />   &quot;Why the hell should we listen to you?&quot;, shouted Jet. &quot;We don&#39;t even know who you are&#33;&quot;<br />   &quot;Just do as he says.&quot;, said Solo. &quot;I&#39;ve got a feeling about this&#33;&quot;<br />Star Man and Lightning Kid aimed their blasts at Supremus&#39; chest. Axe Kid&#39;s axe had no effect on him. Watt&#39;s mighty blows had no effect on him. Tiger ripped apart his costume. But all of these blows meant nothing to Supremus. Then, the reinforcements, or rather, one man, arrived.<br />   &quot;Great&#33;&quot;, cried Axe Kid. &quot;First of all we get some bargain basement Superman, now his grandfather arrives&#33;&quot;<br />Magus smiled, and gazed up at Supremus.<br />   &quot;A combination of proto-plasm and cavourite.&quot;, he mused.<br />   &quot;What do you suggest?&quot;, asked Solo.<br />   &quot;I&#39;m going to have a word with him. He has not been in existence long. Perhaps he doesn&#39;t know the full extent of his abilities.&quot;<br />Jet and Star Man stepped forward but before they could assist Magus he had risen to eye level with Supremus.<br />   &quot;Begone, mortal&#33;&quot;, cried the neo-mutant.<br />A blast of pure energy struck Magus, but the wizard was ready for it. He dissipated the blast.<br />   &quot;You are not a god, Supremus.&quot;, smiled Magus. &quot;And you are not the only immortal here&#33;&quot;<br />   &quot;You are no match for me, old man&#33;&quot;, cried Supremus.<br />Another blast shot through the air. Magus moved his cane once more, absorbing the blast into the cane. Thus it continued, Magus taking no action, avoiding the neo-mutant&#39;s attack, taunting him.<br />   &quot;What is he doing?&quot;, asked Star Man. &quot;Watt, if he&#39;s a wizard, why doesn&#39;t he just blast Supremus?&quot;<br />   &quot;I think I see what he&#39;s doing.&quot;, said Solo. &quot;Supremus is expending power trying to kill Magus. He looks weaker.&quot;<br />   &quot;And look at that cane&#33;&quot;, added Chameleon. &quot;It&#39;s surging with energy&#33;&quot;<br />Then Magus pointed the cane at Supremus.<br />   &quot;You fool&#33;&quot;, he sneered. &quot;Have you energy back&#33;&quot;<br />A blast of cavourite energy struck Supremus, knocking him from his perch. Magus followed him down. Supremus staggered to his feet and lunged at Magus, but the wizard gestured once more, knocking Supremus back. As the neo-mutant lay prone, Magus brought his gem-topped cane down on Supremus. Once more he stole the energy from the mutant.<br />Then Watt entered the fray. Magus had reduced Supremus to a manageable state. Using all the strength he had gained in his cure Watt dealt Supremus a crushing blow. As the neo-mutant lapsed into unconsciousness Magus strapped a cavourite helmet onto his head.<br />   &quot;It will keep him in an unconscious state.&quot;<br />Solo stepped forward.<br />   &quot;Where did you two come from?&quot;, he asked.<br />   &quot;The Captain here from the last shipment of cavourite.&quot;, said Magus. &quot;And as for I - well, it would take too long to explain&#33;&quot;<br />   &quot;What do we do now?&quot;, asked Axe Kid. &quot;Do we try to find the Black Squadron?&quot;<br />   &quot;There is no point, my boy.&quot;, said Magus. &quot;They&#39;ve retreated to lick their wounds. We won&#39;t be hearing from them for some time. I suggest that we first check on Mr. Harkes, and get someone to tidy up this place&#33;&quot;<br /><br />A week later, Simon Harkes called a meeting in his office. Present were Chief Inspector Jeavons, Home Secretary Sir Angus Campbell-Bannerman, Inspector Solo, Dr. Magus, James Watt, Mr. X, Prince T&#39;Chuka and the rest of the super-heroes.<br />   &quot;Gentlemen.&quot;, said Harkes. &quot;After the recent success of this operation, I have had a lengthy deliberation with my cabinet. For once, we are in total agreement. It concerns &#39;Anglo-Force&#39;.&quot;<br />   &quot;Is it good news, sir?&quot;, asked Solo.<br />   &quot;I&#39;m putting a bill before parliament.&quot;, said Sir Angus. &quot;A force of super-powered beings is needed in this country. A lot of things have happened over the last few years and I want to put a stop to them. I want to stop these things from happening again. I was just starting on my political career when the original Anglo-Force was disbanded, and I still believe that it was a grave mistake. Both Houses will vote on this, and Anglo-Force will soon, once again, be protecting this country.&quot;<br />   &quot;But that process could take months.&quot;, said Mr. X.<br />   &quot;That is something we&#39;ll have to live with.&quot;, said Harkes. &quot;But until you receive government funding, I want you to remain active as a group. Anglo-Force will exist, unofficially, for a few months at least.&quot;<br />   &quot;I may be able to provide funding until then.&quot;, said Magus. &quot;I&#39;ve got a few million lying around somewhere.&quot;<br />Then, Jet stood up.<br />   &quot;I&#39;m afraid that I will be unable to join the group.&quot;, he said. &quot;I&#39;ve always been a loner, and prefer to work on my own. It&#39;s been good working with you all, but I&#39;m afraid it&#39;s going to have to end here.&quot;<br />Magus placed his hand on Jet&#39;s shoulder.<br />   &quot;We each have our own destiny.&quot;, he said. &quot;And yours lies on a different path. We will meet again, destiny decrees so.&quot;<br />Jet shook Magus by the hand.<br />   &quot;Thank you for my life.&quot;, he said.<br />He then departed, via the window.<br />   &quot;I, too, must go.&quot;, said Prince T&#39;Chuka. &quot;My visit to your country has been...most exhausting&#33; And I also have a plane to catch&#33;&quot;<br />   &quot;I understand, your highness.&quot;, said Harkes.<br />   &quot;There is one more thing, sir.&quot;, said Solo. &quot;What role do I now serve?&quot;<br />   &quot;For now, you will return to your normal duties.&quot;, said Sir Angus. &quot;When the Anglo-Force bill goes through parliament, you will be promoted to the rank of Chief Inspector, and become the official liaison between Anglo-Force and the police force. I will try to push the bill through as fast as I can, but until then, I wish you all the best of luck. May the new Anglo-Force have a long and prosperous life&#33;&quot;<br />And so Anglo-Force was reborn..... <!--IBF.ATTACHMENT_16888--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/1/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/1/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79"><img src='style_images/1/p_pm.gif' border='0'  alt='PM' /></a><!--<a href="http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src='style_images/1/p_email.gif' border='0'  alt='Email Poster' /></a>--></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/1/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(16888); return false;" title="Toggle multiquote addition"><img src="style_images/1/p_mq_add.gif" name="mad_16888" alt="+" /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=38&amp;t=1099&amp;qpid=16888" title="Reply directly to this post"><img src='style_images/1/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://www.zoo-tek.com/forums/index.php?showtopic=1099&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://www.zoo-tek.com/forums/index.php?showforum=38" style='font-weight: bold;text-decoration:none'>Fiction</a>
+	&middot; <a href="http://www.zoo-tek.com/forums/index.php?showtopic=1099&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://www.zoo-tek.com/forums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="38" />
+			<input type="hidden" name="topic" value="1099" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><img src='style_images/1/t_closed.gif' border='0'  alt='Closed Topic' /><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/1/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=38" title="Start a new topic"><img src='style_images/1/t_new.gif' border='0'  alt='Start new topic' /></a><!----></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=38&amp;t=1099">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=38&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=choose&amp;f=38&amp;t=1099">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zoo-tek.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="66">Tek Central</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- Site Discussion</option>
+<option value="71">Zoo Tycoon 1 - The first ZT Game</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="48">&nbsp;&nbsp;&#0124;-- Zoo Tycoon</option>
+<option value="3">&nbsp;&nbsp;&#0124;---- General Discussion</option>
+<option value="45">&nbsp;&nbsp;&#0124;---- Screenshots</option>
+<option value="2">&nbsp;&nbsp;&#0124;---- APE</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Articles</option>
+<option value="7">&nbsp;&nbsp;&#0124;---- Current Projects</option>
+<option value="6">&nbsp;&nbsp;&#0124;---- Wish List</option>
+<option value="18">&nbsp;&nbsp;&#0124;---- Fan Sites</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- Downloads</option>
+<option value="4">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="16">&nbsp;&nbsp;&#0124;---- Download Information</option>
+<option value="49">&nbsp;&nbsp;&#0124;-- Tek Clubs</option>
+<option value="11">&nbsp;&nbsp;&#0124;---- General Club Area</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Contests</option>
+<option value="73">Zoo Tycoon 2</option>
+<option value="76">&nbsp;&nbsp;&#0124;-- ZT2 General Discussion</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- ZT2 Screenshots</option>
+<option value="74">&nbsp;&nbsp;&#0124;-- ZT2 Wish List</option>
+<option value="77">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- ZT2 Game Support</option>
+<option value="68">Tek Life</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Introductions</option>
+<option value="14">&nbsp;&nbsp;&#0124;-- Member Chat</option>
+<option value="111">&nbsp;&nbsp;&#0124;-- Professor Paul&#39;s Study</option>
+<option value="112">&nbsp;&nbsp;&#0124;---- Zoological Roots</option>
+<option value="21">&nbsp;&nbsp;&#0124;-- Posts Gone Wild</option>
+<option value="36">&nbsp;&nbsp;&#0124;-- Literary works</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Poetry</option>
+<option value="41">&nbsp;&nbsp;&#0124;---- Commentary</option>
+<option value="38" selected="selected">&nbsp;&nbsp;&#0124;---- Fiction</option>
+<option value="40">&nbsp;&nbsp;&#0124;---- Non-Zoo Tycoon Articles</option>
+<option value="50">&nbsp;&nbsp;&#0124;-- The Kitchen Sink</option>
+<option value="80">&nbsp;&nbsp;&#0124;-- The Critic</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Accessories</option>
+<option value="84">&nbsp;&nbsp;&#0124;---- Art/Music/Photography</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- Automotive</option>
+<option value="85">&nbsp;&nbsp;&#0124;---- Books/Media</option>
+<option value="83">&nbsp;&nbsp;&#0124;---- Business</option>
+<option value="86">&nbsp;&nbsp;&#0124;---- Career/Jobs</option>
+<option value="87">&nbsp;&nbsp;&#0124;---- Clothing</option>
+<option value="88">&nbsp;&nbsp;&#0124;---- Commerce/Classifieds</option>
+<option value="89">&nbsp;&nbsp;&#0124;---- Computers/Electronics</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Education</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Family</option>
+<option value="92">&nbsp;&nbsp;&#0124;---- Financial</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Food</option>
+<option value="94">&nbsp;&nbsp;&#0124;---- Games/Toys</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Gifts</option>
+<option value="102">&nbsp;&nbsp;&#0124;---- Gourmet</option>
+<option value="96">&nbsp;&nbsp;&#0124;---- Health</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- Home &amp; Garden</option>
+<option value="98">&nbsp;&nbsp;&#0124;---- Insurance</option>
+<option value="101">&nbsp;&nbsp;&#0124;---- Legal</option>
+<option value="99">&nbsp;&nbsp;&#0124;---- Marketing</option>
+<option value="103">&nbsp;&nbsp;&#0124;---- Moving/Moving Supplies</option>
+<option value="104">&nbsp;&nbsp;&#0124;---- Real Estate</option>
+<option value="100">&nbsp;&nbsp;&#0124;---- Recreation</option>
+<option value="105">&nbsp;&nbsp;&#0124;---- Sports and Fitness</option>
+<option value="107">&nbsp;&nbsp;&#0124;---- Travel</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- Webmaster Tools</option>
+<option value="108">&nbsp;&nbsp;&#0124;---- Weddings</option>
+<option value="113">&nbsp;&nbsp;&#0124;-- Tek Garden Club</option>
+<option value="70">Game Tek</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Tek Cubed</option>
+<option value="51">&nbsp;&nbsp;&#0124;-- PS2 Tek</option>
+<option value="109">&nbsp;&nbsp;&#0124;-- Tek Box</option>
+<option value="116">&nbsp;&nbsp;&#0124;-- PC Game Tek</option>
+<option value="67">Tek Support</option>
+<option value="60">&nbsp;&nbsp;&#0124;-- PC Support</option>
+<option value="54">&nbsp;&nbsp;&#0124;-- Coding Support</option>
+<option value="79">&nbsp;&nbsp;&#0124;---- IPB 2.0 Tutorials</option>
+<option value="55">&nbsp;&nbsp;&#0124;-- Graphics Support</option>
+<option value="62">&nbsp;&nbsp;&#0124;-- Homework Support</option>
+<option value="72">Archives</option>
+<option value="58">&nbsp;&nbsp;&#0124;-- Tek AI</option>
+<option value="63">&nbsp;&nbsp;&#0124;-- Tek Tournaments</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- Zoo Tycoon Brains Trust</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- Animals</option>
+<option value="35">&nbsp;&nbsp;&#0124;---- Plants and Rocks</option>
+<option value="59">&nbsp;&nbsp;&#0124;-- Team S.A.L.E.M.</option>
+<option value="52">&nbsp;&nbsp;&#0124;-- DigiTek</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php/t1099.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 25th August 2005 - 06:09 AM</td>
+	</tr>
+</table>
+ 
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'><a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a> v2.0.0  &copy; 2005 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: ZooTek Forums</div>
+</div>
+</center>
+</body> 
+</html>

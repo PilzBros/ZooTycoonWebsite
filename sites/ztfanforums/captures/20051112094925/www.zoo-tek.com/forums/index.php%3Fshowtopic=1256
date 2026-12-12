@@ -1,0 +1,3415 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Zootek - Where The Animals Play!</title>
+<META name="Description" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+<meta name="language" content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="rating" content="general">
+<meta name="distribution" content="global">
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+}
+
+body
+{
+	background: #7246B9;
+	color: #000;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	text-align: center;
+}
+
+table,
+tr,
+td
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+table
+{
+	width: 100%;
+}
+
+td,
+.divpad
+{
+	padding: 5px;
+}
+
+form
+{
+	display: inline;
+}
+
+img
+{
+	vertical-align: middle;
+	border: none;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #000;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 94%;
+	background: transparent;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #551A8B;
+	border: 1px solid #E6E8FA;
+	padding: 1px 3px 1px 3px;
+	background-color: #551A8B;
+	color: #E6E8FA;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #551A8B;
+	background-color: #551A8B;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.pagecurrent
+{
+	background: #314E8C;
+	background-color: #314E8C;
+	color: #E6E8FA;
+	border: 1px solid #E6E8FA;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #E6E8FA;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+	color: #E6E8FA;
+	background-color: #551A8B;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+	color: #E6E8FA;
+}
+
+.fauxbutton
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	background-color: #E6E8FA;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #551A8B;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #E6E8FA;
+	border: 1px solid #551A8B;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+	background-color: #E6E8FA;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #551A8B;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #551A8B;
+}
+
+.fullimagewrap
+{
+	background: #E6E8FA;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #E6E8FA;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #FFF;
+	border: 0 !important;
+	border-bottom: 1px solid #551A8B !important;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #FFF;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #D9D9F3 !important;
+	border: 0 !important;
+	border-top: 1px solid #551A8B !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #D9D9F3 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+	background-color: #D9D9F3;
+}
+
+.thumbwrapp p.pin
+{
+	background: #D9D9F3 !important;
+	text-align: center !important;
+	background-color: #D9D9F3;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/purplerain/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	line-height: 150%;
+	background-color: #D9D9F3;
+	color: #000;
+}
+
+#ucpmenu p
+{
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+#ucpcontent p
+{
+	padding: 10px;
+	background-color: #D9D9F3;
+	background: #D9D9F3;
+}
+
+.activeuserstrip
+{
+	background: #E6E8FA;
+	padding: 6px;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.signature
+{
+	background: transparent;
+	color: #551A8B;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+	color: #551A8B;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.post2,
+.bg3
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #F8E0FF;
+	background: #F8E0FF;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8E0FF;
+	color: #000;
+	background: #F8E0FF;
+}
+
+.row1
+{
+	background: #E6E8FA;
+	color: #000;
+	background-color: #E6E8FA;
+}
+
+.row2
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	color: #000;
+}
+
+.darkrow1
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	color: #000;
+}
+
+.darkrow3
+{
+	background: #D6CFEF;
+	color: #3A4F6C;
+	background-color: #D6CFEF;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #D6CFEF;
+	border: 1px solid #551A8B;
+	background-color: #D6CFEF;
+	color: #000;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+	background: transparent;
+	border: 1px solid #551A8B;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #040404;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #000;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #E6E8FA;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: transparent;
+	border: transparent;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #FFF;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	background-color: #E6E8FA;
+	background: #E6E8FA;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	background-color: #CCCCFF;
+	background: #CCCCFF;
+}
+
+.calday,
+.calweekday
+{
+	background: #AAAAFF;
+	color: #000;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+	text-align: right;
+	background-color: #D6CFEF;
+}
+
+.calweekday
+{
+	border-right: 1px solid #551A8B;
+	color: #551A8B;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #D6CFEF;
+	background: #D6CFEF;
+}
+
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #CCCCFF;
+	height: 100px;
+	vertical-align: top;
+	background-color: #CCCCFF;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #D6CFEF;
+	height: auto;
+	background-color: #D6CFEF;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.celltoday,
+.mcelltoday
+{
+	background-color: #551A8B;
+	background: #551A8B;
+}
+
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+input.button
+{
+	width: auto;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+	border: 1px solid #551A8B;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: transparent;
+}
+
+.gobutton
+{
+	background: transparent;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	vertical-align: middle;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+	background-color: #D9D9F3;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+}
+
+.formtable td.formright,
+.pformright
+{
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D6CFEF;
+	border: 1px solid #FFF;
+	font-weight: normal;
+	background-color: #D6CFEF;
+}
+
+.formsubtitle
+{
+	color: #000;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.formtable td.formstrip
+{
+	background: #E6E8FA;
+	border: #551A8B;
+	font-weight: normal;
+	background-color: #E6E8FA;
+}
+
+.quotetop
+{
+	background: #D6CFEF url(style_images/purplerain/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 8px auto 0 auto;
+	padding: 3px;
+	background-color: #D6CFEF;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #551A8B;
+	color: #000;
+	padding: 4px;
+	margin: 0 auto 8px auto;
+	background-color: #FAFCFE;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/purplerain/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+	width: 98%;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #000;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+	width: 98%;
+	background-color: #FAFCFE;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #000;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+	background-color: #FAFCFE;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #551A8B;
+	border: 1px solid #551A8B;
+	background-color: #551A8B;
+	color: #FFF;
+}
+
+.borderwrapm
+{
+	margin: 3px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #551A8B;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border-bottom: 1px solid #551A8B;
+	color: #E6E8FA;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	text-align: center;
+}
+
+.subtitlediv
+{
+	border: 1px solid #551A8B;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8247B7url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: #8247B7 url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #B4D1D0;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #B4D1D0;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1D0;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: #8247B7 url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #8247B7 url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #8247B7;
+	border: 1px solid #551A8B;
+	background-color: #8247B7;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background:#8247B7;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: #transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	border-bottom: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #E6E8FA;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+	background-color: #F9F9F9;
+}
+
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #E6E8FA !important;
+	border: 1px solid #551A8B;
+	border-top: 1px solid #551A8B;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+	background-color: #E6E8FA;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border-top: 1px solid #551A8B;
+	background-color: #F9F9F9;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #E6E8FA;
+	background-color: #E6E8FA;
+	border: 1px solid #551A8B;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	color: #000;
+	font-size: 11px;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	font-size: 1px;
+	height: 30px;
+}
+
+.newslink
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	width: 100%;
+	color: #000;
+}
+
+.newslink td
+{
+	color: #000;
+	padding: 5px 5px 5px 10px;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #000;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: transparent;
+	border: 1px solid #551A8B;
+	color: #000;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	color: #000;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #000;
+	margin: 5px;
+	text-align: left;
+	background-color: #F9F9F9;
+	color: #000;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #000;
+	color: #000;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #EEE;
+}
+
+.errorwrap,
+#pmnotewrap
+{
+	background: #B4D1D0;
+	border: 1px solid #551A8B;
+	margin: 5px;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap
+{
+	line-height: 135%;
+	margin: 0 0 5px 0;
+}
+
+.errorwrap h4,
+#pmnotewrap h4
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+.errorwrap p,
+#pmnotewrap p
+{
+	background: transparent;
+	color: #000080;
+	padding: 8px;
+}
+
+#pmnotewrap p.pmavatar
+{
+	float: left;
+}
+
+#pmnotewrap p.pmnotefoot
+{
+	background: #B4D1F0;
+	border-top: 1px solid #000080;
+	text-align: right;
+	background-color: #B4D1F0;
+}
+
+#pmnotewrap a:link, 
+#pmnotewrap  a:visited
+{
+	background: transparent;
+	color: #000080;
+	text-decoration: underline;
+}
+
+#pmnotewrap a:hover, 
+#pmnotewrap a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+	text-decoration: none;
+}
+
+.ruleswrap
+{
+	background: #B4D1F0;
+	border: 1px solid #000080;
+	color: #000080;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+	background-color: #B4D1F0;
+}
+
+#redirectwrap
+{
+	background: #D9D9F3;
+	border: 1px solid #551A8B;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	background-color: #AAAAFF;
+}
+
+#redirectwrap h4
+{
+	background: #D6CFEF;
+	border-bottom: 1px solid #551A8B;
+	color: #000;
+	font-size: 14px;
+	padding: 5px;
+	background-color: #D6CFEF;
+}
+
+#redirectwrap p
+{
+	padding: 5px;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #D6CFEF;
+	border-top: 1px solid #551A8B;
+	text-align: center;
+	background-color: #D6CFEF;
+}
+
+#gfooter
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	margin: 5px 0 5px 0;
+	width: 100%;
+	color: #000;
+	border: 1px solid #551A8B;
+}
+
+#gfooter td
+{
+	color: #000;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #000;
+}
+
+#logographic
+{
+	background-image: url(style_images/purplerain/logo_left.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	cursor: pointer;
+	height: 128px;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 0px;
+}
+
+#submenu
+{
+	background: transparent url(style_images/purplerain/tile_cat.gif);
+	border: 1px solid #551A8B;
+	color: #E6E8FA;
+	height: 30px;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: transparent url(style_images/purplerain/tile_sub.gif);
+	border: 0px solid #551A8B;
+	margin: 0px 0 0px 0;
+	padding: 0 5px 0 5px;
+	color: #E6E8FA;
+	height: 32px;
+}
+
+
+{
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	padding: 5px;
+	font-color: #FF00FF;
+}
+
+#userlinks a:hover, 
+#userlinks a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #551A8B;
+	background-color: #F4E7EA;
+	color: #000;
+}
+
+#submenu p,
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+	color: #E6E8FA;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	font-weight: normal;
+}
+
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#submenu a:link, 
+#submenu  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+#submenu a:hover, 
+#submenu a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #E6E8FA;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 8px 0 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #E6E8FA;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #AAAAFF;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #000;
+	padding: 0 0 5px 0;
+	text-align: right;
+}
+
+.toplinks span
+{
+	background: transparent url(style_images/purplerain/tile_newslink.gif);
+	border: 1px solid #551A8B;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+}
+
+.copyright
+{
+	background: transparent;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	color: #E6E8FA;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #000;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 8px;
+	background-color: ##F7F7F7;
+	background: ##F7F7F7;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+	background-color: #F5F5F5;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+	background-color: #F9F9F9;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	color: #000;
+	text-align: center;
+}
+
+
+</style> 
+ 
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+<!--
+ var ipb_var_st       = "";
+ var ipb_lang_tpl_q1  = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s        = "";
+ var ipb_var_phpext   = "php";
+ var ipb_var_base_url = "http://www.zootek.thecrazyturtle.com/forums/index.php?";
+ var ipb_input_f      = "57";
+ var ipb_input_t      = "1256";
+ var ipb_input_p      = "";
+ var ipb_var_cookieid = "";
+ var ipb_var_cookie_domain = ".zootek.thecrazyturtle.com";
+ var ipb_var_cookie_path   = "/";
+ //-->
+</script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	
+	<div id="submenu">
+		<p class="home"><!--ipb.leftlinks.start--><a href="http://www.thecrazyturtle.com">Zootek</a>&nbsp;<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=boardrules">Forum Rules</a><!--ipb.leftlinks.end--></p>
+		<p><!--ipb.rightlinks.start-->	<!--<a href="http://www.in2skinz.invisionzone.com/pd_04_index.htm">Gallery</a>--></a><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade'>Arcade</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=store'>IBStore</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads">Downloads</a>
+<br />
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Search&amp;f=57">Search</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Members">Members</a>
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=calendar">Calendar</a>
+<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=Help'>Help</a ><!--IBF.CHATLINK--><!--IBF.TSLLINK-->
+
+		<!--ipb.rightlinks.end--></p>
+	</div><div id="logostrip"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?'><!--ipb.logo.start--><left><img src='style_images/purplerain/logo_left.jpg' alt='' width='100%' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+</div>
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )	</p>
+</div>
+<!--GFMESSAGE-->
+<div id="navstrip">&nbsp;
+<center><a href="http://www.zoo-tek.com/forums/index.php?act=boardrules"> <font face="Comic Sans MS Bold" size=4>Forum Rules</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=downloads"><font face="Comic Sans MS Bold" size=4>Downloads</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Arcade"><font face="Comic Sans MS Bold" size=4>Arcade</font></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.zoo-tek.com/forums/chat/flashchat.php"><font face="Comic Sans MS Bold" size=4>Live Chat</font></a>
+<br /><br />
+<a href="http://www.zootek.thecrazyturtle.com/index.php" target="_blank"><font face="Comic Sans MS Bold" size=4>ZooTek Nature Encylopedia</font></a>&nbsp;&nbsp;&nbsp;&nbsp;</a>
+</center><br /><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?act=idx'>Zootek Evolved</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=56'>ZooTek International</a>&nbsp;>&nbsp;<a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=57'>United Kingdom</a></div>
+
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/purplerain/p_mq_add.gif";
+var removequotebutton  = "style_images/purplerain/p_mq_remove.gif";
+var unselectedbutton = "style_images/purplerain/topic_unselected.gif";
+var selectedbutton   = "style_images/purplerain/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+
+<table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div><span class="pagelink"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256',66,20);">4 Pages</a></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=20" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=40" title="3">3</a></span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=20" title="Next page">&gt;</a></span>&nbsp;<span class="pagelinklast"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=60" title="Go to last page">&raquo;</a></span>&nbsp;&nbsp;<!--
+	( <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=ST&amp;f=57&amp;t=1256&amp;view=getnewpost">Go to first unread post</a> )
+--></div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=57" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=57"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a><!--{IBF.START_NEW_POLL}--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="maintitle">
+		<p class="expand">
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;mode=threaded">Outline</a> &middot;
+			[ <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;mode=linear">Standard</a> ] &middot;
+			<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;mode=linearplus">Linear+</a>
+		</p>
+		<p><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>I quote the Kings of England,</b>, In order quite historical</p>
+	</div>
+	<!--{IBF.POLL}-->
+	<div align="right" class="subtitle">
+		<div><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1256">Track this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Forward&amp;f=57&amp;t=1256">Email this topic</a> | <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=printer&amp;f=57&amp;t=1256">Print this topic</a>
+		</div>
+	</div><!--Begin Msg Number 9016-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9016"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:36 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9016); return false;">#1</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9016 -->
+			<div class="postcolor">Please note that the listings for kings of the Early British Kingdoms are of real rulers of the many real kingdoms that actually came into existence in the the 5th-7th centuries to fill the vacuum left by the final departure of the Romans from Britain in about 410 AD.  <br />................................................................  <br />House of Wessex <br /> Egbert (802-39)<br /> Aethelwulf (839-55)<br /> Aethelbald (855-60)<br /> Aethelbert (860-6)<br /> Aethelred (866-71)<br /> Alfred, the Great (871-99)<br /> Edward, the Elder (899-925)<br /> Athelstan (925-40)<br /> Edmund, the Magnificent (940-6)<br /> Eadred (946-55)<br /> Eadwig (Edwy), All-Fair (955-59)<br /> Edgar, the Peaceable (959-75)<br /> Edward, the Martyr (975-78)<br /> Aethelred, the Unready (978-1016)<br /> Edmund, Ironside (1016)<br /><br /><br />Danish Line <br /> Svein, Forkbeard (1014)<br /> Canute, the Great (1016-35)<br /> Harald, Harefoot (1035-40)<br /> Hardicanute (1040-42)<br /><br /><br />House of Wessex, Restored <br /> Edward, the Confessor (1042-66)<br /> Harold II (1066)<br /><br /><br />Norman Line <br /> William I, the Conqueror (1066-87)<br /> William II, Rufus (1087-1100)<br /> Henry I, Beauclerc (1100-35)<br /> Stephen (1135-54)<br /> Empress Matilda (1141)<br /><br /><br />Plantagenet, Angevin Line <br /> Henry II, Curtmantle (1154-89)<br /> Richard I the Lionheart (1189-99)<br /> John, Lackland (1199-1216)<br /> Henry III (1216-72)<br /> Edward I, Longshanks (1272-1307)<br /> Edward II (1307-27)<br /> Edward III (1327-77)<br /> Richard II (1377-99)<br /><br /><br />Plantagenet, Lancastrian Line<br /> Henry IV, Bolingbroke (1399-1413)<br /> Henry V (1413-22)<br /> Henry VI (1422-61, 1470-1)<br /><br /><br />Plantagenet, Yorkist Line <br /> Edward IV (1461-70, 1471-83)<br /> Edward V (1483)<br /> Richard III, Crookback (1483-85)<br /><br /><br />House of Tudor<br /> Henry VII, Tudor (1485-1509)<br /> Henry VIII (1509-47)<br /> Edward VI (1547-53)<br /> Lady Jane Grey (1553)<br /> Mary I, Tudor (1553-58)<br /> Elizabeth I (1558-1603)<br /><br /><br />House of Stuart <br /> James I (1603-25)<br /> Charles I (1625-49)<br /><br /><br />The Commonwealth <br /> Oliver Cromwell (1649-58)<br /> Richard Cromwell (1658-59)<br /><br /><br />House of Stuart, Restored <br /> Charles II (1660-85)<br /> James II (1685-88)<br /><br /><br />House of Orange and Stuart <br /> William III, Mary II (1689-1702)<br /> <br />House of Stuart <br /> Anne (1702-14)<br /><br /><br />House of Brunswick, Hanover Line <br /> George I (1714-27)<br /> George II (1727-60)<br /> George III (1760-1820)<br /> George IV (1820-30)<br /> William IV (1830-37)<br /> Victoria (1837-1901)<br /><br /><br />House of Saxe-Coburg-Gotha <br /> Edward VII (1901-10)<br /><br /><br />House of Windsor <br /> George V (1910-36)<br /> Edward VIII (1936)<br /> George VI (1936-52)<br /> Elizabeth II (1952-present) <!--IBF.ATTACHMENT_9016--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9016); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9016" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9016" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9018-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9018"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:38 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9018); return false;">#2</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9018 -->
+			<div class="postcolor">Egbert 802-839<br /><br />Known as the first King of All England, he was forced into exile at the court of Charlemagne, by the powerful Offa, King of Mercia. Egbert returned to England in 802 and was recognized as king of Wessex. He defeated the rival Mercians at the battle of Ellendun in 825. In 829, the Northumbrians accepted his overlordship and he was proclaimed &quot;Bretwalda&quot; or sole ruler of Britain.<br /> <!--IBF.ATTACHMENT_9018--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9018); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9018" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9018" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9019-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9019"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:38 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9019); return false;">#3</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9019 -->
+			<div class="postcolor">Æthelwulf (839-58 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Æthelwulf was the son of Egbert and a sub-king of Kent. He assumed the throne of Wessex upon his father&#39;s death in 839. His reign is characterized by the usual Viking invasions and repulsions common to all English rulers of the time, but the making of war was not his chief claim to fame. Æthelwulf is remembered, however dimly, as a highly religious man who cared about the establishment and preservation of the church. He was also a wealthy man and controlled vast resources. Out of these resources, he gave generously, to Rome and to religious houses that were in need.<br /><br />He was an only child, but had fathered five sons, by his first wife, Osburga. He recognized that there could be difficulties with contention over the succession. He devised a scheme which would guarantee (insofar as it was possible to do so) that each child would have his turn on the throne without having to worry about rival claims from his siblings. Æthelwulf provided that the oldest living child would succeed to the throne and would control all the resources of the crown, without having them divided among the others, so that he would have adequate resources to rule. That he was able to provide for the continuation of his dynasty is a matter of record, but he was not able to guarantee familial harmony with his plan. This is proved by what we know of the foul plottings of his son, Æthelbald, while Æthelwulf was on pilgrimage to Rome in 855.<br /><br />Æthelwulf was a wise and capable ruler, whose vision made possible the beneficial reign of his youngest son, Alfred the Great<br /> <br /> <!--IBF.ATTACHMENT_9019--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9019); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9019" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9019" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9020-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9020"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:39 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9020); return false;">#4</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9020 -->
+			<div class="postcolor">Æthelbald (858-60 AD)<br />................................................................  <br />  <br /><br /><br /> <br />While his father, Æthelwulf, was on pilgrimage to Rome in 855, Æthelbald plotted with the Bishop of Sherbourne and the ealdorman of Somerset against him. The specific details of the plot are unknown, but upon his return from Rome, Æthelwulf found his direct authority limited to the sub-kingdom of Kent, while Æthelbald controlled Wessex. <br /><br />Æthelwulf died in 858, and full control passed to Æthelbald. Perhaps Æthelbald&#39;s premature power grab was occasioned by impatience, or greed, or lack of confidence in his father&#39;s succession plans. Whatever the case, he did not live long to enjoy it. He died in 860, passing the throne to his brother, Æthelbert, just as Æthelwulf had planned.<br /><br /> <br /> <!--IBF.ATTACHMENT_9020--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9020); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9020" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9020" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9021-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9021"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:39 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9021); return false;">#5</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9021 -->
+			<div class="postcolor">Æthelbert (860-66 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Very little is known about Æthelbert, who took his rightful place in the line of succession to the throne of Wessex at around 30 years of age. Like all other rulers of his day, he had to contend with Viking raids on his territories and even had to battle them in his capital city of Winchester. Apparently, his military leadership was adequate, since, on this occasion, the Vikings were cut off on their retreat to the coast and were slaughtered, according to a contemporary source, in a &quot;bloody battle.&quot;<br /><br /><br /> <br /> <!--IBF.ATTACHMENT_9021--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9021); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9021" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9021" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9022-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9022"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:39 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9022); return false;">#6</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9022 -->
+			<div class="postcolor">Æthelred (866-71 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Anglo-Saxon king of Wessex, and son of King Æthelwulf, who ruled England during a time of great pressure from the invading Danes. He was an affable man, a devoutly religious man and the older brother of Alfred the Great, his second-in-command in the resistance against the invaders. Together, they defeated the Danish kings Bagseg and Halfdan at the battle of Ashdown in 870.<br /><br /> <br /> <!--IBF.ATTACHMENT_9022--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9022); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9022" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9022" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9024-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9024"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:40 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9024); return false;">#7</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9024 -->
+			<div class="postcolor">Alfred, the Great<br />(871-900 AD)<br />................................................................  <br />  <br /><br /><br /><br /> <br />Youngest son of King Æthelwulf, Alfred became King of Wessex during a time of constant Viking attack. He was driven into hiding by a Viking raid into Wessex, led by the Dane, Guthorm, and took refuge in the Athelney marshes in Somerset. There, he recovered sufficient strength to be able to defeat the Danes decisively at the Battle of Eddington. As a condition of the peace treaty which followed, Guthorm received Christian baptism and withdrew his forces from Wessex, with Alfred recognizing the Danish control over East Anglia and parts of Mercia. This partition of England, called the &quot;Danelaw&quot;, was formalized by another treaty in 886.<br /><br />Alfred created a series of fortifications to surround his kingdom and provide needed security from invasion. The Anglo-Saxon word for these forts, &quot;burh&quot;, has come down to us in the common place-name suffix, &quot;bury.&quot; He also constructed a fleet of ships to augment his other defenses, and in so doing became known as the &quot;Father of the English Navy.&quot; The reign of Alfred was known for more than military success. He was a codifier of law, a promoter of education and a suppor|er of the arts. He, himself, was a scholar and translated Latin books into the Anglo-Saxon tongue. The definitive contemporary work on Alfred&#39;s life is an unfinished account in Latin by Asser, a Welshman, bishop of Sherbourne and Alfred&#39;s counsellor. After his death, he was buried in his capital city of Winchester, and is the only English monarch in history to carry the title, &quot;the Great.&quot;<br /><br /> <br /> <!--IBF.ATTACHMENT_9024--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9024); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9024" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9024" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9025-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9025"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:40 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9025); return false;">#8</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9025 -->
+			<div class="postcolor">Edward I, the Elder<br />(900-24 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Son of Alfred the Great, Edward immediately succeeded his father to the throne. His main achievement was to use the military platform created by his father to bring back, under English control, the whole of the Danelaw, south of the Humber Ri<br /> <br /> <!--IBF.ATTACHMENT_9025--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9025); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9025" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9025" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9026-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9026"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:41 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9026); return false;">#9</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9026 -->
+			<div class="postcolor">Athelstan (924-40 AD)<br />................................................................  <br />  <br /><br /><br /> <br />The grandson of Alfred the Great, Æthelstan succeeded his father, Edward the Elder, to the throne of Wessex. He was the first English sovereign ever to be crowned on the King&#39;s Stone at Kingston-upon-Thames in 925. Incorrectly claimed by some to be the first King of All England, Æthelstan was a great warrior, nonetheless, whose fame stemmed from his conquests in Cornwall and Wales, and his defeat of a combined force of Scots, Welsh and Vikings at the battle of Brunanburh in 938. Æthelstan was a patron of monastic communities and especially supported the monastery at Malmesbury, where his tomb can be found, today<br /> <br /> <!--IBF.ATTACHMENT_9026--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9026); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9026" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9026" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9027-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9027"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:41 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9027); return false;">#10</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9027 -->
+			<div class="postcolor">Edmund I (940-46 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Son of Edward the Elder, succeeded his half-brother, Æthelstan, with whom he had fought at Brunanburh. Combated the Norse Vikings in Northumbria and subdued them in Cumbria and Strathclyde. He entrusted these lands to an ally, Malcolm I of Scotland. Edmund met his death when he was killed at Pucklechurch, in Gloucestershire, by a robber.<br /><br /><br /> <br /> <!--IBF.ATTACHMENT_9027--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9027); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9027" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9027" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9028-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9028"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:41 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9028); return false;">#11</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9028 -->
+			<div class="postcolor">Eadred (946-55 AD)<br />................................................................  <br />  <br /><br /><br /> <br />King of Wessex and acknowledged as overlord of Mercia, the Danelaw and Northumbria. A challenge to Eadred, which serves to illustrate one of his chief qualities, developed in the north, in the early 950&#39;s. Eric Bloodaxe, an aptly named, ferocious, Norse Viking who had been deposed by his own people, established himself as king of Northumbria at York, apparently with the fearful acquiescence of the Northumbrians. Eadred responded by marching north with a considerable force to meet the threat. He proceeded to ravage the Norse-held territories, then moved back to the south. He was attacked on the way home by Eric&#39;s forces. Eadred was so enraged that he threatened to go back to Northumbria and ravage the entire land. <br /><br />This prospect frightened the already frightened Northumbrians into abandoning Eric Bloodaxe. It must be that they viewed Eadred as more formidable than a bloodthirsty Viking, who had been thrown out of a society known for its bloodthirstiness, because he was too bloodthirsty and tyrannical for them. In any case, according to the &quot;AngloSaxon Chronicle&quot;, &quot; the Northumbrians expelled Eric.&quot;<br /><br />As to his personal side, William of Malmesbury provides some illumination. He says that Eadred was afflicted with some lingering physical malady, since he was, &quot;constantly oppressed by sickness, and of so weak a digestion as to be unable to swallow more than the juices of the food he had masticated, to the great annoyance of his guests.&quot; Regarding his spiritual side, apparently the pillaging, ravaging and laying waste that he did, had no deleterious effects on him. As Malmesbury states, he devoted his life to God, &quot;endured with patience his frequent bodily pains, prolonged his prayers and made his palace altogether the school of virtue.&quot; He died while still a young man, as had so many of the kings of Wessex, &quot;accompanied with the utmost grief of men but joy of angels.&quot;<br /><br /> <br /> <!--IBF.ATTACHMENT_9028--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9028); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9028" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9028" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9029-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9029"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:42 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9029); return false;">#12</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9029 -->
+			<div class="postcolor">Eadwig [Edwy] (955-59 AD)<br />................................................................  <br />  <br /><br /><br /> <br />On the death of Eadred, who had no children, Eadwig was chosen to be king since he was the oldest of the children in the natural line of the House of Wessex. He became king at 16 and displayed some of the tendencies one could expect in one so young, royalty or not. Historians have not treated Eadwig especially well, and it is unfortunate for him that he ran afoul of the influential Bishop Dunstan (friend and advisor to the recently deceased king, Eadred, future Archbishop of Canterbury and future saint), early in his reign. An incident, which occurred on the day of Eadwig&#39;s consecration as king, purportedly, illustrates the character of the young king. According to the report of the reliable William of Malmesbury, all the dignitaries and officials of the kingdom were meeting to discuss state business, when the absence of the new king was noticed. Dunstan was dispatched, along with another bishop, to find the missing youth. He was found with his mind on matters other than those of state, in the company of the daughter of a noble woman of the kingdom. Malmesbury writes, Dunstan, &quot; regardless of the royal indignation, dragged the lascivious boy from the chamber and...compelling him to repudiate the strumpet made him his enemy forever.&quot; The record of this incident was picked up by future monastic chroniclers and made to be the definitive word on the character of Eadwig, mainly because of St. Dunstan&#39;s role in it. <br /><br />Dunstan was, after that incident, never exactly a favorite of Eadwig&#39;s, and it may be fair to say that Eadwig even hated Dunstan, for he apparently exiled him soon after this. Eadwig went on to marry Ælgifu, the girl with whom he was keeping company at the time of Dunstan&#39;s intrusion. For her part, &quot; the strumpet&quot; was eventually referred to as among &quot;the most illustrious of women&quot;, and Eadwig, in his short reign, was generous in making grants to the church and other religious institutions. He died, possibly of the Wessex family ailment, when he was only 20.<br /><br /><br /> <br /> <!--IBF.ATTACHMENT_9029--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9029); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9029" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9029" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9030-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9030"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:42 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9030); return false;">#13</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9030 -->
+			<div class="postcolor">Edgar (959-75 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Edgar was made King of Mercia and Northumbria in 957 and succeed to the throne of Wessex at his brother, Eadwig&#39;s, death in 959. With this, Edgar was King of Mercia, Northumbria and Wessex (the three most powerful kingdoms in England at that time), simultaneously and could be considered the first ruler of a United England. Some of his predecessors were Kings of All England by virtue of being King of Wessex and, at the same time, enjoying a temporary military ascendancy over the other kingdoms.<br /><br />He was formally crowned in 973 and received the ceremonial submission of all the other kings in Britain. He wisely recalled (St.) Dunstan from exile and made him Archbishop of Canterbury and his closest personal advisor. His reign was prosperous and peaceful and he is generally credited with the revival of the English church.<br /><br /> <br /> <!--IBF.ATTACHMENT_9030--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9030); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9030" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9030" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9031-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9031"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:43 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9031); return false;">#14</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9031 -->
+			<div class="postcolor">Edward II, the Martyr<br />(975-78 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Elder son of King Edgar, he succeeded to the throne as a boy of 12, and in so doing, aroused rival claims on behalf of his even younger half-brother, Æthelred II, the Unready. He was murdered by members of Æthelred&#39;s household at Corfe<br /> <br /> <!--IBF.ATTACHMENT_9031--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9031); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9031" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9031" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9032-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9032"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:43 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9032); return false;">#15</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9032 -->
+			<div class="postcolor">Ethelred II, the Unready (978-1016 AD)<br />................................................................  <br />  <br /><br /><br /> <br />He succeeded to the throne after the murder of his half-brother, Edward II, the Martyr, at the age of ten. His reign was plagued by poor advice from his personal favorites and suspicions of his complicity in Edward&#39;s murder. His was a rather long and ineffective reign, which was notable for little other than the payment of the Danegeld, an attempt to buy off the Viking invaders with money. The relentless invasions by the Danish Vikings, coupled with their ever-escalating demands for more money, forced him to abandon his throne in 1013. He fled to Normandy for safety, but was later recalled to his old throne at the death of Svein Forkbeard in 1014. He died in London in 1016.<br /><br /> <br /> <!--IBF.ATTACHMENT_9032--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9032); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9032" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9032" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9033-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9033"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:44 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9033); return false;">#16</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9033 -->
+			<div class="postcolor">Edmund II, Ironside<br />(1016 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Edmund was King of England for only a few months. After the death of his father, Æthelred II, in April 1016, Edmund led the defense of the city of London against the invading Knut Sveinsson (Canute), and was proclaimed king by the Londoners. Meanwhile, the Witan (Council), meeting at Southampton, chose Canute as King. After a series of inconclusive military engagements, in which Edmund performed brilliantly and earned the nickname &quot;Ironside&quot;, he defeated the Danish forces at Oxford, Kent, but was routed by Canute&#39;s forces at Ashingdon, Essex. A subsequent peace agreement was made, with Edmund controlling Wessex and Canute controlling Mercia and Northumbria. It was also agreed that whoever survived the other would take control of the whole realm. Unfortunately for Edmund, he died in November, 1016, transferring the Kingship of All England completely to Canute.<br /><br /><br /> <br /> <!--IBF.ATTACHMENT_9033--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9033); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9033" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9033" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9034-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9034"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:45 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9034); return false;">#17</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9034 -->
+			<div class="postcolor">Svein I, Haraldsson Forkbeard (1014 AD)<br />................................................................  <br />  <br /><br /><br /> <br />After deposing his father, Harald Gormsson, Blue-Tooth, from the throne, Svein became king of Denmark in 985. From 994, on, he made a career out of attacking England and received the notorious Danegeld paid by Æthelred II. In 1013, Svein returned to England, not for more Danegeld, but with the idea of capturing the throne. On this expedition, he took with him, his son, Knut Sveinsson, who would later rule England as Canute I. The thought of engaging Svein and his son, Knut, in battle apparently did not thrill Æthelred, and caused him to vacate his throne in favor of a safe haven in Normandy. The vacant throne was seized by Svein, who held it for a mere five weeks. He died in February, 1014.<br /><br /> <br /> <!--IBF.ATTACHMENT_9034--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9034); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9034" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9034" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9035-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9035"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:45 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9035); return false;">#18</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9035 -->
+			<div class="postcolor">Canute (Cnut) I<br />(1016-35 AD)<br />................................................................  <br />  <br /><br /><br /> <br />With the death of his father Svein Forkbeard, Canute (Knut Sveinsson) withdrew from England to Denmark. There, he gathered his forces, came back to England in 1015 and took control of virtually the whole country, except for the city of London. At the death of Æthelred II, in 1016, the Londoners chose Edmund II as their king, but the Witan had chosen Canute. A series of engagements with Edmund followed, with Canute defeating Edmund at Ashington, Essex. A treaty was made between them calling for a partition of England, which would continue in force until one of their deaths, at which time all lands would revert to the survivor. Canute had only a month to wait to become king, since Edmund II died in November of 1016.<br /><br />Canute consolidated his power by eliminating all claimants to the throne from the House of Wessex, through either banishment or execution. He had a son by his English mistress Ælgifu, Harald Harefoot, who would be regent at Canute&#39;s death and then, king for a short time. Canute got rid of his mistress and took Æthelred&#39;s widow, Emma, to be his lawfully wedded wife. Their union produced a legitimate son, Hardicanute, who would later rule as Canute II. <br /><br />Canute&#39;s reign was a strong and effective one. He brought with him security from foreign invasion and he ruled justly and well. He was considered a friend of the English church and was generous toward it. At his death, he was buried in Winchester Cathedral.<br /><br /><br /> <br /> <!--IBF.ATTACHMENT_9035--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9035); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9035" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9035" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9036-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9036"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:46 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9036); return false;">#19</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2">
+			<!-- THE POST 9036 -->
+			<div class="postcolor">Harald I, Harefoot<br />(1035-40 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Harald Harefoot was Regent and King of England, and the son of Canute and Ælgifu. He assumed regency at the death of Canute in the stead of his half-brother, Hardicanute, who was then King of Denmark and the legitimate heir to the throne of England. In 1037, Harald was elected king and ruled until he died in 1040, just when his half-brother was preparing to invade England to claim his rightful crown.<br /><br /> <br /> <!--IBF.ATTACHMENT_9036--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9036); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9036" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9036" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!--Begin Msg Number 9037-->
+<table cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%"><a name="entry9037"></a><span class="normalname"><a href='http://www.zootek.thecrazyturtle.com/forums/index.php?showuser=4'>Professor Paul</a></span></td>
+		<td class="row2" valign="top" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/purplerain/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Oct 7 2005, 02:47 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(9037); return false;">#20</a>				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+        		<br /><br />
+        		Official Zootek Zoologist<br />
+        		<img src="style_images/1/folder_team_icons/profpaw.png" alt="Group Icon" /><br /><br />
+        		Group: Professor Emeritus<br />
+        		Posts: 887<br />
+      Monkey Biscuits: 4,435<br />																		  
+      <br />
+                            
+                          <br />
+                          <br />
+                          <br />
+                          <br />
+        		Joined: 31-August 05<br />
+        		From: North Norfolk,in Britain<br />
+        		Member No.: 4<br /><br />
+        		 
+        	</span><br />
+        	<img src="style_images/purplerain/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1">
+			<!-- THE POST 9037 -->
+			<div class="postcolor">Canute (Cnut) II, Hardicanute (1040-42 AD)<br />................................................................  <br />  <br /><br /><br /> <br />Hardicanute took the throne of Denmark at the death of his father Canute, in 1035. He was also the rightful heir to England&#39;s throne, but was prevented from coming there to claim it. Meanwhile, his illegitimate half-brother, Harold Harefoot, was made king in 1037. Hardicanute launched an expedition to claim the throne, but Harold died before he could arrive. Upon his arrival in England, he was elected king. Thereupon, he levied a punishing &quot;fleet-tax&quot; on the people to pay for the expenses of his unnecessary expedition. He was personally disliked and his reign was short and unsuccessful. He died of convulsions at a drinking party in June, 1042.<br /><br /> <br /> <!--IBF.ATTACHMENT_9037--></div>
+				
+			<!-- THE POST -->
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><img src='style_images/purplerain/p_online.gif' border='0'  alt='User is online!' /><a href="javascript:PopUp('http://www.zootek.thecrazyturtle.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=4','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src='style_images/purplerain/p_card.gif' border='0'  alt='Profile Card' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=4"><img src='style_images/purplerain/p_pm.gif' border='0'  alt='PM' /></a><!----></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				<a href="javascript:scroll(0,0);"><img src='style_images/purplerain/p_up.gif' border='0'  alt='Go to the top of the page' /></a>
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(9037); return false;" title="Toggle multiquote addition"><img src="style_images/purplerain/p_mq_add.gif" name="mad_9037" alt="+" /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256&amp;qpid=9037" title="Reply directly to this post"><img src='style_images/purplerain/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2"><!-- no content --></td>
+</tr>
+</table><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showforum=57" style='font-weight: bold;text-decoration:none'>United Kingdom</a>
+	&middot; <a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://www.zootek.thecrazyturtle.com/forums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="57" />
+			<input type="hidden" name="topic" value="1256" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br /><table cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div><span class="pagelink"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256',66,20);">4 Pages</a></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=20" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=40" title="3">3</a></span>&nbsp;<span class="pagelink"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=20" title="Next page">&gt;</a></span>&nbsp;<span class="pagelinklast"><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?showtopic=1256&amp;st=60" title="Go to last page">&raquo;</a></span>&nbsp;</div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=02&amp;f=57&amp;t=1256"><img src='style_images/purplerain/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/purplerain/t_options.gif' border='0'  alt='Topic Options' /></a><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=00&amp;f=57" title="Start a new topic"><img src='style_images/purplerain/t_new.gif' border='0'  alt='Start new topic' /></a><!--<a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Post&amp;CODE=10&amp;f=57"><img src='style_images/purplerain/t_poll.gif' border='0'  alt='Start Poll' /></a>--></td>
+	</tr>
+</table>
+<div class="borderwrap">
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id="topic_open" style="display: none; z-index: 2;">
+	<br />
+	<div class="borderwrap">
+		<div class="maintitle"><img src='style_images/purplerain/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+		<div class="tablepad">
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=57&amp;t=1256">Track this topic</a></b><br />
+			<span class="desc">Receive email notification when a reply has been made to this topic and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Track&amp;f=57&amp;type=forum">Subscribe to this forum</a></b><br />
+			<span class="desc">Receive email notification when a new topic is posted in this forum and you are not active on the board.</span><br /><br />
+			<b><a href="http://www.zootek.thecrazyturtle.com/forums/index.php?act=Print&amp;client=choose&amp;f=57&amp;t=1256">Download / Print this Topic</a></b><br />
+			<span class="desc">Download this topic in different formats or view a printer friendly version.</span>
+		</div>
+	</div>
+</div>
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zootek.thecrazyturtle.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="3">Tek News Desk</option>
+<option value="4">&nbsp;&nbsp;&#0124;-- Website Discussion</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Signature Images</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- Arcade and IBStore Discussion</option>
+<option value="6">Zoo Tycoon 1 - The First ZT Game</option>
+<option value="7">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="50">&nbsp;&nbsp;&#0124;---- ZT1 Wishlist</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- Zoo Tycoon 1 Articles</option>
+<option value="65">&nbsp;&nbsp;&#0124;---- ZooTek Download Lists</option>
+<option value="10">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="11">&nbsp;&nbsp;&#0124;-- APE</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Current Projects</option>
+<option value="13">Zoo Tycoon 2</option>
+<option value="14">&nbsp;&nbsp;&#0124;-- General Discussion</option>
+<option value="15">&nbsp;&nbsp;&#0124;-- Screenshots</option>
+<option value="16">&nbsp;&nbsp;&#0124;-- Wish Lists</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- Game Support</option>
+<option value="18">Downloads and Resources</option>
+<option value="19">&nbsp;&nbsp;&#0124;-- New Zootek Downloads</option>
+<option value="20">&nbsp;&nbsp;&#0124;-- Zootek Downloads discussion</option>
+<option value="21">&nbsp;&nbsp;&#0124;-- Other Zoo Tycoon fansites</option>
+<option value="22">Zootek Clubs &amp; Contests</option>
+<option value="23">&nbsp;&nbsp;&#0124;-- General Club Area</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Critter Keepers of the Zootek Ark</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- The Dragon Riders</option>
+<option value="26">&nbsp;&nbsp;&#0124;---- The Llama Stealing Moose</option>
+<option value="52">&nbsp;&nbsp;&#0124;---- The Lion&#39;s Pride</option>
+<option value="27">&nbsp;&nbsp;&#0124;-- Contests</option>
+<option value="28">Tek Life</option>
+<option value="29">&nbsp;&nbsp;&#0124;-- Introductions</option>
+<option value="30">&nbsp;&nbsp;&#0124;-- Member Chat</option>
+<option value="48">&nbsp;&nbsp;&#0124;---- Literary Work</option>
+<option value="31">&nbsp;&nbsp;&#0124;-- Prof. Paul&#39;s Study</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- Posts Gone Wild</option>
+<option value="33">&nbsp;&nbsp;&#0124;-- Game Tek</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- Pc Games</option>
+<option value="35">&nbsp;&nbsp;&#0124;---- Game Cube</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- PS2</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- XBox</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- The Kitchen Sink</option>
+<option value="39">&nbsp;&nbsp;&#0124;-- Tek Garden Club</option>
+<option value="40">&nbsp;&nbsp;&#0124;-- Computers &amp; PC Support</option>
+<option value="51">&nbsp;&nbsp;&#0124;-- Investigative Reports</option>
+<option value="55">&nbsp;&nbsp;&#0124;-- BooTek Oktoberfest</option>
+<option value="64">&nbsp;&nbsp;&#0124;-- ZooTek Art Gallery</option>
+<option value="56">ZooTek International</option>
+<option value="57" selected="selected">&nbsp;&nbsp;&#0124;-- United Kingdom</option>
+<option value="58">&nbsp;&nbsp;&#0124;-- Ireland</option>
+<option value="59">&nbsp;&nbsp;&#0124;-- Sweden</option>
+<option value="60">&nbsp;&nbsp;&#0124;-- Canada</option>
+<option value="61">&nbsp;&nbsp;&#0124;-- New Zealand</option>
+<option value="62">&nbsp;&nbsp;&#0124;-- The Netherlands</option>
+<option value="63">&nbsp;&nbsp;&#0124;-- United States</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t1256.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 12th November 2005 - 04:49 AM</td>
+	</tr>
+</table>
+
+ <div align="center"><font color='#E6E8FA'><b>"ZooTek originally founded by LAwebTek"</b></font></a></div>
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	<a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>Invision Power Board</a>
+        				  	v2.0.4 &copy; 2005 &nbsp;IPS, Inc.
+        				  <br />Licensed to: thecrazyturtle.com</div></div>
+        				   <!-- / Copyright -->
+</div>
+</body> 
+</html>

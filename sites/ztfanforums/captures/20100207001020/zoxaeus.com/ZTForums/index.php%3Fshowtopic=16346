@@ -1,0 +1,3388 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>SaF Animal Coding Tutorial - Zoo Tycoon Unleashed Forums</title>
+ 
+<style type="text/css">
+	html
+{
+	overflow-x: auto;
+	background-color: #540604;
+}
+
+body
+{
+	background: #540604;
+	color: #c59e35;
+	font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+	font-size: 11px;
+	line-height: 135%;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background-color: #540604;
+}
+
+.ipbtable
+{
+	width: 100%;
+	color: #c59e35;
+	background-color: #7d0b08;
+}
+
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{
+	background: transparent;
+	color: #222;
+	font-size: 11px;
+	line-height: 135%;
+}
+
+.ipbtable td,
+.divpad
+{
+	padding: 5px;
+}
+
+td.nopad
+{
+	padding: 0;
+}
+
+th
+{
+	text-align: left;
+}
+
+form
+{
+	display: inline;
+	margin: 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+img
+{
+	border: 0;
+	vertical-align: middle;
+}
+
+a:link,
+a:visited,
+a:active
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: underline;
+}
+
+a:hover
+{
+	background: transparent;
+	color: #34498B;
+}
+
+#ipbwrapper
+{
+	margin: 20px auto 20px auto;
+	text-align: left;
+	width: 85%;
+}
+
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast
+{
+	background: #F0F5FA;
+	border: 1px solid #072A66;
+	padding: 1px 3px 1px 3px;
+}
+
+.pagelinklast,
+.minipagelinklast
+{
+	background: #DFE6EF;
+}
+
+.pagecurrent
+{
+	background: #FFC9A5;
+}
+
+.minipagelink,
+.minipagelinklast
+{
+	border: 1px solid #C2CFDF;
+	font-size: 10px;
+	margin: 0 1px 0 0;
+}
+
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link
+{
+	text-decoration: none;
+}
+
+.fauxbutton
+{
+	background: #BFCDE0;
+	border: 1px solid #072A66;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px;
+}
+
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active
+{
+	color: #222 !important;
+	text-decoration: none;
+}
+
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active
+{
+	background: transparent;
+	font-size: 10px;
+	color: #7d0b08;
+	line-height: 135%;
+	margin: 2px 0 0 0;
+	padding: 0;
+	background-color: #f8f1de;
+}
+
+.searchlite
+{
+	background-color: yellow;
+	font-weight: bold;
+	color: red;
+}
+
+.activeusers
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	color: #000;
+	margin: 0px;
+	padding: 1px;
+}
+
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+	font-style: italic;
+	text-decoration: none;
+	border-bottom: 1px dotted black;
+}
+
+fieldset.search
+{
+	line-height: 150%;
+	padding: 6px;
+}
+
+label
+{
+	cursor: pointer;
+}
+
+img.attach
+{
+	background: #808080 url(style_images/Unleashed_images/click2enlarge.gif) no-repeat top right;
+	border: 1px solid #808080;
+	margin: 0 2px 0 0;
+	padding: 11px 2px 2px 2px;
+}
+
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+	border: 1px solid #072A66;
+	margin: 2px;
+}
+
+.thumbwrapp
+{
+	border: 2px solid #660707;
+}
+
+.fullimagewrap
+{
+	background: #F5F9FD;
+	text-align: center;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+.thumbwrap h4,
+.thumbwrapp h4
+{
+	background: #DDE6F2;
+	border: 0 !important;
+	border-bottom: 1px solid #5176B5 !important;
+	color: #5176B5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.thumbwrap p,
+.thumbwrapp p
+{
+	background: #EEF2F7 !important;
+	border: 0 !important;
+	border-top: 1px solid #5176B5 !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrap p.alt,
+.thumbwrapp p.alt
+{
+	background: #DFE6EF !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	text-align: left;
+}
+
+.thumbwrapp p.pin
+{
+	background: #EFDFDF !important;
+	text-align: center !important;
+}
+
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach
+{
+	background: #FFF url(style_images/Unleashed_images/img_larger.gif) no-repeat bottom right;
+	border: 1px solid #072A66;
+	margin: 5px;
+	padding: 2px 2px 10px 2px;
+}
+
+li.helprow
+{
+	margin: 0 0 10px 0;
+	padding: 0;
+}
+
+ul#help
+{
+	padding: 0 0 0 15px;
+}
+
+.warngood,
+.warnbad
+{
+	color: #0B9500;
+	font-weight: bold;
+}
+
+.warnbad
+{
+	color: #DD0000;
+}
+
+#padandcenter
+{
+	margin: 0 auto 0 auto;
+	padding: 14px 0 14px 0;
+	text-align: center;
+}
+
+#profilename
+{
+	font-size: 28px;
+	font-weight: bold;
+}
+
+#photowrap
+{
+	padding: 6px;
+}
+
+#phototitle
+{
+	border-bottom: 1px solid #000;
+	font-size: 24px;
+}
+
+#photoimg
+{
+	margin: 15px 0 0 0;
+	text-align: center;
+}
+
+#ucpmenu,
+#ucpcontent
+{
+	background: #F5F9FD;
+	border: 1px solid #345487;
+	line-height: 150%;
+	background-color: #7d0b08;
+}
+
+#ucpmenu p
+{
+	margin: 0;
+	padding: 2px 5px 6px 9px;
+}
+
+#ucpmenu a:link, 
+#ucpmenu a:active, 
+#ucpmenu a:visited
+{
+	text-decoration: none;
+}
+
+#ucpcontent
+{
+	width: auto;
+	background-color: #7d0b08;
+}
+
+#ucpcontent p
+{
+	margin: 0;
+	padding: 10px;
+}
+
+.activeuserstrip
+{
+	background: #BCD0ED;
+	padding: 6px;
+	color: #c59e35;
+	background-color: #540604;
+}
+
+.signature
+{
+	background: transparent;
+	color: #339;
+	font-size: 10px;
+	line-height: 150%;
+}
+
+.postdetails
+{
+	font-size: 10px;
+	line-height: 140%;
+}
+
+.postcolor
+{
+	font-size: 12px;
+	line-height: 160%;
+}
+
+.normalname
+{
+	color: #003;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.normalname a:link, 
+.normalname a:visited, 
+.normalname a:active
+{
+	font-size: 12px;
+}
+
+.post1,
+.bg1
+{
+	background: #F5F9FD;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.post2,
+.bg3
+{
+	background: #EEF2F7;
+	color: #540604;
+	background-color: #F8F1DE;
+}
+
+.row2shaded,
+.post1shaded
+{
+	background-color: #C59E35;
+}
+
+.row4shaded,
+.post2shaded
+{
+	background-color: #F8F1DE;
+}
+
+.row1
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.row2
+{
+	background: #E4EAF2;
+	color: #7D0B08;
+	background-color: #F8F1DE;
+}
+
+.rowhighlight
+{
+	background-color: #FFF9BA;
+}
+
+.darkrow1
+{
+	background: #BCD0ED;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.darkrow3
+{
+	background: #D1DCEB;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.plainborder,
+.tablefill,
+.tablepad
+{
+	background: #F5F9FD;
+	border: 1px solid #C59E35;
+}
+
+.tablefill,
+.tablepad
+{
+	padding: 6px;
+}
+
+.tablepad
+{
+	border: 0 !important;
+}
+
+.wrapmini
+{
+	float: left;
+	line-height: 1.5em;
+	width: 25%;
+}
+
+.pagelinks
+{
+	float: left;
+	line-height: 1.2em;
+	width: 35%;
+}
+
+.desc
+{
+	font-size: 11px;
+	color: #7D0B08;
+}
+
+.lastaction
+{
+	font-size: 10px;
+	color: #434951;
+}
+
+.edit
+{
+	font-size: 9px;
+}
+
+.thin
+{
+	border: 1px solid #FFF;
+	border-left: 0;
+	border-right: 0;
+	line-height: 150%;
+	margin: 2px 0 2px 0;
+	padding: 6px 0 6px 0;
+}
+
+.calmonths
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 5px 0 5px 0;
+	padding: 8px;
+	text-align: center;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.weekday
+{
+	font-size: 14px;
+	font-weight: bold;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calmonths a
+{
+	text-decoration: none;
+	color: #7D0B08;
+	background-color: #C59E35;
+}
+
+.calday,
+.calweekday
+{
+	background: #DFE6EF;
+	color: #7D0B08;
+	font-size: 11px;
+	font-weight: bold;
+	margin: 0;
+	padding: 4px;
+	text-align: right;
+	background-color: #C59E35;
+}
+
+.calweekday
+{
+	border-right: 1px solid #AAA;
+	color: #7D0B08;
+	font-size: 14px;
+	padding: 6px;
+	text-align: center;
+	background-color: #C59E35;
+}
+
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	background: #F8F1DE;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+.celltodayshaded,
+.celldateshaded
+{
+	background: #7D0B08;
+}
+
+.mcellblank,
+.mcelldate,
+.mcelltoday
+{
+	height: auto;
+}
+
+.cellblank,
+.mcellblank
+{
+	background: #C59E35;
+	color: #7D0B08;
+}
+
+.celltoday,
+.celltodayshaded,
+.mcelltoday
+{
+	border: 2px solid #8B0000;
+}
+
+.calranged
+{
+	border: 2px outset #C2CFDF;
+	background: #C2CFDF;
+	padding: 4px;
+}
+
+.calitem
+{
+	border-bottom: 1px dotted #C2CFDF;
+	padding: 4px;
+}
+
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 11px;
+	margin: 5px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+select
+{
+	margin: 0px;
+}
+
+.input-checkbox
+{
+	border: none;
+}
+
+.input-warn,
+.input-warn-content
+{
+	border: 1px solid #C00;
+}
+
+.input-ok,
+.input-ok-content
+{
+	border: 1px solid #0C0;
+}
+
+.input-warn-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #FCC;
+}
+
+.input-ok-content
+{
+	padding: 4px;
+	margin: 4px;
+	background-color: #CFC;
+}
+
+.input-text
+{
+	color: #900;
+}
+
+input.button
+{
+	margin: 0;
+	width: auto;
+	cursor: pointer;
+}
+
+optgroup option
+{
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.codebuttons
+{
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 10px;
+	vertical-align: middle;
+	margin: 2px;
+}
+
+.textarea,
+.searchinput,
+.button,
+.gobutton
+{
+	background: #FFF;
+	border: 1px solid #4C77B6;
+	color: #000;
+	font-family: Verdana, Helvetica, Sans-Serif;
+	font-size: 11px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+.button
+{
+	background: #DFE6EF;
+}
+
+.gobutton
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.radiobutton,
+.checkbox,
+.helpbox
+{
+	border: 0;
+	vertical-align: middle;
+	background: transparent;
+}
+
+.formtable
+{
+	background: transparent;
+}
+
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright
+{
+	background: #F5F9FD;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	border-left: 0;
+	font-weight: bold;
+	margin: 1px 0 0 0;
+	padding: 6px;
+	width: 25%;
+}
+
+.formtable td.wider,
+.pformleftw,
+.pformright
+{
+	width: 40%;
+}
+
+.formtable td.formright,
+.pformright
+{
+	border-right: 0px;
+	font-weight: normal;
+	width: auto;
+}
+
+.formtable td.formtitle,
+.formsubtitle
+{
+	background: #D1DCEB;
+	border: 1px solid #9FB9D4;
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.formsubtitle
+{
+	border: 0;
+	color: #D59E35;
+	font-weight: bold;
+	padding: 5px;
+	background-color: #7D0B08;
+}
+
+.formtable td.formstrip
+{
+	background: #DDE8F2;
+	border: 1px solid #9FB9D4;
+	border-left: 0;
+	border-right: 0;
+	font-weight: normal;
+}
+
+.quotetop
+{
+	background: #E4EAF2 url(style_images/Unleashed_images/css_img_quote.gif) no-repeat right;
+	border: 1px dotted #000;
+	border-bottom: 0;
+	border-left: 4px solid #8394B2;
+	color: #000;
+	font-weight: bold;
+	font-size: 10px;
+	margin: 2px auto 0 auto;
+	padding: 3px;
+}
+
+.quotemain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	border-left: 4px solid #8394B2;
+	border-top: 0;
+	color: #465584;
+	padding: 4px;
+	margin: 0 auto 0 auto;
+}
+
+.codetop,
+.sqltop,
+.htmltop
+{
+	background: #FDDBCC url(style_images/Unleashed_images/css_img_code.gif) no-repeat right;
+	color: #000;
+	font-weight: bold;
+	margin: 0 auto 0 auto;
+	padding: 3px;
+}
+
+.codemain,
+.sqlmain,
+.htmlmain
+{
+	background: #FAFCFE;
+	border: 1px dotted #000;
+	color: #465584;
+	font-family: Courier, Courier New, Verdana, Arial;
+	margin: 0 auto 0 auto;
+	padding: 2px;
+}
+
+#QUOTE,
+#CODE
+{
+	background: #FAFCFE;
+	border: 1px solid #000;
+	color: #465584;
+	font-family: Verdana, Arial;
+	font-size: 11px;
+	padding: 2px;
+	white-space: normal;
+}
+
+#CODE
+{
+	font-family: Courier, Courier New, Verdana, Arial;
+}
+
+.cleared
+{
+	clear: both;
+}
+
+.borderwrap,
+.borderwrapm
+{
+	background: #FFF;
+	border: 1px solid #072A66;
+	padding: 0px;
+	margin: 0px;
+}
+
+.borderwrapm
+{
+	margin: 5px;
+}
+
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse
+{
+	background: url(style_images/Unleashed_images/tile_cat.gif);
+	border: 1px solid #C59E35;
+	border-bottom: 1px solid #C59E35;
+	color: #F8F1DE;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+	background-color: #C59E35;
+}
+
+.maintitle td
+{
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.maintitlecollapse
+{
+	border: 1px solid #FFF;
+	color: #F8F1DE;
+	background-color: #C59E35;
+}
+
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p
+{
+	background: transparent !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	color: #F8F1DE;
+}
+
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members
+{
+	float: right;
+	width: auto !important;
+	color: #F8F1DE;
+}
+
+.maintitle a:link, 
+.maintitle a:visited,
+.maintitlecollapse a:link, 
+.maintitlecollapse a:visited
+{
+	background: transparent;
+	color: #F8F1DE;
+	text-decoration: none;
+}
+
+.maintitle a:hover, 
+.maintitle a:active,
+.maintitlecollapse a:hover, 
+.maintitlecollapse a:active
+{
+	background: transparent;
+	color: #F1F1F1;
+}
+
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+.subtitlediv
+{
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	text-align: right;
+}
+
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited, 
+.subtitlediv a:visited, 
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover
+{
+	background: transparent;
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.borderwrap h4
+{
+	background: #DDE6F2;
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	border-top: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.borderwrap p
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	margin: 5px;
+	padding: 10px;
+	text-align: left;
+}
+
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1
+{
+	background: #7D0B08 !important;
+	border: 1px solid #FFF;
+	border-top: 1px solid #5176B5;
+	margin: 0px !important;
+	padding: 5px !important;
+	text-align: center;
+}
+
+td.formbuttonrow
+{
+	border-bottom: 0;
+	border-left: 0;
+	border-right: 0;
+}
+
+.borderwrap p.formbuttonrow1
+{
+	background: #F9F9F9 !important;
+	border: 0;
+	border-top: 1px solid #CCC;
+}
+
+.bar,
+.barb,
+.barc
+{
+	background: #7D0B08;
+	border: 1px solid #C59E35;
+}
+
+.barc
+{
+	border-bottom: 0;
+}
+
+.bar p,
+.barb p,
+.barc p
+{
+	background: transparent;
+	border: 0;
+	color: #222;
+	font-size: 11px;
+	margin: 0;
+	padding: 5px;
+	text-align: left;
+}
+
+.barb p
+{
+	text-align: right;
+}
+
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs
+{
+	float: right;
+}
+
+.barb p.over,
+.barb p.overs
+{
+	float: left;
+}
+
+.bar p.overs,
+.barb p.overs,
+.barc p.overs
+{
+	position: relative;
+	top: 5px;
+}
+
+.catend
+{
+	background: #8394B2;
+	color: #7D0B08;
+	font-size: 1px;
+	height: 5px;
+	background-color: #C59E35;
+}
+
+.newslink
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 0;
+	width: 100%;
+	color: #C59E35;
+}
+
+.newslink td
+{
+	color: #C59E35;
+	font-size: 10px;
+	padding: 5px 5px 5px 10px;
+	background-color: #7D0B08;
+}
+
+.newslink span
+{
+	background: transparent;
+	color: #C59E35;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.newslink input
+{
+	background: #FFF;
+	border: 1px solid #999;
+	color: #072A66;
+	font-size: 10px;
+	padding: 3px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.newslink input.button
+{
+	background: transparent;
+	border: 0;
+	color: #072A66;
+	vertical-align: middle;
+}
+
+.fieldwrap
+{
+	background: #F9F9F9;
+	border: 1px solid #CCC;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+	text-align: left;
+}
+
+.fieldwrap h4
+{
+	background: #EEE;
+	border: 1px solid #CCC;
+	border-left: 0;
+	border-right: 0;
+	color: #444;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	border-top: 0;
+	margin: 5px;
+	padding: 0;
+}
+
+.errorwrap h4
+{
+	background: #E3C0C0;
+	border: 1px solid #992A2A;
+	border-left: 0;
+	border-right: 0;
+	color: #992A2A;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0;
+	padding: 5px;
+}
+
+.errorwrap p
+{
+	background: transparent;
+	border: 0;
+	color: #992A2A;
+	margin: 0;
+	padding: 8px;
+}
+
+.ruleswrap
+{
+	background: #F2DDDD;
+	border: 1px solid #992A2A;
+	color: #992A2A;
+	margin: 5px 0 5px 0;
+	padding: 5px;
+}
+
+#redirectwrap
+{
+	background: #540604;
+	border: 1px solid #C59E35;
+	margin: 200px auto 0 auto;
+	text-align: left;
+	width: 500px;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#redirectwrap h4
+{
+	background: #D0DDEA;
+	border-bottom: 1px solid #C59E35;
+	color: #540604;
+	font-size: 14px;
+	margin: 0;
+	padding: 5px;
+	background-color: #C59E35;
+}
+
+#redirectwrap p
+{
+	margin: 0;
+	padding: 5px;
+	color: #540604;
+	background-color: #7D0B08;
+}
+
+#redirectwrap p.redirectfoot
+{
+	background: #E3EBF4;
+	border-top: 1px solid #C2CFDF;
+	text-align: center;
+	color: #540604;
+	background-color: #C59E35;
+}
+
+#gfooter
+{
+	background: #8394B2;
+	margin: 5px 0 5px 0;
+	padding: 0;
+	width: 100%;
+	background-color: #540604;
+	color: #C59E35;
+}
+
+#gfooter td
+{
+	color: #FFF;
+	font-size: 10px;
+	padding: 4px;
+}
+
+#gfooter a:link,
+#gfooter a:visited
+{
+	color: #FFF;
+}
+
+#logostrip
+{
+	background: #540604;
+	border: 0px solid #C59E35;
+	height: 250px;
+	width: 850px	margin;
+	padding: 0;
+	text-align: center;
+	background-color: #540604;
+}
+
+#logographic
+{
+	background: transparent url(style_images/Unleashed_images/logo4.gif) no-repeat left;
+	height: 68px;
+	margin: 0;
+	padding: 0;
+}
+
+#submenu
+{
+	background: #7D0B08;
+	border: 2px solid #C59E35;
+	border-top: 0;
+	color: #C59E35;
+	margin: 0;
+	height: 29px;
+	text-align: right;
+	background-color: #7D0B08;
+}
+
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub-lite.gif);
+	float: right;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 0.5px;
+	margin: 0px;
+	padding: 7px 0 7px 0;
+	width: auto;
+	border-left: 1px solid #dce3ee;
+	color: #C59E35;
+}
+
+.ipb-top-left-link
+{
+	float: left;
+	border-left: 0px;
+	border-right: 1px solid #dce3ee;
+}
+
+.ipb-top-left-link a:link, 
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link, 
+.ipb-top-right-link a:visited
+{
+	background: transparent;
+	color: #C59E35;
+	padding: 0 6px 0 6px;
+	text-decoration: none;
+}
+
+.ipb-top-left-link a:hover, 
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover, 
+.ipb-top-right-link a:active
+{
+	background: transparent;
+	color: #5176B5;
+}
+
+#userlinks,
+#userlinksguest
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	margin: 5px 0 5px 0;
+	padding: 0 5px 0 5px;
+	background-color: #7D0B08;
+}
+
+#userlinksguest
+{
+	background: #F4E7EA;
+	border: 1px solid #986265;
+	background-color: #7D0B08;
+}
+
+#userlinks p,
+#userlinksguest p
+{
+	background: transparent !important;
+	border: 0 !important;
+	font-size: 10px;
+	font-weight: normal;
+	letter-spacing: 0;
+	margin: 0 !important;
+	padding: 7px 0 7px 0;
+	text-align: right;
+}
+
+#userlinksguest p.pcen
+{
+	text-align: center;
+}
+
+#userlinks p.home,
+#userlinksguest p.home
+{
+	float: left;
+}
+
+#navstrip
+{
+	background: transparent;
+	color: #C59E45;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 5px 0;
+	padding: 14px 0px 8px 0px;
+}
+
+#navstrip a:link, 
+#navstrip  a:visited
+{
+	background: transparent;
+	color: #c59e35;
+	text-decoration: none;
+}
+
+#navstrip a:hover, 
+#navstrip a:active
+{
+	background: transparent;
+	color: #C59E35;
+}
+
+.toplinks
+{
+	background: transparent;
+	color: #C59E35;
+	margin: 0;
+	padding: 0 0 5px 0;
+	text-align: right;
+	background-color: #540604;
+}
+
+.toplinks span
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	border-bottom: 0;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0 10px 0 0;
+	padding: 5px;
+	background-color: #540604;
+}
+
+.copyright
+{
+	background: #EEE;
+	font-size: 11px;
+	margin: 0 0 5px 0;
+	padding: 8px;
+	background-color: #540604;
+}
+
+#print
+{
+	margin: 20px auto 20px auto;
+	padding: 0;
+	text-align: left;
+	width: 85%;
+}
+
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p
+{
+	color: #036;
+	font-size: 18px;
+	font-weight: bold;
+	margin: 0;
+	padding: 8px;
+}
+
+#print h2,
+#print h3,
+#print p
+{
+	border-bottom: 1px solid #999;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#print h3
+{
+	background: #F5F5F5;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0 0 10px 0;
+}
+
+#print h4
+{
+	background: #F9F9F9;
+	font-size: 11px;
+}
+
+#print p
+{
+	margin: 0 0 5px 0;
+	padding: 10px;
+}
+
+#print p.printcopy
+{
+	border: 0;
+	color: #000;
+	text-align: center;
+}
+
+.dny-edit-title
+{
+	border: 0px;
+	padding: 3px;
+	margin: 0px;
+	background: #D1DCEB;
+	color: #3A4F6C;
+}
+
+.tabon
+{
+	border-top: 1px solid #999;
+	border-left: 1px solid #999;
+	border-right: 1px solid #999;
+	background-color: #FFF;
+	padding: 8px;
+	padding-bottom: 9px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.taboff
+{
+	border-top: 1px solid #777;
+	border-left: 1px solid #777;
+	border-right: 1px solid #777;
+	background-color: #B5C3D9;
+	color: #333;
+	padding: 8px;
+	font-size: 10px;
+	float: left;
+	width: auto;
+	margin-top: 3px;
+}
+
+.tabon a:link, 
+.tabon a:visited, 
+.tabon a:active
+{
+	text-decoration: none;
+	color: #000;
+}
+
+.taboff a:link, 
+.taboff a:visited, 
+.taboff a:active
+{
+	text-decoration: none;
+	color: #333;
+}
+
+.mya-back
+{
+	background: #072A66;
+	margin: 1px;
+	padding: 1px;
+}
+
+.mya-content
+{
+	background: #FFF;
+	padding: 8px;
+	margin: 1px;
+	border: 1px solid #777;
+}
+
+.mya-content-tbl
+{
+	background: #F0F5FA;
+	border: 1px solid #777;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	margin: 1px;
+}
+
+.mya-fieldwrap
+{
+	background: transparent;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	padding: 4px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.iframeshim
+{
+	position: absolute;
+	display: none;
+	background: #FFF;
+	filter: alpha(opacity=0);
+	border: 0px;
+	width: auto;
+	height: auto;
+}
+
+.popupmenu,
+.popupmenu-new
+{
+	background: #F0F5FA;
+	border: 1px solid #C59E35;
+	text-align: left;
+	font-size: 10px;
+	white-space: nowrap;
+	color: #C59E35;
+	background-color: #540604;
+}
+
+.popupmenu-item
+{
+	padding: 5px;
+	white-space: nowrap;
+	border-bottom: 1px solid #C2CFDF;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popupmenu-item-last
+{
+	padding: 5px;
+	white-space: nowrap;
+	color: #000000;
+	font-weight: normal;
+}
+
+.popmenubutton-new,
+.popmenubutton
+{
+	width: 120px;
+	white-space: nowrap;
+	background-color: #540604;
+	border: 1px solid #C59E35;
+	color: #C59E35;
+	font-weight: bold;
+	float: right;
+	height: 18px;
+	text-align: center;
+	margin: 0px;
+	font-size: 11px;
+	padding: 3px;
+}
+
+.popmenubutton-new
+{
+	float: none;
+	width: auto;
+	text-align: left;
+	height: auto;
+	padding: 3px;
+	font-weight: normal;
+	background-color: #540604;
+	background-image: url(style_images/Unleashed_images/menu_action_down-padded.gif);
+	background-repeat: no-repeat;
+	background-position: right;
+}
+
+.popmenubutton-new-out
+{
+	padding: 4px;
+}
+
+.popupmenu-new
+{
+	background-color: #DFE6EF;
+}
+
+.popmenubutton a:link, 
+.popmenubutton a:visited,
+.popmenubutton-new a:link, 
+.popmenubutton-new a:visited,
+.popupmenu-item a:link, 
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link, 
+.popupmenu-item-last a:visited
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover, 
+.popupmenu-item-last a:hover
+{
+	color: #C59E35;
+	text-decoration: none;
+}
+
+.popupmenu-category
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	border-top: 1px solid #5176B5;
+	border-bottom: 1px solid #5176B5;
+	color: #C59E35;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0;
+	padding: 5px;
+}
+
+#loading-layer-inner
+{
+	width: 220px;
+	height: 28px;
+	padding: 18px 10px 10px 10px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #CCC #666 #666 #CCC;
+	background-color: #FCF8C7;
+}
+
+#ipd-msg-wrapper
+{
+	display: none;
+	width: 220px;
+}
+
+#ipd-msg-inner
+{
+	width: 100%;
+	height: 45px;
+	padding: 6px 4px 4px 4px;
+	margin: 0px;
+	text-align: center;
+	color: #000;
+	border: 1px solid;
+	border-color: #ccc #666 #666 #ccc;
+	background-color: #FCF8C7;
+	filter: alpha(opacity=75);
+	opacity: .75;
+}
+
+#ipd-msg-title
+{
+	width: 100%;
+	height: 20px;
+	margin: 0px;
+	padding: 6px 4px 4px 4px;
+	background: transparent url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #3A4F6C;
+	border-bottom: 0px;
+	color: #FFF;
+}
+
+.linked-image
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+}
+
+.resized-linked-image
+{
+	margin: 1px 0px 0px 0px;
+	padding: 0px;
+	background-color: #000;
+	border: 0px;
+	color: #FFF;
+	font-size: 10px;
+	width: auto;
+	-moz-border-radius-topleft: 7px;
+	-moz-border-radius-topright: 7px;
+}
+
+.resized-linked-image-zoom
+{
+	width: 200px;
+	height: 30px;
+	filter: alpha(opacity=85);
+	opacity: .85;
+	background-color: #FFF;
+	padding-top: 6px;
+	padding-left: 5px;
+	top: 0px;
+	left: 0px;
+	position: absolute;
+	display: none;
+}
+
+.post-edit-reason
+{
+	background: #E7EAEF;
+	margin-top: 9px;
+	margin-bottom: 0px;
+	padding: 4px;
+	color: #333;
+	font-size: 10px;
+	border: 1px solid #C5C7CD;
+	-moz-border-radius: 5px;
+	width: auto;
+	display: block;
+}
+
+.pp-name
+{
+	background: #F0F5FA;
+	border: 1px solid #C2CFDF;
+	margin: 0px;
+	padding: 10px;
+}
+
+.pp-name h3
+{
+	margin: 0px;
+	padding: 0px 0px 5px 0px;
+	font-size: 24px;
+}
+
+.pp-header
+{
+	background: transparent url(style_images/Unleashed_images/tile_sub.gif);
+	color: #3A4F6C;
+	font-size: 10px;
+	font-weight: bold;
+	margin: 0px 0px 1px 0px;
+	padding: 5px;
+}
+
+.pp-title
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-datebox
+{
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin: 0px;
+	font-size: 18px;
+	font-weight: bold;
+	line-height: 100%;
+	letter-spacing: -1px;
+	float: right;
+	width: auto;
+}
+
+.pp-datebox em
+{
+	color: #AAA;
+	font-weight: normal;
+	font-style: normal;
+}
+
+.pp-contentbox-back
+{
+	background-image: url(style_images/Unleashed_images/folder_profile_portal/pp-css-contentblock.gif);
+	background-repeat: repeat-x;
+	background-color: #ACBFD9;
+	padding: 6px;
+}
+
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #EEF2F7;
+	border: 1px solid #888888;
+	line-height: 140%;
+	padding: 8px;
+	margin-bottom: 6px;
+	height: 200px;
+	overflow: auto;
+	overflow-x: auto;
+}
+
+.pp-contentbox-entry-noheight-sel
+{
+	background-color: #FCECCD;
+}
+
+.pp-contentbox-entry-noheight-mod
+{
+	background-color: #FDF1DA;
+}
+
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+	height: auto;
+	margin-bottom: 1px;
+}
+
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 52px;
+	height: 52px;
+	text-align: center;
+	background: #FFFFFF;
+	border: 1px solid #555555;
+	padding: 4px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+	width: 27px;
+	height: 27px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+	float: right;
+}
+
+.pp-tiny-text
+{
+	color: gray;
+	font-size: 10px;
+}
+
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #F5F9FD;
+	padding: 6px;
+	border-bottom: 1px dotted #555555;
+	clear: both;
+	width: auto;
+	height: 60px;
+}
+
+.pp-mini-entry-noheight-shaded
+{
+	background-color: #E3DFE7;
+}
+
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+	height: auto;
+}
+
+.pp-tabclear,
+.pp-maintitle
+{
+	background: url(style_images/Unleashed_images/css_pp_header.gif);
+	border: 1px solid #FFF;
+	border-bottom: 1px solid #5176B5;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	margin: 0px;
+	padding: 8px;
+}
+
+.pp-tabclear
+{
+	border: 0px;
+	border-right: 1px solid #072A66;
+	border-left: 1px solid #072A66;
+}
+
+.pp-tabon
+{
+	border-top: 1px solid #3363A1;
+	border-left: 1px solid #072A66;
+	border-right: 1px solid #072A66;
+	background-color: #6696D6;
+	color: #FFFFFF;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_on.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-taboff,
+.pp-tabshaded
+{
+	border-top: 1px solid #759BC7;
+	border-left: 1px solid #759BC7;
+	border-right: 1px solid #759BC7;
+	background-color: #3363A1;
+	color: #3363A1;
+	padding: 8px;
+	float: left;
+	width: auto;
+	background-image: url(style_images/Unleashed_images/css_pp_tab_off.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	margin-top: 3px;
+	font-size: 10px;
+}
+
+.pp-tabshaded
+{
+	background-image: url(style_images/Unleashed_images/css_pp_tab_shaded.gif);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	color: #516795;
+	border-top: 1px solid #7f9BBC;
+	border-left: 1px solid #7f9BBC;
+	border-right: 1px solid #7f9BBC;
+}
+
+.pp-tabon a:link, 
+.pp-tabon a:visited, 
+.pp-tabon a:active
+{
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.pp-taboff a:link, 
+.pp-taboff a:visited, 
+.pp-taboff a:active,
+.pp-tabshaded a:link, 
+.pp-tabshaded a:visited, 
+.pp-tabshaded a:active
+{
+	text-decoration: none;
+	color: #3363A1;
+}
+
+.pp-tabwrap
+{
+	height: 34px;
+	margin: 0px;
+	padding: 0px;
+}
+
+
+</style> 
+<style type='text/css'>
+@import url( "http://zoxaeus.com/ZTForums/style_images/Unleashed_images/folder_editor_images/css_rte.css" );
+</style> 
+</head> 
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://zoxaeus.com/ZTForums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/Unleashed_images";
+ var ipb_input_f           = "213";
+ var ipb_input_t           = "16346";
+ var ipb_input_p           = "0";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset           = "iso-8859-1";
+ var ipb_myass_chars_lang  = "Not enough characters";
+ var ajax_load_msg		   = "Loading Content...";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ips_ipsclass.js'></script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/Unleashed_images/folder_js_skin/ips_menu_html.js'></script>
+<script type="text/javascript" src='cache/lang_cache/en/lang_javascript.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+var ipsclass = new ipsclass();
+ipsclass.init();
+ipsclass.settings['do_linked_resize'] = parseInt( "1" );
+ipsclass.settings['resize_percent']   = parseInt( "50" );
+//]]>
+</script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+	<div id="logostrip"><a href='http://zoxaeus.com/ZTForums/index.php?'><!--ipb.logo.start--><img src='style_images/20_ztu_banner.jpg' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+	<div id="submenu">
+		<!--ipb.leftlinks.start-->
+		
+				
+		
+	<div class='ipb-top-left-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=boardrules">Forum Rules & FAQs</a></div>
+
+		<!--ipb.leftlinks.end-->
+		<!--ipb.rightlinks.start-->
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Help">Help</a></div>
+		<div class='ipb-top-right-link' id="ipb-tl-search"><a href="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;f=213">Search</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=Members">Members</a></div>
+		<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?act=calendar">Calendar</a></div>
+		
+			<div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=munjpets">Munjpets</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=downloads">Downloads</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=arcade">Arcade</a></div><div class='ipb-top-right-link'><a href="http://zoxaeus.com/ZTForums/index.php?autocom=gallery">Gallery</a></div>
+		
+		<div class='popupmenu-new' id='ipb-tl-search_menu' style='display:none;width:210px'>
+			<form action="http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=01" method="post">
+				<input type='hidden' name='forums' id='gbl-search-forums' value='all' /> 
+				<input type="text" size="20" name="keywords" id='ipb-tl-search-box' />
+				<input class="button" type="image" style='border:0px' src="style_images/Unleashed_images/login-button.gif" />
+				
+					<br /><input type='checkbox' id='gbl-search-checkbox' value='1' onclick='gbl_check_search_box()' checked='checked' /> Search this forum only?
+				
+			</form>
+			<div style='padding:4px'>
+				<a href='http://zoxaeus.com/ZTForums/index.php?act=Search'>More Search Options</a>
+			</div>
+		</div>
+		<script type="text/javascript">
+			ipsmenu.register( "ipb-tl-search", 'document.getElementById("ipb-tl-search-box").focus();' );
+			gbl_check_search_box();
+		</script>
+		<!--ipb.rightlinks.end-->
+	</div>
+</div>
+
+<!-- / End board header -->
+
+<div id="userlinksguest">
+	<p class="pcen"><b>Welcome Guest</b> ( <a href="http://zoxaeus.com/ZTForums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://zoxaeus.com/ZTForums/index.php?act=Reg&amp;CODE=00">Register</a> )
+
+
+
+
+
+
+
+	</p>
+</div>
+<div id="navstrip"><img src='style_images/Unleashed_images/nav.gif' border='0'  alt='&gt;' />&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?act=idx'>Zoo Tycoon Unleashed Forums</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=212'>The Lab</a>&nbsp;>&nbsp;<a href='http://zoxaeus.com/ZTForums/index.php?showforum=213'>ZT2 Lab</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/Unleashed_images/p_mq_add.gif";
+var removequotebutton  = "style_images/Unleashed_images/p_mq_remove.gif";
+var unselectedbutton = "style_images/Unleashed_images/topic_unselected.gif";
+var selectedbutton   = "style_images/Unleashed_images/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+var js_no_empty_post = "You cannot submit an empty post";
+//-->
+</script>
+<script type="text/javascript" src="jscripts/ipb_topic.js"></script>
+<script type="text/javascript" src="jscripts/ips_text_editor_lite.js"></script>
+<script type='text/javascript'>
+//<![CDATA[
+topic_rate = new topic_rate();
+//]]>
+</script>
+<a name="top"></a>
+
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div>&nbsp;</div></td>
+		<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><img src='style_images/Unleashed_images/t_closed.gif' border='0'  alt='Closed Topic' /><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=213" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+
+<div class="borderwrap">
+	<div class="maintitle" style='padding:4px'>
+	<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+	<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+	<tr>
+	 <td width='99%' style='word-wrap:break-word;'><div><img src='style_images/Unleashed_images/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>SaF Animal Coding Tutorial</b>, by Shadow and Flame</div></td>
+	 
+	 <td width='1%' align='right' nowrap='nowrap'>
+		
+		
+			
+		
+		
+     </td>
+	 <td width='1%' align='right' nowrap='nowrap'>
+	    <div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src='style_images/Unleashed_images/menu_action_down.gif' alt='V' title='Open Menu' border='0' /></div>
+	 </td>
+	</tr>
+  </table>
+	 
+ </div>
+ <!--{IBF.POLL}-->
+<script type="text/javascript">
+<!--
+menu_build_menu(
+"topicmenu-options",
+new Array(   img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=16346'>Track this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=213&amp;t=16346'>Email this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=213&amp;t=16346'>Print this topic</a>",
+             img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=choose&amp;f=213&amp;t=16346'>Download this topic</a>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=213'>Subscribe to this forum</a>",
+ 			 "~~NODIV~~<div class='popupmenu-category' align='center'>Display Modes</div>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=threaded'>Switch to: Outline</a>",
+ 			 img_item + " <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=linear'>Standard</a></em></strong>",
+ 			 img_item + " <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=linearplus'>Switch to: Linear+</a>"
+	    ) );
+topic_rate.settings['allow_rating']       = parseInt("0");
+topic_rate.settings['default_rating']     = parseInt("0");
+topic_rate.settings['img_base_url']       = ipb_var_image_url + '/folder_topic_view';
+topic_rate.settings['div_rating_wrapper'] = 'topic-rating-wrapper';
+topic_rate.settings['text_rating_image']  = 'topic-rating-img-';
+topic_rate.languages['img_alt_rate']      = "Rate this topic, click on desired star to send rating";
+topic_rate.languages['rate_me']           = "Rate Topic:";
+topic_rate.init_rating_images();
+-->
+</script><!--Begin Msg Number 257778-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257778"></a>
+			
+				<div id="post-member-257778" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257778_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257778", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 09:40 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257778); return false;">#1</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-257778'>
+			<!-- THE POST 257778 -->
+			<div class="postcolor" id='post-257778'>
+				<i>This article is an original, copyrighted work and protected under copyright laws. Members have permission to print pages or email them to yourself for your own personal use, however, please do not distribute them without express permission from the author&#33;</i><br /><br /><b><!--sizeo:6--><span style="font-size:24pt;line-height:100%"><!--/sizeo-->The SaF Animal Coding Tutorial<!--sizec--></span><!--/sizec--></b><br /><i>by Shadow and Flame</i><br /><br />Hello ZT2 fans, what follows is a tutorial to help people to code animals for their own UCI (User Created Items). It does not include how to skin animals, that is covered in my other tutorial and in this one I will assume that you have already made the skin ready for your animal. Along with the re-skinning tutorial I have written, you should be able to produce a completely new animal for ZT2. Coding requires a lot of patience, be prepared for the animal to go wrong a few times before you get it right, even if you are sure that you&#8217;ve followed all the steps perfectly. If you have any questions or problems about this tutorial then you can pm me at Shadow and Flame at zoo tycoon unleashed or zoo tycoon design centre, or email me at shadow_and_flame@hotmail.co.uk and I will try to help you.<br /><br />Contents:<br /><br />1. Programs you will need.<br /><br />2. What are the files you&#8217;ve downloaded for?<br />          &#8226;Project names and base animals.<br /><br />3. The ai folder.<br />          &#8226;The animal ai.<br />          &#8226;The guest ai.<br /><br />4. The entities folder.<br />          &#8226;The sound .xml.<br />          &#8226;The animal file.<br />          &#8226;The &#8216;codename&#8217; file.<br />          &#8226;The entities&#8217; ai file.<br /><br />5. The lang folder.<br /><br />6. The ui folder.<br /><br />7. Getting the UCI in your game.<br /><br /><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>1. Programmes you will need.</b><!--sizec--></span><!--/sizec--><br /><br />&#8226;Notepad is a text editing program that should be on all computers with a windows operating system. This is used to open and edit several types of files, the .beh, .tsk, .bfm and .xml files.<br />&#8226;XVI32, a Hex editor. This allows you to open the .nif coding to change the name of the .dds skin the animal model puts over it. It is a free download here: <br />  <a href="http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm" target="_blank">http://www.chmaas.handshake.de/delphi/free...xvi32/xvi32.htm</a><br />&#8226;Winrah/winzip/any other file zipping programme. These will allow you to find the files you want from your ZT2 game files on your computer, and then to finally zip your UCI animal ready to be put in game. I<br /> personally use 7-zip which is easy to use, free and downloadable here: <br /> <a href="http://www.7-zip.org/download.html" target="_blank">http://www.7-zip.org/download.html</a><br />&#8226;Nifskope is not essential but will allow you to check if you have re-named your skins and .nif files correctly before you try the animal in game. Is a free download from here: <br /> <a href="http://www.niftools.org/wiki/index.php/NIF_File_Format_Library_and_Tools#NifSkope" target="_blank">http://www.niftools.org/wiki/index.php/NIF..._Tools#NifSkope</a><br />&#8226;The SaF Animal Coding Tutorial download available here. This contains all the files and folders you will need to make your UCI.
+				<br /><br /><span class='edit'>This post has been edited by <b>Shadow and Flame</b>: Sep 1 2009, 09:50 AM</span>
+				
+				<br />
+<div>
+	<strong><span class="edit">Attached File(s)</span></strong>
+	<div>
+		<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=26384" title="Download attachment" target="_blank"><img src="style_images/Unleashed_images/folder_mime_types/zip.gif" alt="Attached File" /></a>
+&nbsp;<a href="http://zoxaeus.com/ZTForums/index.php?act=attach&amp;type=post&amp;id=26384" title="Download attachment" target="_blank">SaF_Animal_Coding_Tutorial.zip</a> ( 1.36MB )
+<span class="desc">Number of downloads: 56</span><br /> 
+	</div>
+</div>
+<div>&nbsp;</div>
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257778); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257778" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257778" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257779-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257779"></a>
+			
+				<div id="post-member-257779" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257779_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257779", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 09:43 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257779); return false;">#2</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-257779'>
+			<!-- THE POST 257779 -->
+			<div class="postcolor" id='post-257779'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>2. What are the files you’ve downloaded for? </b><!--sizec--></span><!--/sizec--><br /><br />When you downloaded the files for this tutorial, it should have arrived in a zipped form, looking like three books bound together. Unzip these files, by right clicking it and selecting ‘extract here’ using your file zipping programme, and there should be four files each named ‘ai’, ‘entities’, ‘lang’ and ‘ui’ and 2 word documents, one containing this tutorial in case you cannot access the online version of the tutorial and the other called ‘location codes’ which you will need when doing the entities coding. <br />You will be editing these files to make your new animal, so you need to make a new file, named after the animal you are going to make, and then copy the four files into this new file you have just made (but NOT the word documents&#33;). This way, you have a blank copy to use in the future for other animals you may want to make. In this tutorial, I’m going to use the Golden Tabby Tiger I am making as an example for all the coding you are going to be doing, so the file I have created and copied the 4 folders into is called ‘Golden Tabby Tiger’.<br /><br />Now the files are mostly empty at the mo, and this is because you need to go through your ZT2 files on your computer to find and copy the files you need from the original ZT2 files into your new files you’ve just made. Don’t worry, in each of the sections I’ll tell you were to find the right files and which ones you need to copy and edit.<br /><br /><b>Project names and bases.</b><br />Before we get into some serious coding, there are a few important decisions to make about your project. Firstly, you need to decide what animal you are going to use as a base. This is very important, as you need to make sure that you choose an animal that has the most similar form and proportions to the one you want to turn it into, without meshing if you cannot mesh. Also, it is normally best if you try and use an animal from the original ZT2, as this means as many people as possible will be able to use your UCI. I know this is not always possible, but it is something to keep in mind. The more recent the expansion pack you get the animal you are basing your UCI on, the fewer people will be able to use the UCI.<br /><br />Then you need to decide on some names, which will remain the same through out your coding project. You should probably write them down so that if you get confused about the exact spelling, you can check easily what this the right way to spell it.<br /><br />1. The first name you need is the name that will be used in game to refer to the animal normally. This is the easiest name to come up with, as there are no limits on it. For my tiger, its ‘real name’ is ‘Golden Tabby Tiger’. Whenever I refer to the UCI’s ‘real name’, this is what I am talking about.<br /><br />2. The second name you need is called a ‘codename’. This must be different to the ‘real name’, and is usually the animals name in reverse. For my tiger project, the codename is ‘tigergolden’. This name will be heavily used in the coding process, it is extremely important that you use the same name each time you edit your project. For simplicities sake, it is best that it has no underscores ( like this _ ). Also, If you want your animal to appear in the right place in the adoption panel, use capital letters for the codename (hence if I use ‘TigerGolden’ the UCI will appear under T for tiger with the Bengal one). If you use lower case letters the UCI will appear at the end of the adoption list (which I actually prefer because it makes my UCIs easy to find&#33;) When ever I refer to the ‘codename’, this is what I’m talking about. I will also be referring to the ‘base codename’, which means the codename of the animal you have based your UCI on, in my case the ‘TigerBengal’.<br /><br />3. You will also need a name for putting the animal you make into the zoopedia index. I will refer to this as the ‘index name’. You only need it once, when you are writing the zoopedia coding, and it ensures the UCI animal is in the right place alphabetically in the zoopedia index. My tiger name will be ‘Tiger, Golden Tabby’ as this is the style in which ZT2 orders its zoopedia entries.<br /><br />4. The last name you will need is called the ‘nif name’. You will only use it three times in the coding but it is extremely important. This is the most confusing name to use and is often where people go wrong, causing errors when you try to put your animal in-game. I will explain more about this name in the ‘entities’ section of the tutorial, as that is when you need it.
+				<br /><br /><span class='edit'>This post has been edited by <b>Shadow and Flame</b>: Sep 1 2009, 09:51 AM</span>
+				
+				<!--IBF.ATTACHMENT_257779-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257779); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257779" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257779" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257780-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257780"></a>
+			
+				<div id="post-member-257780" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257780_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257780", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 09:49 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257780); return false;">#3</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-257780'>
+			<!-- THE POST 257780 -->
+			<div class="postcolor" id='post-257780'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>3. The ai folder.</b><!--sizec--></span><!--/sizec--><br /><br /><b>The animal ai.</b><br />The ai file you have currently contains several layers of files. The ordering of these layers is important, so only add files where the tutorial says to. Inside the ai file should be one called ‘Tasks’, and inside that should be two files, one called ‘animals’ and the other called ‘guests’. The ‘animals’ file should be empty, while the ‘guests’ file should have a .tsk file called ‘VeiwAnimal_codename’. To begin the project, we need to find the files to put in the ‘animals’ file. No matter what animal’s files you are looking for follow this pathway in your computer:<br /><br />Start/My Computer/ local disk (C:)/ program files/ Microsoft games/ zoo tycoon 2/  <br /><br />Here you should see all sorts of files and folders. If you are looking for the files of an original ZT2 animal (ie no expansion packs) go to the one called &#39;ai&#39; (OR if you have zookeeper collection look for a file called x210_000) and using winrah/winzip etc open the file by right clicking on the file and choosing ‘open archive’ (or if ‘open with’ is an option then select that and choose your unzipping program to open it with). <br /><br />If you are looking for an animal from one of the expansion packs then you should open one of the following:<br /><br />ZT2 Endangered: x100_000<br />ZT2 African: x110_000<br />ZT2 Marine: x200_000<br />ZT2 Extinct: x210_000<br /><br />Then follow this pathway to get to the correct files:<br /><br />ai/ tasks/ animals/ <br /><br />which should take you to a file with loads of files, types .beh and .tsk named after the animals that are in that expansion pack (see picture below, which shows the ai/tasks/animals files from the original ZT2 game). You will need just two files, the two named corresponding to the base animal you are using to make your UCI. In my case, the bengal tiger files named ‘TigerBengal.tsk’ and ‘TigerBengal.beh’. Right click and copy these into your ai/Tasks/animals file.<br /><br />IMPORTANT: Many animals from the original or early expansion packs have updated files in later expansions, and in order to make sure your animal has these updated files so it works properly in-game, you should check all the other expansion pack files that you have to ensure you have the most recent version of the coding. For example, I am using the TigerBengal.tsk and TigerBengal.beh files from the ‘endangered species’ expansion, found in the x100_000 file rather than the files from the original ZT2 found in the ai file. Unless you use the most recent files, you will have glitches in game with the animals interacting with their environment and objects, especially eating and drinking.<br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/aifiles.jpg" border="0" class="linked-image" /><br />The ai files for the animals in the original ZT2, with the Bengal Tiger files I need highlighted.<br /><br />Now for the actual coding part. Open one of the files, it doesn’t matter which one, in Notepad. I’m going to use the .beh files as an example. Now go to the top menu, and click ‘Edit’ and then click ‘Replace’. A window should pop up with two text boxes, one saying ‘Find what’ and the other saying ‘Replace with’. Type the original animal’s codename in the ‘Find what’ box, in my case ‘TigerBengal’, and your codename in the ‘Replace with’ box, in my case ‘tigergolden’. Then click ‘Replace all’, and the programme should scroll through the text, by itself, replacing the original animal’s coding with your new animals. This is what my .beh file now looks like:<br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/behfile.jpg" border="0" class="linked-image" /><br /><br />Then save the file and close it. Now Right click the file you have just altered and select ‘Rename’, and call the file your codename, in my case ‘tigergolden’. Then open the other file, the .tsk file, and do exactly the same, replacing the original animal’s codename with your new one, saving the file and then renaming it with your codename. Don’t worry that they are called the same, they are different types of file so the computer won’t raise any complaints with naming them the same.<br /><br /><b>The guest ai.</b><br />There is one more part of the ai left to code, and this involves a file that I have already prepared in the ‘guests’ file, called ‘VeiwAnimal_codename’, another .tsk file. Open it with notepad and, just as before, use ‘replace’ to change the text that says ‘codename’ to your animal’s codename. So for my tiger, I would type ‘codename’ in the ‘Find what’ box, and ‘tigergolden’ in the ‘Replace with’ box. Then save, exit and rename the file, but only replace the ‘codename’ part of the name with your animal’s codename, do not change the ‘VeiwAnimal_’ part of the file name. So my tiger’s file name is ‘VeiwAnimal_tigergolden’. This process can also be done from scratch using files taken from the game if you would rather make the file yourself than use the one I have supplied. If you wish to do this, then please refer to MarineManiac’s excellent tutorial entitled ‘The How To’s of Guest Donations’ at Zoo Tycoon Design Center, which I used to make this file for this tutorial. <br /><br />Then that is all&#33; The ai file is done.
+				<br /><br /><span class='edit'>This post has been edited by <b>Shadow and Flame</b>: Sep 1 2009, 09:51 AM</span>
+				
+				<!--IBF.ATTACHMENT_257780-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257780); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257780" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257780" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257782-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257782"></a>
+			
+				<div id="post-member-257782" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257782_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257782", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 09:58 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257782); return false;">#4</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-257782'>
+			<!-- THE POST 257782 -->
+			<div class="postcolor" id='post-257782'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>4. The entities folder.</b><!--sizec--></span><!--/sizec--><br /><br />In your entities folder there should, just like the ai folder, be several layers of files. Once again, the layers of files are important in the coding of the project, so don’t change them and only add files where instructed. In the ‘entities’ file there should be two more files, one called ‘sound’ and the other called ‘units’. The sound one should be empty, and we are going to put a file in there and code it as the first thing we do to the entities coding. <br /><br /><!--sizeo:1--><span style="font-size:8pt;line-height:100%"><!--/sizeo--><b>The sound .xml.</b><!--sizec--></span><!--/sizec--><br />Once again you need to find the right file from the original ZT2 files, but this time you are looking for an .xml file. Follow the same pathway initially to get to the screen where you have to decide which file to enter depending on which expansion your animal is from. If your animal is from the original ZT2 then go into ‘entities’, and if it’s from one of the others, go into the corresponding file for that expansion and then into the ‘entities’ file in there. Then go to ‘sound’, and you should see a list of .xml files, all named after animals in that expansion pack. These are the files that tell the programme where to find all the sound files for that animal, they are not the actual .wav files containing the animal’s sounds. Copy the one file that is for the original animal you’re using for your UCI, in my case the ‘TigerBengal.xml’ into your ‘entities/sound’ file in your UCI folder. Now .xml files are a different sort to the .beh and .tsk files that you can just open with notepad, they will open with a web browser if you just double click them. We can’t edit them in a web browser, so we need to right click the file and select ‘open with’, then find notepad in the list of available programmes and open it in there. <br /><br />The coding for the sound file is different to how you coded the ai files, DO NOT do a simple ‘replace’ command like you did before. <br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/soundfile.jpg" border="0" class="linked-image" /><br /><br />Here is a picture of the sound file coding that is complete with my ‘tigergolden’ codename inserted into the right places in the coding. You only want to replace the base codename with yours in the top line of each coding segment, but NOT the names in the pathways below it which tell the programme where to find that sound file. So an example, using the first 2 coding segments, is:<br /><br />&lt;soundtags&gt;<br />   &lt;BFSoundtag&gt;<br />      &lt;BF3DSndFactory name=&quot;tigergolden_Adult_Bit&quot;&gt;<br />         &lt;snd name=&quot;entities/units/animals/TigerBengal/sound/TigerBengal_Adult_Bit.wav&quot; volume=&quot;1&quot; mindist=&quot;4&quot; maxdist=&quot;25&quot;/&gt;<br />      &lt;/BF3DSndFactory&gt;<br />   &lt;/BFSoundtag&gt;<br />   &lt;BFSoundtag&gt;<br />      &lt;BF3DSndFactory name=&quot;tigergolden_Adult_Chew&quot;&gt;<br />         &lt;snd name=&quot;entities/units/animals/TigerBengal/sound/TigerBengal_Adult_Chew.wav&quot; volume=&quot;1&quot; mindist=&quot;4&quot; maxdist=&quot;25&quot;/&gt;<br />      &lt;/BF3DSndFactory&gt;<br />   &lt;/BFSoundtag&gt;<br /><br />You can see that in the top line of the coding segment (a segment is a chunk of coding that controls one specific event, and they are marked by boundaries of identical text, in this case ‘&lt;BFSoundtag&gt;’) I’ve changed the base codename to my codename, but I’ve left the pathway intact with the original name. This means that my UCI animal is linked to the Bengal tiger sound files already in game, and I therefore I do not have to include the .wav files for the sounds in my UCI files. If you wanted to change the sounds to ones not included in game, then you would have to change the pathway name and include the sound file you want to use in the right place in the entities file, but being as this isn’t usually done in most UCI projects, this particular aspect of coding will not be covered here.<br /><br />Once all the top lines of the segments have been renamed, by hand (yes, this will take a little time I’m afraid), save the file and rename it with just your codename, like the ai .beh and .tsk files you just coded. Now we can move onto the ‘units’ file within the entities. <br /><br /><!--sizeo:1--><span style="font-size:8pt;line-height:100%"><!--/sizeo--><b>The animal files.</b><!--sizec--></span><!--/sizec--><br />In the ‘units’ file there should be one called ‘animals’, and in that there should be three files, two folders called ‘ai’ and ‘codename’ and an .xml called ‘codenamefavdict’. First we are going to deal with the ‘codenamefavdict’ file.<br /><br />As this is an .xml file, open it in notepad like you did with the sound .xml file. There isn’t much coding in here, and all you need to do is replace any ‘codename’ text with your animal’s codename. Then save, exit and rename the file just like before, so my tiger file is called ‘tigergoldenfavdict’. Now we will move on to the folder called ‘codename’<br /><br /><!--sizeo:1--><span style="font-size:8pt;line-height:100%"><!--/sizeo--><b>The ‘codename’ file.</b><!--sizec--></span><!--/sizec--><br />The ‘codename’ file should firstly be renamed with your animal’s codename. Then go inside the file, there should only be 1 file there, an .xml file called ‘codenameEmote.xml’. Open this in notepad and replace the ‘codename’ text with your codename just like before, then save and exit the programme. Once again, rename the file (my tigers are ‘tigergoldenEmote’). Then we need to go file hunting again.<br /><br />As before when getting your sound file, go into the entities file corresponding to your base animal’s expansion pack. Then follow this pathway: Entities/units/animals/base animal codename. Inside your base animal’s file are a huge number of files, but we only want a select few. <br /><br />1. Firstly, you need the two .bfm files from your base animal; they are usually named something like ‘base codename.bfm’, so the ones I used are ‘tigerbengal_Adult_F.bfm’ and ‘TigerBengal_Young_F’. These are very important&#33;<br /><br />2.  Secondly you need to find the .nif files for your animal. These are the actual 3d computer model that the animal will be made of in game. Depending on which animal is your base, there could be one for the male and female or just one for the adults and one for the young. These are usually named ‘base codename_Adult_F.nif’, base codename_Adult_M.nif’ and ‘base codename_Young_F or M.nif’ There is also one called ‘base codename_Emote.nif’ which you will need. Copy these 3 or 4 (depending on your base animal) files into your codename file too.<br /><br />3. Lastly you need the various .dds files that go with your animal. These are the various images that go with the animal, so the skin, the icons, the sick/dirty/sick and dirty skins to name a few. The number of .dds file you need to copy vary greatly between base animals, so you’ll have to use your common sense to determine which ones you need and which ones you don’t. You also need to find one called ‘Animal_emote.dds’ to copy. So for my golden tiger, I have copied  all these .dds files from the ZT2 files: tiger_body.dds, Teeth_alpha.dds, tiger_blink.dds, whiskers_alpha.dds, Animal_emote.dds, TigerBengal_Adult_F_icon.dds and all the sick/dirty/sick and dirty .dds files. If your base animal uses the same skin for the adults and the young, like the tiger does, then there are no separate young .dds files and no young srity/sick/dirty and sick .dds files, but if this is not the case then you will need these too.<br /><br />Now you should have all the files necessary to bring your animal to life. In this tutorial, I’m going to assume that you have already made a skin and the new sick/dirty/sick and dirty skins and icon for the animal, and only need to code them correctly so they show up in game.<br /><br /><b>1. The .bfm files.</b><br />Open one of the two files in notepad, and DO NOT do a ‘replace’ command. You only need to change the base codename in two lines of code in these files. Look at the top line of text, in this line you must change the base codename to your codename, so this is what the top 2 lines of my tiger coding looks like:<br /><br />&lt;BFM modelname=&quot;entities&#092;units&#092;animals&#092;tigergolden&#092;tigergolden_Adult_F.nif&quot;&gt;<br />	&lt;animationanim=&quot;entities&#092;units&#092;animals&#092;TigerBengal&#092;TigerBengal_Adult_F_Stand_Yawn.bf&quot; animName=&quot;Stand_Yawn&quot; debug=&quot;false&quot; animSpeed=&quot;1.000000&quot; explicitUseOnly=&quot;false&quot; resolveUnitCollisions=&quot;true&quot; load=&quot;true&quot; /&gt;<br /><br />Then you must scroll down through the file to the part where the big block of text ends, the first lines after this point should look like this:<br />	<br /> &lt;/BFM&gt;<br />&lt;Graph name=&quot;TigerBengal_Adult_F&quot; version=&quot;1&quot;&gt;<br />	&lt;node name=&quot;Backup&quot;&gt;<br /><br />If you can’t find it then try typing in ‘Graph’ into the ‘find’ tool. You must change the base codename in this part to your codename, but NO WHERE else&#33; Then save, close and rename the file with your codename (so mine is called ‘tigergolden_Adult_F.bfm’) and do the same for the ‘codename_Young_F or M.bfm’ file.<br /><br /><b>2. The .nif files.</b><br />Firstly you must rename your .nif files with your codename, so my 3 are called ‘tigergolden_Adult_F.nif’, ‘tigergolden_Young_F’ and ‘tigergolden_emote.nif’. Then right click on your adult .nif file and choose to open it with your hex editor, in my case XVI32. You must be very careful what you type into your .nif file using this programme, as doing something wrong will break the 3D .nif model. Go to ‘search’ in the top toolbar, and use ‘find’to locate any ‘dds’ coding in the .nif file. This should take you through the file to the bit of coding that has the name of the skin the model uses for this model, in my case the .dds name was originally ‘tiger_body.dds’. <br /><br />Now to make your .nif name, you must come up with a name that is exactly the same length as the base nif name, and still with the .dds part at the end. You can use as many underscores ( _ ) as you like, but I find it best not to use capital letters. So as my base nif name is ‘tiger_body.dds’, it has 10 letters in it and then .dds. So my .nif name must also be 10 letter long. Here is what my nif name is compared to the base nif name:<br /><br />tiger_body.dds<br />tiger_gold.dds<br /><br />So both names are exactly the same length. This is important, because when you type it into the hex editor, you can only replace letters that already exist in the model and if you replace more letters than the base .nif name has, you will be going over text beyond the .dds coding and breaking the model. Here is a picture of the programme in action, my ‘nif name’ for the golden tiger is highlighted in red, as is the ‘search’ option in the top toolbar. The find tool is also in use in this screenshot.<br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/XVI32.jpg" border="0" class="linked-image" /><br /><br />Write down this nif name with your codename, as you will need it in two other places in the coding. Now save and exit the hex editor, and go through the same process with the .nif file for the young. You may have to make a ‘young .nif name’ if you want the skin to be different to the adult skin, or you can just use the same .nif name if you want the skin to be the same. <br /><br /><b>3. The .dds files.</b><br />As I said before, editing the images in the .dds files will not be covered here, I’m assuming that you’ve already done it. If not, go do it now&#33; If you need help, check my skinning tutorial. All we really need to do from the coding side of things is make sure they are all named correctly. So any file that has the base codename in it’s name, replace that with your codename (examples include the sick/dirty/sick and dirty skins and the icons), maintaining any _Adult_F etc bits of the name that are present. Names that don’t have the base codename in them do not need renaming, e.g. the ‘Teeth_alpha.dds’.<br /><br />HOWEVER when you get to the .dds file for your main skin, and the one for the main young skin if you have one, you must name it the same as your nif name. It doesn’t matter that its different to your codename, we will fix that in the next section. So for my tiger, all the icons and sick/dirty/sick and dirty skins are called something like ‘tigergolden_Adult_dirty.dds’ while my main skin .dds is called ‘tiger_gold.dds’.<br /><br />Once this is done, all the coding in this ‘codename’ file is finished, and we can code the last file in the entities, the ai file.<br /><br /><!--sizeo:1--><span style="font-size:8pt;line-height:100%"><!--/sizeo--><b>The entities ai file.</b><!--sizec--></span><!--/sizec--><br />Right now, this ai file in the entities is empty, which once again means that we have to go looking for our files. Once again, just as with the .beh and .tsk files for the first ai file we coded, the ones for this ai file in the entities should be using the most up to date version of the coding, and so despite my tiger base animal coming from the original game, I will be using files from the endangered species pack. Go into ‘entities’ of your chosen pack, then ‘units’, then ‘animals’, then ‘ai’. You should see a long list of .xml files, with about seven named after each animal in that pack. Find the seven files that apply to your base animal, and then copy them into your ‘ai’ file in your entities in your UCI folder. Then open each of the files with notepad and perform a ‘replace’ command to change all the base codenames to your codename, just like previously. Save and exit the file, then renaming the file with your codename. Do this with each of the seven files, renaming them as you go BUT including the ‘_Adult’, ‘_Adult_M’, ‘_Adult_F’, ‘_Young’, ‘_Young_M’ and ‘Young_F’ parts of the name in the right files. This is what my tiger files look like when they are finished:<br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/entitiesai.jpg" border="0" class="linked-image" /><br /><br />Now that is the basic coding done in this file, but there is one particular bit of coding that needs changing to your .nif name and there are also many interesting aspects of the animal that you can easily change by editing these .xml files. Most of this is done in the ‘main’ .xml file, which is the one that is just named your codename with nothing added to the name at the end. Here we are going to cover some of the simplest things that you may want to change and how to do it, but first, we need to change that coding to our nif name so the animal works&#33;<br /><br />Go into the .xml file named ‘codename_Adult’ and open it with notepad. Search for ‘statelist’, and you should be looking at the coding relating to the .dds files the game should use for the animal when it is normal, dirty, sick and dirty and sick. If you cannot find it, then search for .dds which will take you straight to the .dds files the animal is currently coded to use in game. Check that each of the four .dds file names relate to a name in your ‘codename’ file, especially the last one under ‘well’, this is where you have to enter your nif name. Here is what my tiger coding looks like:<br /><br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/random%20cool%20stuff/aixmlcoding.jpg" border="0" class="linked-image" /><br /><br />Highlighted are the four names you must check, and the nif name is highlighted in red because if you don’t get this right then your animal won’t have a skin in game&#33;<br /><br />Save and exit that file, and we can move on to the attributes that you might want to change depending on what animal you are creating. These can all be found in the main .xml file, the one that is just named with your codename, so the ‘tigergolden.xml’ for me. What follows is the things you can easily change:<br /><br /><b>Location and Biome:</b> <br />In the main .xml search for ‘BFGBiomeData’. In the line of code that the search has brought you to, there is a phrase that says:<br />         &lt;BFGBiomeData location= &quot;**biome and location**&quot; locationSensitivity=&quot;10&quot;&gt;<br /> You need to change the **biome and location** coding to the one that you want to use for your animal, so for my tigers it is ‘tropicalrainforest_southeastasia’. You should choose this from the list of already existing locations and biomes, as making new ones is a little bit more complicated and is not covered here. There is a list of the available location and biomes and what expansion packs they are in the word document entitled ‘location codes’ that came with this tutorial, with the corresponding .dds file names for each location code that you will need to use when writing the zoopedia.<br /><br />For changing the biomes, you need to look at the list of biomes underneath the part you just changed. Next to the biome of your base animal there should be this: primary=&quot;true&quot;, this needs to be cut and pasted next to the biome you want to be the primary biome of your new animal. You must also make sure the number score besides the biome you want is 10. Make sure you change the original biome’s score to something other than 10 too. You can also change the scores of the other biomes to indicate how tolerant of that biome your animal is. Positive scores mean the animal will tolerate it, 0 will mean the biome is yellow and a minus number means that the animal will be unhappy in that biome. -10 is the best way to get an animal to dislike a biome completely.<br /><br /><b>Re-sizing:</b><br />In the main .xml search for ‘actorfile’. This should take you to this line of code:<br />&lt;BFActorComponent actorfile=&quot;entities/units/animals/tigergolden/tigergolden_Adult_F.bfm&quot; scale=&quot;0.9&quot; /&gt;<br />You can change the score at the end (0.9 in the above example) to pretty much anything you want, although it is important to remember that the scale is not simply ‘half the score, half the animal’s size’, to half the animal’s size you should quarter the score in the .xml file.<br /><br /><b>Rarity and cost:</b><br />In the main .xml search for ‘rarity’. This should take you to a piece of coding like this:<br />f_adoptRarity=&quot;70&quot;<br />The number at the end corresponds to the number of stars you need to have for that animal. Below is the scores for the different star ratings.<br /><br />10: ½ star, 20: 1 star, 30 1½ stars, 40: 2 stars, 50: 2½ stars, 60: 3 stars, 70: 3½ stars, 80: 4 stars, 90: 4½ stars, 100: 5 stars<br /><br />Then to change the amount of money the UCI will cost, search for ‘economycomponent’, this should take you to a piece of coding like this:<br />&lt;ZTEconomyComponent cost=&quot;10000&quot;&gt;<br />The number at the end corresponds to the amount of money you must pay in game to adopt an animal. Simply type the amount you want to charge into the “” marks, but it cannot be 0&#33; Also bear in mind that the amount an animal costs corresponds to its fame level usually, <br /><br />1250: ½ star, 2500: 1 star, 3000: 1½ stars, 5500: 2 stars, 7500: 2½ stars, 10000: 3 stars, 15000: 3½ stars, 20000: 4 stars, 30000: 4½ stars, 50000: 5 stars<br /><br /><b>Endangerment level:</b><br />In the main .xml search for ‘endangerment’. This should take you to this:<br />s_Endangerment=&quot;Endangered&quot;<br />The word within the “ ” around it is the endangerment level for that animal, you can chose between the following ones. The coding MUST have capital letters at the beginning of the words, otherwise it won’t work.<br /><br />Low Risk: LowRisk, Vulnerable: Vulnerable, Endangered: Endangered, Critical: Critical, Extinct: Extinct<br /><br /><b>Space in exhibit:</b><br />If you make an animal much bigger or smaller than the original base animal, then it makes sense to change the amount of space in an exhibit that it needs. In the main .xml file, search for ‘RequiredInitialSpace’. This should bring you to coding that looks like this: <br />f_RequiredInitialSpace=&quot;280&quot; f_RequiredAdditionalSpace=&quot;80&quot;<br />Changing the ‘RequiredInitialSpace’ affects the space that one animal needs on its own, while changing the ‘RequiredAdditionalSpace’ affects the space that the animal needs if another animal is added into the enclosure.<br /><br />Once you have your aniamls’ attributes the way you want save and close the .xml. That is the entities finished&#33;
+				<br /><br /><span class='edit'>This post has been edited by <b>Shadow and Flame</b>: Sep 1 2009, 10:16 AM</span>
+				
+				<!--IBF.ATTACHMENT_257782-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257782); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257782" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257782" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257783-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257783"></a>
+			
+				<div id="post-member-257783" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257783_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257783", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 10:03 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257783); return false;">#5</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-257783'>
+			<!-- THE POST 257783 -->
+			<div class="postcolor" id='post-257783'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>5. The lang folder.</b><!--sizec--></span><!--/sizec--><br /><br />This folder contains another called 1033, which in turn contains one called ‘codename_strings’ which I have provided for you. This .xml file contains the information that will become the animal’s zoopedia. To start, do a ‘replace’ command to replace all the ‘codename’ text in the file with your codename. Then look at the top of the file. You should be able to see that some of the text is in CAPTIAL LETTERS. This should be erased, and replaced with whatever the text tells you to put in. Here is a guide, incase you can’t see all of them:<br /><br />REAL NAME: your real name, Golden Tabby Tiger for me<br /><br />SHORT ADOPTION DESCRIPTION: the description that appears when you select an animal for adoption. For me, I wrote: ‘a Bengal Tiger with a golden coat.’<br /><br />INDEX NAME: the name to put it alphabetically in the zoopedia index, for me ‘Tiger, Golden Tabby’ so it is listed next to the Bengal Tiger.<br /><br />ENDANGERMENT LEVEL: written with no capital letters if there is .dds after it and leave the .dds after the text as this corresponds to the icon file for that endangerment level. For my tigers, its ‘endangered’ for the .dds file and ‘Endangered’ underneath the ‘colour’ text.<br /><br />BIOME: your animal’s biome written in lower case, tropicalrainforest<br /><br />LOCATION CODE: the location code relating to the location and biome corresponding to the one you typed into the main .xml, for my tigers its Rainforest_Asia_SouthEast, these can be different from each other so check the word document I’ve provided to make sure you get the right one.<br /><br />X IN ENGLISH OR LATIN: this is the classification of the animal, you need to look it up and type it in in English and then in latin where indicated.<br /><br />FUN FACT: the fun facts of the zoopedia.<br /><br />RARITY: the number of stars your animal will be adoptable at.<br /><br />ZOOPEDIA PARAGRAPHS HERE: the main zoopedia text explaining all there is to know about the animal.<br /><br />INFORMATION SOURCE: were you get your information on the animal from, in my case it’s normally wikipedia&#33;<br /><br />YOUR SCREEN NAME: This is what tells everyone who has downloaded the animal that you made it, but don’t put your real name because you never do that on the internet&#33; Instead, put your screen name at the forum that you spend the most time at.<br /><br />Another thing you need to edit is the colour of the text for your endangerment level. Above the endangerment level text, is the following coding:<br />                   &lt;br/&gt;<br />                        &lt;color r=&quot;251&quot; g=&quot;167&quot; b=&quot;4&quot;&gt;<br />                      ENDANGERMENT LEVEL<br />                        &lt;/color&gt;<br /><br />Depending on the endangerment level, the colour of the text should change too. Here are the scores you should put in the ‘colour’ levels to generate the following colours:<br /><br />Green for Low Risk: colour r=&quot;50&quot; g=&quot;200&quot; b=&quot;50&quot;&gt;<br />Yellow for Vulnerable: colour r=&quot;210&quot; g=&quot;240&quot; b=&quot;60&quot;&gt;<br />Orange for Endangered: colour r=&quot;220&quot; g=&quot;150&quot; b=&quot;30&quot;&gt;<br />Red for Critical: colour r=&quot;220&quot; g=&quot;30&quot; b=&quot;30&quot;&gt;<br />White for Extinct: colour r=&quot;255&quot; g=&quot;255&quot; b=&quot;255&quot;&gt;<br /><br />That should be everything&#33; Save and exit the file, then rename the file with your codename (mine is tigergolden_strings).<br />
+				
+				
+				<!--IBF.ATTACHMENT_257783-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257783); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257783" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257783" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257784-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257784"></a>
+			
+				<div id="post-member-257784" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257784_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257784", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 10:05 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257784); return false;">#6</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-257784'>
+			<!-- THE POST 257784 -->
+			<div class="postcolor" id='post-257784'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>6. The ui folder.</b><!--sizec--></span><!--/sizec--><br /><br />This only has one very small file in it, so it won’t take long. Inside the file there is a folder called ‘zoopedia’, inside that is a file called ‘entries’ and inside that is an .xml called ‘codename_entities’. Open it with notepad and replace the ‘codename’ text with your codename. Then save and rename the file with your codename (mine is ‘tigergolden_entities’). That’s everything&#33;<br />
+				
+				
+				<!--IBF.ATTACHMENT_257784-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257784); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257784" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257784" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257785-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257785"></a>
+			
+				<div id="post-member-257785" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-offline.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=9503'>Shadow and Flame</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257785_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-9503.jpg' width='44' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-9503' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=9503'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257785", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 1 2009, 10:08 AM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257785); return false;">#7</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post2">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=9503" title="View Member Profile"><img src='http://i7.photobucket.com/albums/y293/Shadowandflame2/balrogfaceforum.jpg' border='0' width='90' height='81' alt='' /></a><br /><br />
+				
+        		ZS WRITER<br />
+        		<img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><img src='style_images/Unleashed_images/pip.gif' border='0'  alt='*' /><br /><br />
+        		Group: <span style='color:#3cb371; font-weight: bold; filter:glow (color=white, strength=3); height: 2px;'></font>Junior Staff<i> [Junior Staff]</i></span><br />
+        		Posts: 1151<br />
+                        
+Points: 7520<br />
+
+        		Joined: 30-May 07<br />
+                        <br />
+        		From: UK<br />
+        		Member No.: 9503<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post2" id='post-main-257785'>
+			<!-- THE POST 257785 -->
+			<div class="postcolor" id='post-257785'>
+				<!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>7. Getting it in the game.</b><!--sizec--></span><!--/sizec--><br /><br />Make sure you are in a window where you can see your finished ‘ai’, ‘entities’, ‘lang’ and ‘ui’ files. Highlight the 4 files, and then right click and zip them together using your zipping programme (the command is usually ‘add to archive’). BUT make sure that you change the type of file you are saving (ie the text after the full stop in the name) to .z2f rather than .zip hence my tiger file is called ‘Golden Tabby Tiger.z2f’.<br /><br />You should now have one file that is named after your UCI and has an icon like the other ZT2 files in your computer. Now you must put it in the same place as any other download, described in the following pathway:<br /><br />Start/My Computer/ local disk (C:)/ Documents and Settings/ All Users/ Application Data/ Microsoft Games/ Zoo Tycoon 2/ downloads/ zootycoon_com_zt2_1033/ <br /><br />And you can put your file in any of the files already in that folder, e.g. 1015_1.0<br /><br />That should be everything&#33; Test it out in game&#33;<br /><br /><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><b>END&#33;</b><!--sizec--></span><!--/sizec--><br /><br />So that’s my tutorial, I hope that its helped and if you get stuck then, like I said at the beginning, you can ‘personal message’ me on zoo tycoon unleashed forums and zoo tycoon design centre at Shadow and Flame or email me at the address in the first post (its also in my siggy). I am busy lots of the time so if I don’t get back to you straight away then I’m sorry but I will get round to it eventually.<br /><br />I’d also just like to say that I wouldn’t have been able to write this tutorial if it wasn’t for the wonderful tutorials and info at the zoo tycoon design centre site, and APE2 which is still available at Zoo Tycoon Center. If you are at all interested in creating UCIs then join up at ZTDC, it is the place for you&#33; <br /><br />OK see you around&#33;<br /><br />SaF <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-image" />
+				
+				
+				<!--IBF.ATTACHMENT_257785-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><div align='center'>  shadow_and_flame@hotmail.co.uk<br /><img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/backfromRona09.jpg" border="0" class="linked-sig-image" /><br />Click here to be destroyed by the Balrog <img src="http://i7.photobucket.com/albums/y293/Shadowandflame2/Balrogemoticon.jpg" border="0" class="linked-sig-image" /></div></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257785); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257785" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257785" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!--Begin Msg Number 257982-->
+<table class='ipbtable' cellspacing="1">
+	<tr>
+		<td valign="middle" class="row2" width="1%">
+			<a name="entry257982"></a>
+			
+				<div id="post-member-257982" class='popmenubutton-new-out'>
+					<span class="normalname">
+	<img src='style_images/Unleashed_images/folder_profile_portal/user-online.png' alt='' border='0' /><a href='http://zoxaeus.com/ZTForums/index.php?showuser=5413'>Heklar</a></span>
+				</div>
+				<!-- member menu -->
+				<div class='popupmenu-new' id='post-member-257982_menu' style='display:none;width:230px'>
+					<div class='popupmenu-item-last'>
+						
+						<div style='float:right'>
+							<div class='pp-image-thumb-wrap'>
+								<img src='http://zoxaeus.com/ZTForums/uploads/profile/photo-thumb-5413.jpg' width='42' height='50' alt='' />
+							</div>
+							
+						</div>
+						<div class='popupmenu-item'>
+							
+	
+		
+			<img src='style_images/Unleashed_images/folder_profile_portal/gender_female.png' id='pp-entry-gender-img-5413' alt='' border='0' />
+		
+	
+ <a href="http://zoxaeus.com/ZTForums/index.php?showuser=5413">View Member Profile</a>
+						</div>
+						
+						<div class='popupmenu-item-last'>
+							<img src='style_images/Unleashed_images/folder_profile_portal/find_posts.png' alt='' border='0' /> <a href='http://zoxaeus.com/ZTForums/index.php?act=Search&amp;CODE=getalluser&amp;mid=5413'>Find Member's Posts</a>
+						</div>
+					</div>
+				</div>
+				<!-- member menu -->
+				<script type="text/javascript">
+					ipsmenu.register( "post-member-257982", '', 'popmenubutton-new', 'popmenubutton-new-out' );
+				</script>
+			
+			
+		</td>
+		<td class="row2" valign="middle" width="99%">
+			<!-- POSTED DATE DIV -->
+			<div style="float: left;">
+				<span class="postdetails"> <img src='style_images/Unleashed_images/to_post_off.gif' alt='post' border='0' style='padding-bottom:2px' /> Sep 2 2009, 08:54 PM</span>
+			</div>
+			<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+			<div align="right">
+				<span class="postdetails"> Post
+					<a title="Show the link to this post" href="#" onclick="link_to_post(257982); return false;">#8</a>
+					
+				</span>
+			</div>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" class="post1">
+        	<span class="postdetails">
+				
+					<a href="http://zoxaeus.com/ZTForums/index.php?showuser=5413" title="View Member Profile"><img src='http://zoxaeus.com/ZTForums/uploads/gallery_5413_60_19040.gif' border='0' width='90' height='76' alt='' /></a><br /><br />
+				
+        		Rosetta-Heckles<br />
+        		<img src="style_images/4/folder_team_icons/DRT1.gif" alt="Group Icon" /><br /><br />
+        		Group: <span style='color: #9400d3; font-weight: bold; height: 2px;'></font>DRT<i> [Mod]</i></span><br />
+        		Posts: 16975<br />
+                        
+Points: 57180<br />
+
+        		Joined: 4-September 06<br />
+                        <br />
+        		From: Another plane of existence<br />
+        		Member No.: 5413<br />
+				
+				<br />
+        		 
+        	</span><br />
+        	<img src="style_images/Unleashed_images/spacer.gif" alt="" width="160" height="1" /><br /> 
+       </td>
+       <td width="100%" valign="top" class="post1" id='post-main-257982'>
+			<!-- THE POST 257982 -->
+			<div class="postcolor" id='post-257982'>
+				Or you can ask any question you may have <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=16363" target="_blank">here</a> - for the benefit of us all <img src="style_emoticons/default/wink.gif" style="vertical-align:middle" emoid=";)" border="0" alt="wink.gif" />
+				
+				
+				<!--IBF.ATTACHMENT_257982-->
+			</div>
+			
+			<br /><br />--------------------<br />
+<div class="signature"><img src="http://zoxaeus.com/ZTForums/uploads/gallery_5413_60_9382.gif" border="0" class="linked-sig-image" /> <img src="http://zoxaeus.com/ZTForums/uploads/gallery_5413_60_7154.gif" border="0" class="linked-sig-image" /><br /><!--coloro:#FFA500--><span style="color:#FFA500"><!--/coloro--><!--sizeo:2--><span style="font-size:10pt;line-height:100%"><!--/sizeo--><!--fonto:Comic Sans MS--><span style="font-family:Comic Sans MS"><!--/fonto-->why try to be someone else, when you can be yourself - there are a million others, but only one you<!--fontc--></span><!--/fontc--><!--sizec--></span><!--/sizec--><!--colorc--></span><!--/colorc--><img src="http://i221.photobucket.com/albums/dd85/heklare/BannerSize200-x-85_OnWhite.png" border="0" class="linked-sig-image" /></div>
+			<!-- THE POST -->		
+		</td>
+	</tr>
+	<tr>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<div style='text-align:left'><a href="javascript:scroll(0,0);"><img src='style_images/Unleashed_images/p_up.gif' border='0'  alt='Go to the top of the page' /></a></div>
+		</td>
+		<td class="formbuttonrow" nowrap="nowrap">
+			<!-- PM / EMAIL / WWW / MSGR -->
+			<div style="float: left;">
+				&nbsp;
+			</div>
+			<!-- REPORT / UP -->
+         	<div align="right">
+         		<a href="#" onclick="multiquote_add(257982); return false;" title="Toggle multiquote addition"><img src="style_images/Unleashed_images/p_mq_add.gif" name="mad_257982" alt="+" /></a><a href="http://zoxaeus.com/ZTForums/index.php?act=Post&amp;CODE=02&amp;f=213&amp;t=16346&amp;qpid=257982" title="Reply directly to this post"><img src='style_images/Unleashed_images/p_quote.gif' border='0'  alt='Quote Post' /></a>
+         	</div>
+         </td>
+	</tr><tr>
+	<td class="catend" colspan="2">
+	<!-- no content -->
+	</td>
+</tr>
+</table>
+<!-- END TABLE -->
+
+<!-- TABLE FOOTER -->
+<div class="barc">
+	<div style="float: right; padding: 5px 5px 0 0;"><a href="http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showforum=213" style='font-weight: bold;text-decoration:none'>ZT2 Lab</a>
+	&middot; <a href="http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+	<div>
+		<form action="http://zoxaeus.com/ZTForums/index.php?" method="post" name="search">
+			<input type="hidden" name="forums" value="213" />
+			<input type="hidden" name="topic" value="16346" />
+			<input type="hidden" name="act" value="Search" />
+			<input type="hidden" name="CODE" value="searchtopic" />
+			<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+			<input type="submit" value="Search Topic" class="button" />
+		</form>
+	</div>
+</div>
+</div>
+<br />
+<!--IBF.MOD_FULL_WRAPPER-->
+
+<table class='ipbtable' cellspacing="0">
+	<tr>
+		<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div></div></td>
+		<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><img src='style_images/Unleashed_images/t_closed.gif' border='0'  alt='Closed Topic' /><a href="http://zoxaeus.com/ZTForums/index.php?act=post&amp;do=new_post&amp;f=213" title="Start a new topic"><img src='style_images/Unleashed_images/t_new.gif' border='0'  alt='Start new topic' /></a></td>
+	</tr>
+</table>
+<div class="borderwrap" style='padding-bottom:1px;'>
+	<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+	<div class="row2" style="padding: 5px;">
+		
+		<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://zoxaeus.com/ZTForums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value="107">News</option>
+<option value="1">&nbsp;&nbsp;&#0124;-- Admin Announcements</option>
+<option value="146">&nbsp;&nbsp;&#0124;-- Forum News</option>
+<option value="54">&nbsp;&nbsp;&#0124;---- Board Updates</option>
+<option value="25">&nbsp;&nbsp;&#0124;---- Staff Vacancies</option>
+<option value="157">&nbsp;&nbsp;&#0124;---- Newsletters</option>
+<option value="13">&nbsp;&nbsp;&#0124;-- Bugs &amp; Suggestions</option>
+<option value="113">Zoo Tycoon Unleashed Member Area</option>
+<option value="115">&nbsp;&nbsp;&#0124;-- ZTUF Member Area</option>
+<option value="63">&nbsp;&nbsp;&#0124;---- Member of the Month</option>
+<option value="43">&nbsp;&nbsp;&#0124;---- Member Introductions</option>
+<option value="78">&nbsp;&nbsp;&#0124;-- Unleashed Benefactor Forums</option>
+<option value="205">&nbsp;&nbsp;&#0124;---- Become a Benefactor -- Forum Open to the Public</option>
+<option value="53">&nbsp;&nbsp;&#0124;-- Special Events</option>
+<option value="247">&nbsp;&nbsp;&#0124;---- ZTUF&#39;s 6th Birthday Bash</option>
+<option value="240">&nbsp;&nbsp;&#0124;---- Around The World 6</option>
+<option value="75">&nbsp;&nbsp;&#0124;-- Zoologically Speaking</option>
+<option value="204">&nbsp;&nbsp;&#0124;---- Welcome to Zoologically Speaking</option>
+<option value="177">&nbsp;&nbsp;&#0124;---- ZT Animals: Real Life Articles</option>
+<option value="178">&nbsp;&nbsp;&#0124;---- Wild Kingdom: Animals from Our Everyday World</option>
+<option value="106">&nbsp;&nbsp;&#0124;---- The Lost Empire</option>
+<option value="77">&nbsp;&nbsp;&#0124;---- Foliage Frenzy</option>
+<option value="34">&nbsp;&nbsp;&#0124;---- A Day at the Zoo</option>
+<option value="93">&nbsp;&nbsp;&#0124;---- Mother Nature&#39;s Zoo</option>
+<option value="245">&nbsp;&nbsp;&#0124;---- ZS Writers Corner</option>
+<option value="65">&nbsp;&nbsp;&#0124;-- The Buzz....</option>
+<option value="90">&nbsp;&nbsp;&#0124;---- Wishlist for Blue Fang/Microsoft</option>
+<option value="100">&nbsp;&nbsp;&#0124;-- Site Advertisements</option>
+<option value="171">&nbsp;&nbsp;&#0124;---- Non Zoo Tycoon Sites</option>
+<option value="170">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Sites</option>
+<option value="195">Unleashed Contest Center</option>
+<option value="196">&nbsp;&nbsp;&#0124;-- ZT1 Contests</option>
+<option value="125">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Building Workshops</option>
+<option value="197">&nbsp;&nbsp;&#0124;---- Previous ZT1 ZOTM Contests</option>
+<option value="198">&nbsp;&nbsp;&#0124;---- Previous ZT1 Screenshot Contests</option>
+<option value="199">&nbsp;&nbsp;&#0124;---- Previous ZT1 Exhibit Suitability Workshops</option>
+<option value="200">&nbsp;&nbsp;&#0124;---- Previous ZT1 Special Contests</option>
+<option value="201">&nbsp;&nbsp;&#0124;-- ZT2 Contests</option>
+<option value="202">&nbsp;&nbsp;&#0124;---- Previous ZT2 ZOTM Contests</option>
+<option value="203">&nbsp;&nbsp;&#0124;---- Previous ZT2 Screenshot Contests</option>
+<option value="218">&nbsp;&nbsp;&#0124;---- Previous ZT2 Special Contests</option>
+<option value="228">&nbsp;&nbsp;&#0124;-- Unleashed Limited Edition Competitions</option>
+<option value="231">&nbsp;&nbsp;&#0124;---- Limited Voting Forum&#33;</option>
+<option value="232">&nbsp;&nbsp;&#0124;---- Winners Forum</option>
+<option value="246">&nbsp;&nbsp;&#0124;-- Design Contests</option>
+<option value="108">Zoo Tycoon 1</option>
+<option value="32">&nbsp;&nbsp;&#0124;-- ZT1 Zoo Entrance</option>
+<option value="143">&nbsp;&nbsp;&#0124;---- ZT1 Press</option>
+<option value="35">&nbsp;&nbsp;&#0124;-- ZT1 Information Booth</option>
+<option value="36">&nbsp;&nbsp;&#0124;---- FAQs</option>
+<option value="68">&nbsp;&nbsp;&#0124;---- Game Info</option>
+<option value="37">&nbsp;&nbsp;&#0124;---- Tech Support</option>
+<option value="38">&nbsp;&nbsp;&#0124;-- ZT1 Tour Guides</option>
+<option value="39">&nbsp;&nbsp;&#0124;---- Scenario Walkthroughs</option>
+<option value="176">&nbsp;&nbsp;&#0124;---- Speed Design Workshops</option>
+<option value="46">&nbsp;&nbsp;&#0124;---- Guides &amp; Articles</option>
+<option value="57">&nbsp;&nbsp;&#0124;------ Guides</option>
+<option value="153">&nbsp;&nbsp;&#0124;------ Humorous Articles</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- ZT1 Zookeepers Area</option>
+<option value="19">&nbsp;&nbsp;&#0124;---- Zoo Tycoon Animals</option>
+<option value="20">&nbsp;&nbsp;&#0124;---- Dino Digs Animals</option>
+<option value="21">&nbsp;&nbsp;&#0124;---- Marine Mania Animals</option>
+<option value="24">&nbsp;&nbsp;&#0124;---- Mixed Exhibits</option>
+<option value="227">&nbsp;&nbsp;&#0124;---- User-Created Animals</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- ZT1 Photo Booth</option>
+<option value="144">&nbsp;&nbsp;&#0124;-- ZT1 Enhancements</option>
+<option value="158">&nbsp;&nbsp;&#0124;---- Zoo Kingdom Downloads</option>
+<option value="189">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="111">Zoo Tycoon 2</option>
+<option value="129">&nbsp;&nbsp;&#0124;-- ZT2 Entrance</option>
+<option value="130">&nbsp;&nbsp;&#0124;---- ZT2 News</option>
+<option value="183">&nbsp;&nbsp;&#0124;---- ZT2 Developer Diaries</option>
+<option value="133">&nbsp;&nbsp;&#0124;-- ZT2 Information Booth</option>
+<option value="135">&nbsp;&nbsp;&#0124;---- ZT2 Tech Support</option>
+<option value="134">&nbsp;&nbsp;&#0124;---- ZT2 FAQs</option>
+<option value="136">&nbsp;&nbsp;&#0124;-- ZT2 Tour Guides</option>
+<option value="155">&nbsp;&nbsp;&#0124;---- ZT2 Campaigns</option>
+<option value="156">&nbsp;&nbsp;&#0124;---- ZT2 Challenges</option>
+<option value="139">&nbsp;&nbsp;&#0124;---- ZT2 Guides &amp; Articles</option>
+<option value="140">&nbsp;&nbsp;&#0124;---- What&#39;s Your Strategy?</option>
+<option value="141">&nbsp;&nbsp;&#0124;-- ZT2 Zookeepers Area</option>
+<option value="237">&nbsp;&nbsp;&#0124;---- Unleashed Exclusives</option>
+<option value="142">&nbsp;&nbsp;&#0124;-- ZT2 Photo Booth</option>
+<option value="219">&nbsp;&nbsp;&#0124;---- ZT2 Story/Pictorial Area</option>
+<option value="229">&nbsp;&nbsp;&#0124;---- ZT2 Adoption Zoos</option>
+<option value="117">&nbsp;&nbsp;&#0124;-- ZT2 Enhancements</option>
+<option value="190">&nbsp;&nbsp;&#0124;---- New Downloads</option>
+<option value="191">&nbsp;&nbsp;&#0124;---- Download Problems</option>
+<option value="212">The Lab</option>
+<option value="45">&nbsp;&nbsp;&#0124;-- ZT1 Lab</option>
+<option value="91">&nbsp;&nbsp;&#0124;---- Wishlist for ZT1 UCI/Designers</option>
+<option value="95">&nbsp;&nbsp;&#0124;---- Designers ZT1 Workshop</option>
+<option value="213" selected="selected">&nbsp;&nbsp;&#0124;-- ZT2 Lab</option>
+<option value="216">&nbsp;&nbsp;&#0124;---- Wishlist for ZT2 UCI/Designers</option>
+<option value="217">&nbsp;&nbsp;&#0124;---- Designers ZT2 Workshop</option>
+<option value="114">&nbsp;&nbsp;&#0124;-- Unleash the Designers Clubs</option>
+<option value="81">&nbsp;&nbsp;&#0124;---- Designer Club Announcements</option>
+<option value="82">&nbsp;&nbsp;&#0124;---- ZT1 Designers Club</option>
+<option value="83">&nbsp;&nbsp;&#0124;---- ZT2 Designers Club</option>
+<option value="112">Odds &amp; Ends</option>
+<option value="96">&nbsp;&nbsp;&#0124;-- Chat</option>
+<option value="179">&nbsp;&nbsp;&#0124;-- Animal News and Chat</option>
+<option value="221">&nbsp;&nbsp;&#0124;-- Creative Corner</option>
+<option value="238">&nbsp;&nbsp;&#0124;---- Teen Territory Creative Writing</option>
+<option value="98">&nbsp;&nbsp;&#0124;-- Around the House</option>
+<option value="97">&nbsp;&nbsp;&#0124;---- In the Kitchen</option>
+<option value="101">&nbsp;&nbsp;&#0124;-- Fun &amp; Games</option>
+<option value="147">&nbsp;&nbsp;&#0124;---- PC Games</option>
+<option value="148">&nbsp;&nbsp;&#0124;---- Console Games</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+	</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+ <a name='topicdisplay'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <strong>Display Mode:</strong> <strong><em><a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=linear'>Standard</a></em></strong> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=linearplus'>Switch to: Linear+</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?showtopic=16346&amp;mode=threaded'>Switch to: Outline</a>
+  </div>
+ </div>
+ <br />
+ <a name='topicoptions'></a>
+ <div class='borderwrap'>
+  <div class="bar" style="padding: 5px;text-align:center">
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=16346'>Track this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Forward&amp;f=213&amp;t=16346'>Email this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=Print&amp;client=printer&amp;f=213&amp;t=16346'>Print this topic</a> &middot;
+  <a href='http://zoxaeus.com/ZTForums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=213'>Subscribe to this forum</a>
+  </div>
+ </div>
+ <br />
+
+</div>
+<script type='text/javascript'>
+//<![CDATA[
+document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+// Scroll to PID?
+topic_scroll_to_post( parseInt("0") );
+//]]>
+</script>
+<table cellspacing="0" id="gfooter">
+	<tr>
+		<td width="45%"> </td>
+		<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php?t16346.html"><b>Lo-Fi Version</b></a></td>
+		<td width="45%" align="right" nowrap="nowrap">Time is now: 7th February 2010 - 12:10 AM</td>
+	</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();
+show_inline_messages();
+// Uncomment this to fix IE png images
+// causes page slowdown, and some missing images occasionally
+// if ( is_ie )
+// {
+//	 ie_fix_png();
+// }
+
+//]]>
+</script>
+ 
+<!-- Copyright Information -->
+        				  <div align='center' class='copyright'>
+        				  	Powered By <a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>IP.Board</a>
+        				  	2.3.4 &copy; 2010 &nbsp;<a href='http://www.invisionpower.com' style='text-decoration:none' target='_blank'>IPS, Inc</a>.
+        				  <div>Licensed to: zoxaeus.com</div></div>
+		<!-- / Copyright -->
+</div>
+</body> 
+</html>

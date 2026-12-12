@@ -1,0 +1,1 @@
+document.write('Our members have made a total of <strong>30174</strong> posts (1709 topics, 28465 replies)');

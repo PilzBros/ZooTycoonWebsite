@@ -7,8 +7,9 @@ This repo has an unofficial recreation of the Microsoft Zoo Tycoon websites from
 | `zootycoon` | [zootycoon.pilzbros.com](https://zootycoon.pilzbros.com) | `microsoft.com/games/zootycoon/`, with the Dinosaur Digs and Marine Mania pages | October 2001 to 2007 |
 | `zootycoon2` | [zootycoon2.pilzbros.com](https://zootycoon2.pilzbros.com) | `zootycoon.com`, and `microsoft.com/games/zootycoon/zoo2/` with the Endangered Species and African Adventure pages | June 2004 to 2012 |
 | `zt2forums` | [forums.zootycoon2.pilzbros.com](https://forums.zootycoon2.pilzbros.com) | `forums.zootycoon.com`, the Official Zoo Tycoon Forum | 2006 to 2013 |
+| `ztfanforums` | [fanforums.zootycoon.pilzbros.com](https://fanforums.zootycoon.pilzbros.com) | Four Zoo Tycoon fan forums that the official site linked to (see below) | 2001 to 2010 |
 
-Microsoft published Zoo Tycoon and Zoo Tycoon 2. Blue Fang Games developed them. Microsoft does not host or endorse this archive.
+Microsoft published Zoo Tycoon and Zoo Tycoon 2. Blue Fang Games developed them. Microsoft does not host or endorse this archive. The `ztfanforums` site has fan forums of that time.
 
 ## What the site shows
 
@@ -46,15 +47,35 @@ The `zt2forums` site is the Official Zoo Tycoon Forum (`forums.zootycoon.com`, 2
 - Search, login, private messages, post ratings and RSS feeds were server functions. They do not work on a static site.
 - The posts are not changed. The site has no search and no list of members.
 
+## The fan forum site
+
+The `ztfanforums` site has four fan forums. The "Fan Sites" page of the official Zoo Tycoon site linked to them. Microsoft and Blue Fang Games did not make these forums.
+
+| Pages | Forum | Original site | Dates |
+| --- | --- | --- | --- |
+| `/ZTForums/` | Zoo Tycoon Unleashed | `zoxaeus.com/ZTForums/` | 2004 to 2010 |
+| `/forums/` | Zoo Tek Forums | `zoo-tek.com/forums/` | 2004 to 2007 |
+| `/Zoo_People/` | Zoo People | `x3.invisionfree.com/Zoo_People/` | 2007 and 2009 |
+| `/magicianspot/forums/` | Magician's Spot | `zootycoon.magicianspot.com/forums/` | 2001 to 2003 |
+
+- The home page `/` has a link to each forum.
+- Magician's Spot also used the folder `/forums/`. Thus, its pages are in `/magicianspot/`.
+- Each page shows its latest real capture. There is no PAGE HISTORY bar on this site.
+- Zoo Tycoon Unleashed and Zoo Tek used Invision Power Board. One topic page had many addresses, for example with a session code (`s=`), with `&amp;` or with a post code. The `url_map` rules in `site.toml` give each topic page one path, `/<forum>/showtopic/<topic>/` (page 1) or `/<forum>/showtopic/<topic>/st-<start>/` (later pages). Board pages are at `/<forum>/showforum/<board>/`.
+- Other addresses with a query string have their own file, for example `index.php__act-announce_....html`.
+- A link to a page that the Internet Archive did not keep is not a link. Its text stays.
+- Search, login, posts and downloads were server functions. They do not work on a static site.
+- The posts are not changed. The site does not add names or other data that are not in the captures.
+
 ## Repo layout
 
 ```
 social-preview.png       repo picture and share image (1280 x 640), from the 2005 home page art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
-  zootycoon/  zootycoon2/  zt2forums/
+  zootycoon/  zootycoon2/  zt2forums/  ztfanforums/
     site.toml            settings of the site
-    layouts/             home page redirect and 404 page
+    layouts/             home page (redirect or hub page) and 404 page
     static/              recovered files and query pages, at their original paths
     captures/            each distinct capture of each text page, unchanged
     versions.json        the version list of each page
@@ -72,7 +93,7 @@ You need Python 3.11 or later and Hugo 0.131.0 or later.
 2. Do this command:
 
    ```bash
-   bash kit/build.sh zootycoon       # or: zootycoon2, zt2forums
+   bash kit/build.sh zootycoon       # or: zootycoon2, zt2forums, ztfanforums
    ```
 
 3. The output is in `sites/<site>/public`, for example `sites/zootycoon2/public`.

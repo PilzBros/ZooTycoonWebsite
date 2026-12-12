@@ -1,0 +1,872 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr">
+<head>
+	<title>	ZooTek eCards	</title>
+	<meta http-equiv="CONTENT-TYPE" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+/* CSS Document */
+/* FIX IE6 Scrollbars bug - Leave this in! */
+
+html { overflow-x: auto; scrollbar-face-color: #FFF; scrollbar-highlight-color: #EDECEC; scrollbar-shadow-color: #EDECEC; scrollbar-3dlight-color: #000; scrollbar-arrow-color:  #026184; scrollbar-track-color: #E9E9E9; scrollbar-darkshadow-color: #000;} 
+
+body { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; padding:0px;background-color:#E9E9E9; text-align:center; width:95%; margin-left:auto; margin-right:auto; margin-top:0px;margin-bottom:0px; }
+
+table, tr, td { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; color: #000; }
+
+a:link, a:visited, a:active { text-decoration: underline; color: #000 }
+
+a:hover { color: #222222; text-decoration:underline }
+
+label      { cursor:pointer; }
+
+form       { display:inline; }
+
+img        { vertical-align:middle; border:0px }
+
+img.attach { border:1px solid #000; padding:0px }
+
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+
+ul#help    { padding:0px 0px 0px 15px }
+
+option.cat { font-weight:bold; }
+
+option.sub { font-weight:bold;color:#555 }
+
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+
+#ipsbanner { position:absolute;top:1px;right:5%; }
+
+#logostrip { border:1px solid #345487;background-color: #3860BB;background-image:url(http://zoo-tek.com/forums/style_images/IS_White-727/tile_back.gif);padding:0px;margin:0px; }
+
+#submenu   { 
+border-top:1px solid #000000 ;
+border-bottom:1px solid #000000 ;
+background-color: #E8E8E8;
+font-size:10px;margin:3px 0px 3px 0px;
+color:#FFF;
+font-weight:bold;
+}
+
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #000; }
+
+#submenu a:hover { text-decoration: underline; color: #000 }
+
+#userlinks { border:1px solid #C2CFDF; background-color: #FFF }
+
+#navstrip  { font-weight:bold;padding:6px 0px 6px 0px; }
+
+/* Form stuff (post / profile / etc) */
+
+.pformstrip { background-color: #D1DCEB; color:#3A4F6C;font-weight:bold;padding:7px;margin-top:1px }
+
+.pformleft  { background-color: #FFFFFF; }
+
+.pformleftw { background-color: #F5F9FD; padding:6px; margin-top:1px;width:40%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; }
+
+.pformright { background-color: #FFFFFF; }
+
+/* Topic View elements */
+
+.signature   { font-size: 10px; color: #339; line-height:150% }
+
+.postdetails { font-size: 10px }
+
+.postcolor   { font-size: 12px; line-height: 160% }
+
+.normalname { font-size: 12px; font-weight: bold; color: #003 }
+
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+
+.unreg { font-size: 11px; font-weight: bold; color: #900 }
+
+.post1 { background-color: #FFFFFF }
+
+.post2 { background-color: #FFFFFF }
+
+.postlinksbar { background-color:#D1DCEB;padding:7px;margin-top:1px;font-size:10px; background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/tile_sub.gif) }
+
+/* Common elements */
+
+.row1, .row2, .row3, .row4 { background-color: #FFFFFF }
+
+.darkrow1 { background-color: #C2CFDF; color:#4C77B6; }
+
+.darkrow2 { background-color: #FFFFFF; color:#3A4F6C; height: 10px; background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/tile_sub_small.gif) }
+
+.darkrow3 { background-color: #D1DCEB; color:#3A4F6C; }
+
+.hlight { background-color: #DFE6EF }
+
+.dlight { background-color: #EEF2F7 }
+
+.titlemedium { 
+font-weight:bold;
+font-size: 10px; 
+color:#000000; 
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/tile_sub.gif);
+}
+
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: none; color: #000 }
+
+.titlemedium  a:hover { text-decoration: underline; color: #000 }
+
+/* Main table top (dark blue gradient by default) */
+
+.maintitle {
+height: 18px;
+font-weight:bold;
+color:#000; 
+letter-spacing:1px;
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/tile_back.gif);
+}
+
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #000 }
+
+.maintitle a:hover { text-decoration: underline }
+
+/* tableborders gives the white column / row lines effect */
+
+.plainborder { border:1px solid #345487;background-color:#F5F9FD }
+
+.tableborder { border:1px solid #345487;background-color:#FFF; padding:0; margin:0 }
+
+.tablefill   { border:1px solid #000000;background-color:#FFFFFF;padding:2px;  }
+
+.tablepad    { background-color:#F5F9FD;padding:6px }
+
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+
+.pagelinks   { float:left;line-height:1.2em;width:35% }
+
+.desc { font-size:10px; color:#000 }
+
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;border-top:1px solid #000000;border-bottom:1px solid #000000 }
+
+.purple { color:purple;font-weight:bold }
+
+.red    { color:red;font-weight:bold }
+
+.green  { color:green;font-weight:bold }
+
+.blue   { color:blue;font-weight:bold }
+
+.orange { color:#F90;font-weight:bold }
+
+.cat { 
+font-weight:bold;
+font-size: 10px; 
+color:#000000; 
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/cat.gif);
+}
+
+.footer { 
+height: 10px; 
+color:#000000; 
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/footer.gif);
+}
+
+.logo3 { 
+width: 1px;
+background-color: #7D7D7D;
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/logo_bottom.gif);
+}
+
+.logo2 { 
+height: 18px;
+background-color: #7D7D7D;
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/logo_header.gif);
+}
+
+.logo_bottom { 
+height: 16px;
+background-color: #7D7D7D;
+background-image: url(http://zoo-tek.com/forums/style_images/IS_White-727/logo_bottom.gif);
+}
+
+.logo { 
+border-bottom:1px solid #000000 ;
+}
+-->
+</style>
+	
+<script type='text/javascript'>
+base_music_url = 'http://www.zoo-tek.com/forums/vcard/music/';
+alertmessage = 'Choose an option.';
+query_string = '';
+</script>
+	<script src="script.js" type="text/javascript"></script>
+</head>
+<body>
+
+<iframe id="RSIFrame"
+  name="RSIFrame"
+  style="width:0px; height:0px; border: 0px"
+  src="http://zoo-tek.com/online_list.php"></iframe>
+
+<br /><br />
+<table cellpadding='0' cellspacing='0' border='0' width='706' align='center'>
+<tr>
+<td><img src="http://zoo-tek.com/forums/style_images/IS_White-727/border_ol.gif"></td>
+<td width='100%' class='maintitle' align='center'></td>	  
+<td><img src="http://zoo-tek.com/forums/style_images/IS_White-727/border_or.gif"></td>
+</tr>
+</table>
+
+<table width="706" border="0" align="center" cellpadding="0" cellspacing="0">
+<tr>
+<td width="1" background="http://zoo-tek.com/forums/style_images/IS_White-727/wrapleft.gif"><img src='http://zoo-tek.com/forums/style_images/IS_White-727/wrapleft.gif'></td>
+<td bgcolor="FFFFFF" valign='top'>
+
+<!-- Start nav / Logo -->
+<table width="100%" cellspacing="0" cellpadding='0' border='0'>
+  <tr>
+<td background='http://zoo-tek.com/forums/style_images/IS_White-727/logo_header.gif' style='border-bottom:1px solid;' bordercolor='#000000' height='15' width='32' align='left' nowrap>&nbsp;</td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=idx'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_forum.gif' alt='Forum' border="0"></a></td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=portal'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_portal.gif' alt='Portal' border="0"></a></td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=boardrules'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_rules.gif' alt='Forum Rules' border="0"></a></td>
+    <td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=Help'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_help.gif' alt='Help' border="0"></a></td>
+    <td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=Search&amp;f='><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_search.gif' alt='Search' border="0"></a></td>
+    <td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=Members'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_members.gif' alt='Members' border="0"></a></td>
+    <td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=calendar'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_calendar.gif' alt='Calendar' border="0"></a></td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=shop'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_shop.gif' alt='Forum Shop' border="0"></a></td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=downloads'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_downloads.gif' alt='Downloads' border="0"></a></td>
+<td bgcolor='000000' height='15' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://www.zoo-tek.com/forums/index.php?act=Tutorials'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_tutorials.gif' alt='Tutorials' border="0"></a></td>
+<td bgcolor='000000' height='16' onmouseover="this.style.background='#FF8A00'; this.style.cursor='hand';" onmouseout="this.style.background='#000000';"><a href='http://zoo-tek.com/forums/vcard/'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/atb_ecards.gif' alt='ZTF eCards' border="0"></a></td>
+<td background='http://zoo-tek.com/forums/style_images/IS_White-727/logo_header.gif' style='border-bottom:1px solid;' bordercolor='#000000' height='15' width='100%' align='right' nowrap>&nbsp;</td>
+  </tr>
+</table> 
+<table width="100%" cellspacing="0" cellpadding='0' border='0'>
+  <tr>  
+    <td class='logo' colspan='3' width='100%'><a href='http://www.zoo-tek.com/forums/index.php?act=idx' title='Board Home'><img src='http://zoo-tek.com/forums/style_images/IS_White-727/logo5.jpg' alt='Return to ZooTek Forums' border="0"></a></td>
+  </tr>
+</table>
+<table width="100%" cellspacing="0" cellpadding='0' border='0'>
+  <tr>
+<td background='http://zoo-tek.com/forums/style_images/IS_White-727/footer.gif' width='100%' align='right' height='12'></td>
+  </tr>    
+</table>
+<!-- End Nav / Logo --><table width='97%' align='center' border="0" cellspacing="0" cellpadding="2">
+<tr> 
+    <td width='1%' valign='middle'><img src='http://www.zoo-tek.com/forums/style_images/IS_White-727/nav.gif' alt='&gt;' border='0' /></td>
+    <td width="100%" align='left' valign='middle' class="navstrip"><b>
+<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>Zoo Tek Forums</a>&nbsp;-&gt;&nbsp;<a href='http://www.zoo-tek.com/forums/vcard'>ZTF eCards</a>&nbsp;-&gt;&nbsp;New Card
+</b></td>
+</tr>
+</table>
+<br />
+<table align='center' border="0" cellspacing="0" cellpadding="0">
+<tr><td class="tableborder" align="center">
+<img src='http://www.zoo-tek.com/forums/vcard/images/nature/flower_001.jpg' border='0' alt='' />
+</td></tr>
+</table>
+<br />
+<form action="create.php" method="post" name="vcliteform" id="vcliteform">
+<input type='hidden' name='card_image' value='nature/flower_001.jpg' />
+<input type='hidden' name='f' value='nature/flower_001.jpg' />
+<input type='hidden' name='tempate' value='' />
+<input type='hidden' name='action' value='' />
+
+<p></p><p></p>
+<table width="500" border="0" cellspacing="0" cellpadding="1" align="center">
+<tr>
+	<td>
+
+<table cellpadding='0' cellspacing='0' border='0' width='97%' align='center'>
+  <tr>
+    <td><img src="http://www.zoo-tek.com/forums/style_images/IS_White-727/tile_back_left.gif"></td>
+    <td width='100%' class='maintitle' align='center'>ZooTek eCard Creator</td>	  
+    <td><img src="http://www.zoo-tek.com/forums/style_images/IS_White-727/tile_back_right.gif"></td>
+  </tr>
+</table>
+
+<table align='center' width="97%" border="1" cellspacing="0" cellpadding="6" style="border-collapse: collapse" bordercolor='#000000' class="darkrow3">
+<!-- BEGIN heading -->
+		<tr>
+			<td colspan="2">
+			Card Title<br />
+			<input type="Text" name="ecard_heading" size="60" maxlength="100" value="" class="forminput" />
+			</td>
+		</tr>
+<!-- END heading -->
+
+
+		<tr>
+			<td valign="top">Enter A Message<br />
+			<textarea cols="35" rows="8" name="ecard_message" class="forminput"></textarea>
+			<a href="javascript:emoticonwin()"><img src="img/icon_help.gif" alt="Help" border="0" align="top"/ ></a>
+			</td>
+			<td valign="top"> 
+			
+<!-- BEGIN fontoptions -->
+Font Options
+<br />
+<br />
+<select name='ecard_fontcolor' class='forminput'><option value="Black">Black<option value="Black"></option><option value='#F0F8FF' >Aliceblue</option>
+<option value='#FAEBD7' >Antiquewhite</option>
+<option value='#00FFFF' >Aqua</option>
+<option value='#7FFFD4' >Aquamarine</option>
+<option value='#F0FFFF' >Azure</option>
+<option value='#F5F5DC' >Beige</option>
+<option value='#FFE4C4' >Bisque</option>
+<option value='#000000' >Black</option>
+<option value='#FFEBCD' >Blanchedalmond</option>
+<option value='#0000FF' >Blue</option>
+<option value='#8A2BE2' >Blueviolet</option>
+<option value='#A52A2A' >Brown</option>
+<option value='#DEB887' >Burlywood</option>
+<option value='#5F9EA0' >Cadetblue</option>
+<option value='#7FFF00' >Chartreuse</option>
+<option value='#D2691E' >Chocolate</option>
+<option value='#FF7F50' >Coral</option>
+<option value='#6495ED' >Cornflowerblue</option>
+<option value='#FFF8DC' >Cornsilk</option>
+<option value='#DC143C' >Crimson</option>
+<option value='#00008B' >Darkblue</option>
+<option value='#008B8B' >Darkcyan</option>
+<option value='#B8860B' >Darkgoldenrod</option>
+<option value='#A9A9A9' >Darkgray</option>
+<option value='#006400' >Darkgreen</option>
+<option value='#BDB76B' >Darkkhaki</option>
+<option value='#8B008B' >Darkmagenta</option>
+<option value='#556B2F' >Darkolivegreen</option>
+<option value='#FF8C00' >Darkorange</option>
+<option value='#9932CC' >Darkorchid</option>
+<option value='#8B0000' >Darkred</option>
+<option value='#E9967A' >Darksalmon</option>
+<option value='#8FBC8F' >Darkseagreen</option>
+<option value='#483D8B' >Darkslateblue</option>
+<option value='#2F4F4F' >Darkslategray</option>
+<option value='#00CED1' >Darkturquoise</option>
+<option value='#9400D3' >Darkviolet</option>
+<option value='#FF1493' >deeppink</option>
+<option value='#00BFFF' >Deepskyblue</option>
+<option value='#696969' >Dimgray</option>
+<option value='#1E90FF' >Dodgerblue</option>
+<option value='#B22222' >Firebrick</option>
+<option value='#FFFAF0' >Floralwhite</option>
+<option value='#228B22' >Forestgreen</option>
+<option value='#FF00FF' >Magenta</option>
+<option value='#DCDCDC' >Gainsboro</option>
+<option value='#F8F8FF' >Ghostwhite</option>
+<option value='#FFD700' >Gold</option>
+<option value='#DAA520' >Goldenrod</option>
+<option value='#808080' >Gray</option>
+<option value='#008000' >Green</option>
+<option value='#ADFF2F' >Greenyellow</option>
+<option value='#F0FFF0' >Honeydew</option>
+<option value='#FF69B4' >Hotpink</option>
+<option value='#CD5C5C' >Indianred</option>
+<option value='#4B0082' >Indigo</option>
+<option value='#FFFFF0' >Ivory</option>
+<option value='#F0E68C' >Khaki</option>
+<option value='#E6E6FA' >Lavender</option>
+<option value='#FFF0F5' >Lavenderblush</option>
+<option value='#7CFC00' >Lawngreen</option>
+<option value='#FFFACD' >Lemonchiffon</option>
+<option value='#ADD8E6' >Lightblue</option>
+<option value='#F08080' >Lightcoral</option>
+<option value='#E0FFFF' >Lightcyan</option>
+<option value='#FAFAD2' >Lightgoldenrodyellow</option>
+<option value='#90EE90' >Lightgreen</option>
+<option value='#D3D3D3' >Lightgrey</option>
+<option value='#FFB6C1' >Lightpink</option>
+<option value='#FFA07A' >Lightsalmon</option>
+<option value='#20B2AA' >Lightseagreen</option>
+<option value='#87CEFA' >Lightskyblue</option>
+<option value='#778899' >Lightslategray</option>
+<option value='#B0C4DE' >Lightsteelblue</option>
+<option value='#FFFFE0' >Lightyellow</option>
+<option value='#00FF00' >Lime</option>
+<option value='#32CD32' >Limegreen</option>
+<option value='#FAF0E6' >Linen</option>
+<option value='#800000' >Maroon</option>
+<option value='#66CDAA' >Mediumauqamarine</option>
+<option value='#0000CD' >Mediumblue</option>
+<option value='#BA55D3' >Mediumorchid</option>
+<option value='#9370D8' >Mediumpurple</option>
+<option value='#3CB371' >Mediumseagreen</option>
+<option value='#7B68EE' >Mediumslateblue</option>
+<option value='#00FA9A' >Mediumspringgreen</option>
+<option value='#48D1CC' >Mediumturquoise</option>
+<option value='#C71585' >Mediumvioletred</option>
+<option value='#191970' >Midnightblue</option>
+<option value='#F5FFFA' >Mintcream</option>
+<option value='#FFE4E1' >Mistyrose</option>
+<option value='#FFE4B5' >Moccasin</option>
+<option value='#FFDEAD' >Navajowhite</option>
+<option value='#000080' >Navy</option>
+<option value='#FDF5E6' >Oldlace</option>
+<option value='#808000' >Olive</option>
+<option value='#688E23' >Olivedrab</option>
+<option value='#FFA500' >Orange</option>
+<option value='#FF4500' >Orangered</option>
+<option value='#DA70D6' >Orchid</option>
+<option value='#EEE8AA' >Palegoldenrod</option>
+<option value='#98FB98' >Palegreen</option>
+<option value='#AFEEEE' >Paleturquoise</option>
+<option value='#D87093' >Palevioletred</option>
+<option value='#FFEFD5' >Papayawhip</option>
+<option value='#FFDAB9' >Peachpuff</option>
+<option value='#CD853F' >Peru</option>
+<option value='#FFC0CB' >Pink</option>
+<option value='#DDA0DD' >Plum</option>
+<option value='#B0E0E6' >Powderblue</option>
+<option value='#800080' >Purple</option>
+<option value='#FF0000' >Red</option>
+<option value='#BC8F8F' >Rosybrown</option>
+<option value='#4169E1' >Royalblue</option>
+<option value='#8B4513' >Saddlebrown</option>
+<option value='#FA8072' >Salmon</option>
+<option value='#F4A460' >Sandybrown</option>
+<option value='#2E8B57' >Seagreen</option>
+<option value='#FFF5EE' >Seashell</option>
+<option value='#A0522D' >Sienna</option>
+<option value='#C0C0C0' >Silver</option>
+<option value='#87CEEB' >Skyblue</option>
+<option value='#6A5ACD' >Slateblue</option>
+<option value='#708090' >Slategray</option>
+<option value='#FFFAFA' >Snow</option>
+<option value='#00FF7F' >Springgreen</option>
+<option value='#4682B4' >Steelblue</option>
+<option value='#D2B48C' >Tan</option>
+<option value='#008080' >Teal</option>
+<option value='#D8BFD8' >Thistle</option>
+<option value='#FF6347' >Tomato</option>
+<option value='#40E0D0' >Turquoise</option>
+<option value='#EE82EE' >Violet</option>
+<option value='#F5DEB3' >Wheat</option>
+<option value='#FFFFFF' >White</option>
+<option value='#F5F5F5' >Whitesmoke</option>
+<option value='#FFFF00' >Yellow</option>
+<option value='#9ACD32' >YellowGreen</option>
+</select> <a href="javascript:colorwin()"><img src="img/icon_help.gif" border=0  align="ABSMIDDLE" alt="Help" /></a> 
+<br />
+<br />
+<select name='ecard_fontface' class='forminput'><option value='Arial' >Arial</option>
+<option value='Arial Black' >Arial Black</option>
+<option value='Brush Script MT' >Brush Script MT</option>
+<option value='Comic Sans MS' >Comic Sans MS</option>
+<option value='Courier' >Courier</option>
+<option value='Courier New' >Courier New</option>
+<option value='Garamond' >Garamond</option>
+<option value='Georgia' >Georgia</option>
+<option value='Helvetica,sans-serif' >Helvetica,sans-serif</option>
+<option value='Impact' >Impact</option>
+<option value='Lucida Handwriting' >Lucida Handwriting</option>
+<option value='MS Sans Serif' >MS Sans Serif</option>
+<option value='MS Serif' >MS Serif</option>
+<option value='News Gothic MT' >News Gothic MT</option>
+<option value='Palantino' >Palantino</option>
+<option value='Times New Roman' >Times New Roman</option>
+<option value='Verdana' >Verdana</option>
+</select> <a href="javascript:fontface()"><img src="img/icon_help.gif" border=0  align="ABSMIDDLE" alt="Help" /></a> 
+<br />
+<br />
+<select name='ecard_fontsize' class='forminput'><option value='-1' >Small Type</option>
+<option value='+1' >Medium Type</option>
+<option value='+2' >Large Type</option>
+<option value='+3' >X-Large Type</option>
+</select> 
+<!-- END fontoptions -->
+</td>
+		</tr>
+
+<!-- BEGIN signature -->
+		<tr>
+			<td colspan="2" valign="top">
+			Signature<br />
+			<input type="text" name="ecard_sig" size="60" maxlength="60" value="" class="forminput" />
+			</td>
+		</tr>
+<!-- END signature -->
+
+
+		<tr>
+			<td colspan="2">
+			<table width="100%" border="0" cellpadding="2">
+				<tr>
+					<td>Recipient's name</td>
+					<td>Recipient's email</td>
+				</tr>
+				<tr>
+					<td><input type="text" name="ecard_rname" value="" size="30" maxlength="50" class="forminput" /></td>
+					<td><input type="text" name="ecard_remail" value="" size="30" maxlength="50" class="forminput" /></td>
+				</tr>
+
+
+				<tr>
+					<td style="border-top-width: 1px; border-top-style: dotted; border-top-color: #666666;">Your name</td>
+					<td style="border-top-width: 1px; border-top-style: dotted; border-top-color: #666666;">Your email</td>
+				</tr>
+				<tr>
+					<td><input type="text" name="ecard_sname" value="" size="30" maxlength="50" class="forminput" /></td>
+					<td><input type="text" name="ecard_semail" value="" size="30" maxlength="50" class="forminput" /></td>
+				</tr>
+			</table>
+			</td>
+		</tr>
+
+<!-- BEGIN advancesend -->
+		<tr>
+			<td colspan="2" valign="top">
+			Date to send card? <br />
+			<select name='ecard_tosend' size'1'>
+<option value='2004-03-04'  >04  -  03  -  2004</option><option value='2004-03-05'  >05  -  03  -  2004</option><option value='2004-03-06'  >06  -  03  -  2004</option><option value='2004-03-07'  >07  -  03  -  2004</option><option value='2004-03-08'  >08  -  03  -  2004</option><option value='2004-03-09'  >09  -  03  -  2004</option><option value='2004-03-10'  >10  -  03  -  2004</option><option value='2004-03-11'  >11  -  03  -  2004</option><option value='2004-03-12'  >12  -  03  -  2004</option><option value='2004-03-13'  >13  -  03  -  2004</option><option value='2004-03-14'  >14  -  03  -  2004</option><option value='2004-03-15'  >15  -  03  -  2004</option><option value='2004-03-16'  >16  -  03  -  2004</option><option value='2004-03-17'  >17  -  03  -  2004</option><option value='2004-03-18'  >18  -  03  -  2004</option><option value='2004-03-19'  >19  -  03  -  2004</option><option value='2004-03-20'  >20  -  03  -  2004</option><option value='2004-03-21'  >21  -  03  -  2004</option><option value='2004-03-22'  >22  -  03  -  2004</option><option value='2004-03-23'  >23  -  03  -  2004</option><option value='2004-03-24'  >24  -  03  -  2004</option><option value='2004-03-25'  >25  -  03  -  2004</option><option value='2004-03-26'  >26  -  03  -  2004</option><option value='2004-03-27'  >27  -  03  -  2004</option><option value='2004-03-28'  >28  -  03  -  2004</option><option value='2004-03-29'  >29  -  03  -  2004</option><option value='2004-03-30'  >30  -  03  -  2004</option><option value='2004-03-31'  >31  -  03  -  2004</option><option value='2004-04-01'  >01  -  04  -  2004</option><option value='2004-04-02'  >02  -  04  -  2004</option><option value='2004-04-03'  >03  -  04  -  2004</option></select>
+			<br />
+			Choose current date to send your eCard now. (Date format is DD/MM/YYYY)
+			</td>
+		</tr>
+<!-- END advancesend -->
+
+<!-- BEGIN stamp -->
+		<tr>
+			<td colspan="2" valign="top">
+			Stamp
+			<select name='stamp_file' class='forminput'><option value="">none<option value=""></option><option value='stamp/stamp01.gif' >Stamp 01</option>
+<option value='stamp/stamp02.gif' >Stamp 02</option>
+<option value='stamp/stamp03.gif' selected="selected">Stamp 03</option>
+</select>
+			<a href="javascript:stampwin()"><img src="img/icon_help.gif" alt="Help" border="0" align="absmiddle"/ ></a>
+			</td>
+		</tr>
+<!-- END stamp -->
+
+
+<!-- BEGIN cardtemplate -->
+		<tr>
+			<td colspan="2" valign="top">Choose a Card Layout
+			<table width="100%" border="0" cellspacing="0" cellpadding="4">
+				<tr>
+					<td align="center"><input class="forminput" type="radio" name="card_template" value="template01"  /></td>
+					<td align="center"><input class="forminput" type="radio" name="card_template" value="template02"  /></td>
+					<td align="center"><input class="forminput" type="radio" name="card_template" value="template03"  /></td>
+				</tr>
+				<tr>
+					<td align="center"><img src="img/style_01.gif" alt="" border="0" /></td>
+					<td align="center"><img src="img/style_02.gif" alt="" border="0" /></td>
+					<td align="center"><img src="img/style_03.gif" alt="" border="0" /></td>
+				</tr>
+			</table>
+			</td>
+		</tr>
+<!-- END cardtemplate -->
+	
+		<tr>
+			<td colspan="2">
+			Card Background Color
+			<br />
+			<select name='ecard_color' class='forminput'><option value="White">White<option value="White"></option><option value='#F0F8FF' >Aliceblue</option>
+<option value='#FAEBD7' >Antiquewhite</option>
+<option value='#00FFFF' >Aqua</option>
+<option value='#7FFFD4' >Aquamarine</option>
+<option value='#F0FFFF' >Azure</option>
+<option value='#F5F5DC' >Beige</option>
+<option value='#FFE4C4' >Bisque</option>
+<option value='#000000' >Black</option>
+<option value='#FFEBCD' >Blanchedalmond</option>
+<option value='#0000FF' >Blue</option>
+<option value='#8A2BE2' >Blueviolet</option>
+<option value='#A52A2A' >Brown</option>
+<option value='#DEB887' >Burlywood</option>
+<option value='#5F9EA0' >Cadetblue</option>
+<option value='#7FFF00' >Chartreuse</option>
+<option value='#D2691E' >Chocolate</option>
+<option value='#FF7F50' >Coral</option>
+<option value='#6495ED' >Cornflowerblue</option>
+<option value='#FFF8DC' >Cornsilk</option>
+<option value='#DC143C' >Crimson</option>
+<option value='#00008B' >Darkblue</option>
+<option value='#008B8B' >Darkcyan</option>
+<option value='#B8860B' >Darkgoldenrod</option>
+<option value='#A9A9A9' >Darkgray</option>
+<option value='#006400' >Darkgreen</option>
+<option value='#BDB76B' >Darkkhaki</option>
+<option value='#8B008B' >Darkmagenta</option>
+<option value='#556B2F' >Darkolivegreen</option>
+<option value='#FF8C00' >Darkorange</option>
+<option value='#9932CC' >Darkorchid</option>
+<option value='#8B0000' >Darkred</option>
+<option value='#E9967A' >Darksalmon</option>
+<option value='#8FBC8F' >Darkseagreen</option>
+<option value='#483D8B' >Darkslateblue</option>
+<option value='#2F4F4F' >Darkslategray</option>
+<option value='#00CED1' >Darkturquoise</option>
+<option value='#9400D3' >Darkviolet</option>
+<option value='#FF1493' >deeppink</option>
+<option value='#00BFFF' >Deepskyblue</option>
+<option value='#696969' >Dimgray</option>
+<option value='#1E90FF' >Dodgerblue</option>
+<option value='#B22222' >Firebrick</option>
+<option value='#FFFAF0' >Floralwhite</option>
+<option value='#228B22' >Forestgreen</option>
+<option value='#FF00FF' >Magenta</option>
+<option value='#DCDCDC' >Gainsboro</option>
+<option value='#F8F8FF' >Ghostwhite</option>
+<option value='#FFD700' >Gold</option>
+<option value='#DAA520' >Goldenrod</option>
+<option value='#808080' >Gray</option>
+<option value='#008000' >Green</option>
+<option value='#ADFF2F' >Greenyellow</option>
+<option value='#F0FFF0' >Honeydew</option>
+<option value='#FF69B4' >Hotpink</option>
+<option value='#CD5C5C' >Indianred</option>
+<option value='#4B0082' >Indigo</option>
+<option value='#FFFFF0' >Ivory</option>
+<option value='#F0E68C' >Khaki</option>
+<option value='#E6E6FA' >Lavender</option>
+<option value='#FFF0F5' >Lavenderblush</option>
+<option value='#7CFC00' >Lawngreen</option>
+<option value='#FFFACD' >Lemonchiffon</option>
+<option value='#ADD8E6' >Lightblue</option>
+<option value='#F08080' >Lightcoral</option>
+<option value='#E0FFFF' >Lightcyan</option>
+<option value='#FAFAD2' >Lightgoldenrodyellow</option>
+<option value='#90EE90' >Lightgreen</option>
+<option value='#D3D3D3' >Lightgrey</option>
+<option value='#FFB6C1' >Lightpink</option>
+<option value='#FFA07A' >Lightsalmon</option>
+<option value='#20B2AA' >Lightseagreen</option>
+<option value='#87CEFA' >Lightskyblue</option>
+<option value='#778899' >Lightslategray</option>
+<option value='#B0C4DE' >Lightsteelblue</option>
+<option value='#FFFFE0' >Lightyellow</option>
+<option value='#00FF00' >Lime</option>
+<option value='#32CD32' >Limegreen</option>
+<option value='#FAF0E6' >Linen</option>
+<option value='#800000' >Maroon</option>
+<option value='#66CDAA' >Mediumauqamarine</option>
+<option value='#0000CD' >Mediumblue</option>
+<option value='#BA55D3' >Mediumorchid</option>
+<option value='#9370D8' >Mediumpurple</option>
+<option value='#3CB371' >Mediumseagreen</option>
+<option value='#7B68EE' >Mediumslateblue</option>
+<option value='#00FA9A' >Mediumspringgreen</option>
+<option value='#48D1CC' >Mediumturquoise</option>
+<option value='#C71585' >Mediumvioletred</option>
+<option value='#191970' >Midnightblue</option>
+<option value='#F5FFFA' >Mintcream</option>
+<option value='#FFE4E1' >Mistyrose</option>
+<option value='#FFE4B5' >Moccasin</option>
+<option value='#FFDEAD' >Navajowhite</option>
+<option value='#000080' >Navy</option>
+<option value='#FDF5E6' >Oldlace</option>
+<option value='#808000' >Olive</option>
+<option value='#688E23' >Olivedrab</option>
+<option value='#FFA500' >Orange</option>
+<option value='#FF4500' >Orangered</option>
+<option value='#DA70D6' >Orchid</option>
+<option value='#EEE8AA' >Palegoldenrod</option>
+<option value='#98FB98' >Palegreen</option>
+<option value='#AFEEEE' >Paleturquoise</option>
+<option value='#D87093' >Palevioletred</option>
+<option value='#FFEFD5' >Papayawhip</option>
+<option value='#FFDAB9' >Peachpuff</option>
+<option value='#CD853F' >Peru</option>
+<option value='#FFC0CB' >Pink</option>
+<option value='#DDA0DD' >Plum</option>
+<option value='#B0E0E6' >Powderblue</option>
+<option value='#800080' >Purple</option>
+<option value='#FF0000' >Red</option>
+<option value='#BC8F8F' >Rosybrown</option>
+<option value='#4169E1' >Royalblue</option>
+<option value='#8B4513' >Saddlebrown</option>
+<option value='#FA8072' >Salmon</option>
+<option value='#F4A460' >Sandybrown</option>
+<option value='#2E8B57' >Seagreen</option>
+<option value='#FFF5EE' >Seashell</option>
+<option value='#A0522D' >Sienna</option>
+<option value='#C0C0C0' >Silver</option>
+<option value='#87CEEB' >Skyblue</option>
+<option value='#6A5ACD' >Slateblue</option>
+<option value='#708090' >Slategray</option>
+<option value='#FFFAFA' >Snow</option>
+<option value='#00FF7F' >Springgreen</option>
+<option value='#4682B4' >Steelblue</option>
+<option value='#D2B48C' >Tan</option>
+<option value='#008080' >Teal</option>
+<option value='#D8BFD8' >Thistle</option>
+<option value='#FF6347' >Tomato</option>
+<option value='#40E0D0' >Turquoise</option>
+<option value='#EE82EE' >Violet</option>
+<option value='#F5DEB3' >Wheat</option>
+<option value='#FFFFFF' >White</option>
+<option value='#F5F5F5' >Whitesmoke</option>
+<option value='#FFFF00' >Yellow</option>
+<option value='#9ACD32' >YellowGreen</option>
+</select>
+			<a href="javascript:colorwin()"><img src="img/icon_help.gif" alt="Help" border="0" align="absmiddle" /></a>
+			</td>
+		</tr>
+
+<!-- BEGIN page_background -->
+		<tr>
+			<td colspan="2">
+			Page Wallpaper
+			<br />
+			<select name='pattern_file' class='forminput'><option value="">none<option value=""></option><option value='tile_017.jpg' >bg 10</option>
+<option value='tile_018.jpg' >bg 11</option>
+<option value='tile_023.jpg' >bg 12</option>
+<option value='tile_024.jpg' >bg 13</option>
+<option value='tile_027.jpg' >bg 14</option>
+<option value='tile_031.jpg' >bg 15</option>
+<option value='tile_035.jpg' >bg 16</option>
+<option value='tile_038.jpg' >bg 17</option>
+<option value='tile_044.jpg' >bg 18</option>
+<option value='tile_046.jpg' >bg 20</option>
+<option value='tile_047.jpg' >bg 21</option>
+<option value='tile_048.jpg' >bg 22</option>
+<option value='tile_049.jpg' >bg 23</option>
+<option value='tile_051.jpg' >bg 24</option>
+<option value='tile_052.jpg' >bg 25</option>
+<option value='tile_055.jpg' >bg 26</option>
+<option value='tile_057.jpg' >bg 27</option>
+<option value='tile_060.jpg' >bg 28</option>
+<option value='tile_061.jpg' >bg 29</option>
+<option value='tile_002.jpg' >bg 3</option>
+<option value='tile_066.jpg' >bg 30</option>
+<option value='tile_067.jpg' >bg 31</option>
+<option value='tile_068.jpg' >bg 32</option>
+<option value='tile_069.jpg' >bg 33</option>
+<option value='tile_070.jpg' >bg 34</option>
+<option value='tile_082.jpg' >bg 35</option>
+<option value='tile_085.jpg' >bg 36</option>
+<option value='tile_094.jpg' >bg 37</option>
+<option value='tile_096.jpg' >bg 38</option>
+<option value='tile_100.jpg' >bg 39</option>
+<option value='tile_004.jpg' >bg 4</option>
+<option value='tile_108.jpg' >bg 40</option>
+<option value='tile_110.jpg' >bg 41</option>
+<option value='tile_117.jpg' >bg 42</option>
+<option value='tile_042.jpg' >bg 43</option>
+<option value='tile_121.jpg' >bg 44</option>
+<option value='tile_125.jpg' >bg 45</option>
+<option value='tile_079.jpg' >bg 46</option>
+<option value='tile_118.jpg' >bg 47</option>
+<option value='tile_007.jpg' >bg 5</option>
+<option value='tile_010.jpg' >bg 6</option>
+<option value='tile_011.jpg' >bg 7</option>
+<option value='tile_012.jpg' >bg 8</option>
+<option value='tile_016.jpg' >bg 9</option>
+<option value='bg2.jpg' >BluePurple Pattern</option>
+<option value='bg1.jpg' >Gray Pattern</option>
+</select>
+			<a href="javascript:bgroundwin()"><img src="img/icon_help.gif" alt="Help" border="0" align="absmiddle" /></a>
+			</td>
+		</tr>
+<!-- END page_background -->
+
+<!-- BEGIN music -->
+			<td colspan="2" valign="top">
+			Music
+			<br />
+			<select name='sound_file' class='forminput'><option value="">none<option value=""></option><option value='Whats_My_Age_Again.mid' >Alternative - Blink182 - Whats My Age Again</option>
+<option value='Dont_Speak.mid' >Alternative - No Doubt - Dont Speak</option>
+<option value='All_Star.mid' >Alternative - Smashmouth - All Star</option>
+<option value='Orinoco_Flow.mid' >Ambient - Enya - Orinoco Flow</option>
+<option value='Dorival_Caymmi_marina.mid' >Brazilian - Dorival Caymi - Marina</option>
+<option value='Beethoven_moonlightsonata.mid' >Classic - Bethoveen - MoonLightSonata</option>
+<option value='Handel_Sonata_n3_fluete_piano.mid' >Classic - Handel - Sonata n3 - Fluete and Piano</option>
+<option value='Pachelbel_canon.mid' >Classic - Pachelbel - Canon in D</option>
+<option value='Amish_Paradise.mid' >Comedy - Weird Al - Amish Paradise</option>
+<option value='Edwin_van_Veldhoven_eurydice.mid' >Eletronic - Edwin van Veldhove - Eurydice</option>
+<option value='AlliWantForChristmas_CHcs.mid' >Holiday -  - All I Want For Christmas</option>
+<option value='ChestnutsRoastingOnAnOpenFire_CH.mid' >Holiday -  - Chestnuts Roasting On An Open Fire</option>
+<option value='deckthehalls.mid' >Holiday -  - Deck The Halls</option>
+<option value='Nookie.mid' >Metal - Limp Bizkit - Nookie</option>
+<option value='Crawling.mid' >Metal - Linkin Park - Crawling</option>
+<option value='One_Step_Closer.mid' >Metal - Linkin Park - One Step Closer</option>
+<option value='Last_Resort.mid' >Metal - Papa Roach - Last Resort</option>
+<option value='Layla.mid' >Pop - Clapton - Layla</option>
+<option value='Tears_in_Heaven.mid' >Pop - Clapton - Tears In Heaven</option>
+<option value='Wonderful_Tonight.mid' >Pop - Clapton - Wonderful Tonight</option>
+<option value='Bad_Moon_Rising.mid' >Rock - CCR - Bad Moon Rising</option>
+<option value='Hotel_California.mid' >Rock - Eagles - Hotel California</option>
+<option value='StairwayToHeaven.mid' >Rock - Led Zepplin - Stairway To Heaven</option>
+<option value='Beetlejuice.mid' >Show Tunes - Theme - Beetlejuice</option>
+<option value='Charlie_Brown.mid' >Show Tunes - Theme - Charlie Brown</option>
+<option value='Cheers.mid' >Show Tunes - Theme - Cheers</option>
+<option value='Mission_Impossible.mid' >Show Tunes - Theme - Mission Impossible</option>
+</select>
+			<br />
+			<input type="button" value="Play" width="100" onClick="playmusic(document.vcliteform)" class="forminput" />
+			</td>
+		</tr>
+<!-- END music -->	
+
+<!-- BEGIN notify_me -->
+		<tr>
+			<td colspan="2" valign="top">
+			Notify me by email when the recipient reads this greeting.
+			<br />
+			Yes<input type='radio' name='ecard_notify' value='1'  class='forminput' />
+				No<input type='radio' name='ecard_notify' value='0' checked="checked" class='forminput' />
+			 <a href="javascript:notify()"><img src="img/icon_help.gif" alt="Help" border="0" align="absmiddle" /></a>
+			</td>
+		</tr>
+<!-- END notify_me -->
+
+		</table>
+
+<table cellpadding='0' cellspacing='0' border='0' width='97%' align='center'>
+  <tr>
+    <td><img src="http://www.zoo-tek.com/forums/style_images/IS_White-727/footer_left.gif"></td>
+    <td width='100%' class='footer' align='center'>&nbsp;</td>	  
+    <td><img src="http://www.zoo-tek.com/forums/style_images/IS_White-727/footer_right.gif"></td>
+  </tr>
+</table>
+
+	</td>
+</tr>
+</table>
+<script type="text/javascript">
+<!--
+document.vcliteform.ecard_heading.focus();
+//-->
+</script>
+
+<p></p>
+<div align="center" class="forminput">
+<input type="submit" value="Preview eCard" onClick="vcliteform.action.value='preview';" class="forminput" />
+</div>
+</form>
+<br /><br />
+<table cellpadding='2' cellspacing='1' bgcolor='#000000' align='center'>
+<tr>
+<td class='titlemedium'><b>Designed by <a href='http://www.lawebtek.com' target='_blank'>LAwebTek</a></b>
+</td>
+</tr>
+<tr>
+<td class="copyright" bgcolor="#FFFFFF">Powered by vCard Lite 3.0.6<br>&copy;2003, <a href="http://www.belchiorfoundry.com/" target="_blank">Belchior Foundry.</a>
+</td>
+</tr>
+</table>
+</td>
+<td width="1" background="http://zoo-tek.com/forums/style_images/IS_White-727/wrapright.gif"><img src='http://zoo-tek.com/forums/style_images/IS_White-727/wrapright.gif'></td>
+</tr>
+</table>
+<table cellpadding='0' cellspacing='0' border='0' width='706' align='center'>
+<tr>
+<td><img src="http://zoo-tek.com/forums/style_images/IS_White-727/border_ul.gif"></td>
+<td width='100%' background="http://zoo-tek.com/forums/style_images/IS_White-727/border_u.gif" align='center'></td>	  
+<td><img src="http://zoo-tek.com/forums/style_images/IS_White-727/border_ur.gif"></td>
+</tr>
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>
+<?php
+require_once ("http://zoo-tek.com/forums/vcard/ipbsdk.php"); // Include SDK Functions and Files
+require_once ("http://zoo-tek.com/forums/vcard/updatelocation.php"); // Location Updater Function
+UpdateLocation ("http://zoo-tek.com/forums/vcard/", "ZTF eCards");
+?>

@@ -1,0 +1,2438 @@
+<!--<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">-->
+
+
+
+<html dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+
+
+<head>
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+
+
+
+<title>                ZooTek -> ZTNE part 2      </title>
+
+
+
+      <style type='text/css'>
+html { overflow-x: auto; } 
+
+form { display: inline }
+
+.poster {background-color: #ffffff; border-left:1px solid #f4f4f4;border-bottom:1px solid #f4f4f4;}
+
+.poster a:link, .poster a:hover, .poster a:visited, .poster a:active {text-decoration: underline;}
+
+.poster1 {background-color: #f4f4f4; padding: 1px;}
+
+.poster2 {background-color: #ffffff; padding: 1px;}
+
+
+.shadowL { background-image: url(style_images/garden/left_shadow.gif); width: 13px }
+
+
+.shadowR { background-image: url(style_images/garden/right_shadow.gif); width: 13px }
+
+
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; margin-left: 0px; margin-right:0px; margin-top:4px; padding: 0px; text-align: center; color: #000; background-color: #ffffff; }
+
+IMG { border: 0px; padding: 0px; margin:0px }
+
+.downloads { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 11px; padding: 2px; color: #333333; background-color: #eeeeee; border: 1px solid #e9e9e9; border-top: 6px solid #dddddd; }
+
+
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #666699 }
+
+
+a:link, a:visited, a:active { text-decoration: underline; color: #666699 }
+
+
+a:hover { text-decoration: underline; color: #9999FF }
+
+
+
+
+
+
+
+.buttons { vertical-align: middle; font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; text-decoration: none; color: #333333 }
+
+
+
+
+
+
+
+.buttons a:link { vertical-align: middle; font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; text-decoration: none; color: #333333 }
+
+
+
+
+
+
+
+.profphoto { height: 100px; width: 100px; vertical-align: middle; background-position: center; background-repeat: no-repeat; background-color: #ffffff; background-image: url(style_images/garden/nophoto.gif) }
+
+
+
+
+
+
+
+.buttons a:visited { vertical-align: middle; font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; text-decoration: none; color: #333333 }
+
+
+
+
+
+
+
+.buttons a:active { vertical-align: middle; font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; text-decoration: none; color: #333333 }
+
+
+
+
+
+
+
+.buttons a:hover { vertical-align: middle; font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; text-decoration: none; color: #333333 }
+
+
+
+
+
+
+
+.membg {background-image: url(style_images/garden/logobot.gif); background-position: center;background-repeat: no-repeat;width:452px;height:75px; vertical-align: top;}
+
+
+
+
+
+
+
+.membar { height: 22px; text-decoration: none; color: #666699; background-image: url(style_images/garden/membar.gif) }
+
+
+
+
+
+
+
+.membar a:link { text-decoration: none; color: #666699 }
+
+
+
+
+
+
+
+.membar a:visited { text-decoration: none; color: #666666 }
+
+
+
+
+
+
+
+.membar a:hover { text-decoration: none; color: #9999FF }
+
+
+
+
+
+
+
+.membar a:active { text-decoration: none; color: #666666 }
+
+
+
+
+
+
+
+fieldset.search { padding: 6px; line-height: 150% }
+
+
+
+
+
+
+
+label { cursor: pointer }
+
+
+
+
+
+
+
+img.attach { padding: 2px; border: 2px outset #EEF2F7 }
+
+
+
+
+
+
+
+li.helprow { padding: 0px; margin: 0px 0px 10px 0px }
+
+
+
+
+
+
+
+ul#help { padding: 0px 0px 0px 15px }
+
+
+
+
+
+
+
+option.cat { font-weight: bold }
+
+
+
+
+
+
+
+option.sub { font-weight: bold; color: #555 }
+
+
+
+
+
+
+
+.caldate { text-align: right; font-weight: bold; font-size: 11px; padding: 4px; margin: 0px; color: #777; background-color: #DFE6EF }
+
+
+
+
+
+
+
+#padandcenter { margin-left: auto; margin-right: auto; text-align: center; padding: 14px 0px 14px 0px }
+
+
+
+
+
+
+
+#profilename { font-size: 28px; font-weight: bold }
+
+
+
+
+
+
+
+#calendarname { font-size: 22px; font-weight: bold }
+
+
+
+
+
+
+
+#photowrap { padding: 6px }
+
+
+
+
+
+
+
+#phototitle { font-size: 24px; border-bottom: 1px solid black }
+
+
+
+
+
+
+
+#photoimg { text-align: center; margin-top: 15px }
+
+
+
+
+
+
+
+#ucpmenu { line-height: 150%; width: 22%; background-color: #cccccc; border: 1px solid #666666 }
+
+
+
+
+
+
+
+#ucpmenu p { padding: 2px 5px 6px 9px; margin: 0px }
+
+
+
+
+
+
+
+#ucpcontent { line-height: 150%; width: auto; background-color: #FFF }
+
+
+
+
+
+
+
+.modsub { padding: 4px 4px 4px 4px; border-left-width: 0px; border-bottom-width: 1px; border-right-width: 0px; border-top-width: 0px; border-left-color: #cccccc; border-bottom-color: #d6d6d6; border-right-color: #e9e9e9; border-top-color: #e9e9e9; border-style: dashed; background-color: #f6f6f6 }
+
+
+
+
+
+
+
+#ucpcontent p { padding: 10px; margin: 0px }
+
+
+
+
+
+
+
+#ipsbanner { position: absolute; top: 1px; right: 5% }
+
+
+
+
+
+
+
+#logostrip { padding: 0px; margin: 0px; background-color: #3860BB; border: 1px solid #345487; background-image: url(style_images/garden/tile_back.gif) }
+
+
+
+
+
+
+
+#submenu { font-size: 10px; margin: 3px 0px 3px 0px; font-weight: bold; color: #3A4F6C; background-color: #DFE6EF; border: 1px solid #BCD0ED }
+
+
+
+
+
+
+
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight: bold; font-size: 10px; text-decoration: none; color: #3A4F6C }
+
+
+
+
+
+
+
+#userlinks { background-color: #f6f6f6; border: 1px solid #C2CFDF }
+
+
+
+
+
+
+
+#navstrip { font-weight: bold; padding: 6px 0px 6px 0px }
+
+
+
+
+
+
+
+.activeuserstrip { padding: 6px; background-color: #BCD0ED }
+
+
+
+
+
+
+
+.pformstrip { font-weight: bold; padding: 2px; color: #333366; background-color: #f9f9f9; background-image: url(style_images/garden/tile_sub.gif); font-variant: small-caps; background-repeat: repeat-x; }
+
+
+
+
+
+
+
+.pformleft { padding: 4px 4px 4px 4px; border-left-width: 0px; border-bottom-width: 1px; border-right-width: 1px; border-top-width: 0px; border-left-color: #e9e9e9; border-bottom-color: #e6e6e6; border-right-color: #e9e9e9; border-top-color: #e9e9e9; border-style: dashed; background-color: #fbfbfb }
+
+
+
+
+
+
+
+.pformleftw { padding: 6px; margin-top: 1px; width: 40%; border-top: 1px solid #C2CFDF; border-right: 1px solid #C2CFDF; background-color: #F5F9FD }
+
+
+
+
+
+
+
+.pformright { padding: 4px 4px 4px 4px; border-left-width: 0px; border-bottom-width: 1px; border-right-width: 0px; border-top-width: 0px; border-left-color: #e9e9e9; border-bottom-color: #e6e6e6; border-right-color: #e9e9e9; border-top-color: #e9e9e9; border-style: dashed; background-color: #fbfbfb }
+
+
+
+
+
+
+
+.post1 { background-color: #ffffff }
+
+
+
+
+
+
+
+.post2 { background-color: #ffffff }
+
+
+
+
+
+
+
+.postlinksbar { padding: 7px; margin-top: 1px; font-size: 10px; background-color: #f6f6f6; background-image: url(style_images/garden/tile_sub.gif) }
+
+
+
+
+
+
+
+.nbsdesignz { 
+
+padding: 1px; 
+
+border-bottom: 2px solid #e6e6e6; 
+
+border-top: 2px solid #e6e6e6; 
+
+background-color: #fafafa  }
+
+
+
+
+
+
+
+.nbsdesignz1 { 
+
+padding: 1px; 
+
+border-bottom: 2px solid #e6e6e6; 
+
+border-top: 2px solid #e6e6e6; 
+
+background-color: #fafafa }
+
+
+
+
+
+
+
+.row1 { padding: 4px 4px 4px 4px; background-color: #ffffff }
+
+
+
+
+
+
+
+.row2 { padding: 4px 4px 4px 4px; background-color: #ffffff }
+
+
+
+
+
+
+
+.row3 { padding: 4px 4px 4px 4px; background-color: #ffffff }
+
+
+
+
+
+
+
+.row4 { padding: 4px 4px 4px 4px; background-color: #ffffff }
+
+
+
+
+
+
+
+.subs { padding: 4px 4px 4px 4px; border-left-width: 1px; border-bottom-width: 1px; border-right-width: 1px; border-top-width: 1px; border-left-color: #e9e9e9; border-bottom-color: #e6e6e6; border-right-color: #e9e9e9; border-top-color: #e9e9e9; border-style: dashed; background-color: #fbfbfb }
+
+
+
+
+
+
+
+.pinned { 
+
+padding: 4px; 
+
+background-color: #ffffff;
+
+ }
+
+
+
+
+
+
+
+.darkrow1 { color: #333333; background-color: #f9f9f9 }
+
+
+
+
+
+
+
+.darkrow2 { color: #333333; background-color: #f9f9f9; background-image: url(style_images/garden/tile_sub.gif) }
+
+
+
+
+
+
+
+.darkrow3 { color: #333333; background-color: #f9f9f9 }
+
+
+
+
+
+
+
+.hlight { background-color: #eaeaea }
+
+
+
+
+
+
+
+.dlight { background-color: #ffffff }
+
+
+
+
+
+
+
+.titlemedium { font-weight: bold; padding: 2px; margin: 0px; color: #333366; background-image: url(style_images/garden/tile_sub.gif); background-repeat: repeat-x;}
+
+
+
+
+
+
+
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active { text-decoration: underline; color: #333333 }
+
+
+
+
+
+
+
+.maintitle { vertical-align: middle; font-weight: bold; letter-spacing: 1px; height: 23px; color: #666699; background-image: url(style_images/garden/tile_back.gif) }
+
+
+
+
+
+
+
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #666699 }
+
+
+
+
+
+
+
+.maintitle a:hover { text-decoration: underline }
+
+
+
+
+
+
+
+.plainborder { background-color: #ffffff; border: 1px solid #e6e6e6 }
+
+
+
+
+
+
+
+.footer { height: 31; background-image: url(style_images/garden/mainfoot.gif) }
+
+
+
+
+
+
+
+.tableborder { padding: 0px; margin: 0px; width: 100%; background-color: #FFF; border: 0px solid #345487 }
+
+
+
+
+
+
+
+.tablefill { padding: 6px; background-color: #Ffffff }
+
+
+
+
+
+
+
+.tablepad { padding: 6px; background-color: #Ffffff }
+
+
+
+
+
+
+
+.tablebasic { width: 100%; padding: 0px 0px 0px 0px; margin: 0px; border: 0px }
+
+
+
+
+
+
+
+.wrapmini { float: left; line-height: 1.5em; width: 25% }
+
+
+
+
+
+
+
+.pagelinks { float: left; line-height: 1.2em; width: 35% }
+
+
+
+
+
+
+
+.desc, .desc a:link, .desc a:active, .desc a:visited, .desc a:hover { font-size: 10px; color: #666699 }
+
+
+
+
+
+
+
+.edit { font-size: 9px }
+
+
+
+
+
+
+
+.signature { font-size: 10px; padding: 6px 6px 6px 6px; color: #666666; background-color: #FFF }
+
+
+
+
+
+
+
+.postdetails { font-size: 10px }
+
+
+
+
+
+
+
+.postcolor { font-size: 12px; line-height: 160% }
+
+
+
+
+
+
+
+.normalname { font-size: 12px; font-weight: bold; color: #666666 }
+
+
+
+
+
+
+
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+
+
+
+
+
+
+
+.unreg { font-size: 11px; font-weight: bold; color: #990000 }
+
+
+
+
+
+
+
+.searchlite { font-weight: bold; color: #F00; background-color: #FF0 }
+
+
+
+
+
+#QUOTE { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 11px; padding: 2px; color: #333333; background-color: #eeeeee; border: 1px solid #e9e9e9; border-top: 6px solid #dddddd;
+
+background-position: top right; 
+
+background-repeat: no-repeat; 
+
+background-image: url(style_images/garden/quobg.gif);}
+
+
+
+#CODE { font-family: Courier, Courier New, Verdana, Arial; font-size: 10px; padding: 2px; color: #333333; background-color: #eeeeee; border: 1px solid #e9e9e9; border-top: 6px solid #dddddd;
+
+background-position: top right; 
+
+background-repeat: no-repeat; 
+
+background-image: url(style_images/garden/codbg.gif);}
+
+
+
+
+
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+
+
+
+
+
+
+
+.codebuttons { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+
+
+
+
+
+
+
+.forminput, .radiobutton, .checkbox { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+
+
+
+
+
+
+
+.dropdown {font-size: 10px; font-family: verdana, helvetica, sans-serif; }
+
+
+
+
+
+
+
+.textinput { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle; background-position: center; background-repeat: no-repeat; background-color: #ffffff; background-image: url(style_images/garden/replybg.gif) }
+
+
+
+
+
+
+
+.thin { padding: 6px 0px 6px 0px; line-height: 140%; margin: 2px 0px 2px 0px; border-top: 1px solid #FFF; border-bottom: 1px solid #FFF }
+
+
+
+
+
+
+
+.purple { font-weight: bold; color: purple }
+
+
+
+
+
+
+
+.red { font-weight: bold; color: red }
+
+
+
+
+
+
+
+.green { font-weight: bold; color: green }
+
+
+
+
+
+
+
+.blue { font-weight: bold; color: blue }
+
+
+
+
+
+
+
+.orange { font-weight: bold; color: #F90 }
+
+
+
+
+
+
+
+.googleroot { padding: 6px; line-height: 130% }
+
+
+
+
+
+
+
+.googlechild { padding: 6px; margin-left: 30px; line-height: 130% }
+
+
+
+
+
+
+
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size: 11px; color: #3A4F6C }
+
+
+
+
+
+
+
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size: 14px; font-weight: bold; color: #00D }
+
+
+
+
+
+
+
+.googlepagelinks { font-size: 1.1em; letter-spacing: 1px }
+
+
+
+
+
+
+
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size: 10px; color: #666666 }
+
+
+
+
+
+
+/* Start gameTek X1 Arcade Skin CSS */
+
+.arcademedium { font-weight:bold; color:#000; font-size:13px; padding:6px; margin:0px; background-image: url(arcade/images/sub_back.gif) }
+.arcademedium  a:link, .arcademedium  a:visited, .arcademedium  a:active  { text-decoration: underline; color: #000 }
+
+/* Main table top */
+.arcadetitle { vertical-align:middle;font-weight:bold; color:#FFF; padding:8px 0px 8px 0px; background-image: url(arcade/images/main.gif);margin:0px }
+
+.arcadetitle a:link, .arcadetitle  a:visited, .arcadetitle  a:active { text-decoration: none; color: #FFF }
+
+.arcadetitle a:hover { text-decoration: underline }
+
+.othertitle {
+font-weight:bold; color:#FFF; font-size:13px; padding:6px; margin:0px; background-image: url(arcade/images/alt_back.gif) }
+
+.arcadefoot { vertical-align:middle; font-weight:bold; color:#FFF; padding:8px 0px 8px 0px; background-image: url(arcade/images/table_bottom.gif); }
+
+.ibpro { background-color: #F6F8FA }
+
+.ibpro2 { background-color: #EDEFF1 }
+
+.ibpro3 { background-color: #EEF2F7 }
+
+.proborder { border:1px solid #132031; background-color:#132031; padding:0; margin:0 }
+
+.ibproleft  {background-color: #EDEFF1; padding:6px; margin-top:1px;width:25%; border-top:1px solid #2D3E55; border-right:1px solid #2D3E55;}
+
+.ibproright {background-color: #EDEFF1; padding:6px; margin-top:1px;border-top:1px solid #2D3E55;}
+
+#memoryticker {
+background-color: #E4EAF2;
+width: 100%;
+font: bold 12px Verdana;
+height: 191px;
+border: 0;
+/*border: 1px solid black;*/
+padding: 0px;
+/*Change 5 below to a different number if desired (5 = 5 seconds)*/
+/*Remove below line to remove transitional effect in IE. Below line should always appear last within this CSS*/
+filter: progid:DXImageTransform.Microsoft.GradientWipe(GradientSize=1.0 Duration=5)
+}
+
+/* End gameTek X1 Arcade Skin CSS */
+
+</style>       
+<script type='text/javascript'>
+     <!--
+      function edit_friend_popup()
+      {
+window.open('edit_friend.php','Friends','width=400,height=300,resizable=yes,scrollbars=yes'); 
+      }
+function whoInChat() {
+window.open('FlashChat/info.php','ChatInfo','width=250,height=200,resizable=yes'); 
+      }
+
+function doChamps(jC) {
+Cmsg=window.open('','','width=300,height=300,toolbar=1,scrollbars=1,resizable=1');
+Cmsg.document.write("<HTML><HEAD><TITLE>High Scores</TITLE><style type=\"text/css\" media=\"all\">@import url(cache/css_13.css);</style></HEAD><BODY><div class=\"forumborder\"><table cellpadding=4 width=100% height=285><tr><td class=\"pformstrip\" align=\"center\">High Scores</td></tr><tr><td class=\"row2\"><table width=100% cellpadding=10><tr><td>"+ jC + "</td></tr></table></td></tr></table></div></BODY></HTML>");
+}
+     //-->
+ </script>
+
+         </head>
+
+
+
+<body>
+
+
+
+<table border='0' cellspacing='0' cellpadding='0' align="center" width='80%'>
+
+
+
+<tr>
+
+
+
+<td width='100%' align="center">
+
+
+
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=','BrowserBuddy','width=300,height=500,resizable=yes,scrollbars=yes'); }
+function admin_pop() { window.open('admin.php','Admin','width=750,height=600,top=100,left=100,resizable=yes,scrollbars=yes,menubar=yes,toolbar=yes,status=yes,location=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+ <!-- IE6/Win TABLE FIX -->
+<!--IBF.BANNER-->
+<div align='center'><a href='http://www.zoo-tek.com/forums/index.php?' title='Board Home'><img src='style_images/garden/logo.gif' alt='' border="0" /></a></div>
+<table cellpadding='0' cellspacing='0' border='0' align='center' class='membg'><tr><td align='center' valign='top'>Welcome Guest<br /><form method="GET" name="MemLinks" target="_blank">
+<select name="UserLinks" class='dropdown' onchange="if(options[selectedIndex].value){location = options[selectedIndex].value}"   size='1'>
+<option selected>Useful Links</option>
+<option value='http://www.zoo-tek.com/forums/index.php?act=Login&amp;CODE=00'>Log In</option>
+<option value='http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=00'>Register</option>
+<option value='http://www.zoo-tek.com/forums/index.php?act=Reg&amp;CODE=reval'>Resend Validation Email</option>
+<option value="">-------------</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Arcade">Arcade</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=downloads">Downloads</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Help">Help</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Search&amp;f=32">Search</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=Members">Members</option>
+<option value="http://www.zoo-tek.com/forums/index.php?act=calendar">Calendar</option>
+<option value=''></option>
+<!--IBF.RULES-->
+<!--IBF.CHATLINK-->
+</select></form></td></tr>
+  </table>
+
+
+
+<div id='navstrip' align='left'><img src='style_images/garden/nav.gif' border='0'  alt='>' style='vertical-align: middle;'/>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?act=idx'>ZooTek</a><img src='style_images/garden/lastpost.gif' border='0'  alt='Last Post'  style='vertical-align: middle;' /><a href='http://www.zoo-tek.com/forums/index.php?act=SC&amp;c=10'>ZooTek</a><img src='style_images/garden/lastpost.gif' border='0'  alt='Last Post'  style='vertical-align: middle;' /><a href='http://www.zoo-tek.com/forums/index.php?showforum=32'>Zoo Tycoon Brains Trust</a></div>
+<br />
+
+
+
+<script language='javascript' type='text/javascript'>
+    <!--
+    function delete_post(theURL) {
+       if (confirm('Are you sure you want to delete this message?')) {
+          window.location.href=theURL;
+       }
+       else {
+          alert ('Ok, no action has been taken');
+       }
+    }
+
+    function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+    if (posleft != 0) { x = posleft }
+    if (postop  != 0) { y = postop  }
+    if (!scroll) { scroll = 1 }
+    if (!resize) { resize = 1 }
+    if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+      X = (screen.width  - width ) / 2;
+      Y = (screen.height - height) / 2;
+    }
+    if (scroll != 0) { scroll = 1 }
+    var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+	}
+
+	function ShowHide(id1, id2) {
+	  if (id1 != '') expMenu(id1);
+	  if (id2 != '') expMenu(id2);
+	}
+
+	function expMenu(id) {
+	  var itm = null;
+	  if (document.getElementById) {
+		itm = document.getElementById(id);
+	  } else if (document.all){
+		itm = document.all[id];
+	  } else if (document.layers){
+		itm = document.layers[id];
+	  }
+
+	  if (!itm) {
+	   // do nothing
+	  }
+	  else if (itm.style) {
+		if (itm.style.display == "none") { itm.style.display = ""; }
+		else { itm.style.display = "none"; }
+	  }
+	  else { itm.visibility = "show"; }
+	}
+
+	function multi_page_jump( total_posts, per_page )
+	{
+		pages = 1;
+
+		if ( total_posts % per_page == 0 )
+		{
+			pages = total_posts / per_page;
+		}
+		else
+		{
+			pages = Math.ceil( total_posts / per_page );
+		}
+
+		msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+
+
+		cur_st    = parseInt("");
+		cur_page  = 1;
+
+		if ( cur_st > 0 )
+		{
+			cur_page = cur_st / per_page;
+			// st=15 15 / 15  = 1
+			cur_page--;
+		}
+
+		show_page = 1;
+
+		if ( cur_page < pages )
+		{
+			show_page = cur_page + 1;
+		}
+		if ( cur_page >= pages )
+		{
+			show_page = cur_page - 1;
+		}
+		else
+		{
+			show_page = cur_page + 1;
+		}
+
+		userPage = prompt( msg, show_page );
+
+		if ( userPage > 0  )
+		{
+			if ( userPage < 1 )
+			{
+				userPage = 1;
+			}
+			if ( userPage > pages )
+			{
+				userPage = pages;
+			}
+
+			if ( userPage == 1 )
+			{
+				start = 0;
+			}
+			else
+			{
+				start = (userPage - 1) * per_page;
+			}
+
+			window.location.href = "http://www.zoo-tek.com/forums/index.php?s=&showtopic=2736&st=" + start;
+		}
+	}
+    //-->
+    </script>
+
+<a name='top'></a>
+
+<div align='left' class="pagelinks" nowrap><br /><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=2736',169,15);">Pages:</a> (12)&nbsp;<b>[1]</b>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=15'>2</a>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=30'>3</a>&nbsp;...&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=165' title='Page: 12'>Last &raquo;</a>&nbsp;( <a href='http://www.zoo-tek.com/forums/index.php?act=ST&amp;f=32&amp;t=2736&amp;view=getnewpost'>Go to first unread post</a> )</div>
+<div align='right'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=32&amp;t=2736'><img src='style_images/garden/t_reply.gif' border='0'  alt='Reply to this topic' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=32' title='Start a new topic'><img src='style_images/garden/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=32'><img src='style_images/garden/t_poll.gif' border='0'  alt='Start Poll' /></a></div>
+<br />
+<div>
+    <table cellpadding='0' cellspacing='0' align='center' width='100%'><tr><td><img src="style_images/garden/mem_left.gif"  border="0"></td><td width='100%' valign='middle' align='center'><div class='membar'><img src='style_images/garden/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<b>ZTNE part 2</b>, The old thread was getting too long</div></td><td><img src="style_images/garden/mem_right.gif"  border="0"></td></tr></table>
+	<!--{IBF.POLL}-->
+	<div align='right' >
+	  <strong><!--{IBF.START_NEW_POLL}--><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=32&amp;t=2736'>Track this topic</a> |
+	  <a href='http://www.zoo-tek.com/forums/index.php?act=Forward&amp;f=32&amp;t=2736'>Email this topic</a> |
+	  <a href='http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=printer&amp;f=32&amp;t=2736'>Print this topic</a></strong>
+	</div><br /><!--Begin Msg Number 50968-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry50968'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 6, 2004, 05:05 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=50968'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> I decided two scrap the old thread &amp; start a new one.<br /><br />Just to recap,I&#39;m now making our Nature Encyclopedia as comprehensive as I can &amp; I have already added most of the Mammals.It&#39;s easier to list those not completed as yet as there is so much there.<br /><br />I&#39;m currently working on the bats &amp; there are already many interesting species in the pages.Then I will complete the edentates,the marsupials &amp; the monotremes.<br />I will then finish the domestic mammals &amp; the extinct mammals as far as I can.<br /><br />After that I will do the same with birds,reptiles &amp; amphibians,fish,&amp; invertebrates in that order.<br /><br /><br /><br /><br />  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 50978-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry50978'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 6, 2004, 10:07 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=50978'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> Ive had to divide the wild living mammals index in two;Mammals A-M &amp; Mammals N-Z  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 50992-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry50992'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 6, 2004, 12:20 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=50992'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> I love bats, I wish I could make some but I don&#39;t have the talent. Make sure to make honorary recognition for newts&#33; lol<br />I have a question:<br />You&#39;re not limiting ZTNE to ZT, are you? Because it is a great ZT resource, but if you were to also advertise it as a nature resource it would educate a lot of people about animals ::HAPPY&#33;::   <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=9'><div style='Filter: blur(add=false, direction=140, strength=4);width:100%;'>newty one</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Crazy, Weird Newt</div>
+                      <div class='poster2'><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /></div>
+                      <div class='poster1'>Group: Members</div>
+                      <div class='poster2'>Posts: 2,569</div>
+                      <div class='poster1'>Member No.: 9</div>
+                      <div class='poster2'>Joined: 30-June 03</div>
+                      <div class='poster1'></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"<img src='arcade/images/ninjakid2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=119'>Ninja Kid Champion!</a><br /><br />\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"<img src='arcade/images/ninjakid2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=119'>Ninja Kid Champion!</a><br /><br />\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://devotions.blogdrive.com' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=YAHOO&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_yim.gif' border='0' alt='Yahoo' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=MSN&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_msn.gif' border='0' alt='MSN' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=9'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 50993-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry50993'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 6, 2004, 12:34 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=50993'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> ZTNE is available to anyone who wants to use it,whether they play ZT or not.If people want to advertise it elsewhere please feel free.If one person gets some use from it then it&#39;s worth it.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51070-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51070'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 7, 2004, 07:19 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51070'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> I&#39;ll be back adding the bats this evening,but there was one animal I hadnt added,which is now included in ZTNE.<br /><br />Man.<br /><br />Why not?We are as much a product of nature as any other living creature&#33;  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51091-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51091'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 7, 2004, 01:59 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51091'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> Loads of fruit bats added tonight;I knew there were lots but even I didn&#39;t realise how many types there are&#33;  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51132-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51132'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 7, 2004, 09:44 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51132'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'><!--QuoteBegin-professorpaul+Jun 7, 2004, 07:19 AM--></div><table border='0' align='center' width='95%' cellpadding='3' cellspacing='1'><tr><td><b>QUOTE</b> (professorpaul @ Jun 7, 2004, 07:19 AM)</td></tr><tr><td id='QUOTE'><!--QuoteEBegin--> I&#39;ll be back adding the bats this evening,but there was one animal I hadnt added,which is now included in ZTNE.<br /><br />Man.<br /><br />Why not?We are as much a product of nature as any other living creature&#33; <!--QuoteEnd--> </td></tr></table><div class='postcolor'> <!--QuoteEEnd--><br /> All of these posts sound cool.<br />I have to see the description for Man lol. Maybe you should have the viewpoint of another species included.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=9'><div style='Filter: blur(add=false, direction=140, strength=4);width:100%;'>newty one</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Crazy, Weird Newt</div>
+                      <div class='poster2'><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /><img src='style_images/garden/pip.gif' border='0'  alt='*' /></div>
+                      <div class='poster1'>Group: Members</div>
+                      <div class='poster2'>Posts: 2,569</div>
+                      <div class='poster1'>Member No.: 9</div>
+                      <div class='poster2'>Joined: 30-June 03</div>
+                      <div class='poster1'></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"<img src='arcade/images/ninjakid2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=119'>Ninja Kid Champion!</a><br /><br />\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"<img src='arcade/images/ninjakid2.gif' border='0' alt='' /> <a href=javascript:; onClick=opener.location='http://www.zoo-tek.com/forums/index.php?act=Arcade&do=stats&gameid=119'>Ninja Kid Champion!</a><br /><br />\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://devotions.blogdrive.com' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=YAHOO&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_yim.gif' border='0' alt='Yahoo' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=MSN&amp;MID=9','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_msn.gif' border='0' alt='MSN' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=9'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51142-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51142'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 07:17 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51142'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> With some time to spare in my lunch hour I added the monotremes (Egg Laying Mammals) to ZTNE  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51143-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51143'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 07:32 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51143'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> Oh,and Ive finished Anteaters &amp; sloths  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51145-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51145'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 09:42 AM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51145'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> We now have decent descriptions of the pangolins on the edentates page,although strictly speaking they are no longer classed as edentates.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51161-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51161'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 01:58 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51161'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> As there were only a few edentates to add I&#39;ve finished those tonight.I only have to complete bats &amp; marsupials &amp; all the living wild mammals will be listed in our Encyclopedia.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51172-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51172'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 02:40 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51172'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> More bats,including the flying foxes,have been added.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51175-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51175'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 8, 2004, 03:15 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51175'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> ALL the fruit bats have now been added to the Encyclopedia  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51338-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51338'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 10, 2004, 02:19 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51338'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> As of this evening all the bats are in our Encyclopedia,except for the roundleaf bats,the pipistrelles,the mouse eared bats &amp; the horseshoe bats.<br /><br />These are,however,the four biggest genera in the whole order&#33;<br /><br />I anticipate that the bats will ALL be in the Zoo Tek Nature Encyclopedia by the end of this weekend  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><!--Begin Msg Number 51352-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><a name='entry51352'></a><img src='style_images/garden/cat_left_shadow.gif' border='0'></td>
+          <td class='maintitle' width='100%'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="style_images/garden/cat_left.gif"></td>
+              <td width="100%">Posted: Jun 10, 2004, 03:39 PM</td>
+              <td width="100%" nowrap><img src="style_images/garden/ribbon_left.gif" style='vertical-align: middle;'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=06&amp;f=32&amp;t=2736&amp;p=51352'><img src='style_images/garden/p_quote.gif' border='0'  alt='Quote Post' style='vertical-align: middle;' /></a></td>
+              <td><img src="style_images/garden/post_right.gif"></td>
+            </tr>
+          </table></td>
+          <td><img src="style_images/garden/post_right_shadow.gif"></td>
+        </tr>
+        <tr>
+          <td valign="top" class='shadowL'><span class="shadowL"><img src='style_images/garden/tile_sub_left_shadow.gif'></span></td>
+          <td width="100%" class='row1'><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td valign="top"><span class='postcolor' width='100%'> Much sooner than I expected the bats are all in ZTNE.I will add the links in the next couple of days.  <br>
+                  <img src='style_images/garden/spacer.gif' alt='' width='380' height='1' /></span></td>
+              <td rowspan="2" valign='top'><table width='100%' border='0' cellspacing='0' cellpadding='0'>
+                <tr>
+                  <td align='center' valign='top' class='poster' width='100%'> <span class='normalname' align='center'>
+                    <div class='poster1'><a href='http://www.zoo-tek.com/forums/index.php?showuser=79'><div style=''>professorpaul</div></a></div>
+                    </span>
+                      <div class='poster2'></div>
+                      <div class='poster1'>Tek&#39;s Zoological Genius&#33;</div>
+                      <div class='poster2'><img src='http://www.zoo-tek.com/forums/html/team_icons/ZTBT.gif' border='0' alt='Group Icon' /></div>
+                      <div class='poster1'>Group: ZTBT Moderator</div>
+                      <div class='poster2'>Posts: 2,779</div>
+                      <div class='poster1'>Member No.: 79</div>
+                      <div class='poster2'>Joined: 26-July 03</div>
+                      <div class='poster1'><div class="postdetails3"><div class="postdetails2"><a href="JavaScript: PopUp('sources/awards.php?mid=79', 'Awards', '600', '300','0','0','1','0','0')">Awards: (1)</a></div></div></div>
+                      <div class='poster2'>High Scores: <script type='text/javascript'>
+					  			   var MrNum = Math.floor(Math.random()*2000);
+					  			   document.write( "<scr"+"ipt type=text/javascript>"
+					  			   + "function getChamps"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = \"\";"
+					  			   + "doChamps(Cdat"+MrNum+");}"
+					  			   + "function getNum"+MrNum+"(){"
+					  			   + "var Cdat"+MrNum+" = new Array();"
+					  			   + "Cdat"+MrNum+" = \"\";"
+					  			   + "var cDatAry"+MrNum+" = Cdat"+MrNum+".split(\"<br /><br />\");"
+					  			   + "var cDatNum = cDatAry"+MrNum+".length;"
+					  			   + "document.write(\"<u><a href=javascript:getChamps"+MrNum+"();>\"+(cDatNum - 1)+\"</a></u>\" ); }"
+					  			   + "getNum"+MrNum+"();"
+					  			   + "</scr"+"ipt>");
+               </script></div>
+               <div class='poster2'></div>
+                      <div class='poster1'> </div>
+                      <div class='poster1'></div>
+                      <!---->
+                  </td>
+                </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td valign="bottom"><p><span class='postcolor' width='100%'></span></p>
+              <p><span class='postcolor' width='100%'><span class="row1"><a href='http://paulradbourne.cjb.net' target='_blank'><img src='style_images/garden/p_www.gif' border='0'  alt='Users Website' /></a><a href="javascript:PopUp('http://www.zoo-tek.com/forums/index.php?act=AOL&amp;MID=79','Pager','450','330','0','1','1','1')"><img src='style_images/garden/p_aim.gif' border='0'  alt='AOL' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=79'><img src='style_images/garden/p_pm.gif' border='0'  alt='PM' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79'><img src='style_images/garden/p_email.gif' border='0'  alt='Email Poster' /></a></span></span></p></td>
+            </tr>
+          </table></td>
+          <td class="shadowR"><img src='style_images/garden/right_shadow.gif' border='0'></td>
+        </tr>
+        <tr>
+          <td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+          <td><table width="100%"  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+              <td width="100%" valign="top" class='footer'><a href='javascript:scroll(1,10000);'><img src='style_images/garden/p_down.gif' border='0'  alt='Jump to Bottom' /></a> <a href='javascript:scroll(0,0);'><img src='style_images/garden/p_up.gif' alt='Top' border='0' /></a> </td>
+              <td><img src='style_images/garden/mainfoot_right.gif' border='0'></td>
+            </tr>
+          </table></td>
+          <td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+        </tr>
+</table>
+<div style='height: 20px'><!-- --></div><div>
+<table width='100%' border='0' cellspacing='0' cellpadding='0'>
+        <tr><td><img src='style_images/garden/cat_left_shadow.gif' border='0'></td><td align='left'><img src="style_images/garden/cat_left.gif"></td><td class='maintitle' valign='top' width="100%">&nbsp;</td><td align='left'><img src="style_images/garden/cat_right.gif"></td><td><img src='style_images/garden/cat_right_shadow.gif' border='0'></td></tr>
+<tr><td class='shadowL' valign='top'><img src='style_images/garden/tile_sub_left_shadow.gif'></td><td colspan="3" class="subs">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</td><td class='shadowR'><img src='style_images/garden/right_shadow.gif' border='0'></td></tr>
+	  <tr> <td class='shadowL'><img src='style_images/garden/left_shadow.gif' border='0'></td><td width='100%' colspan='3'><div class='row2' style='padding:6px' >0 Members: </td><td class='shadowR'><img src='style_images/garden/right_shadow.gif' border='0'></td></tr></table>
+</div>
+<table cellspacing='0' cellpadding='0' width='100%' align='center'><tr>
+<td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+<td><img src='style_images/garden/mainfoot_left.gif'></td>
+<td class='footer' valign='top' width='100%'>&nbsp;
+</td><td><img src='style_images/garden/mainfoot_right.gif'></td><td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+</tr></table>
+<br>
+<div align='left' class="pagelinks"><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src='style_images/garden/t_options.gif' border='0'  alt='Topic Options' /></a><a title="Jump to page..." href="javascript:multi_page_jump('http://www.zoo-tek.com/forums/index.php?showtopic=2736',169,15);">Pages:</a> (12)&nbsp;<b>[1]</b>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=15'>2</a>&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=30'>3</a>&nbsp;...&nbsp;<a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;st=165' title='Page: 12'>Last &raquo;</a></div>
+<div align='right'><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=02&amp;f=32&amp;t=2736'><img src='style_images/garden/t_reply.gif' border='0'  alt='Reply to this topic' /></a><!--IBF.QUICK_REPLY_CLOSED--><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=00&amp;f=32' title='Start a new topic'><img src='style_images/garden/t_new.gif' border='0'  alt='Start new topic' /></a><a href='http://www.zoo-tek.com/forums/index.php?act=Post&amp;CODE=10&amp;f=32'><img src='style_images/garden/t_poll.gif' border='0'  alt='Start Poll' /></a></div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id='topic_open' style='display:none;z-index:2;'>
+    <div><table cellpadding='0' cellspacing='0' align='center' width='100%'><tr><td><br /><table cellpadding='0' cellspacing='0' align='center'><tr><td><img src='style_images/garden/cat_left_shadow.gif' border='0'></td><td align='left'><img src="style_images/garden/cat_left.gif"></td><td width='100%' valign='middle' align='center'>
+	  <div class='maintitle' valign='middle'><img src='style_images/garden/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div></td><td ><img src="style_images/garden/cat_right.gif"></td><td><img src='style_images/garden/cat_right_shadow.gif' border='0'></td></tr></table></td></tr>
+<tr><td colspan='3' width='100%'><table cellpadding='0' cellspacing='0' align='center' width='100%'><tr><td class='shadowL'><img src='style_images/garden/left_shadow.gif' border='0'></td>
+	  <td class='tablepad'>
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=32&amp;t=2736'>Track this topic</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a reply has been made to this topic and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Track&amp;f=32&amp;type=forum'>Subscribe to this forum</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a new topic is posted in this forum and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='http://www.zoo-tek.com/forums/index.php?act=Print&amp;client=choose&amp;f=32&amp;t=2736'>Download / Print this Topic</a></b>
+	   <br />
+	   <span class='desc'>Download this topic in different formats or view a printer friendly version.</span>
+	 </td><td class='shadowR'><img src='style_images/garden/right_shadow.gif' border='0'></td></tr></table></td></tr><tr><td class='footer' colspan="6"><table cellpadding='0' cellspacing='0' border='0' align='center'><tr><td><img src='style_images/garden/mainfoot_left_shadow.gif' border='0'></td>
+<td align='left'><img src='style_images/garden/mainfoot_left.gif' border='0'></td>
+<td align='center' width='100%'>&nbsp;</td>
+<td align='right'><img src='style_images/garden/mainfoot_right.gif' border='0'></td><td><img src='style_images/garden/mainfoot_right_shadow.gif' border='0'></td>
+</tr></table></td></tr></table>
+   </div>
+</div>
+<div align="center">&laquo; <a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;view=old'>Next Oldest</a> &#0124; <strong><a href='http://www.zoo-tek.com/forums/index.php?showforum=32'>Zoo Tycoon Brains Trust</a></strong> &#0124; <a href='http://www.zoo-tek.com/forums/index.php?showtopic=2736&amp;view=new'>Next Newest</a> &raquo;</div>
+<br />
+
+<div align='right'><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='http://www.zoo-tek.com/forums/index.php?act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value='-1'>Tek Central</option>
+<option value="5">&nbsp;&nbsp;- Site Discussion </option><!--fx:5-->
+<option value="18">&nbsp;&nbsp;- Resources </option><!--fx:18-->
+<option value='-1'>ZooTek</option>
+<option value="32" selected="selected">&nbsp;&nbsp;- Zoo Tycoon Brains Trust </option><!--fx:32-->
+<option value="34">&nbsp;&nbsp;---- Animals </option>
+<option value="35">&nbsp;&nbsp;---- Plants and Rocks </option>
+<option value="12">&nbsp;&nbsp;- Game Support </option><!--fx:12-->
+<option value="65">&nbsp;&nbsp;- Downloads </option><!--fx:65-->
+<option value="26">&nbsp;&nbsp;---- Downloads  (Redirect Forum)</option>
+<option value="4">&nbsp;&nbsp;---- New Downloads </option>
+<option value="16">&nbsp;&nbsp;---- Download Information </option>
+<option value="49">&nbsp;&nbsp;- Tek Clubs </option><!--fx:49-->
+<option value="11">&nbsp;&nbsp;---- General Club Area </option>
+<option value="8">&nbsp;&nbsp;- Contests </option><!--fx:8-->
+<option value='-1'>Tek Life</option>
+<option value="13">&nbsp;&nbsp;- Introductions </option><!--fx:13-->
+<option value="14">&nbsp;&nbsp;- Member Chat </option><!--fx:14-->
+<option value="61">&nbsp;&nbsp;---- The Fireplace </option>
+<option value="52">&nbsp;&nbsp;- DigiTek </option><!--fx:52-->
+<option value="21">&nbsp;&nbsp;- Posts Gone Wild </option><!--fx:21-->
+<option value="36">&nbsp;&nbsp;- Literary works </option><!--fx:36-->
+<option value="41">&nbsp;&nbsp;---- Commentary </option>
+<option value="37">&nbsp;&nbsp;---- Poetry </option>
+<option value="38">&nbsp;&nbsp;---- Fiction </option>
+<option value="40">&nbsp;&nbsp;---- Non-Zoo Tycoon Articles </option>
+<option value="50">&nbsp;&nbsp;- The Kitchen Sink </option><!--fx:50-->
+<option value='-1'>Game Tek</option>
+<option value="63">&nbsp;&nbsp;- Tek Tournaments </option><!--fx:63-->
+<option value="53">&nbsp;&nbsp;- Tek Cubed </option><!--fx:53-->
+<option value="51">&nbsp;&nbsp;- PS2 Tek </option><!--fx:51-->
+<option value='-1'>Tek Support</option>
+<option value="60">&nbsp;&nbsp;- PC Support </option><!--fx:60-->
+<option value="54">&nbsp;&nbsp;- Coding Support </option><!--fx:54-->
+<option value="55">&nbsp;&nbsp;- Graphics Support </option><!--fx:55-->
+<option value="62">&nbsp;&nbsp;- Homework Support </option><!--fx:62-->
+<option value='-1'>Archives</option>
+<option value="58">&nbsp;&nbsp;- Tek AI </option><!--fx:58-->
+<option value="59">&nbsp;&nbsp;- Team S.A.L.E.M. </option><!--fx:59-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form></div>
+
+<br />
+<br />
+
+
+
+
+
+<br>
+<div align="center"> <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----
+MIIG/QYJKoZIhvcNAQcEoIIG7jCCBuoCAQExggEwMIIBLAIBADCBlDCBjjELMAkG
+A1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQw
+EgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UE
+AxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJ
+KoZIhvcNAQEBBQAEgYAkVX5ljZxtzDBI4sTlAufs0W76WAXPWT/+x+P8UVKYvGgi
+YC/3t86RnpYN6rXE5BHpDMa91mrvL9HinxKeqMGIoRqP+Wlipx+5jcpwn+rDDXhg
+XYfbdMHxxBUEMvsnsZyZxyOS/UM553RuqEJugkOLCL+aNmKKCuW8An6g+RIHbzEL
+MAkGBSsOAwIaBQAwewYJKoZIhvcNAQcBMBQGCCqGSIb3DQMHBAiM/SCffgOFPYBY
+0tjU1e2jLccp2PFaUxCdm+hQUIyszWKTQDoKqLJZgubcjACJFrl6ISfVyT0NsRV9
+uCifmyk5Ue0kPsnA3waa0zzQF8FsdA9DK1yxModi2iyVKuodqlQg3qCCA4cwggOD
+MIIC7KADAgECAgEAMA0GCSqGSIb3DQEBBQUAMIGOMQswCQYDVQQGEwJVUzELMAkG
+A1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBh
+bCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEc
+MBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbTAeFw0wNDAyMTMxMDEzMTVaFw0z
+NTAyMTMxMDEzMTVaMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNV
+BAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQL
+FApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYN
+cmVAcGF5cGFsLmNvbTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAwUdO3fxE
+zEtcnI7ZKZL412XvZPugoni7i7D7prCe0AtaHTc97CYgm7NsAtJyxNLixmhLV8py
+IEaiHXWAh8fPKW+R017+EmXrr9EaquPmsVvTywAAE1PMNOKqo2kl4Gxiz9zZqIaj
+Om1fZGWcGS0f5JQ2kBqNbvbg2/Za+GJ/qwUCAwEAAaOB7jCB6zAdBgNVHQ4EFgQU
+lp98u8ZvF71ZP1LXChvsENZklGswgbsGA1UdIwSBszCBsIAUlp98u8ZvF71ZP1LX
+ChvsENZklGuhgZSkgZEwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQG
+A1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNV
+BAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkB
+Fg1yZUBwYXlwYWwuY29tggEAMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEFBQAD
+gYEAgV86VpqAWuXvX6Oro4qJ1tYVIT5DgWpE692Ag422H7yRIr/9j/iKG4Thia/O
+flx4TdL+IFJBAyPK9v6zZNZtBgPBynXb048hsP16l2vi0k5Q2JKiPDsEfBhGI+Hn
+xLXEaUWAcVfCsQFvd2A1sxRr67ip5y2wwBelUecP3AjJ+YcxggGaMIIBlgIBATCB
+lDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFp
+biBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0
+czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5j
+b20CAQAwCQYFKw4DAhoFAKBdMBgGCSqGSIb3DQEJAzELBgkqhkiG9w0BBwEwHAYJ
+KoZIhvcNAQkFMQ8XDTA0MDMwNTA2MDAxMlowIwYJKoZIhvcNAQkEMRYEFALOgRcA
+cghxFk3EphxqdUzo2X0FMA0GCSqGSIb3DQEBAQUABIGADiX9UFHEXDX/Zt5S6Ifw
+Aoa0QjNWpTnpqXaVm8PZ1ieS6cCwibeCycVB6f1/CEDh4oPqD3/v9LI5sVlzN+4F
+TN6Y7AIBXpcHrdIMdyvOXHPGx0HP1UgP+RhNQQy2dOuUXm/+6jMnsTOcd8CNXMVV
+AYhnnWF5N6l5Zf2Qe5EPbQ0=
+-----END PKCS7-----
+">
+</form> </div>
+<br>
+
+<!-- Copyright Information -->
+
+<div align='center' class='copyright'>Powered by <a href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a>(R) v1.3.1 Final &copy; 2003 &nbsp;<a href='http://www.invisionpower.com' target='_blank'>IPS, Inc.</a></div><div align='center' class='copyright'>Registered to: Tek Forums</div>
+
+
+
+</td>
+
+
+
+</tr>
+
+
+
+</table>
+
+
+
+</body></html>
