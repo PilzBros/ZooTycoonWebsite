@@ -163,7 +163,7 @@ def main():
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
     root = args.store or os.environ.get("WSK_RAW_STORE")
-    sdir = store.site_root(root, site.id) if root else ""
+    sdir = store.site_root(root, site.store_name) if root else ""
     sys.exit(run(site, sdir, args.part_mb))
 
 

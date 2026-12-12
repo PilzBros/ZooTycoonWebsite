@@ -63,6 +63,17 @@ change. It runs after versions and before sitemap. For each page:
      ("/forums/permalink/7/12/showthread.aspx#12") becomes the anchor alone
      ("#12") when the page has that anchor (name="12" or id="12"). On a
      forum, the link to each post goes to the post on the same page.
+ 17. [localize] not_own lists regexes of full addresses on an original host
+     that are not part of this site, for example
+     ['^https?://(www\\.)?simcity\\.ea\\.com(:80)?/?$'] when the home page of a
+     shared host was the site of another game at that time. Only a link that
+     names the host (http://, https:// or //) is compared. The link keeps its
+     address when a live link map entry has it (the crosslinks step then
+     sends it to our copy of the other site). Else it goes to the Wayback
+     Machine copy from the time of the page.
+     For rule 3 and rule 17, the live link map entry with the longest
+     path_prefix is used, as in the crosslinks step. When that entry goes to
+     this site, the link goes to the Wayback Machine.
 
 Usage:
     bash kit/wsk localize <site> [--check]
@@ -155,6 +166,10 @@ def is_link_tag(mm):
 
 
 class Localizer:
+    own = ""
+    not_own = ()
+    live = ()
+
     def __init__(self, site):
         self.site = site
         self.sp = sitepaths.SitePaths(site)
@@ -232,8 +247,14 @@ class Localizer:
                 self.wb_files.setdefault(k, []).append((f[1], f[2]))
         for caps in self.wb_files.values():
             caps.sort()
-        own = site["site"]["host"].lower()
-        self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
+        self.own = site["site"]["host"].lower()
+        # All live entries, also the entries to this site: live_target uses
+        # the entry with the longest path_prefix, as the crosslinks step does.
+        self.live = crosslinks.live_entries(site, crosslinks.load_map())
+        # [localize] not_own: regexes of full addresses on an original host
+        # that are not part of this site (the host served another site at
+        # that address, for example the home page of a shared host).
+        self.not_own = [re.compile(x, re.IGNORECASE) for x in site.cfg.get("localize", {}).get("not_own", [])]
         self.popups = site.cfg.get("localize", {}).get("popups", "keep")
         self.stats = {"pop-up pages": 0, "404 case script": 0, "alias": 0, "same-page anchor": 0, "local": 0, "query": 0, "missing query page": 0, "wayback": 0, "history file": 0, "script path": 0,
                       "wayback file": 0, "own base": 0, "wayback ftp": 0, "missing, same form": 0,
@@ -295,6 +316,14 @@ class Localizer:
             return "https://web.archive.org/web/%sid_/%s" % hit
         if p.scheme not in ("http", "https") or not self.sp.own_host(p.hostname or ""):
             return None
+        if self.not_own and raw.lower().startswith(("http:", "https:", "//")) and \
+                any(x.search(absu) for x in self.not_own):
+            # A link that names an address of another site on our original
+            # host. The crosslinks step changes it when that site is live.
+            if not is_link or self.live_target(p.hostname or "", p.path or "/"):
+                return None
+            self.stats["wayback"] += 1
+            return "https://web.archive.org/web/%s/%s%s" % (self.page_ts_of(rel), absu, frag)
         if self.sp.url_map and self.sp.in_scope(p.hostname or "", p.path or "/", absu):
             mapped = self.sp.map_url(p.hostname or "", p.path or "/", p.query)
             if mapped is not None:
@@ -402,9 +431,16 @@ class Localizer:
         return (sitepaths.norm_host(p.hostname), (p.path or "/").lower(), p.query.lower())
 
     def live_target(self, host, path):
+        """True when the live entry for host + path (the entry with the
+        longest path_prefix) goes to another of our sites."""
         host = sitepaths.norm_host(host)
         lp = path.lower()
-        return any(e["from"] == host and lp.startswith(e["path_prefix"].lower()) for e in self.live)
+        best = None
+        for e in self.live:
+            if e["from"] == host and lp.startswith(e["path_prefix"].lower()):
+                if best is None or len(e["path_prefix"]) > len(best["path_prefix"]):
+                    best = e
+        return best is not None and best["to"].lower() != self.own
 
     def _as_given(self, base_url, raw):
         """The path that the browser asks for when the link is not changed."""

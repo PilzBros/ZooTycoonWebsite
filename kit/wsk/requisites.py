@@ -124,7 +124,7 @@ def main():
         return
     if not found:
         return
-    sdir = store.site_root(store.root(args.store), site.id)
+    sdir = store.site_root(store.root(args.store), site.store_name)
     names = lanes.lane_names() if args.skip_test else lanes.test_lanes()
     if not names:
         sys.exit("requisites: no lane works.")

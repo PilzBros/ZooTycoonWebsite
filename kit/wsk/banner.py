@@ -23,6 +23,7 @@ each folder its own original host, era and Wayback link:
     host = "korea.example.com"
     era = "2002 to 2004"
     wayback = "https://web.archive.org/web/2003/http://korea.example.com/"
+    text = ""      # optional: the full text of the notice for this folder
 
 The pages in that folder get these values in the notice. The other values
 come from [banner] and [rights].
@@ -68,6 +69,37 @@ def section_of(site, rel):
     return best[1] if best else None
 
 
+
+# The notice is in the flow of the page, so it pushes the normal page content
+# down. Old pages often put a logo or a menu bar at a fixed place with
+# position:absolute and a top value, relative to the page. These parts do not
+# move with the flow, and the notice would cover them, or they would cover the
+# notice. This script moves each such part down by the height of the notice.
+# It changes only parts that have a top value in px and no positioned
+# ancestor in <body>. A part with top:auto already moves with the flow. A menu
+# that a script puts at the place of a link later uses page coordinates, and
+# these include the notice, so the script does not change it. A second pass at
+# "load" corrects the height when web fonts change it.
+PUSH_JS = (
+    "<script>(function(){var d=document;"
+    "function px(v){return /px$/.test(v)?parseFloat(v):null}"
+    "function run(){var n=d.getElementById('wsk-notice'),b=d.body;if(!n||!b)return;"
+    "var h=n.offsetHeight+(parseFloat(getComputedStyle(n).marginBottom)||0);"
+    "var a=b.getElementsByTagName('*'),i,e,c,p,t,o,k;"
+    "for(i=0;i<a.length;i++){e=a[i];if(e===n||n.contains(e))continue;"
+    "k=e.getAttribute('data-wsk-top');"
+    "if(k!==null){if(k!=='x'&&e.style.top===e.getAttribute('data-wsk-set')){"
+    "t=(parseFloat(k)+h)+'px';e.style.top=t;e.setAttribute('data-wsk-set',t)}continue}"
+    "c=getComputedStyle(e);if(c.position!=='absolute')continue;"
+    "for(p=e.parentElement;p&&p!==b;p=p.parentElement){if(getComputedStyle(p).position!=='static')break}"
+    "if(p!==b)continue;t=c.top;o=e.style.top;e.style.top='auto';"
+    "k=(getComputedStyle(e).top===t||px(t)===null)?'x':String(px(t));e.style.top=o;"
+    "e.setAttribute('data-wsk-top',k);if(k==='x')continue;"
+    "t=(parseFloat(k)+h)+'px';e.style.top=t;e.setAttribute('data-wsk-set',t)}}"
+    "if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',run);else run();"
+    "window.addEventListener('load',run)})();</script>")
+
+
 def banner_html(site, section=None):
     t, s, r, b = site["theme"], site["site"], site["rights"], dict(site["banner"])
     esc = lambda x: html.escape(x, quote=False)
@@ -78,6 +110,7 @@ def banner_html(site, section=None):
         host = section.get("host") or host
         wayback = section.get("wayback") or ""
         b["era"] = section.get("era", b["era"])
+        b["text"] = section.get("text", b["text"])
     wayback = wayback or "https://web.archive.org/web/*/%s" % host
     label = label_of(site)
     link = '<a href="%s" style="color:%s;">Internet Archive Wayback Machine</a>' % (
@@ -117,7 +150,7 @@ def banner_html(site, section=None):
     style = "font-family:%s;font-size:%s;" % (t["font"], t["font_size"])
     return "\n".join([
         "<!-- archive-banner:start -->",
-        '<table width="%s" border="0" cellspacing="0" cellpadding="0" role="note" '
+        '<table id="wsk-notice" width="%s" border="0" cellspacing="0" cellpadding="0" role="note" '
         'aria-label="Archive notice" style="border:1px solid %s;margin:0 0 6px 0;">'
         % (width_attr, t["border"]),
         '<tr><td bgcolor="%s" style="background:%s;padding:2px 6px;%sfont-weight:bold;'
@@ -127,6 +160,7 @@ def banner_html(site, section=None):
         'color:%s;">%s</td></tr>'
         % (' colspan="2"' if nav else "", t["body_bg"], t["body_bg"], style, t["body_fg"], text),
         "</table>",
+        PUSH_JS,
         "<!-- archive-banner:end -->",
         ""])
 

@@ -186,7 +186,7 @@ def main():
     ap.add_argument("--skip-test", action="store_true", help="do not test the lanes first")
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
-    sdir = store.site_root(store.root(args.store), site.id)
+    sdir = store.site_root(store.root(args.store), site.store_name)
     scopes = args.scope or ((site["download"]["scope"] or site["site"]["original_hosts"])
                             + site["substitute"]["hosts"])
     if not scopes:

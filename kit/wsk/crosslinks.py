@@ -1,7 +1,8 @@
 """Change links to original hosts into links to our recreations.
 
 The map is linkmap.toml in the kit. This step changes only the build output;
-the archived files in the repo do not change. Only entries with live = true
+the archived files in the repo do not change. The step changes links in pages
+and in .js files (old scripts write links with document.write). Only entries with live = true
 are used, so a link never goes to a site that is not deployed. A site can name
 more target hosts in [crosslinks] live in site.toml. Then this site links to
 them before they are live (for a sister site that is on its way).
@@ -10,6 +11,11 @@ When a live entry is a folder of this site's own original host (for example
 microsoft.com/games/zootycoon/zoo2/ inside microsoft.com/games/zootycoon/),
 the step also writes _redirects rules for that folder. Then links that the
 step cannot change, for example links in Flash movies, go to the other site.
+When this site serves a part of that folder itself (for example one original
+site on two of our sites), a _redirects rule cannot be used. Then 404.html
+gets a small script: an address in the folder of the other site opens on that
+site. Entries to this site's own host stop the script, also when they are not
+live, so that the two sites do not send an address to each other.
 
 A link to this site's own original host becomes a path on this site ("/x"),
 so that the link check can check it. When this site has no page at that path,
@@ -150,6 +156,53 @@ def redirect_rules(site, entries, served):
     return rules
 
 
+FOLDER_START = "<!-- crosslinks:folders -->"
+FOLDER_END = "<!-- /crosslinks:folders -->"
+FOLDER_JS = """%s<script>(function(){var m=%s;var p=location.pathname,l=p.toLowerCase(),b=null;
+for(var i=0;i<m.length;i++){if(l.indexOf(m[i][0])===0&&(!b||m[i][0].length>b[0].length))b=m[i];}
+if(b&&b[1])location.replace(b[1]+p+location.search+location.hash);})();</script>%s"""
+
+
+def folder_map(site, entries, all_entries, served):
+    """[prefix, target] pairs for the 404 script: live entries of this site's
+    own original hosts whose folder this site also serves (no _redirects rule
+    is possible there), and each entry to this site's own host (target "").
+    Empty when no live entry needs the script."""
+    own = site["site"]["host"].lower()
+    hosts = {h.lower().removeprefix("www.") for h in site["site"]["original_hosts"]}
+    need, stop = {}, {}
+    for e in entries:
+        prefix = e["path_prefix"]
+        if e["to"] == own or e["from"] not in hosts or prefix in ("", "/") or e["mode"] == "home":
+            continue
+        folder = "/" + prefix.strip("/") + "/"
+        if not any(p.startswith(folder) for p in served):
+            continue    # a _redirects rule does this
+        need[prefix.lower()] = "https://%s%s" % (e["to"], e.get("to_prefix", ""))
+    if not need:
+        return []
+    for e in all_entries:
+        if e["to"] == own and e["from"] in hosts and e["path_prefix"] not in ("", "/"):
+            stop[e["path_prefix"].lower()] = ""
+    stop.update(need)
+    return sorted([k, v] for k, v in stop.items())
+
+
+def write_folder_script(site, pairs, check=False):
+    path = os.path.join(site.public, "404.html")
+    if not os.path.isfile(path):
+        return False
+    old = read(path)
+    text = re.sub(r"(?s)%s.*?%s\n?" % (re.escape(FOLDER_START), re.escape(FOLDER_END)), "", old)
+    if pairs:
+        js = FOLDER_JS % (FOLDER_START, json.dumps(pairs, separators=(",", ":")), FOLDER_END) + "\n"
+        i = text.lower().rfind("</body>")
+        text = text[:i] + js + text[i:] if i >= 0 else text + js
+    if text != old and not check:
+        write(path, text)
+    return bool(pairs)
+
+
 def write_redirects(site, rules, check=False):
     path = os.path.join(site.public, "_redirects")
     old = read(path) if os.path.isfile(path) else ""
@@ -213,6 +266,15 @@ class Mapper:
         return "https://%s%s" % (e["to"], path)
 
 
+def scripts(public):
+    """Each JavaScript file in the build output. Old scripts write links with
+    document.write (for example a banner that links to a sister site)."""
+    for root, _dirs, files in os.walk(public):
+        for name in sorted(files):
+            if name.lower().endswith(".js"):
+                yield os.path.join(root, name)
+
+
 def process(mapper, path, check, stats):
     original = read(path)
 
@@ -252,17 +314,25 @@ def main():
     if not site["crosslinks"]["enabled"]:
         print("crosslinks: off for this site ([crosslinks] enabled = false)")
         return
-    mapper = Mapper(site, load_map(args.map))
+    all_entries = load_map(args.map)
+    mapper = Mapper(site, all_entries)
     stats, counts = {"links": 0}, {}
     for path, _rel in pages(site.public):
         count(counts, process(mapper, path, args.check, stats))
+    js = {}
+    for path in scripts(site.public):
+        count(js, process(mapper, path, args.check, stats))
     live = ", ".join(sorted({"%s%s" % (e["from"], e["path_prefix"].rstrip("/"))
                              for e in mapper.entries})) or "none"
     rules = redirect_rules(site, mapper.entries, mapper.own_paths)
     write_redirects(site, rules, args.check)
+    folders = folder_map(site, mapper.entries, all_entries, mapper.own_paths)
+    write_folder_script(site, folders, args.check)
     report("crosslinks", "checked" if args.check else "processed", counts)
+    print("  scripts: %d (changed: %d)" % (sum(js.values()), js.get("updated", 0)))
     print("  links changed: %d (live hosts: %s)" % (stats["links"], live))
     print("  _redirects rules for folders of other sites: %d" % len(rules))
+    print("  404 script for folders that two sites share: %d entries" % len(folders))
 
 
 if __name__ == "__main__":

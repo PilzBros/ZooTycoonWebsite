@@ -253,7 +253,7 @@ def main():
     data = run_linkcheck(site, hand)
 
     rows = index_rows(site, sp)
-    sdir = os.path.join(store.root(args.store), site.id) if (
+    sdir = os.path.join(store.root(args.store), site.store_name) if (
         args.store or os.environ.get("WSK_RAW_STORE")) else None
     sent_fail = not_sent_paths(site, sdir, sp) if sdir and os.path.isdir(sdir) else set()
     dynamic = site["gaps"]["dynamic"]

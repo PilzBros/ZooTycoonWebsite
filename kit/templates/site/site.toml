@@ -129,6 +129,7 @@ unmute_overlay = "visible"            # "hidden": no mute icon over a muted movi
 [localize]
 wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
 same_page_anchors = []                # regex of paths whose links with an anchor go to that anchor on the same page, for example ['^/forums/permalink/']
+not_own = []                          # regex of full addresses on an original host that are part of another site (see README)
 
 [crosslinks]
 enabled = true
@@ -159,3 +160,4 @@ match_type = "domain"
 exclude = []                          # regex of original URLs to skip
 store_only = []                       # regex of original URLs to download into the raw store, but not to put on the site
 more_stores = []                      # other folders of the raw store that the site also uses, for example ["game-forums"]
+store = ""                            # folder of the site in the raw store; empty = the site ID

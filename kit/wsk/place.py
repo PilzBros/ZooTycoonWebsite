@@ -244,7 +244,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="report only, write nothing")
     args = ap.parse_args()
     site = config.Site(config.site_dir(args.site))
-    sdir = os.path.join(store.root(args.store), site.id)
+    sdir = os.path.join(store.root(args.store), site.store_name)
     sp = sitepaths.SitePaths(site)
     static = os.path.join(site.dir, "static")
     vol = [re.compile(v) for v in site["versions"]["volatile"]]

@@ -215,7 +215,7 @@ def main():
         sys.exit("download: no [substitute] hosts in site.toml.")
     if not cdx.site_cdx_files(site):
         sys.exit("download: no CDX index in %s/cdx. Run the cdx tool first." % site.dir)
-    sdir = store.site_root(store.root(args.store), site.id)
+    sdir = store.site_root(store.root(args.store), site.store_name)
     jobs, distinct = plan(site, args, done_keys(sdir))
     if args.limit:
         jobs = jobs[:args.limit]

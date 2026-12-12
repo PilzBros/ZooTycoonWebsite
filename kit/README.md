@@ -171,7 +171,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
 | 7c | `unlink` | On the pages in the `[unlink] prefixes` folders, a link to an address that the site does not have is not a link any more. The text stays. |
-| 8 | `banner` | Adds the archive notice to each page. |
+| 8 | `banner` | Adds the archive notice to each page. The notice pushes the page down; a small script also moves down the parts that have `position:absolute` and a top value. |
 | 8b | `frames` | Adds a thin archive notice row to each frame set. A page in a frame of our frame set hides its notice and its PAGE HISTORY bar. See [Frame sets](#frame-sets). |
 | 8c | `compat` | Adds the style sheets of `[[compat]]` to the pages that they select. |
 | 9 | `flash` | Adds the Ruffle Flash player to the pages that have Flash, and to the pages with a Flash detection script (for example `MM_FlashDispatch`). |
@@ -342,7 +342,7 @@ wayback = "https://web.archive.org/web/2003/http://korea.example.co.kr/"
 - A page of `korea.example.co.kr/img/a.htm` is at `/korea/img/a.htm`.
 - The build resolves the links of a page on its own original host. Thus `/img/a.gif` on a page in `/korea/` goes to `/korea/img/a.gif`.
 - The SEO original address and the links to the Wayback Machine use the original host of the page.
-- `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice.
+- `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice. A `text` value replaces the full text of the notice for that folder, as `[banner] text` does for the site (use `{wayback_link}` for the link). Use it when the folder is not the official site of the game, for example a message board.
 - In `linkmap.toml`, `to_prefix` sends the links of another site to the folder, for example `to_prefix = "/korea"`.
 - `path_alias` puts a copy of a folder on the main folder, for example `path_alias = [["dev.example.com/copy/", "/main/"]]`. The page `/copy/a.html` is then the page `/main/a.html`, and the captures of the copy are versions of that page. The version list keeps the original address of each capture.
 
@@ -359,6 +359,13 @@ When the captures of the second host are in a different folder of the raw store 
 ```toml
 [download]
 more_stores = ["game-forums"]
+```
+
+A second site can continue the download of a first site, for example the second phase of a large site on a second host. Then both sites use one raw store folder. Put the folder of the first site in `[download] store`. All tools then read and write that folder, and the download tool does not download a capture again when the first site has it:
+
+```toml
+[download]
+store = "game"      # default: the site ID
 ```
 
 A second host can also stay at the root, when its pages were in a folder that the first site does not use. Do not put the host in `host_prefix`. Put its folder in `[download] scope`. The kit then knows that the pages in that folder are from the second host:
@@ -389,6 +396,12 @@ scope = ["new.example.com", "old.example.com/us/"]
 - The captures of each host at the same path are versions of one page.
 - A moved host does not own its scope folder. The links of all pages resolve on the first host.
 - The SEO original address of a page is its latest capture, on the host of that capture.
+- A moved host can serve another site at a different time. For example, the home page of `simcity.ea.com` was the SimCity 4 site in 2003. Put a regex of the full address in `[localize] not_own`. A link that names that address (with `http://`, `https://` or `//`) then does not go to a page of this site. When a live link map entry has the address, the crosslinks step sends the link to our copy of the other site. Else the link goes to the Wayback Machine copy from the time of the page:
+
+  ```toml
+  [localize]
+  not_own = ['^https?://(www\.)?simcity\.ea\.com(:80)?/?$']
+  ```
 
 ## Missing content
 
@@ -487,12 +500,14 @@ Old download pages often link to files on a different host, for example `downloa
 
 ## Cross-links
 
-`linkmap.toml` maps each original host to our host. The `crosslinks` step changes only the build output. The archived files do not change.
+`linkmap.toml` maps each original host to our host. The `crosslinks` step changes only the build output. The archived files do not change. The step changes links in pages and in `.js` files, because old scripts write links with `document.write` (for example a banner that links to a sister site).
 
 - Only entries with `live = true` are used. Set `live = true` only after the site is deployed and answers correctly.
 - A site can link to one of our hosts before it is live. Put the host in `[crosslinks] live` in `site.toml`, for example `live = ["zootycoon2.pilzbros.com"]`. Use this only for a sister site that is on its way.
 - When a live entry is a folder of this site's own original host (for example `microsoft.com/games/zootycoon/zoo2/` in the Zoo Tycoon site), the build also writes `_redirects` rules for that folder. Then a link that the build cannot change, for example a link in a Flash movie, also goes to the other site.
+- One original site can be on two of our sites, when it has more files than one site can have. Then one folder can have pages of both sites, for example `/ex/results/` on one site and `/ex/results/r.php` on the other. Give each part its own entry with a `path_prefix`, also the parts of this site. Put the other site in `[crosslinks] live` of each site. A `_redirects` rule is not possible for a folder that this site also serves. Thus `404.html` gets a small script: an address of the other site's part opens on the other site. The entries to this site's own host stop the script, also when they are not live, so that the two sites do not send an address to each other.
 - A link goes to the same path on our host. When we do not have that page, the link goes to the home page of our host.
+- When two entries have the same host, the entry with the longer `path_prefix` is used. For example, `simcity.ea.com` with `path_prefix = "/us/"` goes to the SimCity 3000 Unlimited site, and all other paths of `simcity.ea.com` go to the SimCity 4 site. The `localize` step uses the same rule.
 - `to_prefix` puts the path in a folder of our host, for an original site that is in a folder (see [More than one original site on one host](#more-than-one-original-site-on-one-host)).
 - To tell the kit which pages another site has, put its path list in `linkmap.d/<host>.paths`. Make the list with `bash kit/wsk.sh crosslinks <site> --export-paths`.
 - A line `<address><TAB><page>` in a `.paths` file is another address of a page. A link to that address goes to the page.
@@ -516,13 +531,13 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. `[placeholders.menus]`: menus of links for lost Flash menus. |
 | `[flash]` | Address of the Ruffle script, and the Ruffle `autoplay` and `unmute_overlay` settings. Set `autoplay = "on"` and `unmute_overlay = "hidden"` when the menus of a site are Flash movies with sound. Without these settings, such a menu shows only a play button. |
 | `[unlink]` | `prefixes`: folders whose pages get no links to lost pages, for example `["/forums/"]`. |
-| `[localize]` | `wayback_hosts` for files on other hosts; `popups = "same-window"` to open pop-up windows in the full window; `same_page_anchors` for forum post links. |
+| `[localize]` | `wayback_hosts` for files on other hosts; `popups = "same-window"` to open pop-up windows in the full window; `same_page_anchors` for forum post links; `not_own` for addresses on an original host that are part of another site. |
 | `[frames]` | `enabled` and `height` of the notice row of frame sets; `fill` and `[[frames.fixed]]` for frame sets of a fixed size. |
 | `[[compat]]` | Style sheets and scripts for pages whose old scripts (for Internet Explorer 4 or Netscape 4) do not run in modern browsers, for example to show hidden text. See `wsk/compat.py`. |
 | `[charset]` | The charset of pages that declare none: `default` (Windows-1252), and `prefixes` for folders, for example `{ "/korea/" = "cp949" }`. A page that declares a charset is read with it. |
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
-| `[download]` | Hosts and paths to download, and patterns to skip. `more_stores`: other raw store folders of the site. |
+| `[download]` | Hosts and paths to download, and patterns to skip. `more_stores`: other raw store folders of the site. `store`: the raw store folder of the site (default: the site ID). |
 | `[substitute]` | Sister hosts with the same paths, whose files can fill gaps. |
 
 ## Keep the kit copy up to date
