@@ -324,6 +324,39 @@ case_insensitive = true
 missing = "wayback"
 live = true
 
+# Four Zoo Tycoon fan forums (2001 to 2010) on one site. The "Fan Sites" page
+# of the official site linked to them. Magician's Spot also used /forums/, so
+# it is in /magicianspot/ on our host. An address that the site does not have
+# goes to its Wayback Machine copy.
+[[link]]
+from = "zoxaeus.com"
+path_prefix = "/ZTForums/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "zoo-tek.com"
+path_prefix = "/forums/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "x3.invisionfree.com"
+path_prefix = "/Zoo_People/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "zootycoon.magicianspot.com"
+path_prefix = "/forums/"
+to = "fanforums.zootycoon.pilzbros.com"
+to_prefix = "/magicianspot"
+missing = "wayback"
+live = true
+
 [[link]]
 from = "simthemepark.com"
 to = "simthemepark.pilzbros.com"
